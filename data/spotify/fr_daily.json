@@ -1,19 +1,36 @@
 {
   "source": "https://kworb.net/spotify/country/fr_daily.html",
-  "title": "Spotify Daily Chart - France - 2026/12/02",
+  "title": "Spotify Daily Chart - France - 2026/12/03",
   "chart": [
     {
       "Pos": "1",
-      "P+": "=",
+      "P+": "+1",
+      "Artist and Title": "Tiakola - Mélo Décalé",
+      "Days": "175",
+      "Pk": "1",
+      "(x?)": "(x2)",
+      "Streams": "281,970",
+      "Streams+": "-17,851",
+      "7Day": "2,033,873",
+      "7Day+": "+18,296",
+      "Total": "43,088,830",
+      "track_id": "7u9rlQE3TbZPjNCQFdoLvO",
+      "artist_ids": [
+        "3vUMXQ9kPnZAQkMkZZ7Hfh"
+      ]
+    },
+    {
+      "Pos": "2",
+      "P+": "-1",
       "Artist and Title": "Vacra - Fille à Papa (w/ La Rvfleuze)",
-      "Days": "76",
+      "Days": "77",
       "Pk": "1",
       "(x?)": "(x67)",
-      "Streams": "303,580",
-      "Streams+": "+22,286",
-      "7Day": "2,145,436",
-      "7Day+": "-17,269",
-      "Total": "36,786,552",
+      "Streams": "276,120",
+      "Streams+": "-27,460",
+      "7Day": "2,122,553",
+      "7Day+": "-22,883",
+      "Total": "37,062,672",
       "track_id": "2x7ItKbPQXhqXad1SwVnwS",
       "artist_ids": [
         "5OLkn5GT6EcMuJzjwgvQnu",
@@ -21,69 +38,17 @@
       ]
     },
     {
-      "Pos": "2",
-      "P+": "+3",
-      "Artist and Title": "Tiakola - Mélo Décalé",
-      "Days": "174",
-      "Pk": "1",
-      "(x?)": "(x1)",
-      "Streams": "299,821",
-      "Streams+": "+47,997",
-      "7Day": "2,015,577",
-      "7Day+": "+12,553",
-      "Total": "42,806,860",
-      "track_id": "7u9rlQE3TbZPjNCQFdoLvO",
-      "artist_ids": [
-        "3vUMXQ9kPnZAQkMkZZ7Hfh"
-      ]
-    },
-    {
       "Pos": "3",
-      "P+": "+1",
-      "Artist and Title": "Le Crime - Bodycount (w/ TK)",
-      "Days": "65",
-      "Pk": "3",
-      "(x?)": "(x23)",
-      "Streams": "286,550",
-      "Streams+": "+27,395",
-      "7Day": "1,960,777",
-      "7Day+": "-820",
-      "Total": "14,537,094",
-      "track_id": "4tJWZr9CkDDbiUPOShhvZY",
-      "artist_ids": [
-        "00edlcHg3ILdHtrYL54bxX",
-        "5vnUF9uAL0ly7qw25ERLuC"
-      ]
-    },
-    {
-      "Pos": "4",
-      "P+": "-1",
-      "Artist and Title": "L2B - Dedans",
-      "Days": "27",
-      "Pk": "3",
-      "(x?)": "(x2)",
-      "Streams": "278,355",
-      "Streams+": "+18,606",
-      "7Day": "1,830,798",
-      "7Day+": "+32,521",
-      "Total": "4,792,678",
-      "track_id": "76afFB8dlUYFhW1INRfi01",
-      "artist_ids": [
-        "4hYxvgmTzS29XAXlo5adgM"
-      ]
-    },
-    {
-      "Pos": "5",
-      "P+": "+1",
+      "P+": "+2",
       "Artist and Title": "Tiakola - Jet Lag (w/ Jorja Smith)",
-      "Days": "69",
-      "Pk": "5",
-      "(x?)": "",
-      "Streams": "270,888",
-      "Streams+": "+25,407",
-      "7Day": "1,796,452",
-      "7Day+": "+4,467",
-      "Total": "12,257,120",
+      "Days": "70",
+      "Pk": "3",
+      "(x?)": "(x1)",
+      "Streams": "270,446",
+      "Streams+": "-442",
+      "7Day": "1,822,007",
+      "7Day+": "+25,555",
+      "Total": "12,527,566",
       "track_id": "5CYfZNnRoSRzMwaLyl4ey1",
       "artist_ids": [
         "3vUMXQ9kPnZAQkMkZZ7Hfh",
@@ -91,17 +56,52 @@
       ]
     },
     {
+      "Pos": "4",
+      "P+": "-1",
+      "Artist and Title": "Le Crime - Bodycount (w/ TK)",
+      "Days": "66",
+      "Pk": "3",
+      "(x?)": "(x23)",
+      "Streams": "266,988",
+      "Streams+": "-19,562",
+      "7Day": "1,962,374",
+      "7Day+": "+1,597",
+      "Total": "14,804,082",
+      "track_id": "4tJWZr9CkDDbiUPOShhvZY",
+      "artist_ids": [
+        "00edlcHg3ILdHtrYL54bxX",
+        "5vnUF9uAL0ly7qw25ERLuC"
+      ]
+    },
+    {
+      "Pos": "5",
+      "P+": "-1",
+      "Artist and Title": "L2B - Dedans",
+      "Days": "28",
+      "Pk": "3",
+      "(x?)": "(x2)",
+      "Streams": "252,478",
+      "Streams+": "-25,877",
+      "7Day": "1,840,626",
+      "7Day+": "+9,828",
+      "Total": "5,045,156",
+      "track_id": "76afFB8dlUYFhW1INRfi01",
+      "artist_ids": [
+        "4hYxvgmTzS29XAXlo5adgM"
+      ]
+    },
+    {
       "Pos": "6",
-      "P+": "-4",
+      "P+": "=",
       "Artist and Title": "Justice - Flower In A Hurricane (w/ Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard)",
-      "Days": "41",
+      "Days": "42",
       "Pk": "1",
       "(x?)": "(x4)",
-      "Streams": "267,105",
-      "Streams+": "-6,186",
-      "7Day": "2,067,965",
-      "7Day+": "-75,709",
-      "Total": "6,468,392",
+      "Streams": "247,114",
+      "Streams+": "-19,991",
+      "7Day": "1,978,857",
+      "7Day+": "-89,108",
+      "Total": "6,715,506",
       "track_id": "4HCOHRCSQelz2GPX8iTamO",
       "artist_ids": [
         "1gR0gsQYfi6joyO1dlp76N",
@@ -113,34 +113,34 @@
     },
     {
       "Pos": "7",
-      "P+": "=",
-      "Artist and Title": "Mauvais djo - 4",
-      "Days": "59",
-      "Pk": "4",
+      "P+": "+1",
+      "Artist and Title": "Mauvais djo - 12",
+      "Days": "53",
+      "Pk": "5",
       "(x?)": "",
-      "Streams": "264,447",
-      "Streams+": "+30,346",
-      "7Day": "1,772,254",
-      "7Day+": "+18,894",
-      "Total": "12,045,571",
-      "track_id": "2IEzETw6a4UmDVw0j0hjJt",
+      "Streams": "229,426",
+      "Streams+": "-31,654",
+      "7Day": "1,740,992",
+      "7Day+": "+20,709",
+      "Total": "9,618,595",
+      "track_id": "7C6qjGYDI7h28Nh4lQWYDo",
       "artist_ids": [
         "51OKuyM4BiiYxFm8Mi6fa9"
       ]
     },
     {
       "Pos": "8",
-      "P+": "=",
-      "Artist and Title": "Mauvais djo - 12",
-      "Days": "52",
-      "Pk": "5",
+      "P+": "-1",
+      "Artist and Title": "Mauvais djo - 4",
+      "Days": "60",
+      "Pk": "4",
       "(x?)": "",
-      "Streams": "261,080",
-      "Streams+": "+30,728",
-      "7Day": "1,720,283",
-      "7Day+": "+33,462",
-      "Total": "9,389,169",
-      "track_id": "7C6qjGYDI7h28Nh4lQWYDo",
+      "Streams": "218,937",
+      "Streams+": "-45,510",
+      "7Day": "1,767,635",
+      "7Day+": "-4,619",
+      "Total": "12,264,508",
+      "track_id": "2IEzETw6a4UmDVw0j0hjJt",
       "artist_ids": [
         "51OKuyM4BiiYxFm8Mi6fa9"
       ]
@@ -148,205 +148,49 @@
     {
       "Pos": "9",
       "P+": "+1",
-      "Artist and Title": "RnBoi - J'assume",
-      "Days": "48",
-      "Pk": "3",
-      "(x?)": "(x9)",
-      "Streams": "204,089",
-      "Streams+": "+10,320",
-      "7Day": "1,465,186",
-      "7Day+": "+4,962",
-      "Total": "11,304,600",
-      "track_id": "5qRO8OcqfOc7mgTEDN12XQ",
-      "artist_ids": [
-        "4yPFe6ZiSjH5mgjDwiYZgc"
-      ]
-    },
-    {
-      "Pos": "10",
-      "P+": "-1",
       "Artist and Title": "Lagui - Roulette Russe",
-      "Days": "7",
+      "Days": "8",
       "Pk": "9",
       "(x?)": "",
-      "Streams": "197,387",
-      "Streams+": "+1,595",
-      "7Day": "1,301,522",
-      "7Day+": "+197,387",
-      "Total": "1,301,522",
+      "Streams": "192,125",
+      "Streams+": "-5,262",
+      "7Day": "1,410,837",
+      "7Day+": "+109,315",
+      "Total": "1,493,647",
       "track_id": "3RgVZ2FbE42vJvpXWsdHFl",
       "artist_ids": [
         "3TP2Ucsow6rW1s24aq9gb4"
       ]
     },
     {
-      "Pos": "11",
-      "P+": "+2",
-      "Artist and Title": "Aya Nakamura - Tchiki",
-      "Days": "17",
-      "Pk": "11",
-      "(x?)": "",
-      "Streams": "188,411",
-      "Streams+": "+17,477",
-      "7Day": "1,125,245",
-      "7Day+": "+57,278",
-      "Total": "2,009,501",
-      "track_id": "4aWNY7a5Zi25pZ18Nm1R30",
-      "artist_ids": [
-        "7IlRNXHjoOCgEAWN5qYksg"
-      ]
-    },
-    {
-      "Pos": "12",
+      "Pos": "10",
       "P+": "-1",
-      "Artist and Title": "SDM - ÇA CHAUFFE",
-      "Days": "20",
-      "Pk": "4",
-      "(x?)": "",
-      "Streams": "186,072",
-      "Streams+": "+7,615",
-      "7Day": "1,262,221",
-      "7Day+": "+15,218",
-      "Total": "3,584,106",
-      "track_id": "5zj2b4dFoGXkpsxV2BkN5x",
-      "artist_ids": [
-        "0LKAV3zJ8a8AIGnyc5OvfB"
-      ]
-    },
-    {
-      "Pos": "13",
-      "P+": "+3",
-      "Artist and Title": "Mauvais djo - Maladie",
-      "Days": "239",
+      "Artist and Title": "RnBoi - J'assume",
+      "Days": "49",
       "Pk": "3",
-      "(x?)": "(x40)",
-      "Streams": "184,755",
-      "Streams+": "+26,801",
-      "7Day": "1,278,769",
-      "7Day+": "+8,461",
-      "Total": "57,677,913",
-      "track_id": "2n4L2a5xgpJmPdLzDl3mE6",
+      "(x?)": "(x9)",
+      "Streams": "190,068",
+      "Streams+": "-14,021",
+      "7Day": "1,470,029",
+      "7Day+": "+4,843",
+      "Total": "11,494,668",
+      "track_id": "5qRO8OcqfOc7mgTEDN12XQ",
       "artist_ids": [
-        "51OKuyM4BiiYxFm8Mi6fa9"
+        "4yPFe6ZiSjH5mgjDwiYZgc"
       ]
     },
     {
-      "Pos": "14",
-      "P+": "-2",
-      "Artist and Title": "SDM - BANTU MENTALITÉ (w/ Ninho)",
-      "Days": "20",
-      "Pk": "1",
-      "(x?)": "(x2)",
-      "Streams": "182,389",
-      "Streams+": "+8,983",
-      "7Day": "1,303,284",
-      "7Day+": "-30,657",
-      "Total": "5,103,523",
-      "track_id": "0Acl8fJa73xQ1nmEdIuKGx",
-      "artist_ids": [
-        "0LKAV3zJ8a8AIGnyc5OvfB",
-        "6Te49r3A6f5BiIgBRxH7FH"
-      ]
-    },
-    {
-      "Pos": "15",
-      "P+": "=",
-      "Artist and Title": "Cherry Pie - BIR HAKEIM",
-      "Days": "71",
-      "Pk": "6",
-      "(x?)": "",
-      "Streams": "181,830",
-      "Streams+": "+22,668",
-      "7Day": "1,210,305",
-      "7Day+": "-1,806",
-      "Total": "13,028,604",
-      "track_id": "7kn0PLcflNzx1tC2dRm0BX",
-      "artist_ids": [
-        "6CLK013UumRbFXYJIYvRnz"
-      ]
-    },
-    {
-      "Pos": "16",
-      "P+": "+1",
-      "Artist and Title": "Mauvais djo - Wagyu",
-      "Days": "118",
-      "Pk": "9",
-      "(x?)": "",
-      "Streams": "178,322",
-      "Streams+": "+21,722",
-      "7Day": "1,186,892",
-      "7Day+": "+24,303",
-      "Total": "21,543,029",
-      "track_id": "1OwIgOyy1hJuQ6ZSMpg2MU",
-      "artist_ids": [
-        "51OKuyM4BiiYxFm8Mi6fa9"
-      ]
-    },
-    {
-      "Pos": "17",
-      "P+": "-3",
-      "Artist and Title": "Jok'air - Nouméa (w/ Linema)",
-      "Days": "62",
-      "Pk": "13",
-      "(x?)": "",
-      "Streams": "174,718",
-      "Streams+": "+12,392",
-      "7Day": "1,168,289",
-      "7Day+": "+15,802",
-      "Total": "8,946,621",
-      "track_id": "6bTiBd9SYQxF4MbELTekG7",
-      "artist_ids": [
-        "2kIs76sEGiulKeqetZq6ua",
-        "1JLLmatqNVWI9Ta5bIEvbl"
-      ]
-    },
-    {
-      "Pos": "18",
-      "P+": "+1",
-      "Artist and Title": "Aya Nakamura - Sexy Nana (w/ La Rvfleuze)",
-      "Days": "209",
-      "Pk": "1",
-      "(x?)": "(x61)",
-      "Streams": "173,823",
-      "Streams+": "+30,948",
-      "7Day": "1,130,214",
-      "7Day+": "+11,066",
-      "Total": "70,204,049",
-      "track_id": "6MSgVHt9pS3z20DNtBonCc",
-      "artist_ids": [
-        "7IlRNXHjoOCgEAWN5qYksg",
-        "6k9F0oaxCXxbdTFDTdZihN"
-      ]
-    },
-    {
-      "Pos": "19",
-      "P+": "+1",
-      "Artist and Title": "Mauvais djo - Pilé",
-      "Days": "293",
-      "Pk": "1",
-      "(x?)": "(x48)",
-      "Streams": "168,546",
-      "Streams+": "+27,846",
-      "7Day": "1,100,586",
-      "7Day+": "+14,039",
-      "Total": "74,271,317",
-      "track_id": "3Vac8kKIqOTCEE3nuaIcec",
-      "artist_ids": [
-        "51OKuyM4BiiYxFm8Mi6fa9"
-      ]
-    },
-    {
-      "Pos": "20",
-      "P+": "+4",
+      "Pos": "11",
+      "P+": "+9",
       "Artist and Title": "disiz - melodrama (w/ Theodora)",
-      "Days": "433",
+      "Days": "434",
       "Pk": "1",
       "(x?)": "(x158)",
-      "Streams": "163,561",
-      "Streams+": "+31,182",
-      "7Day": "1,006,619",
-      "7Day+": "+19,434",
-      "Total": "168,832,739",
+      "Streams": "188,663",
+      "Streams+": "+25,102",
+      "7Day": "1,055,768",
+      "7Day+": "+49,149",
+      "Total": "169,021,402",
       "track_id": "55vPnuXfuzXNW75JpuSczF",
       "artist_ids": [
         "7rz6ZZErn5YFDteXKhyf3g",
@@ -354,17 +198,156 @@
       ]
     },
     {
-      "Pos": "21",
+      "Pos": "12",
+      "P+": "+2",
+      "Artist and Title": "SDM - BANTU MENTALITÉ (w/ Ninho)",
+      "Days": "21",
+      "Pk": "1",
+      "(x?)": "(x2)",
+      "Streams": "184,523",
+      "Streams+": "+2,134",
+      "7Day": "1,276,445",
+      "7Day+": "-26,839",
+      "Total": "5,288,046",
+      "track_id": "0Acl8fJa73xQ1nmEdIuKGx",
+      "artist_ids": [
+        "0LKAV3zJ8a8AIGnyc5OvfB",
+        "6Te49r3A6f5BiIgBRxH7FH"
+      ]
+    },
+    {
+      "Pos": "13",
+      "P+": "+2",
+      "Artist and Title": "Cherry Pie - BIR HAKEIM",
+      "Days": "72",
+      "Pk": "6",
+      "(x?)": "",
+      "Streams": "184,307",
+      "Streams+": "+2,477",
+      "7Day": "1,230,034",
+      "7Day+": "+19,729",
+      "Total": "13,212,911",
+      "track_id": "7kn0PLcflNzx1tC2dRm0BX",
+      "artist_ids": [
+        "6CLK013UumRbFXYJIYvRnz"
+      ]
+    },
+    {
+      "Pos": "14",
+      "P+": "-1",
+      "Artist and Title": "Mauvais djo - Maladie",
+      "Days": "240",
+      "Pk": "3",
+      "(x?)": "(x40)",
+      "Streams": "178,202",
+      "Streams+": "-6,553",
+      "7Day": "1,289,853",
+      "7Day+": "+11,084",
+      "Total": "57,856,115",
+      "track_id": "2n4L2a5xgpJmPdLzDl3mE6",
+      "artist_ids": [
+        "51OKuyM4BiiYxFm8Mi6fa9"
+      ]
+    },
+    {
+      "Pos": "15",
       "P+": "-3",
+      "Artist and Title": "SDM - ÇA CHAUFFE",
+      "Days": "21",
+      "Pk": "4",
+      "(x?)": "",
+      "Streams": "177,486",
+      "Streams+": "-8,586",
+      "7Day": "1,254,946",
+      "7Day+": "-7,275",
+      "Total": "3,761,592",
+      "track_id": "5zj2b4dFoGXkpsxV2BkN5x",
+      "artist_ids": [
+        "0LKAV3zJ8a8AIGnyc5OvfB"
+      ]
+    },
+    {
+      "Pos": "16",
+      "P+": "-5",
+      "Artist and Title": "Aya Nakamura - Tchiki",
+      "Days": "18",
+      "Pk": "11",
+      "(x?)": "",
+      "Streams": "177,473",
+      "Streams+": "-10,938",
+      "7Day": "1,175,793",
+      "7Day+": "+50,548",
+      "Total": "2,186,974",
+      "track_id": "4aWNY7a5Zi25pZ18Nm1R30",
+      "artist_ids": [
+        "7IlRNXHjoOCgEAWN5qYksg"
+      ]
+    },
+    {
+      "Pos": "17",
+      "P+": "+1",
+      "Artist and Title": "Aya Nakamura - Sexy Nana (w/ La Rvfleuze)",
+      "Days": "210",
+      "Pk": "1",
+      "(x?)": "(x61)",
+      "Streams": "173,702",
+      "Streams+": "-121",
+      "7Day": "1,147,909",
+      "7Day+": "+17,695",
+      "Total": "70,377,751",
+      "track_id": "6MSgVHt9pS3z20DNtBonCc",
+      "artist_ids": [
+        "7IlRNXHjoOCgEAWN5qYksg",
+        "6k9F0oaxCXxbdTFDTdZihN"
+      ]
+    },
+    {
+      "Pos": "18",
+      "P+": "-1",
+      "Artist and Title": "Jok'air - Nouméa (w/ Linema)",
+      "Days": "63",
+      "Pk": "13",
+      "(x?)": "",
+      "Streams": "166,197",
+      "Streams+": "-8,521",
+      "7Day": "1,175,437",
+      "7Day+": "+7,148",
+      "Total": "9,112,818",
+      "track_id": "6bTiBd9SYQxF4MbELTekG7",
+      "artist_ids": [
+        "2kIs76sEGiulKeqetZq6ua",
+        "1JLLmatqNVWI9Ta5bIEvbl"
+      ]
+    },
+    {
+      "Pos": "19",
+      "P+": "-3",
+      "Artist and Title": "Mauvais djo - Wagyu",
+      "Days": "119",
+      "Pk": "9",
+      "(x?)": "",
+      "Streams": "160,760",
+      "Streams+": "-17,562",
+      "7Day": "1,201,102",
+      "7Day+": "+14,210",
+      "Total": "21,703,789",
+      "track_id": "1OwIgOyy1hJuQ6ZSMpg2MU",
+      "artist_ids": [
+        "51OKuyM4BiiYxFm8Mi6fa9"
+      ]
+    },
+    {
+      "Pos": "20",
+      "P+": "+1",
       "Artist and Title": "Tiakola - La Nocturne (w/ Theodora)",
-      "Days": "69",
+      "Days": "70",
       "Pk": "2",
       "(x?)": "(x8)",
-      "Streams": "159,042",
-      "Streams+": "+14,371",
-      "7Day": "1,068,202",
-      "7Day+": "+288",
-      "Total": "15,551,856",
+      "Streams": "159,340",
+      "Streams+": "+298",
+      "7Day": "1,077,378",
+      "7Day+": "+9,176",
+      "Total": "15,711,196",
       "track_id": "2fsZNGcGb7KVfcp3PlXgcD",
       "artist_ids": [
         "3vUMXQ9kPnZAQkMkZZ7Hfh",
@@ -372,155 +355,102 @@
       ]
     },
     {
-      "Pos": "22",
-      "P+": "=",
-      "Artist and Title": "Aya Nakamura - La pétasse",
-      "Days": "185",
-      "Pk": "6",
-      "(x?)": "",
-      "Streams": "157,269",
-      "Streams+": "+21,330",
-      "7Day": "1,001,955",
-      "7Day+": "+15,878",
-      "Total": "30,579,950",
-      "track_id": "2FGUvuu07YxBUcK4fQ0nom",
-      "artist_ids": [
-        "7IlRNXHjoOCgEAWN5qYksg"
-      ]
-    },
-    {
-      "Pos": "23",
+      "Pos": "21",
       "P+": "-2",
-      "Artist and Title": "Mariah Carey - All I Want for Christmas Is You",
-      "Days": "404",
+      "Artist and Title": "Mauvais djo - Pilé",
+      "Days": "294",
       "Pk": "1",
-      "(x?)": "(x15)",
-      "Streams": "152,979",
-      "Streams+": "+13,924",
-      "7Day": "898,069",
-      "7Day+": "+68,248",
-      "Total": "50,148,166",
-      "track_id": "0bYg9bo50gSsH3LtXe2SQn",
+      "(x?)": "(x48)",
+      "Streams": "158,455",
+      "Streams+": "-10,091",
+      "7Day": "1,118,565",
+      "7Day+": "+17,979",
+      "Total": "74,429,772",
+      "track_id": "3Vac8kKIqOTCEE3nuaIcec",
       "artist_ids": [
-        "4iHNK0tOyZPYnBU7nGAgpQ"
+        "51OKuyM4BiiYxFm8Mi6fa9"
       ]
     },
     {
-      "Pos": "24",
-      "P+": "+10",
-      "Artist and Title": "Ninho - La vie qu'on mène",
-      "Days": "2813",
-      "Pk": "2",
-      "(x?)": "(x1)",
-      "Streams": "150,341",
-      "Streams+": "+33,160",
-      "7Day": "925,091",
-      "7Day+": "+8,998",
-      "Total": "301,847,510",
-      "track_id": "0Jh6iWjna1wk5le0Ahn7No",
-      "artist_ids": [
-        "6Te49r3A6f5BiIgBRxH7FH"
-      ]
-    },
-    {
-      "Pos": "25",
-      "P+": "+10",
+      "Pos": "22",
+      "P+": "+3",
       "Artist and Title": "PLK - Pocahontas",
-      "Days": "265",
+      "Days": "266",
       "Pk": "1",
       "(x?)": "(x61)",
-      "Streams": "142,972",
-      "Streams+": "+26,622",
-      "7Day": "879,208",
-      "7Day+": "+17,204",
-      "Total": "78,631,168",
+      "Streams": "156,811",
+      "Streams+": "+13,839",
+      "7Day": "920,161",
+      "7Day+": "+40,953",
+      "Total": "78,787,979",
       "track_id": "6P0oYDUPYf2CNJxcokIH09",
       "artist_ids": [
         "3DCWeG2J1fZeu0Oe6i5Q6m"
       ]
     },
     {
-      "Pos": "26",
-      "P+": "+14",
+      "Pos": "23",
+      "P+": "+1",
+      "Artist and Title": "Ninho - La vie qu'on mène",
+      "Days": "2814",
+      "Pk": "2",
+      "(x?)": "(x1)",
+      "Streams": "148,588",
+      "Streams+": "-1,753",
+      "7Day": "944,436",
+      "7Day+": "+19,345",
+      "Total": "301,996,098",
+      "track_id": "0Jh6iWjna1wk5le0Ahn7No",
+      "artist_ids": [
+        "6Te49r3A6f5BiIgBRxH7FH"
+      ]
+    },
+    {
+      "Pos": "24",
+      "P+": "+2",
       "Artist and Title": "Nono La Grinta - LOVE YOU",
-      "Days": "416",
+      "Days": "417",
       "Pk": "2",
       "(x?)": "(x2)",
-      "Streams": "142,863",
-      "Streams+": "+31,447",
-      "7Day": "847,276",
-      "7Day+": "+19,566",
-      "Total": "106,354,135",
+      "Streams": "144,651",
+      "Streams+": "+1,788",
+      "7Day": "876,861",
+      "7Day+": "+29,585",
+      "Total": "106,498,786",
       "track_id": "35eK52MQkpWLxwyIAGKKXT",
       "artist_ids": [
         "4P2HohWBtvSxxwabNDdYXN"
       ]
     },
     {
-      "Pos": "27",
-      "P+": "-1",
-      "Artist and Title": "Bouss - Cote à la hausse",
-      "Days": "117",
-      "Pk": "13",
+      "Pos": "25",
+      "P+": "-3",
+      "Artist and Title": "Aya Nakamura - La pétasse",
+      "Days": "186",
+      "Pk": "6",
       "(x?)": "",
-      "Streams": "140,516",
-      "Streams+": "+10,760",
-      "7Day": "946,986",
-      "7Day+": "+9,780",
-      "Total": "16,541,128",
-      "track_id": "3Kh2CbaeNyUp5PbjCh8PP5",
+      "Streams": "143,496",
+      "Streams+": "-13,773",
+      "7Day": "1,016,670",
+      "7Day+": "+14,715",
+      "Total": "30,723,446",
+      "track_id": "2FGUvuu07YxBUcK4fQ0nom",
       "artist_ids": [
-        "3hWQDRr1PqwvnHeiZlucBq"
+        "7IlRNXHjoOCgEAWN5qYksg"
       ]
     },
     {
-      "Pos": "28",
-      "P+": "-1",
-      "Artist and Title": "Bello&Dallas - Séminaire",
-      "Days": "178",
-      "Pk": "4",
-      "(x?)": "",
-      "Streams": "140,432",
-      "Streams+": "+13,227",
-      "7Day": "954,595",
-      "7Day+": "-2,241",
-      "Total": "35,064,605",
-      "track_id": "2m0OFkYLkK2SysSwje4xAd",
-      "artist_ids": [
-        "2zW6nGPGBEaGNENvqaw9lo"
-      ]
-    },
-    {
-      "Pos": "29",
-      "P+": "-6",
-      "Artist and Title": "KAROL G - BbY WOW (w/ Judeline, rusowsky)",
-      "Days": "62",
-      "Pk": "17",
-      "(x?)": "",
-      "Streams": "137,497",
-      "Streams+": "+2,729",
-      "7Day": "967,399",
-      "7Day+": "-7,973",
-      "Total": "7,575,582",
-      "track_id": "3h5T5JypYU7huFiVYhv1dr",
-      "artist_ids": [
-        "790FomKkXshlbRYZFtlgla",
-        "1H6X7yhnXZg73f9bssaj1Q",
-        "1XEVu7gdRFfzEFqsPrancH"
-      ]
-    },
-    {
-      "Pos": "30",
-      "P+": "+6",
+      "Pos": "26",
+      "P+": "+4",
       "Artist and Title": "Werenoi - Jalouse (w/ SDM, Vacra)",
-      "Days": "294",
+      "Days": "295",
       "Pk": "8",
       "(x?)": "",
-      "Streams": "134,689",
-      "Streams+": "+19,608",
-      "7Day": "897,657",
-      "7Day+": "+10,079",
-      "Total": "35,556,442",
+      "Streams": "136,335",
+      "Streams+": "+1,646",
+      "7Day": "904,139",
+      "7Day+": "+6,482",
+      "Total": "35,692,777",
       "track_id": "5M6bU1A2VHwWoKmHiYjrdU",
       "artist_ids": [
         "3YBJLs7RqR0aPGBgU27nDh",
@@ -529,34 +459,104 @@
       ]
     },
     {
-      "Pos": "31",
-      "P+": "-1",
+      "Pos": "27",
+      "P+": "+1",
+      "Artist and Title": "Bello&Dallas - Séminaire",
+      "Days": "179",
+      "Pk": "4",
+      "(x?)": "",
+      "Streams": "135,521",
+      "Streams+": "-4,911",
+      "7Day": "956,310",
+      "7Day+": "+1,715",
+      "Total": "35,200,126",
+      "track_id": "2m0OFkYLkK2SysSwje4xAd",
+      "artist_ids": [
+        "2zW6nGPGBEaGNENvqaw9lo"
+      ]
+    },
+    {
+      "Pos": "28",
+      "P+": "+1",
+      "Artist and Title": "KAROL G - BbY WOW (w/ Judeline, rusowsky)",
+      "Days": "63",
+      "Pk": "17",
+      "(x?)": "",
+      "Streams": "135,263",
+      "Streams+": "-2,234",
+      "7Day": "957,481",
+      "7Day+": "-9,918",
+      "Total": "7,710,845",
+      "track_id": "3h5T5JypYU7huFiVYhv1dr",
+      "artist_ids": [
+        "790FomKkXshlbRYZFtlgla",
+        "1H6X7yhnXZg73f9bssaj1Q",
+        "1XEVu7gdRFfzEFqsPrancH"
+      ]
+    },
+    {
+      "Pos": "29",
+      "P+": "+11",
+      "Artist and Title": "Leto - Pineapple",
+      "Days": "238",
+      "Pk": "2",
+      "(x?)": "(x6)",
+      "Streams": "132,408",
+      "Streams+": "+9,882",
+      "7Day": "1,125,315",
+      "7Day+": "-323",
+      "Total": "59,103,916",
+      "track_id": "1jSRu1IRoB6DPKsWTVGzTB",
+      "artist_ids": [
+        "6HCBnyTBSLdb3TFn2ayulY"
+      ]
+    },
+    {
+      "Pos": "30",
+      "P+": "+1",
       "Artist and Title": "ESTL - Te rencontrer encore",
-      "Days": "76",
+      "Days": "77",
       "Pk": "25",
       "(x?)": "",
-      "Streams": "132,810",
-      "Streams+": "+10,101",
-      "7Day": "906,905",
-      "7Day+": "-4,287",
-      "Total": "8,056,376",
+      "Streams": "126,572",
+      "Streams+": "-6,238",
+      "7Day": "905,305",
+      "7Day+": "-1,600",
+      "Total": "8,182,948",
       "track_id": "5SqwlP6o9AjDRO1yNu7b09",
       "artist_ids": [
         "06iezeOUHGb86SaoYTyexg"
       ]
     },
     {
+      "Pos": "31",
+      "P+": "+2",
+      "Artist and Title": "TeddyBear - Chaussures Roses",
+      "Days": "75",
+      "Pk": "15",
+      "(x?)": "",
+      "Streams": "125,697",
+      "Streams+": "-5,870",
+      "7Day": "990,150",
+      "7Day+": "-23,898",
+      "Total": "8,492,693",
+      "track_id": "2PFHIvrZjUsJ79KIOKxdXk",
+      "artist_ids": [
+        "2wMA0cyQGggqKOjMfUNenu"
+      ]
+    },
+    {
       "Pos": "32",
       "P+": "=",
       "Artist and Title": "Le Crime - Amiri (w/ Gambi)",
-      "Days": "50",
+      "Days": "51",
       "Pk": "29",
       "(x?)": "",
-      "Streams": "131,723",
-      "Streams+": "+9,510",
-      "7Day": "865,426",
-      "7Day+": "+10,219",
-      "Total": "5,019,482",
+      "Streams": "123,590",
+      "Streams+": "-8,133",
+      "7Day": "877,325",
+      "7Day+": "+11,899",
+      "Total": "5,143,072",
       "track_id": "7GvUVtvpRmxlun1sUnAHNt",
       "artist_ids": [
         "00edlcHg3ILdHtrYL54bxX",
@@ -565,33 +565,16 @@
     },
     {
       "Pos": "33",
-      "P+": "-5",
-      "Artist and Title": "TeddyBear - Chaussures Roses",
-      "Days": "74",
-      "Pk": "15",
-      "(x?)": "",
-      "Streams": "131,567",
-      "Streams+": "+5,916",
-      "7Day": "1,014,048",
-      "7Day+": "-21,654",
-      "Total": "8,366,996",
-      "track_id": "2PFHIvrZjUsJ79KIOKxdXk",
-      "artist_ids": [
-        "2wMA0cyQGggqKOjMfUNenu"
-      ]
-    },
-    {
-      "Pos": "34",
-      "P+": "-5",
+      "P+": "+1",
       "Artist and Title": "GIMS - VIVE LA MONNAIE (w/ Mauvais djo)",
-      "Days": "139",
+      "Days": "140",
       "Pk": "13",
       "(x?)": "",
-      "Streams": "130,979",
-      "Streams+": "+6,817",
-      "7Day": "939,957",
-      "7Day+": "-296",
-      "Total": "20,875,042",
+      "Streams": "123,174",
+      "Streams+": "-7,805",
+      "7Day": "945,340",
+      "7Day+": "+5,383",
+      "Total": "20,998,216",
       "track_id": "1wNmBZcYBdIf3Dp6P96Vn8",
       "artist_ids": [
         "0GOx72r5AAEKRGQFn3xqXK",
@@ -599,69 +582,34 @@
       ]
     },
     {
+      "Pos": "34",
+      "P+": "-7",
+      "Artist and Title": "Bouss - Cote à la hausse",
+      "Days": "118",
+      "Pk": "13",
+      "(x?)": "",
+      "Streams": "123,024",
+      "Streams+": "-17,492",
+      "7Day": "941,602",
+      "7Day+": "-5,384",
+      "Total": "16,664,152",
+      "track_id": "3Kh2CbaeNyUp5PbjCh8PP5",
+      "artist_ids": [
+        "3hWQDRr1PqwvnHeiZlucBq"
+      ]
+    },
+    {
       "Pos": "35",
-      "P+": "+2",
-      "Artist and Title": "Lagui - Olivia Valere",
-      "Days": "144",
-      "Pk": "20",
-      "(x?)": "",
-      "Streams": "130,319",
-      "Streams+": "+16,452",
-      "7Day": "870,049",
-      "7Day+": "+2,923",
-      "Total": "17,695,917",
-      "track_id": "6UThEXDDl7N3CWeFxYTMnm",
-      "artist_ids": [
-        "3TP2Ucsow6rW1s24aq9gb4"
-      ]
-    },
-    {
-      "Pos": "36",
-      "P+": "-5",
-      "Artist and Title": "Wham! - Last Christmas",
-      "Days": "294",
-      "Pk": "2",
-      "(x?)": "(x10)",
-      "Streams": "129,689",
-      "Streams+": "+7,042",
-      "7Day": "783,498",
-      "7Day+": "+56,272",
-      "Total": "33,887,144",
-      "track_id": "2FRnf9qhLbvw8fu4IBXx78",
-      "artist_ids": [
-        "5lpH0xAS4fVfLkACg9DAuM"
-      ]
-    },
-    {
-      "Pos": "37",
-      "P+": "-12",
-      "Artist and Title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album) (w/ Grand Theft Auto VI)",
-      "Days": "9",
-      "Pk": "20",
-      "(x?)": "",
-      "Streams": "129,259",
-      "Streams+": "-2,001",
-      "7Day": "932,672",
-      "7Day+": "+1,153",
-      "Total": "1,169,738",
-      "track_id": "30YpKShBDGUAGfUx2BfVIb",
-      "artist_ids": [
-        "0Y5tJX1MQlPlqiwlOH1tJY",
-        "15o7qdDTBzs6xWRUYUtZc1"
-      ]
-    },
-    {
-      "Pos": "38",
-      "P+": "-5",
+      "P+": "+3",
       "Artist and Title": "Ronisia - Cuenta (w/ Meryl, Shay)",
-      "Days": "62",
+      "Days": "63",
       "Pk": "6",
       "(x?)": "",
-      "Streams": "127,549",
-      "Streams+": "+7,306",
-      "7Day": "948,312",
-      "7Day+": "-14,606",
-      "Total": "11,836,911",
+      "Streams": "122,252",
+      "Streams+": "-5,297",
+      "7Day": "933,488",
+      "7Day+": "-14,824",
+      "Total": "11,959,163",
       "track_id": "1JAigfQReciQ8yK8XikLEr",
       "artist_ids": [
         "4krMq8pXkLVTGplpYgHlnV",
@@ -670,153 +618,103 @@
       ]
     },
     {
-      "Pos": "39",
+      "Pos": "36",
       "P+": "-1",
-      "Artist and Title": "Theodora - Habiba",
-      "Days": "60",
-      "Pk": "3",
-      "(x?)": "(x4)",
-      "Streams": "126,517",
-      "Streams+": "+13,425",
-      "7Day": "892,350",
-      "7Day+": "-15,711",
-      "Total": "11,663,966",
-      "track_id": "1ixnGkLXZJuEueqJioIjmm",
-      "artist_ids": [
-        "3PpJbrAbphauEun8Xf9tD2"
-      ]
-    },
-    {
-      "Pos": "40",
-      "P+": "+1",
-      "Artist and Title": "Leto - Pineapple",
-      "Days": "237",
-      "Pk": "2",
-      "(x?)": "(x6)",
-      "Streams": "122,526",
-      "Streams+": "+11,361",
-      "7Day": "1,125,638",
-      "7Day+": "-23,178",
-      "Total": "58,971,508",
-      "track_id": "1jSRu1IRoB6DPKsWTVGzTB",
-      "artist_ids": [
-        "6HCBnyTBSLdb3TFn2ayulY"
-      ]
-    },
-    {
-      "Pos": "41",
-      "P+": "+2",
-      "Artist and Title": "SDM - CARTIER SANTOS",
-      "Days": "797",
-      "Pk": "1",
-      "(x?)": "(x38)",
-      "Streams": "121,274",
-      "Streams+": "+12,787",
-      "7Day": "766,816",
-      "7Day+": "+19,960",
-      "Total": "149,249,611",
-      "track_id": "1Mzg6bu3hkCwJKEf7v49MN",
-      "artist_ids": [
-        "0LKAV3zJ8a8AIGnyc5OvfB"
-      ]
-    },
-    {
-      "Pos": "42",
-      "P+": "+4",
-      "Artist and Title": "Timal - Sicario",
-      "Days": "160",
-      "Pk": "1",
-      "(x?)": "(x8)",
-      "Streams": "120,845",
-      "Streams+": "+15,390",
-      "7Day": "855,953",
-      "7Day+": "-12,406",
-      "Total": "31,656,029",
-      "track_id": "7CQW2QMr6WGaksSqn5Y4Lf",
-      "artist_ids": [
-        "2ptKt4yP4mYRZmvi09JYyi"
-      ]
-    },
-    {
-      "Pos": "43",
-      "P+": "-4",
-      "Artist and Title": "Adèle Castillon - Été avec toi",
-      "Days": "129",
-      "Pk": "23",
+      "Artist and Title": "Lagui - Olivia Valere",
+      "Days": "145",
+      "Pk": "20",
       "(x?)": "",
-      "Streams": "120,780",
-      "Streams+": "+8,513",
-      "7Day": "850,755",
-      "7Day+": "-12,763",
-      "Total": "14,465,940",
-      "track_id": "4cSHMHSTRhetAtT1iDP2zO",
+      "Streams": "119,920",
+      "Streams+": "-10,399",
+      "7Day": "870,260",
+      "7Day+": "+211",
+      "Total": "17,815,837",
+      "track_id": "6UThEXDDl7N3CWeFxYTMnm",
       "artist_ids": [
-        "4ueh4hmRvt62k4BgP8dIS0"
+        "3TP2Ucsow6rW1s24aq9gb4"
       ]
     },
     {
-      "Pos": "44",
-      "P+": "+3",
-      "Artist and Title": "Damso - Ε. Signaler",
-      "Days": "1293",
-      "Pk": "5",
-      "(x?)": "",
-      "Streams": "119,986",
-      "Streams+": "+16,224",
-      "7Day": "782,320",
-      "7Day+": "+3,598",
-      "Total": "85,499,113",
-      "track_id": "0z0izoGFPCoPJKFi41azyb",
-      "artist_ids": [
-        "2UwqpfQtNuhBwviIC0f2ie"
-      ]
-    },
-    {
-      "Pos": "45",
-      "P+": "-3",
+      "Pos": "37",
+      "P+": "+8",
       "Artist and Title": "Temper City - Self Aware",
-      "Days": "218",
+      "Days": "219",
       "Pk": "17",
       "(x?)": "",
-      "Streams": "117,493",
-      "Streams+": "+7,659",
-      "7Day": "795,339",
-      "7Day+": "+7,918",
-      "Total": "27,831,211",
+      "Streams": "118,992",
+      "Streams+": "+1,499",
+      "7Day": "801,990",
+      "7Day+": "+6,651",
+      "Total": "27,950,203",
       "track_id": "4qW3BbQAwZsrnu8a3ZRdyT",
       "artist_ids": [
         "5mHUmlJWkcoOk1NbjfrXWz"
       ]
     },
     {
-      "Pos": "46",
-      "P+": "+7",
-      "Artist and Title": "Ninho - Lettre à une femme",
-      "Days": "2215",
-      "Pk": "1",
-      "(x?)": "(x41)",
-      "Streams": "116,857",
-      "Streams+": "+21,477",
-      "7Day": "731,958",
-      "7Day+": "+13,038",
-      "Total": "182,681,610",
-      "track_id": "5HEtuK03ygUzqca6yfgOYZ",
+      "Pos": "38",
+      "P+": "+5",
+      "Artist and Title": "Adèle Castillon - Été avec toi",
+      "Days": "130",
+      "Pk": "23",
+      "(x?)": "",
+      "Streams": "118,118",
+      "Streams+": "-2,662",
+      "7Day": "843,463",
+      "7Day+": "-7,292",
+      "Total": "14,584,058",
+      "track_id": "4cSHMHSTRhetAtT1iDP2zO",
       "artist_ids": [
-        "6Te49r3A6f5BiIgBRxH7FH"
+        "4ueh4hmRvt62k4BgP8dIS0"
       ]
     },
     {
-      "Pos": "47",
-      "P+": "+4",
+      "Pos": "39",
+      "P+": "-16",
+      "Artist and Title": "Mariah Carey - All I Want for Christmas Is You",
+      "Days": "405",
+      "Pk": "1",
+      "(x?)": "(x15)",
+      "Streams": "117,070",
+      "Streams+": "-35,909",
+      "7Day": "946,585",
+      "7Day+": "+48,516",
+      "Total": "50,265,236",
+      "track_id": "0bYg9bo50gSsH3LtXe2SQn",
+      "artist_ids": [
+        "4iHNK0tOyZPYnBU7nGAgpQ"
+      ]
+    },
+    {
+      "Pos": "40",
+      "P+": "-3",
+      "Artist and Title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album) (w/ Grand Theft Auto VI)",
+      "Days": "10",
+      "Pk": "20",
+      "(x?)": "",
+      "Streams": "116,133",
+      "Streams+": "-13,126",
+      "7Day": "908,309",
+      "7Day+": "-24,363",
+      "Total": "1,285,871",
+      "track_id": "30YpKShBDGUAGfUx2BfVIb",
+      "artist_ids": [
+        "0Y5tJX1MQlPlqiwlOH1tJY",
+        "15o7qdDTBzs6xWRUYUtZc1"
+      ]
+    },
+    {
+      "Pos": "41",
+      "P+": "+6",
       "Artist and Title": "La Rvfleuze - Argent Sale - A COLORS SHOW (w/ COLORS)",
-      "Days": "290",
+      "Days": "291",
       "Pk": "4",
       "(x?)": "",
-      "Streams": "114,908",
-      "Streams+": "+17,178",
-      "7Day": "724,148",
-      "7Day+": "+7,376",
-      "Total": "45,131,623",
+      "Streams": "115,514",
+      "Streams+": "+606",
+      "7Day": "738,613",
+      "7Day+": "+14,465",
+      "Total": "45,247,137",
       "track_id": "0UbEeYuehzUktmPlhMtfA8",
       "artist_ids": [
         "6k9F0oaxCXxbdTFDTdZihN",
@@ -824,69 +722,171 @@
       ]
     },
     {
-      "Pos": "48",
-      "P+": "+2",
-      "Artist and Title": "Lagui - La donneuse (w/ Gazo)",
-      "Days": "30",
-      "Pk": "48",
-      "(x?)": "",
-      "Streams": "113,385",
-      "Streams+": "+14,159",
-      "7Day": "742,592",
-      "7Day+": "+21,372",
-      "Total": "2,561,565",
-      "track_id": "2hocDO698zG9XvNBlAYiqs",
-      "artist_ids": [
-        "3TP2Ucsow6rW1s24aq9gb4",
-        "5gqmbbfjcikQBzPB5Hv13I"
-      ]
-    },
-    {
-      "Pos": "49",
-      "P+": "+8",
+      "Pos": "42",
+      "P+": "+7",
       "Artist and Title": "Nono La Grinta - Paris",
-      "Days": "609",
+      "Days": "610",
       "Pk": "1",
       "(x?)": "(x6)",
-      "Streams": "113,343",
-      "Streams+": "+19,324",
-      "7Day": "702,931",
-      "7Day+": "+11,258",
-      "Total": "122,487,860",
-      "track_id": "6ctcVdXaJKn5LVFDjMBqzc",
+      "Streams": "113,968",
+      "Streams+": "+625",
+      "7Day": "723,864",
+      "7Day+": "+20,933",
+      "Total": "122,601,828",
+      "track_id": "3kql0qldZ3x5qUxwmUgYGa",
       "artist_ids": [
         "4P2HohWBtvSxxwabNDdYXN"
       ]
     },
     {
-      "Pos": "50",
+      "Pos": "43",
+      "P+": "-2",
+      "Artist and Title": "SDM - CARTIER SANTOS",
+      "Days": "798",
+      "Pk": "1",
+      "(x?)": "(x38)",
+      "Streams": "113,436",
+      "Streams+": "-7,838",
+      "7Day": "777,499",
+      "7Day+": "+10,683",
+      "Total": "149,363,047",
+      "track_id": "1Mzg6bu3hkCwJKEf7v49MN",
+      "artist_ids": [
+        "0LKAV3zJ8a8AIGnyc5OvfB"
+      ]
+    },
+    {
+      "Pos": "44",
       "P+": "+2",
-      "Artist and Title": "Aya Nakamura - La machine",
-      "Days": "206",
+      "Artist and Title": "Ninho - Lettre à une femme",
+      "Days": "2216",
+      "Pk": "1",
+      "(x?)": "(x41)",
+      "Streams": "113,413",
+      "Streams+": "-3,444",
+      "7Day": "742,588",
+      "7Day+": "+10,630",
+      "Total": "182,795,023",
+      "track_id": "5HEtuK03ygUzqca6yfgOYZ",
+      "artist_ids": [
+        "6Te49r3A6f5BiIgBRxH7FH"
+      ]
+    },
+    {
+      "Pos": "45",
+      "P+": "-1",
+      "Artist and Title": "Damso - Ε. Signaler",
+      "Days": "1294",
+      "Pk": "5",
+      "(x?)": "",
+      "Streams": "112,715",
+      "Streams+": "-7,271",
+      "7Day": "789,319",
+      "7Day+": "+6,999",
+      "Total": "85,611,828",
+      "track_id": "0z0izoGFPCoPJKFi41azyb",
+      "artist_ids": [
+        "2UwqpfQtNuhBwviIC0f2ie"
+      ]
+    },
+    {
+      "Pos": "46",
+      "P+": "+9",
+      "Artist and Title": "Tate McRae - Housewife",
+      "Days": "49",
       "Pk": "19",
       "(x?)": "",
-      "Streams": "113,136",
-      "Streams+": "+16,239",
-      "7Day": "806,139",
-      "7Day+": "-8,471",
-      "Total": "12,738,055",
-      "track_id": "4YcK0u6DgSg1jQqWYCXTBq",
+      "Streams": "111,545",
+      "Streams+": "+2,738",
+      "7Day": "753,143",
+      "7Day+": "-2,054",
+      "Total": "6,063,260",
+      "track_id": "2sFepQNyl1WjpROruP8bJ0",
       "artist_ids": [
-        "7IlRNXHjoOCgEAWN5qYksg"
+        "45dkTj5sMRSjrmBSBeiHym"
+      ]
+    },
+    {
+      "Pos": "47",
+      "P+": "-8",
+      "Artist and Title": "Theodora - Habiba",
+      "Days": "61",
+      "Pk": "3",
+      "(x?)": "(x4)",
+      "Streams": "111,247",
+      "Streams+": "-15,270",
+      "7Day": "877,927",
+      "7Day+": "-14,423",
+      "Total": "11,775,213",
+      "track_id": "1ixnGkLXZJuEueqJioIjmm",
+      "artist_ids": [
+        "3PpJbrAbphauEun8Xf9tD2"
+      ]
+    },
+    {
+      "Pos": "48",
+      "P+": "+40",
+      "Artist and Title": "Ninho - LES DIAMANTS DE BOKASSA (w/ Tiakola)",
+      "Days": "329",
+      "Pk": "3",
+      "(x?)": "(x1)",
+      "Streams": "111,232",
+      "Streams+": "+22,259",
+      "7Day": "633,396",
+      "7Day+": "+33,443",
+      "Total": "45,048,945",
+      "track_id": "1VBKQJ5AVNKROv0WJ2h4ZK",
+      "artist_ids": [
+        "6Te49r3A6f5BiIgBRxH7FH",
+        "3vUMXQ9kPnZAQkMkZZ7Hfh"
+      ]
+    },
+    {
+      "Pos": "49",
+      "P+": "-7",
+      "Artist and Title": "Timal - Sicario",
+      "Days": "161",
+      "Pk": "1",
+      "(x?)": "(x8)",
+      "Streams": "111,047",
+      "Streams+": "-9,798",
+      "7Day": "846,300",
+      "7Day+": "-9,653",
+      "Total": "31,767,076",
+      "track_id": "7CQW2QMr6WGaksSqn5Y4Lf",
+      "artist_ids": [
+        "2ptKt4yP4mYRZmvi09JYyi"
+      ]
+    },
+    {
+      "Pos": "50",
+      "P+": "+2",
+      "Artist and Title": "Tame Impala - Loser",
+      "Days": "123",
+      "Pk": "20",
+      "(x?)": "",
+      "Streams": "109,138",
+      "Streams+": "-514",
+      "7Day": "759,958",
+      "7Day+": "-2,383",
+      "Total": "13,935,104",
+      "track_id": "7bxaFZ1O3cHkgLKMsdC3xR",
+      "artist_ids": [
+        "5INjqkS1o8h1imAzPqGZBb"
       ]
     },
     {
       "Pos": "51",
-      "P+": "+3",
+      "P+": "=",
       "Artist and Title": "Werenoi - Chemin d'or",
-      "Days": "1344",
+      "Days": "1345",
       "Pk": "4",
       "(x?)": "",
-      "Streams": "110,466",
-      "Streams+": "+15,585",
-      "7Day": "690,913",
-      "7Day+": "+12,857",
-      "Total": "150,931,429",
+      "Streams": "108,122",
+      "Streams+": "-2,344",
+      "7Day": "703,985",
+      "7Day+": "+13,072",
+      "Total": "151,039,551",
       "track_id": "5kfAx6phDHPpz5g8IAPyc2",
       "artist_ids": [
         "3YBJLs7RqR0aPGBgU27nDh"
@@ -894,51 +894,50 @@
     },
     {
       "Pos": "52",
-      "P+": "-4",
-      "Artist and Title": "Tame Impala - Loser",
-      "Days": "122",
-      "Pk": "20",
+      "P+": "+4",
+      "Artist and Title": "Jamie Miller - Babydoll",
+      "Days": "36",
+      "Pk": "41",
       "(x?)": "",
-      "Streams": "109,652",
-      "Streams+": "+6,054",
-      "7Day": "762,341",
-      "7Day+": "-3,289",
-      "Total": "13,825,966",
-      "track_id": "7bxaFZ1O3cHkgLKMsdC3xR",
+      "Streams": "106,811",
+      "Streams+": "-1,873",
+      "7Day": "751,723",
+      "7Day+": "-5,506",
+      "Total": "3,232,250",
+      "track_id": "1o9mAOmNm3wT2NdyGV1Ard",
       "artist_ids": [
-        "5INjqkS1o8h1imAzPqGZBb"
+        "2LkkwxA19J8C52wPQl5bG6"
       ]
     },
     {
       "Pos": "53",
-      "P+": "+9",
-      "Artist and Title": "Shakira - Dai Dai (w/ Burna Boy)",
-      "Days": "195",
-      "Pk": "2",
-      "(x?)": "(x9)",
-      "Streams": "109,465",
-      "Streams+": "+18,474",
-      "7Day": "752,261",
-      "7Day+": "-6,218",
-      "Total": "40,897,796",
-      "track_id": "0kosUz0jePvjiz4ctmR6wL",
+      "P+": "+22",
+      "Artist and Title": "Ninho - Vrais",
+      "Days": "744",
+      "Pk": "14",
+      "(x?)": "",
+      "Streams": "104,854",
+      "Streams+": "+9,866",
+      "7Day": "666,963",
+      "7Day+": "+11,816",
+      "Total": "80,750,993",
+      "track_id": "6WfnzeciIa1Ta661GY9hue",
       "artist_ids": [
-        "0EmeFodog0BfCgMzAIvKQp",
-        "3wcj11K77LjEY1PkEazffa"
+        "6Te49r3A6f5BiIgBRxH7FH"
       ]
     },
     {
       "Pos": "54",
-      "P+": "-5",
+      "P+": "=",
       "Artist and Title": "Ashe - Stop The Wedding!",
-      "Days": "37",
+      "Days": "38",
       "Pk": "44",
       "(x?)": "",
-      "Streams": "109,449",
-      "Streams+": "+6,126",
-      "7Day": "734,438",
-      "7Day+": "-348",
-      "Total": "3,082,944",
+      "Streams": "104,690",
+      "Streams+": "-4,759",
+      "7Day": "731,767",
+      "7Day+": "-2,671",
+      "Total": "3,187,634",
       "track_id": "7MOO89Qv9AV7VZkt5mcqA8",
       "artist_ids": [
         "6P5NO5hzJbuOqSdyPB7SJM"
@@ -946,50 +945,136 @@
     },
     {
       "Pos": "55",
-      "P+": "-10",
-      "Artist and Title": "Tate McRae - Housewife",
-      "Days": "48",
-      "Pk": "19",
+      "P+": "+14",
+      "Artist and Title": "Werenoi - Tu connais",
+      "Days": "1152",
+      "Pk": "7",
       "(x?)": "",
-      "Streams": "108,807",
-      "Streams+": "+2,978",
-      "7Day": "755,197",
-      "7Day+": "-5,848",
-      "Total": "5,951,715",
-      "track_id": "2sFepQNyl1WjpROruP8bJ0",
+      "Streams": "103,948",
+      "Streams+": "+5,447",
+      "7Day": "642,381",
+      "7Day+": "+20,618",
+      "Total": "138,432,429",
+      "track_id": "3rIX5DA9rUk89KUOZdGFaN",
       "artist_ids": [
-        "45dkTj5sMRSjrmBSBeiHym"
+        "3YBJLs7RqR0aPGBgU27nDh"
       ]
     },
     {
       "Pos": "56",
-      "P+": "-12",
-      "Artist and Title": "Jamie Miller - Babydoll",
-      "Days": "35",
-      "Pk": "41",
-      "(x?)": "",
-      "Streams": "108,684",
-      "Streams+": "+710",
-      "7Day": "757,229",
-      "7Day+": "-935",
-      "Total": "3,125,439",
-      "track_id": "1o9mAOmNm3wT2NdyGV1Ard",
+      "P+": "-20",
+      "Artist and Title": "Wham! - Last Christmas",
+      "Days": "295",
+      "Pk": "2",
+      "(x?)": "(x10)",
+      "Streams": "103,933",
+      "Streams+": "-25,756",
+      "7Day": "824,090",
+      "7Day+": "+40,592",
+      "Total": "33,991,077",
+      "track_id": "2FRnf9qhLbvw8fu4IBXx78",
       "artist_ids": [
-        "2LkkwxA19J8C52wPQl5bG6"
+        "5lpH0xAS4fVfLkACg9DAuM"
       ]
     },
     {
       "Pos": "57",
+      "P+": "+10",
+      "Artist and Title": "Werenoi - Pétunias",
+      "Days": "791",
+      "Pk": "2",
+      "(x?)": "(x2)",
+      "Streams": "103,452",
+      "Streams+": "+4,701",
+      "7Day": "647,896",
+      "7Day+": "+14,109",
+      "Total": "108,690,532",
+      "track_id": "3Byu179ofnuChb4zF1fMhu",
+      "artist_ids": [
+        "3YBJLs7RqR0aPGBgU27nDh"
+      ]
+    },
+    {
+      "Pos": "58",
+      "P+": "=",
+      "Artist and Title": "Ninho - Dis-moi que tu m'aimes",
+      "Days": "969",
+      "Pk": "49",
+      "(x?)": "",
+      "Streams": "102,236",
+      "Streams+": "-1,993",
+      "7Day": "645,630",
+      "7Day+": "+11,317",
+      "Total": "56,680,137",
+      "track_id": "0u6HzAVFUBiKslzPF9G9vd",
+      "artist_ids": [
+        "6Te49r3A6f5BiIgBRxH7FH"
+      ]
+    },
+    {
+      "Pos": "59",
+      "P+": "+5",
+      "Artist and Title": "Gambi - RENÉ CAOVILLA",
+      "Days": "245",
+      "Pk": "4",
+      "(x?)": "",
+      "Streams": "101,876",
+      "Streams+": "+2,038",
+      "7Day": "654,754",
+      "7Day+": "+18,620",
+      "Total": "54,151,107",
+      "track_id": "4oJxjHkaEq07v25iTcDIxT",
+      "artist_ids": [
+        "1lB3I3SI30v2ZOpR4XQqzJ"
+      ]
+    },
+    {
+      "Pos": "60",
+      "P+": "-12",
+      "Artist and Title": "Lagui - La donneuse (w/ Gazo)",
+      "Days": "31",
+      "Pk": "48",
+      "(x?)": "",
+      "Streams": "101,612",
+      "Streams+": "-11,773",
+      "7Day": "746,418",
+      "7Day+": "+3,826",
+      "Total": "2,663,177",
+      "track_id": "2hocDO698zG9XvNBlAYiqs",
+      "artist_ids": [
+        "3TP2Ucsow6rW1s24aq9gb4",
+        "5gqmbbfjcikQBzPB5Hv13I"
+      ]
+    },
+    {
+      "Pos": "61",
       "P+": "-1",
+      "Artist and Title": "Ninho - Putana",
+      "Days": "2104",
+      "Pk": "3",
+      "(x?)": "(x1)",
+      "Streams": "101,483",
+      "Streams+": "-1,482",
+      "7Day": "670,877",
+      "7Day+": "+7,405",
+      "Total": "170,316,107",
+      "track_id": "5oePa8PlOTPAlRaGs2OZ3A",
+      "artist_ids": [
+        "6Te49r3A6f5BiIgBRxH7FH"
+      ]
+    },
+    {
+      "Pos": "62",
+      "P+": "-5",
       "Artist and Title": "TRIANGLE DES BERMUDES - À l'aise (w/ L2B, MC YOSHI, Mauvais djo, Kokosvoice)",
-      "Days": "241",
+      "Days": "242",
       "Pk": "9",
       "(x?)": "",
-      "Streams": "106,415",
-      "Streams+": "+12,347",
-      "7Day": "702,534",
-      "7Day+": "+19,348",
-      "Total": "35,991,276",
+      "Streams": "101,380",
+      "Streams+": "-5,035",
+      "7Day": "722,672",
+      "7Day+": "+20,138",
+      "Total": "36,092,656",
       "track_id": "3XzwTdwcIz67nPOE6sitEo",
       "artist_ids": [
         "3HmSuQk0VaGhv9hX22h10J",
@@ -1000,102 +1085,138 @@
       ]
     },
     {
-      "Pos": "58",
-      "P+": "+8",
-      "Artist and Title": "Ninho - Dis-moi que tu m'aimes",
-      "Days": "968",
-      "Pk": "49",
-      "(x?)": "",
-      "Streams": "104,229",
-      "Streams+": "+16,119",
-      "7Day": "634,313",
-      "7Day+": "+7,289",
-      "Total": "56,577,901",
-      "track_id": "0u6HzAVFUBiKslzPF9G9vd",
-      "artist_ids": [
-        "6Te49r3A6f5BiIgBRxH7FH"
-      ]
-    },
-    {
-      "Pos": "59",
-      "P+": "+4",
-      "Artist and Title": "Ninho - Zipette",
-      "Days": "1198",
-      "Pk": "3",
-      "(x?)": "(x1)",
-      "Streams": "103,211",
-      "Streams+": "+12,463",
-      "7Day": "647,350",
-      "7Day+": "+12,104",
-      "Total": "89,983,902",
-      "track_id": "1Lulg5ZiMEXy3QNwb1PB8I",
-      "artist_ids": [
-        "6Te49r3A6f5BiIgBRxH7FH"
-      ]
-    },
-    {
-      "Pos": "60",
-      "P+": "+5",
-      "Artist and Title": "Ninho - Putana",
-      "Days": "2103",
-      "Pk": "3",
-      "(x?)": "(x1)",
-      "Streams": "102,965",
-      "Streams+": "+14,506",
-      "7Day": "663,472",
-      "7Day+": "+6,632",
-      "Total": "170,214,624",
-      "track_id": "5oePa8PlOTPAlRaGs2OZ3A",
-      "artist_ids": [
-        "6Te49r3A6f5BiIgBRxH7FH"
-      ]
-    },
-    {
-      "Pos": "61",
-      "P+": "+20",
+      "Pos": "63",
+      "P+": "-2",
       "Artist and Title": "Jul - Parfum quartier",
-      "Days": "451",
+      "Days": "452",
       "Pk": "11",
       "(x?)": "",
-      "Streams": "102,317",
-      "Streams+": "+19,965",
-      "7Day": "648,526",
-      "7Day+": "+8,371",
-      "Total": "47,678,339",
+      "Streams": "101,205",
+      "Streams+": "-1,112",
+      "7Day": "664,710",
+      "7Day+": "+16,184",
+      "Total": "47,779,544",
       "track_id": "1fMOAIge1jLxq4ONi9bIFL",
       "artist_ids": [
         "3IW7ScrzXmPvZhB27hmfgy"
       ]
     },
     {
-      "Pos": "62",
-      "P+": "+6",
+      "Pos": "64",
+      "P+": "+4",
+      "Artist and Title": "Bamby - Pas Jalouse (w/ Kerchak)",
+      "Days": "364",
+      "Pk": "20",
+      "(x?)": "",
+      "Streams": "99,683",
+      "Streams+": "+1,179",
+      "7Day": "689,213",
+      "7Day+": "+11,995",
+      "Total": "33,677,051",
+      "track_id": "0TABODtQpJsAUrGGdJ85tG",
+      "artist_ids": [
+        "1fuooeJa0UywkC89lN5tl6",
+        "1nRbtbdYK51y71nVOxu332"
+      ]
+    },
+    {
+      "Pos": "65",
+      "P+": "-12",
+      "Artist and Title": "Shakira - Dai Dai (w/ Burna Boy)",
+      "Days": "196",
+      "Pk": "2",
+      "(x?)": "(x9)",
+      "Streams": "99,478",
+      "Streams+": "-9,987",
+      "7Day": "750,401",
+      "7Day+": "-1,860",
+      "Total": "40,997,274",
+      "track_id": "0kosUz0jePvjiz4ctmR6wL",
+      "artist_ids": [
+        "0EmeFodog0BfCgMzAIvKQp",
+        "3wcj11K77LjEY1PkEazffa"
+      ]
+    },
+    {
+      "Pos": "66",
+      "P+": "-7",
+      "Artist and Title": "Ninho - Zipette",
+      "Days": "1199",
+      "Pk": "3",
+      "(x?)": "(x1)",
+      "Streams": "99,014",
+      "Streams+": "-4,197",
+      "7Day": "655,826",
+      "7Day+": "+8,476",
+      "Total": "90,082,916",
+      "track_id": "1Lulg5ZiMEXy3QNwb1PB8I",
+      "artist_ids": [
+        "6Te49r3A6f5BiIgBRxH7FH"
+      ]
+    },
+    {
+      "Pos": "67",
+      "P+": "+32",
+      "Artist and Title": "Rambo goyard - B.M.S (by my side)",
+      "Days": "329",
+      "Pk": "2",
+      "(x?)": "(x17)",
+      "Streams": "98,618",
+      "Streams+": "+11,976",
+      "7Day": "526,496",
+      "7Day+": "+35,104",
+      "Total": "67,770,721",
+      "track_id": "0T1CzbjyOEU60cL5G244di",
+      "artist_ids": [
+        "0RRp1XbMoTmW8zSWC1synA"
+      ]
+    },
+    {
+      "Pos": "68",
+      "P+": "-6",
       "Artist and Title": "Ninho - Elle m'a eu",
-      "Days": "406",
+      "Days": "407",
       "Pk": "5",
       "(x?)": "",
-      "Streams": "102,046",
-      "Streams+": "+14,255",
-      "7Day": "641,688",
-      "7Day+": "+8,222",
-      "Total": "25,140,365",
+      "Streams": "98,592",
+      "Streams+": "-3,454",
+      "7Day": "648,049",
+      "7Day+": "+6,361",
+      "Total": "25,238,957",
       "track_id": "5aULMlmU75RoNG0x46qktU",
       "artist_ids": [
         "6Te49r3A6f5BiIgBRxH7FH"
       ]
     },
     {
-      "Pos": "63",
-      "P+": "-4",
+      "Pos": "69",
+      "P+": "+11",
+      "Artist and Title": "Bouss - Biff pas d'love",
+      "Days": "451",
+      "Pk": "4",
+      "(x?)": "",
+      "Streams": "93,701",
+      "Streams+": "+78",
+      "7Day": "611,389",
+      "7Day+": "+6,475",
+      "Total": "60,397,610",
+      "track_id": "4R0HXKZBeDJerIq9oCnDIp",
+      "artist_ids": [
+        "3hWQDRr1PqwvnHeiZlucBq"
+      ]
+    },
+    {
+      "Pos": "70",
+      "P+": "-7",
       "Artist and Title": "Franglish - Uber (w/ KeBlack, Mauvais djo)",
-      "Days": "106",
+      "Days": "107",
       "Pk": "23",
       "(x?)": "",
-      "Streams": "101,056",
-      "Streams+": "+8,186",
-      "7Day": "722,162",
-      "7Day+": "+2,406",
-      "Total": "11,395,681",
+      "Streams": "93,385",
+      "Streams+": "-7,671",
+      "7Day": "723,149",
+      "7Day+": "+987",
+      "Total": "11,489,066",
       "track_id": "2PPFDGYR4t96gLVsd52NmL",
       "artist_ids": [
         "4uJNQGa3L2frXDxwgouTIw",
@@ -1104,120 +1225,224 @@
       ]
     },
     {
-      "Pos": "64",
-      "P+": "+16",
-      "Artist and Title": "Gambi - RENÉ CAOVILLA",
-      "Days": "244",
-      "Pk": "4",
-      "(x?)": "",
-      "Streams": "99,838",
-      "Streams+": "+16,419",
-      "7Day": "636,134",
-      "7Day+": "+9,819",
-      "Total": "54,049,231",
-      "track_id": "4oJxjHkaEq07v25iTcDIxT",
-      "artist_ids": [
-        "1lB3I3SI30v2ZOpR4XQqzJ"
-      ]
-    },
-    {
-      "Pos": "65",
-      "P+": "+24",
+      "Pos": "71",
+      "P+": "-6",
       "Artist and Title": "Ninho - Un Poco",
-      "Days": "1014",
+      "Days": "1015",
       "Pk": "6",
       "(x?)": "",
-      "Streams": "99,508",
-      "Streams+": "+20,334",
-      "7Day": "590,369",
-      "7Day+": "+10,273",
-      "Total": "82,041,033",
+      "Streams": "93,382",
+      "Streams+": "-6,126",
+      "7Day": "606,158",
+      "7Day+": "+15,789",
+      "Total": "82,134,415",
       "track_id": "3MVTefqbeNX5yHFOmnHy3X",
       "artist_ids": [
         "6Te49r3A6f5BiIgBRxH7FH"
       ]
     },
     {
-      "Pos": "66",
-      "P+": "+1",
+      "Pos": "72",
+      "P+": "-6",
       "Artist and Title": "Oria - Soirée mondaine",
-      "Days": "248",
+      "Days": "249",
       "Pk": "40",
       "(x?)": "",
-      "Streams": "99,504",
-      "Streams+": "+11,659",
-      "7Day": "662,824",
-      "7Day+": "-2,522",
-      "Total": "24,637,308",
+      "Streams": "93,232",
+      "Streams+": "-6,272",
+      "7Day": "663,797",
+      "7Day+": "+973",
+      "Total": "24,730,540",
       "track_id": "1C0DS17IRqwZ6AFqBlUHXn",
       "artist_ids": [
         "2tcokte1gClrCRw645UFYR"
       ]
     },
     {
-      "Pos": "67",
-      "P+": "+3",
-      "Artist and Title": "Werenoi - Pétunias",
-      "Days": "790",
-      "Pk": "2",
-      "(x?)": "(x2)",
-      "Streams": "98,751",
-      "Streams+": "+11,440",
-      "7Day": "633,787",
-      "7Day+": "+4,398",
-      "Total": "108,587,080",
-      "track_id": "3Byu179ofnuChb4zF1fMhu",
+      "Pos": "73",
+      "P+": "-23",
+      "Artist and Title": "Aya Nakamura - La machine",
+      "Days": "207",
+      "Pk": "19",
+      "(x?)": "",
+      "Streams": "92,133",
+      "Streams+": "-21,003",
+      "7Day": "794,879",
+      "7Day+": "-11,260",
+      "Total": "12,830,188",
+      "track_id": "4YcK0u6DgSg1jQqWYCXTBq",
+      "artist_ids": [
+        "7IlRNXHjoOCgEAWN5qYksg"
+      ]
+    },
+    {
+      "Pos": "74",
+      "P+": "+12",
+      "Artist and Title": "Werenoi - Poney",
+      "Days": "602",
+      "Pk": "4",
+      "(x?)": "",
+      "Streams": "91,758",
+      "Streams+": "+1,927",
+      "7Day": "577,232",
+      "7Day+": "+13,738",
+      "Total": "73,459,964",
+      "track_id": "66ku4Gq4k5xUqdVL4Oam2r",
       "artist_ids": [
         "3YBJLs7RqR0aPGBgU27nDh"
       ]
     },
     {
-      "Pos": "68",
-      "P+": "-4",
-      "Artist and Title": "Bamby - Pas Jalouse (w/ Kerchak)",
-      "Days": "363",
+      "Pos": "75",
+      "P+": "+6",
+      "Artist and Title": "Rim'K - Air Max (w/ Ninho)",
+      "Days": "1032",
+      "Pk": "1",
+      "(x?)": "(x24)",
+      "Streams": "91,320",
+      "Streams+": "-2,120",
+      "7Day": "591,320",
+      "7Day+": "+10,505",
+      "Total": "85,104,466",
+      "track_id": "2qIj2igCag4Rm1tmxYdhO0",
+      "artist_ids": [
+        "2eh8cEKZk4VeruUrGq748D",
+        "6Te49r3A6f5BiIgBRxH7FH"
+      ]
+    },
+    {
+      "Pos": "76",
+      "P+": "-5",
+      "Artist and Title": "Lagui - Dégun",
+      "Days": "58",
       "Pk": "20",
       "(x?)": "",
-      "Streams": "98,504",
-      "Streams+": "+9,421",
-      "7Day": "677,218",
-      "7Day+": "+8,799",
-      "Total": "33,577,368",
-      "track_id": "0TABODtQpJsAUrGGdJ85tG",
+      "Streams": "91,261",
+      "Streams+": "-6,576",
+      "7Day": "690,396",
+      "7Day+": "-9,894",
+      "Total": "6,767,730",
+      "track_id": "42KE76b1zWzeyFYYz6xKTF",
       "artist_ids": [
-        "1fuooeJa0UywkC89lN5tl6",
-        "1nRbtbdYK51y71nVOxu332"
+        "3TP2Ucsow6rW1s24aq9gb4"
       ]
     },
     {
-      "Pos": "69",
-      "P+": "+10",
-      "Artist and Title": "Werenoi - Tu connais",
-      "Days": "1151",
-      "Pk": "7",
+      "Pos": "77",
+      "P+": "+26",
+      "Artist and Title": "Lagui - Gros cave (w/ Niaks)",
+      "Days": "107",
+      "Pk": "57",
       "(x?)": "",
-      "Streams": "98,501",
-      "Streams+": "+14,877",
-      "7Day": "621,763",
-      "7Day+": "+10,332",
-      "Total": "138,328,481",
-      "track_id": "3rIX5DA9rUk89KUOZdGFaN",
+      "Streams": "90,703",
+      "Streams+": "+5,310",
+      "7Day": "611,729",
+      "7Day+": "+4,464",
+      "Total": "9,014,346",
+      "track_id": "3e9xneaXlmaQ2gRWRdKSXU",
+      "artist_ids": [
+        "3TP2Ucsow6rW1s24aq9gb4",
+        "2vVtmqEXliBFxqCa3Juo5W"
+      ]
+    },
+    {
+      "Pos": "78",
+      "P+": "-5",
+      "Artist and Title": "L2B - CYBERTESLA",
+      "Days": "56",
+      "Pk": "12",
+      "(x?)": "",
+      "Streams": "90,562",
+      "Streams+": "-4,862",
+      "7Day": "675,170",
+      "7Day+": "-2,313",
+      "Total": "7,580,218",
+      "track_id": "30XuVaQikcrhVfiNRvbqfr",
+      "artist_ids": [
+        "4hYxvgmTzS29XAXlo5adgM"
+      ]
+    },
+    {
+      "Pos": "79",
+      "P+": "+18",
+      "Artist and Title": "HUGEL - Jamaican (Bam Bam) (w/ SOLTO (FR))",
+      "Days": "273",
+      "Pk": "8",
+      "(x?)": "",
+      "Streams": "89,803",
+      "Streams+": "+2,611",
+      "7Day": "569,844",
+      "7Day+": "+12,890",
+      "Total": "41,732,636",
+      "track_id": "7e4zDInS6tA2jwzphvs2Ay",
+      "artist_ids": [
+        "5PlfkPxwCpRRWQJBxCa0By",
+        "0F3tUZeb9dLNEpxCpzEBQt"
+      ]
+    },
+    {
+      "Pos": "80",
+      "P+": "+22",
+      "Artist and Title": "RnBoi - MON BÉBÉ",
+      "Days": "406",
+      "Pk": "1",
+      "(x?)": "(x3)",
+      "Streams": "89,313",
+      "Streams+": "+3,839",
+      "7Day": "570,777",
+      "7Day+": "+8,314",
+      "Total": "115,841,958",
+      "track_id": "1yGJ40k7HLF3odITZPoQs4",
+      "artist_ids": [
+        "4yPFe6ZiSjH5mgjDwiYZgc"
+      ]
+    },
+    {
+      "Pos": "81",
+      "P+": "-3",
+      "Artist and Title": "Werenoi - Jamal",
+      "Days": "507",
+      "Pk": "20",
+      "(x?)": "",
+      "Streams": "89,095",
+      "Streams+": "-5,090",
+      "7Day": "586,642",
+      "7Day+": "+12,065",
+      "Total": "51,974,677",
+      "track_id": "3MNBUdX7zP4E0UhlfYenMf",
       "artist_ids": [
         "3YBJLs7RqR0aPGBgU27nDh"
       ]
     },
     {
-      "Pos": "70",
-      "P+": "+5",
+      "Pos": "82",
+      "P+": "-6",
+      "Artist and Title": "Djadja & Dinaz - J'fais mes affaires",
+      "Days": "1468",
+      "Pk": "16",
+      "(x?)": "",
+      "Streams": "88,866",
+      "Streams+": "-5,988",
+      "7Day": "614,203",
+      "7Day+": "+5,915",
+      "Total": "84,547,860",
+      "track_id": "7gga4AEElumeu53PZPzLDh",
+      "artist_ids": [
+        "5hREZP0zTQbTLkZ2M8RS4v"
+      ]
+    },
+    {
+      "Pos": "83",
+      "P+": "-13",
       "Artist and Title": "Niska - Allo Doudou (w/ litleboy lsbeats767, Miimii KDS)",
-      "Days": "100",
+      "Days": "101",
       "Pk": "39",
       "(x?)": "",
-      "Streams": "98,389",
-      "Streams+": "+13,436",
-      "7Day": "676,273",
-      "7Day+": "+11,687",
-      "Total": "9,583,830",
+      "Streams": "88,747",
+      "Streams+": "-9,642",
+      "7Day": "680,570",
+      "7Day+": "+4,297",
+      "Total": "9,672,577",
       "track_id": "7ifMy6is2OsYKY21l12BKk",
       "artist_ids": [
         "7CUFPNi1TU8RowpnFRSsZV",
@@ -1226,411 +1451,86 @@
       ]
     },
     {
-      "Pos": "71",
-      "P+": "-13",
-      "Artist and Title": "Lagui - Dégun",
-      "Days": "57",
-      "Pk": "20",
-      "(x?)": "",
-      "Streams": "97,837",
-      "Streams+": "+4,949",
-      "7Day": "700,290",
-      "7Day+": "-8,750",
-      "Total": "6,676,469",
-      "track_id": "42KE76b1zWzeyFYYz6xKTF",
-      "artist_ids": [
-        "3TP2Ucsow6rW1s24aq9gb4"
-      ]
-    },
-    {
-      "Pos": "72",
-      "P+": "-11",
-      "Artist and Title": "Sia - Snowman",
-      "Days": "228",
-      "Pk": "5",
-      "(x?)": "",
-      "Streams": "97,267",
-      "Streams+": "+6,247",
-      "7Day": "614,104",
-      "7Day+": "+30,356",
-      "Total": "22,916,893",
-      "track_id": "7uoFMmxln0GPXQ0AcCBXRq",
-      "artist_ids": [
-        "5WUlDfRSoLAfcVSX1WnrxN"
-      ]
-    },
-    {
-      "Pos": "73",
-      "P+": "-13",
-      "Artist and Title": "L2B - CYBERTESLA",
-      "Days": "55",
-      "Pk": "12",
-      "(x?)": "",
-      "Streams": "95,424",
-      "Streams+": "+4,103",
-      "7Day": "677,483",
-      "7Day+": "-2,715",
-      "Total": "7,489,656",
-      "track_id": "30XuVaQikcrhVfiNRvbqfr",
-      "artist_ids": [
-        "4hYxvgmTzS29XAXlo5adgM"
-      ]
-    },
-    {
-      "Pos": "74",
-      "P+": "+22",
-      "Artist and Title": "kulturr - méli-mélo",
-      "Days": "261",
-      "Pk": "7",
-      "(x?)": "",
-      "Streams": "95,270",
-      "Streams+": "+18,017",
-      "7Day": "610,648",
-      "7Day+": "+7,800",
-      "Total": "44,144,323",
-      "track_id": "1kEVqYA0JMm0qKQqykm7gE",
-      "artist_ids": [
-        "2yTwZyGRSRDUjZNsLvIOW4"
-      ]
-    },
-    {
-      "Pos": "75",
-      "P+": "+2",
-      "Artist and Title": "Ninho - Vrais",
-      "Days": "743",
-      "Pk": "14",
-      "(x?)": "",
-      "Streams": "94,988",
-      "Streams+": "+10,148",
-      "7Day": "655,147",
-      "7Day+": "-7,097",
-      "Total": "80,646,139",
-      "track_id": "6WfnzeciIa1Ta661GY9hue",
-      "artist_ids": [
-        "6Te49r3A6f5BiIgBRxH7FH"
-      ]
-    },
-    {
-      "Pos": "76",
-      "P+": "+19",
-      "Artist and Title": "Djadja & Dinaz - J'fais mes affaires",
-      "Days": "1467",
-      "Pk": "16",
-      "(x?)": "",
-      "Streams": "94,854",
-      "Streams+": "+17,402",
-      "7Day": "608,288",
-      "7Day+": "+8,617",
-      "Total": "84,458,994",
-      "track_id": "7gga4AEElumeu53PZPzLDh",
-      "artist_ids": [
-        "5hREZP0zTQbTLkZ2M8RS4v"
-      ]
-    },
-    {
-      "Pos": "77",
-      "P+": "-3",
-      "Artist and Title": "TLC - No Scrubs",
-      "Days": "95",
-      "Pk": "55",
-      "(x?)": "",
-      "Streams": "94,513",
-      "Streams+": "+9,267",
-      "7Day": "651,478",
-      "7Day+": "-5,624",
-      "Total": "7,402,125",
-      "track_id": "1KGi9sZVMeszgZOWivFpxs",
-      "artist_ids": [
-        "0TImkz4nPqjegtVSMZnMRq"
-      ]
-    },
-    {
-      "Pos": "78",
-      "P+": "+9",
-      "Artist and Title": "Werenoi - Jamal",
-      "Days": "506",
-      "Pk": "20",
-      "(x?)": "",
-      "Streams": "94,185",
-      "Streams+": "+14,916",
-      "7Day": "574,577",
-      "7Day+": "+5,354",
-      "Total": "51,885,582",
-      "track_id": "3MNBUdX7zP4E0UhlfYenMf",
-      "artist_ids": [
-        "3YBJLs7RqR0aPGBgU27nDh"
-      ]
-    },
-    {
-      "Pos": "79",
-      "P+": "+5",
-      "Artist and Title": "Lagui - Maracanã",
-      "Days": "188",
-      "Pk": "58",
-      "(x?)": "",
-      "Streams": "93,777",
-      "Streams+": "+12,444",
-      "7Day": "622,754",
-      "7Day+": "-838",
-      "Total": "15,128,692",
-      "track_id": "2C508Yx64FIUuM1ts06Ap1",
-      "artist_ids": [
-        "3TP2Ucsow6rW1s24aq9gb4"
-      ]
-    },
-    {
-      "Pos": "80",
-      "P+": "-7",
-      "Artist and Title": "Bouss - Biff pas d'love",
-      "Days": "450",
-      "Pk": "4",
-      "(x?)": "",
-      "Streams": "93,623",
-      "Streams+": "+8,288",
-      "7Day": "604,914",
-      "7Day+": "+9,623",
-      "Total": "60,303,909",
-      "track_id": "4R0HXKZBeDJerIq9oCnDIp",
-      "artist_ids": [
-        "3hWQDRr1PqwvnHeiZlucBq"
-      ]
-    },
-    {
-      "Pos": "81",
-      "P+": "+7",
-      "Artist and Title": "Rim'K - Air Max (w/ Ninho)",
-      "Days": "1031",
-      "Pk": "1",
-      "(x?)": "(x24)",
-      "Streams": "93,440",
-      "Streams+": "+14,176",
-      "7Day": "580,815",
-      "7Day+": "+8,668",
-      "Total": "85,013,146",
-      "track_id": "2qIj2igCag4Rm1tmxYdhO0",
-      "artist_ids": [
-        "2eh8cEKZk4VeruUrGq748D",
-        "6Te49r3A6f5BiIgBRxH7FH"
-      ]
-    },
-    {
-      "Pos": "82",
-      "P+": "+11",
-      "Artist and Title": "La Rvfleuze - Serrure #5",
-      "Days": "475",
-      "Pk": "5",
-      "(x?)": "",
-      "Streams": "93,374",
-      "Streams+": "+15,045",
-      "7Day": "575,048",
-      "7Day+": "+9,334",
-      "Total": "64,397,458",
-      "track_id": "74bFjTmlTbZVH9lG3EH7C2",
-      "artist_ids": [
-        "6k9F0oaxCXxbdTFDTdZihN"
-      ]
-    },
-    {
-      "Pos": "83",
-      "P+": "-28",
-      "Artist and Title": "Ninho - OCÉAN DE PROBLÈMES",
-      "Days": "13",
-      "Pk": "19",
-      "(x?)": "",
-      "Streams": "92,286",
-      "Streams+": "-2,297",
-      "7Day": "667,933",
-      "7Day+": "-6,126",
-      "Total": "1,269,866",
-      "track_id": "5dIeUtbhqDLrT61OmVis32",
-      "artist_ids": [
-        "6Te49r3A6f5BiIgBRxH7FH"
-      ]
-    },
-    {
       "Pos": "84",
       "P+": "+20",
-      "Artist and Title": "Jok'air - Bonbon à la menthe (w/ Mallaury)",
-      "Days": "560",
-      "Pk": "41",
+      "Artist and Title": "Tiakola - Cœur De Pirate",
+      "Days": "70",
+      "Pk": "9",
       "(x?)": "",
-      "Streams": "90,643",
-      "Streams+": "+14,908",
-      "7Day": "561,387",
-      "7Day+": "+7,942",
-      "Total": "44,575,060",
-      "track_id": "30RmEyZdIYdYpSTkMtgtKt",
+      "Streams": "88,371",
+      "Streams+": "+3,386",
+      "7Day": "567,841",
+      "7Day+": "+10,099",
+      "Total": "7,200,698",
+      "track_id": "3KfdpLKJxBGrUnCw8KBOCR",
       "artist_ids": [
-        "2kIs76sEGiulKeqetZq6ua",
-        "0zfnSBlLA4HJshaxPu2zPV"
-      ]
-    },
-    {
-      "Pos": "85",
-      "P+": "-16",
-      "Artist and Title": "Season 25 - Shotta's.",
-      "Days": "24",
-      "Pk": "54",
-      "(x?)": "",
-      "Streams": "89,965",
-      "Streams+": "+2,547",
-      "7Day": "624,300",
-      "7Day+": "-1,077",
-      "Total": "1,887,717",
-      "track_id": "1ApUYfDejOBvrTnar2Wyf3",
-      "artist_ids": [
-        "1WtceoonufhxRc6AnUSbat"
-      ]
-    },
-    {
-      "Pos": "86",
-      "P+": "+13",
-      "Artist and Title": "Werenoi - Poney",
-      "Days": "601",
-      "Pk": "4",
-      "(x?)": "",
-      "Streams": "89,831",
-      "Streams+": "+12,812",
-      "7Day": "563,494",
-      "7Day+": "+9,663",
-      "Total": "73,368,206",
-      "track_id": "66ku4Gq4k5xUqdVL4Oam2r",
-      "artist_ids": [
-        "3YBJLs7RqR0aPGBgU27nDh"
-      ]
-    },
-    {
-      "Pos": "87",
-      "P+": "+4",
-      "Artist and Title": "Ruthee - Zoblazo",
-      "Days": "31",
-      "Pk": "80",
-      "(x?)": "",
-      "Streams": "89,287",
-      "Streams+": "+10,183",
-      "7Day": "595,904",
-      "7Day+": "+665",
-      "Total": "2,342,064",
-      "track_id": "4g20LwFroIlj0ppQUOAZEZ",
-      "artist_ids": [
-        "43Lkhar9oQ9sIpFXzwhe0T"
-      ]
-    },
-    {
-      "Pos": "88",
-      "P+": "-16",
-      "Artist and Title": "Ninho - LES DIAMANTS DE BOKASSA (w/ Tiakola)",
-      "Days": "328",
-      "Pk": "3",
-      "(x?)": "(x1)",
-      "Streams": "88,973",
-      "Streams+": "+3,353",
-      "7Day": "599,953",
-      "7Day+": "-32",
-      "Total": "44,937,713",
-      "track_id": "1VBKQJ5AVNKROv0WJ2h4ZK",
-      "artist_ids": [
-        "6Te49r3A6f5BiIgBRxH7FH",
         "3vUMXQ9kPnZAQkMkZZ7Hfh"
       ]
     },
     {
-      "Pos": "89",
-      "P+": "+17",
-      "Artist and Title": "Djaksparo - Pangor (Swalalala)",
-      "Days": "91",
-      "Pk": "30",
+      "Pos": "85",
+      "P+": "+25",
+      "Artist and Title": "PLK - Tu dors ?",
+      "Days": "266",
+      "Pk": "9",
       "(x?)": "",
-      "Streams": "88,623",
-      "Streams+": "+13,929",
-      "7Day": "572,031",
-      "7Day+": "+10,389",
-      "Total": "9,928,866",
-      "track_id": "02tj7EJuf48fJ2S4tS7htr",
+      "Streams": "88,356",
+      "Streams+": "+5,584",
+      "7Day": "528,759",
+      "7Day+": "+15,601",
+      "Total": "32,664,315",
+      "track_id": "6JnsxE0leMVkUvTV0n969D",
       "artist_ids": [
-        "6bVOzLEn1sLSoMHUIr6rtA"
+        "3DCWeG2J1fZeu0Oe6i5Q6m"
       ]
     },
     {
-      "Pos": "90",
-      "P+": "-7",
+      "Pos": "86",
+      "P+": "+36",
+      "Artist and Title": "PLK - Sex Model (w/ Theodora)",
+      "Days": "287",
+      "Pk": "3",
+      "(x?)": "(x5)",
+      "Streams": "88,018",
+      "Streams+": "+10,266",
+      "7Day": "488,006",
+      "7Day+": "+24,040",
+      "Total": "42,828,856",
+      "track_id": "6CzkWkgEjNQnvbxIStNqIX",
+      "artist_ids": [
+        "3DCWeG2J1fZeu0Oe6i5Q6m",
+        "3PpJbrAbphauEun8Xf9tD2"
+      ]
+    },
+    {
+      "Pos": "87",
+      "P+": "+3",
       "Artist and Title": "Ravyn Lenae - Love Me Not",
-      "Days": "567",
+      "Days": "568",
       "Pk": "31",
       "(x?)": "",
-      "Streams": "88,528",
-      "Streams+": "+7,181",
-      "7Day": "577,179",
-      "7Day+": "+4,462",
-      "Total": "57,787,557",
+      "Streams": "87,998",
+      "Streams+": "-530",
+      "7Day": "587,402",
+      "7Day+": "+10,223",
+      "Total": "57,875,555",
       "track_id": "4WFgvKVfEhb3IUAFGrutTR",
       "artist_ids": [
         "5RTLRtXjbXI2lSXc6jxlAz"
       ]
     },
     {
-      "Pos": "91",
-      "P+": "-6",
-      "Artist and Title": "Djadja & Dinaz - Déstabilisé",
-      "Days": "238",
-      "Pk": "12",
-      "(x?)": "",
-      "Streams": "88,347",
-      "Streams+": "+8,387",
-      "7Day": "597,988",
-      "7Day+": "+1,313",
-      "Total": "10,691,541",
-      "track_id": "71gEIIqahWVslRCXtN5yhK",
-      "artist_ids": [
-        "5hREZP0zTQbTLkZ2M8RS4v"
-      ]
-    },
-    {
-      "Pos": "92",
-      "P+": "-16",
-      "Artist and Title": "Zed - Wetin Day",
-      "Days": "35",
-      "Pk": "20",
-      "(x?)": "",
-      "Streams": "88,256",
-      "Streams+": "+3,318",
-      "7Day": "634,512",
-      "7Day+": "-2,496",
-      "Total": "3,814,746",
-      "track_id": "29RDlOhGIcBo4Ydpz0NKHQ",
-      "artist_ids": [
-        "4reog9Hn84AuUWvGX5a2Yq"
-      ]
-    },
-    {
-      "Pos": "93",
-      "P+": "+9",
-      "Artist and Title": "PNL - Menace",
-      "Days": "257",
-      "Pk": "8",
-      "(x?)": "",
-      "Streams": "88,233",
-      "Streams+": "+11,844",
-      "7Day": "559,977",
-      "7Day+": "+3,324",
-      "Total": "25,613,490",
-      "track_id": "3cdxShmWeMHolKPDi3SRXM",
-      "artist_ids": [
-        "3NH8t45zOTqzlZgBvZRjvB"
-      ]
-    },
-    {
-      "Pos": "94",
+      "Pos": "88",
       "P+": "+6",
       "Artist and Title": "La Rvfleuze - PROMENADE (w/ Koba LaD)",
-      "Days": "246",
+      "Days": "247",
       "Pk": "4",
       "(x?)": "",
-      "Streams": "87,615",
-      "Streams+": "+10,744",
-      "7Day": "548,236",
-      "7Day+": "+11,925",
-      "Total": "23,861,211",
+      "Streams": "87,401",
+      "Streams+": "-214",
+      "7Day": "564,633",
+      "7Day+": "+16,397",
+      "Total": "23,948,612",
       "track_id": "1eAGQPau3pwhVT7JLINSo5",
       "artist_ids": [
         "6k9F0oaxCXxbdTFDTdZihN",
@@ -1638,17 +1538,121 @@
       ]
     },
     {
+      "Pos": "89",
+      "P+": "-7",
+      "Artist and Title": "La Rvfleuze - Serrure #5",
+      "Days": "476",
+      "Pk": "5",
+      "(x?)": "",
+      "Streams": "87,294",
+      "Streams+": "-6,080",
+      "7Day": "586,614",
+      "7Day+": "+11,566",
+      "Total": "64,484,752",
+      "track_id": "74bFjTmlTbZVH9lG3EH7C2",
+      "artist_ids": [
+        "6k9F0oaxCXxbdTFDTdZihN"
+      ]
+    },
+    {
+      "Pos": "90",
+      "P+": "+23",
+      "Artist and Title": "Meryl - Coco Chanel (w/ Eva)",
+      "Days": "371",
+      "Pk": "16",
+      "(x?)": "",
+      "Streams": "87,137",
+      "Streams+": "+5,377",
+      "7Day": "571,615",
+      "7Day+": "+12,879",
+      "Total": "46,622,564",
+      "track_id": "65lCFhOz5RyYH52JryAf10",
+      "artist_ids": [
+        "1AT8NKdQOU0EVPu6ehN4NA",
+        "5nH2klYTzn8CNvUv1GOGQO"
+      ]
+    },
+    {
+      "Pos": "91",
+      "P+": "+15",
+      "Artist and Title": "La Rvfleuze - PARLU",
+      "Days": "252",
+      "Pk": "4",
+      "(x?)": "",
+      "Streams": "87,122",
+      "Streams+": "+3,304",
+      "7Day": "534,257",
+      "7Day+": "+16,767",
+      "Total": "35,657,069",
+      "track_id": "15phEH3Qqe3k1f94EhC5DA",
+      "artist_ids": [
+        "6k9F0oaxCXxbdTFDTdZihN"
+      ]
+    },
+    {
+      "Pos": "92",
+      "P+": "+20",
+      "Artist and Title": "Tame Impala - Dracula - JENNIE Remix (w/ JENNIE)",
+      "Days": "275",
+      "Pk": "17",
+      "(x?)": "",
+      "Streams": "87,055",
+      "Streams+": "+4,966",
+      "7Day": "554,756",
+      "7Day+": "+8,025",
+      "Total": "34,405,583",
+      "track_id": "5yvVYFDUpbnjcnRBgjwTzM",
+      "artist_ids": [
+        "5INjqkS1o8h1imAzPqGZBb",
+        "250b0Wlc5Vk0CoUsaCY84M"
+      ]
+    },
+    {
+      "Pos": "93",
+      "P+": "-16",
+      "Artist and Title": "TLC - No Scrubs",
+      "Days": "96",
+      "Pk": "55",
+      "(x?)": "",
+      "Streams": "86,204",
+      "Streams+": "-8,309",
+      "7Day": "644,395",
+      "7Day+": "-7,083",
+      "Total": "7,488,329",
+      "track_id": "1KGi9sZVMeszgZOWivFpxs",
+      "artist_ids": [
+        "0TImkz4nPqjegtVSMZnMRq"
+      ]
+    },
+    {
+      "Pos": "94",
+      "P+": "-1",
+      "Artist and Title": "PNL - Menace",
+      "Days": "258",
+      "Pk": "8",
+      "(x?)": "",
+      "Streams": "86,107",
+      "Streams+": "-2,126",
+      "7Day": "569,443",
+      "7Day+": "+9,466",
+      "Total": "25,699,597",
+      "track_id": "3cdxShmWeMHolKPDi3SRXM",
+      "artist_ids": [
+        "3NH8t45zOTqzlZgBvZRjvB"
+      ]
+    },
+    {
       "Pos": "95",
-      "P+": "+6",
+      "P+": "=",
       "Artist and Title": "Bouss - Printemps",
-      "Days": "389",
+      "Days": "390",
       "Pk": "52",
       "(x?)": "",
-      "Streams": "87,604",
-      "Streams+": "+11,133",
-      "7Day": "507,128",
-      "7Day+": "+12,992",
-      "Total": "28,896,178",
+      "Streams": "85,987",
+      "Streams+": "-1,617",
+      "7Day": "521,681",
+      "7Day+": "+14,553",
+      "Total": "28,982,165",
       "track_id": "4I3M1UTCL0wuM759DIkyqN",
       "artist_ids": [
         "3hWQDRr1PqwvnHeiZlucBq"
@@ -1656,51 +1660,481 @@
     },
     {
       "Pos": "96",
-      "P+": "+13",
+      "P+": "-22",
+      "Artist and Title": "kulturr - méli-mélo",
+      "Days": "262",
+      "Pk": "7",
+      "(x?)": "",
+      "Streams": "85,937",
+      "Streams+": "-9,333",
+      "7Day": "617,949",
+      "7Day+": "+7,301",
+      "Total": "44,230,260",
+      "track_id": "1kEVqYA0JMm0qKQqykm7gE",
+      "artist_ids": [
+        "2yTwZyGRSRDUjZNsLvIOW4"
+      ]
+    },
+    {
+      "Pos": "97",
+      "P+": "+14",
+      "Artist and Title": "HUGEL - Movin' To The Sun (w/ Imael Angel, Ultra Naté)",
+      "Days": "153",
+      "Pk": "31",
+      "(x?)": "",
+      "Streams": "85,288",
+      "Streams+": "+3,069",
+      "7Day": "590,026",
+      "7Day+": "-1,842",
+      "Total": "15,371,007",
+      "track_id": "4vTsKN15Kqo3Geo9r7FhAN",
+      "artist_ids": [
+        "5PlfkPxwCpRRWQJBxCa0By",
+        "17yREPqyU875WJnX9U082A",
+        "1cK2Abwkni7m51wJCSGllN"
+      ]
+    },
+    {
+      "Pos": "98",
+      "P+": "-13",
+      "Artist and Title": "Season 25 - Shotta's.",
+      "Days": "25",
+      "Pk": "54",
+      "(x?)": "",
+      "Streams": "84,866",
+      "Streams+": "-5,099",
+      "7Day": "611,964",
+      "7Day+": "-12,336",
+      "Total": "1,972,583",
+      "track_id": "1ApUYfDejOBvrTnar2Wyf3",
+      "artist_ids": [
+        "1WtceoonufhxRc6AnUSbat"
+      ]
+    },
+    {
+      "Pos": "99",
+      "P+": "-8",
+      "Artist and Title": "Djadja & Dinaz - Déstabilisé",
+      "Days": "239",
+      "Pk": "12",
+      "(x?)": "",
+      "Streams": "84,586",
+      "Streams+": "-3,761",
+      "7Day": "602,014",
+      "7Day+": "+4,026",
+      "Total": "10,776,127",
+      "track_id": "71gEIIqahWVslRCXtN5yhK",
+      "artist_ids": [
+        "5hREZP0zTQbTLkZ2M8RS4v"
+      ]
+    },
+    {
+      "Pos": "100",
+      "P+": "-4",
       "Artist and Title": "Bigflo & Oli - Picasso",
-      "Days": "202",
+      "Days": "203",
       "Pk": "42",
       "(x?)": "",
-      "Streams": "87,252",
-      "Streams+": "+13,004",
-      "7Day": "556,730",
-      "7Day+": "+6,820",
-      "Total": "17,862,158",
+      "Streams": "84,072",
+      "Streams+": "-3,180",
+      "7Day": "561,697",
+      "7Day+": "+4,967",
+      "Total": "17,946,230",
       "track_id": "2A1wTYEJZkvph9zbDla67R",
       "artist_ids": [
         "5mmEMfYChd6MImBagU7zCs"
       ]
     },
     {
-      "Pos": "97",
-      "P+": "+22",
-      "Artist and Title": "HUGEL - Jamaican (Bam Bam) (w/ SOLTO (FR))",
-      "Days": "272",
-      "Pk": "8",
+      "Pos": "101",
+      "P+": "+6",
+      "Artist and Title": "Ninho - Mood",
+      "Days": "153",
+      "Pk": "10",
       "(x?)": "",
-      "Streams": "87,192",
-      "Streams+": "+16,072",
-      "7Day": "556,954",
-      "7Day+": "+10,791",
-      "Total": "41,642,833",
-      "track_id": "7e4zDInS6tA2jwzphvs2Ay",
+      "Streams": "83,252",
+      "Streams+": "-436",
+      "7Day": "548,361",
+      "7Day+": "+8,420",
+      "Total": "14,895,569",
+      "track_id": "2KnZ3KmkarHJM6F1t6vdk2",
       "artist_ids": [
-        "5PlfkPxwCpRRWQJBxCa0By",
-        "0F3tUZeb9dLNEpxCpzEBQt"
+        "6Te49r3A6f5BiIgBRxH7FH"
       ]
     },
     {
-      "Pos": "98",
+      "Pos": "102",
+      "P+": "-19",
+      "Artist and Title": "Ninho - OCÉAN DE PROBLÈMES",
+      "Days": "14",
+      "Pk": "19",
+      "(x?)": "",
+      "Streams": "82,711",
+      "Streams+": "-9,575",
+      "7Day": "643,208",
+      "7Day+": "-24,725",
+      "Total": "1,352,577",
+      "track_id": "5dIeUtbhqDLrT61OmVis32",
+      "artist_ids": [
+        "6Te49r3A6f5BiIgBRxH7FH"
+      ]
+    },
+    {
+      "Pos": "103",
+      "P+": "-3",
+      "Artist and Title": "Guy2Bezbar - Je pense à toi",
+      "Days": "244",
+      "Pk": "19",
+      "(x?)": "",
+      "Streams": "82,382",
+      "Streams+": "-4,035",
+      "7Day": "566,521",
+      "7Day+": "+3,830",
+      "Total": "24,569,373",
+      "track_id": "5qq9r3KUlpinOXLO7zEDo8",
+      "artist_ids": [
+        "07h4CCFmlXkwx0g4PL5Uuh"
+      ]
+    },
+    {
+      "Pos": "104",
+      "P+": "+10",
+      "Artist and Title": "Faouzia - UNETHICAL",
+      "Days": "21",
+      "Pk": "92",
+      "(x?)": "",
+      "Streams": "82,291",
+      "Streams+": "+831",
+      "7Day": "510,905",
+      "7Day+": "+15,689",
+      "Total": "1,362,713",
+      "track_id": "7G8EmDx7L5zRHb6rBJDqEG",
+      "artist_ids": [
+        "5NhgsV7qPWHZqYEMKzbYvo"
+      ]
+    },
+    {
+      "Pos": "105",
+      "P+": "-21",
+      "Artist and Title": "Jok'air - Bonbon à la menthe (w/ Mallaury)",
+      "Days": "561",
+      "Pk": "41",
+      "(x?)": "",
+      "Streams": "82,135",
+      "Streams+": "-8,508",
+      "7Day": "564,385",
+      "7Day+": "+2,998",
+      "Total": "44,657,195",
+      "track_id": "30RmEyZdIYdYpSTkMtgtKt",
+      "artist_ids": [
+        "2kIs76sEGiulKeqetZq6ua",
+        "0zfnSBlLA4HJshaxPu2zPV"
+      ]
+    },
+    {
+      "Pos": "106",
+      "P+": "+31",
+      "Artist and Title": "Djo - End of Beginning",
+      "Days": "453",
+      "Pk": "7",
+      "(x?)": "",
+      "Streams": "81,666",
+      "Streams+": "+8,795",
+      "7Day": "480,557",
+      "7Day+": "+15,033",
+      "Total": "51,483,329",
+      "track_id": "3qhlB30KknSejmIvZZLjOD",
+      "artist_ids": [
+        "5p9HO3XC5P3BLxJs5Mtrhm"
+      ]
+    },
+    {
+      "Pos": "107",
+      "P+": "+11",
+      "Artist and Title": "Teddy Swims - Mr. Know It All",
+      "Days": "158",
+      "Pk": "66",
+      "(x?)": "",
+      "Streams": "81,503",
+      "Streams+": "+2,170",
+      "7Day": "566,095",
+      "7Day+": "-5,688",
+      "Total": "12,797,051",
+      "track_id": "2g5kPQh1EexoG8kGZH2nOZ",
+      "artist_ids": [
+        "33qOK5uJ8AR2xuQQAhHump"
+      ]
+    },
+    {
+      "Pos": "108",
+      "P+": "-29",
+      "Artist and Title": "Lagui - Maracanã",
+      "Days": "189",
+      "Pk": "58",
+      "(x?)": "",
+      "Streams": "81,366",
+      "Streams+": "-12,411",
+      "7Day": "621,106",
+      "7Day+": "-1,648",
+      "Total": "15,210,058",
+      "track_id": "2C508Yx64FIUuM1ts06Ap1",
+      "artist_ids": [
+        "3TP2Ucsow6rW1s24aq9gb4"
+      ]
+    },
+    {
+      "Pos": "109",
+      "P+": "-8",
+      "Artist and Title": "Leto - Kiffeuse (w/ Aya Nakamura)",
+      "Days": "7",
+      "Pk": "54",
+      "(x?)": "",
+      "Streams": "81,106",
+      "Streams+": "-4,473",
+      "7Day": "574,216",
+      "7Day+": "+81,106",
+      "Total": "574,216",
+      "track_id": "0QVfFkcxiojAtGqG7U2Lwg",
+      "artist_ids": [
+        "6HCBnyTBSLdb3TFn2ayulY",
+        "7IlRNXHjoOCgEAWN5qYksg"
+      ]
+    },
+    {
+      "Pos": "110",
+      "P+": "+58",
+      "Artist and Title": "Bad Bunny - NUEVAYoL",
+      "Days": "602",
+      "Pk": "5",
+      "(x?)": "",
+      "Streams": "80,902",
+      "Streams+": "+15,716",
+      "7Day": "279,710",
+      "7Day+": "+24,244",
+      "Total": "80,068,683",
+      "track_id": "5TFD2bmFKGhoCRbX61nXY5",
+      "artist_ids": [
+        "4q3ewBCX7sLwd24euuV69X"
+      ]
+    },
+    {
+      "Pos": "111",
+      "P+": "-19",
+      "Artist and Title": "Zed - Wetin Day",
+      "Days": "36",
+      "Pk": "20",
+      "(x?)": "",
+      "Streams": "80,677",
+      "Streams+": "-7,579",
+      "7Day": "628,512",
+      "7Day+": "-6,000",
+      "Total": "3,895,423",
+      "track_id": "29RDlOhGIcBo4Ydpz0NKHQ",
+      "artist_ids": [
+        "4reog9Hn84AuUWvGX5a2Yq"
+      ]
+    },
+    {
+      "Pos": "112",
+      "P+": "-40",
+      "Artist and Title": "Sia - Snowman",
+      "Days": "229",
+      "Pk": "5",
+      "(x?)": "",
+      "Streams": "80,340",
+      "Streams+": "-16,927",
+      "7Day": "635,973",
+      "7Day+": "+21,869",
+      "Total": "22,997,233",
+      "track_id": "7uoFMmxln0GPXQ0AcCBXRq",
+      "artist_ids": [
+        "5WUlDfRSoLAfcVSX1WnrxN"
+      ]
+    },
+    {
+      "Pos": "113",
+      "P+": "-8",
+      "Artist and Title": "Damso - Θ. Macarena",
+      "Days": "2783",
+      "Pk": "1",
+      "(x?)": "(x72)",
+      "Streams": "79,922",
+      "Streams+": "-4,092",
+      "7Day": "550,871",
+      "7Day+": "+4,668",
+      "Total": "198,734,461",
+      "track_id": "2ewjMyCbNv2X1dB2qIDCwD",
+      "artist_ids": [
+        "2UwqpfQtNuhBwviIC0f2ie"
+      ]
+    },
+    {
+      "Pos": "114",
+      "P+": "+1",
+      "Artist and Title": "PNL - La misère est si belle",
+      "Days": "1399",
+      "Pk": "14",
+      "(x?)": "",
+      "Streams": "79,920",
+      "Streams+": "-1,014",
+      "7Day": "523,461",
+      "7Day+": "+9,627",
+      "Total": "95,020,394",
+      "track_id": "1s3XtkdfT3obSCbQVWtvX9",
+      "artist_ids": [
+        "3NH8t45zOTqzlZgBvZRjvB"
+      ]
+    },
+    {
+      "Pos": "115",
+      "P+": "+6",
+      "Artist and Title": "Ninho - Malcolm",
+      "Days": "46",
+      "Pk": "111",
+      "(x?)": "",
+      "Streams": "79,156",
+      "Streams+": "+1,215",
+      "7Day": "511,166",
+      "7Day+": "+5,473",
+      "Total": "2,135,528",
+      "track_id": "4cQsgP3Ikf91RYtZqnkCbY",
+      "artist_ids": [
+        "6Te49r3A6f5BiIgBRxH7FH"
+      ]
+    },
+    {
+      "Pos": "116",
+      "P+": "+8",
+      "Artist and Title": "Damso - Pa Pa Paw (w/ SARAH SEY)",
+      "Days": "553",
+      "Pk": "5",
+      "(x?)": "",
+      "Streams": "79,112",
+      "Streams+": "+2,670",
+      "7Day": "502,696",
+      "7Day+": "+11,618",
+      "Total": "68,702,535",
+      "track_id": "7heoPFrtuH6JU6AcfzjWHp",
+      "artist_ids": [
+        "2UwqpfQtNuhBwviIC0f2ie",
+        "3PSGIWWzhs6TnocrDnG2qs"
+      ]
+    },
+    {
+      "Pos": "117",
+      "P+": "+17",
+      "Artist and Title": "sombr - back to friends",
+      "Days": "493",
+      "Pk": "52",
+      "(x?)": "",
+      "Streams": "78,857",
+      "Streams+": "+4,927",
+      "7Day": "473,239",
+      "7Day+": "+12,961",
+      "Total": "38,430,024",
+      "track_id": "7qjZnBKE73H4Oxkopwulqe",
+      "artist_ids": [
+        "4G9NDjRyZFDlJKMRL8hx3S"
+      ]
+    },
+    {
+      "Pos": "118",
       "P+": "+5",
+      "Artist and Title": "Dominic Fike - Babydoll",
+      "Days": "306",
+      "Pk": "15",
+      "(x?)": "",
+      "Streams": "78,778",
+      "Streams+": "+2,149",
+      "7Day": "489,148",
+      "7Day+": "+14,145",
+      "Total": "38,677,990",
+      "track_id": "7yNf9YjeO5JXUE3JEBgnYc",
+      "artist_ids": [
+        "6USv9qhCn6zfxlBQIYJ9qs"
+      ]
+    },
+    {
+      "Pos": "119",
+      "P+": "-30",
+      "Artist and Title": "Djaksparo - Pangor (Swalalala)",
+      "Days": "92",
+      "Pk": "30",
+      "(x?)": "",
+      "Streams": "78,556",
+      "Streams+": "-10,067",
+      "7Day": "576,798",
+      "7Day+": "+4,767",
+      "Total": "10,007,422",
+      "track_id": "02tj7EJuf48fJ2S4tS7htr",
+      "artist_ids": [
+        "6bVOzLEn1sLSoMHUIr6rtA"
+      ]
+    },
+    {
+      "Pos": "120",
+      "P+": "+43",
+      "Artist and Title": "Ninho - BRACELET (w/ La Rvfleuze)",
+      "Days": "58",
+      "Pk": "10",
+      "(x?)": "",
+      "Streams": "78,474",
+      "Streams+": "+12,322",
+      "7Day": "468,825",
+      "7Day+": "+4,960",
+      "Total": "5,649,816",
+      "track_id": "6S8erJASTt3KImpljxcQiR",
+      "artist_ids": [
+        "6Te49r3A6f5BiIgBRxH7FH",
+        "6k9F0oaxCXxbdTFDTdZihN"
+      ]
+    },
+    {
+      "Pos": "121",
+      "P+": "-1",
+      "Artist and Title": "Eva - Sur la piste",
+      "Days": "98",
+      "Pk": "72",
+      "(x?)": "",
+      "Streams": "78,123",
+      "Streams+": "-680",
+      "7Day": "547,280",
+      "7Day+": "-1,181",
+      "Total": "7,203,296",
+      "track_id": "5L76wuAiLp3sOTTipca1ux",
+      "artist_ids": [
+        "5nH2klYTzn8CNvUv1GOGQO"
+      ]
+    },
+    {
+      "Pos": "122",
+      "P+": "-35",
+      "Artist and Title": "Ruthee - Zoblazo",
+      "Days": "32",
+      "Pk": "80",
+      "(x?)": "",
+      "Streams": "78,008",
+      "Streams+": "-11,279",
+      "7Day": "593,253",
+      "7Day+": "-2,651",
+      "Total": "2,420,072",
+      "track_id": "4g20LwFroIlj0ppQUOAZEZ",
+      "artist_ids": [
+        "43Lkhar9oQ9sIpFXzwhe0T"
+      ]
+    },
+    {
+      "Pos": "123",
+      "P+": "-25",
       "Artist and Title": "TRIANGLE DES BERMUDES - Mopao aye (w/ MC YOSHI, Mauvais djo, Kokosvoice)",
-      "Days": "185",
+      "Days": "186",
       "Pk": "25",
       "(x?)": "",
-      "Streams": "86,661",
-      "Streams+": "+10,644",
-      "7Day": "561,309",
-      "7Day+": "+16,241",
-      "Total": "20,093,506",
+      "Streams": "77,872",
+      "Streams+": "-8,789",
+      "7Day": "567,805",
+      "7Day+": "+6,496",
+      "Total": "20,171,378",
       "track_id": "0YjcIRiArrvDYyZz3YUegi",
       "artist_ids": [
         "3HmSuQk0VaGhv9hX22h10J",
@@ -1710,190 +2144,34 @@
       ]
     },
     {
-      "Pos": "99",
-      "P+": "+53",
-      "Artist and Title": "Rambo goyard - B.M.S (by my side)",
-      "Days": "328",
-      "Pk": "2",
-      "(x?)": "(x17)",
-      "Streams": "86,642",
-      "Streams+": "+24,533",
-      "7Day": "491,392",
-      "7Day+": "+19,938",
-      "Total": "67,672,103",
-      "track_id": "0T1CzbjyOEU60cL5G244di",
-      "artist_ids": [
-        "0RRp1XbMoTmW8zSWC1synA"
-      ]
-    },
-    {
-      "Pos": "100",
-      "P+": "+5",
-      "Artist and Title": "Guy2Bezbar - Je pense à toi",
-      "Days": "243",
-      "Pk": "19",
+      "Pos": "124",
+      "P+": "-8",
+      "Artist and Title": "Manon Lisa - Le Petit Pêcheur",
+      "Days": "163",
+      "Pk": "45",
       "(x?)": "",
-      "Streams": "86,417",
-      "Streams+": "+11,400",
-      "7Day": "562,691",
-      "7Day+": "+10",
-      "Total": "24,486,991",
-      "track_id": "5qq9r3KUlpinOXLO7zEDo8",
+      "Streams": "77,145",
+      "Streams+": "-2,675",
+      "7Day": "559,790",
+      "7Day+": "-1,827",
+      "Total": "14,315,353",
+      "track_id": "3iIakZIJaIpxxpQuDN7ETx",
       "artist_ids": [
-        "07h4CCFmlXkwx0g4PL5Uuh"
+        "2qzxrbVBGwJjYOay7mJmhf"
       ]
     },
     {
-      "Pos": "101",
-      "P+": "-19",
-      "Artist and Title": "Leto - Kiffeuse (w/ Aya Nakamura)",
-      "Days": "6",
-      "Pk": "54",
-      "(x?)": "",
-      "Streams": "85,579",
-      "Streams+": "+3,327",
-      "7Day": "493,110",
-      "7Day+": "+85,579",
-      "Total": "493,110",
-      "track_id": "0QVfFkcxiojAtGqG7U2Lwg",
-      "artist_ids": [
-        "6HCBnyTBSLdb3TFn2ayulY",
-        "7IlRNXHjoOCgEAWN5qYksg"
-      ]
-    },
-    {
-      "Pos": "102",
-      "P+": "+12",
-      "Artist and Title": "RnBoi - MON BÉBÉ",
-      "Days": "405",
-      "Pk": "1",
-      "(x?)": "(x3)",
-      "Streams": "85,474",
-      "Streams+": "+12,809",
-      "7Day": "562,463",
-      "7Day+": "-5,731",
-      "Total": "115,752,645",
-      "track_id": "1yGJ40k7HLF3odITZPoQs4",
-      "artist_ids": [
-        "4yPFe6ZiSjH5mgjDwiYZgc"
-      ]
-    },
-    {
-      "Pos": "103",
-      "P+": "-25",
-      "Artist and Title": "Lagui - Gros cave (w/ Niaks)",
-      "Days": "106",
-      "Pk": "57",
-      "(x?)": "",
-      "Streams": "85,393",
-      "Streams+": "+1,110",
-      "7Day": "607,265",
-      "7Day+": "-6,194",
-      "Total": "8,923,643",
-      "track_id": "3e9xneaXlmaQ2gRWRdKSXU",
-      "artist_ids": [
-        "3TP2Ucsow6rW1s24aq9gb4",
-        "2vVtmqEXliBFxqCa3Juo5W"
-      ]
-    },
-    {
-      "Pos": "104",
-      "P+": "-10",
-      "Artist and Title": "Tiakola - Cœur De Pirate",
-      "Days": "69",
-      "Pk": "9",
-      "(x?)": "",
-      "Streams": "84,985",
-      "Streams+": "+6,957",
-      "7Day": "557,742",
-      "7Day+": "-1,635",
-      "Total": "7,112,327",
-      "track_id": "3KfdpLKJxBGrUnCw8KBOCR",
-      "artist_ids": [
-        "3vUMXQ9kPnZAQkMkZZ7Hfh"
-      ]
-    },
-    {
-      "Pos": "105",
-      "P+": "+7",
-      "Artist and Title": "Damso - Θ. Macarena",
-      "Days": "2782",
-      "Pk": "1",
-      "(x?)": "(x72)",
-      "Streams": "84,014",
-      "Streams+": "+10,983",
-      "7Day": "546,203",
-      "7Day+": "+5,036",
-      "Total": "198,654,539",
-      "track_id": "2ewjMyCbNv2X1dB2qIDCwD",
-      "artist_ids": [
-        "2UwqpfQtNuhBwviIC0f2ie"
-      ]
-    },
-    {
-      "Pos": "106",
-      "P+": "+14",
-      "Artist and Title": "La Rvfleuze - PARLU",
-      "Days": "251",
-      "Pk": "4",
-      "(x?)": "",
-      "Streams": "83,818",
-      "Streams+": "+13,082",
-      "7Day": "517,490",
-      "7Day+": "+5,200",
-      "Total": "35,569,947",
-      "track_id": "15phEH3Qqe3k1f94EhC5DA",
-      "artist_ids": [
-        "6k9F0oaxCXxbdTFDTdZihN"
-      ]
-    },
-    {
-      "Pos": "107",
-      "P+": "+1",
-      "Artist and Title": "Ninho - Mood",
-      "Days": "152",
-      "Pk": "10",
-      "(x?)": "",
-      "Streams": "83,688",
-      "Streams+": "+9,372",
-      "7Day": "539,941",
-      "7Day+": "+4,412",
-      "Total": "14,812,317",
-      "track_id": "2KnZ3KmkarHJM6F1t6vdk2",
-      "artist_ids": [
-        "6Te49r3A6f5BiIgBRxH7FH"
-      ]
-    },
-    {
-      "Pos": "108",
-      "P+": "-37",
-      "Artist and Title": "Dua Lipa - Go Easy (from GTAVI: The Album) (w/ Grand Theft Auto VI)",
-      "Days": "11",
-      "Pk": "69",
-      "(x?)": "",
-      "Streams": "83,143",
-      "Streams+": "-4,086",
-      "7Day": "591,268",
-      "7Day+": "-2,710",
-      "Total": "903,279",
-      "track_id": "7koaKeYj2Xkw1vItkRUlX4",
-      "artist_ids": [
-        "6M2wZ9GZgrQXHCFfjv46we",
-        "15o7qdDTBzs6xWRUYUtZc1"
-      ]
-    },
-    {
-      "Pos": "109",
-      "P+": "+12",
+      "Pos": "125",
+      "P+": "-16",
       "Artist and Title": "Djaksparo - Scuba (w/ Gambi)",
-      "Days": "8",
+      "Days": "9",
       "Pk": "109",
       "(x?)": "",
-      "Streams": "83,027",
-      "Streams+": "+12,783",
-      "7Day": "506,793",
-      "7Day+": "+25,102",
-      "Total": "564,718",
+      "Streams": "77,127",
+      "Streams+": "-5,900",
+      "7Day": "527,619",
+      "7Day+": "+20,826",
+      "Total": "641,845",
       "track_id": "3p1NIjk7tUKV57RJlMZtTT",
       "artist_ids": [
         "6bVOzLEn1sLSoMHUIr6rtA",
@@ -1901,312 +2179,35 @@
       ]
     },
     {
-      "Pos": "110",
-      "P+": "+18",
-      "Artist and Title": "PLK - Tu dors ?",
-      "Days": "265",
-      "Pk": "9",
-      "(x?)": "",
-      "Streams": "82,772",
-      "Streams+": "+15,153",
-      "7Day": "513,158",
-      "7Day+": "+7,382",
-      "Total": "32,575,959",
-      "track_id": "6JnsxE0leMVkUvTV0n969D",
-      "artist_ids": [
-        "3DCWeG2J1fZeu0Oe6i5Q6m"
-      ]
-    },
-    {
-      "Pos": "111",
-      "P+": "-25",
-      "Artist and Title": "HUGEL - Movin' To The Sun (w/ Imael Angel, Ultra Naté)",
-      "Days": "152",
-      "Pk": "31",
-      "(x?)": "",
-      "Streams": "82,219",
-      "Streams+": "+2,535",
-      "7Day": "591,868",
-      "7Day+": "-1,194",
-      "Total": "15,285,719",
-      "track_id": "4vTsKN15Kqo3Geo9r7FhAN",
-      "artist_ids": [
-        "5PlfkPxwCpRRWQJBxCa0By",
-        "17yREPqyU875WJnX9U082A",
-        "1cK2Abwkni7m51wJCSGllN"
-      ]
-    },
-    {
-      "Pos": "112",
-      "P+": "-2",
-      "Artist and Title": "Tame Impala - Dracula - JENNIE Remix (w/ JENNIE)",
-      "Days": "274",
-      "Pk": "17",
-      "(x?)": "",
-      "Streams": "82,089",
-      "Streams+": "+7,851",
-      "7Day": "546,731",
-      "7Day+": "+2,587",
-      "Total": "34,318,528",
-      "track_id": "5yvVYFDUpbnjcnRBgjwTzM",
-      "artist_ids": [
-        "5INjqkS1o8h1imAzPqGZBb",
-        "250b0Wlc5Vk0CoUsaCY84M"
-      ]
-    },
-    {
-      "Pos": "113",
-      "P+": "+10",
-      "Artist and Title": "Meryl - Coco Chanel (w/ Eva)",
-      "Days": "370",
-      "Pk": "16",
-      "(x?)": "",
-      "Streams": "81,760",
-      "Streams+": "+11,749",
-      "7Day": "558,736",
-      "7Day+": "+2,478",
-      "Total": "46,535,427",
-      "track_id": "65lCFhOz5RyYH52JryAf10",
-      "artist_ids": [
-        "1AT8NKdQOU0EVPu6ehN4NA",
-        "5nH2klYTzn8CNvUv1GOGQO"
-      ]
-    },
-    {
-      "Pos": "114",
-      "P+": "-22",
-      "Artist and Title": "Faouzia - UNETHICAL",
-      "Days": "20",
-      "Pk": "92",
-      "(x?)": "",
-      "Streams": "81,460",
-      "Streams+": "+2,510",
-      "7Day": "495,216",
-      "7Day+": "+16,825",
-      "Total": "1,280,422",
-      "track_id": "7G8EmDx7L5zRHb6rBJDqEG",
-      "artist_ids": [
-        "5NhgsV7qPWHZqYEMKzbYvo"
-      ]
-    },
-    {
-      "Pos": "115",
-      "P+": "+1",
-      "Artist and Title": "PNL - La misère est si belle",
-      "Days": "1398",
-      "Pk": "14",
-      "(x?)": "",
-      "Streams": "80,934",
-      "Streams+": "+9,173",
-      "7Day": "513,834",
-      "7Day+": "+4,874",
-      "Total": "94,940,474",
-      "track_id": "1s3XtkdfT3obSCbQVWtvX9",
-      "artist_ids": [
-        "3NH8t45zOTqzlZgBvZRjvB"
-      ]
-    },
-    {
-      "Pos": "116",
-      "P+": "+2",
-      "Artist and Title": "Manon Lisa - Le Petit Pêcheur",
-      "Days": "162",
-      "Pk": "45",
-      "(x?)": "",
-      "Streams": "79,820",
-      "Streams+": "+8,596",
-      "7Day": "561,617",
-      "7Day+": "-4,558",
-      "Total": "14,238,208",
-      "track_id": "3iIakZIJaIpxxpQuDN7ETx",
-      "artist_ids": [
-        "2qzxrbVBGwJjYOay7mJmhf"
-      ]
-    },
-    {
-      "Pos": "117",
-      "P+": "-4",
-      "Artist and Title": "Eddy de Pretto - sous influence",
-      "Days": "33",
-      "Pk": "101",
-      "(x?)": "",
-      "Streams": "79,714",
-      "Streams+": "+7,023",
-      "7Day": "523,020",
-      "7Day+": "+18,231",
-      "Total": "2,190,985",
-      "track_id": "5Sj7ykVPBZsbviXmpcJ3NO",
-      "artist_ids": [
-        "7rFugkk9ZvVB1zXHg8h0rj"
-      ]
-    },
-    {
-      "Pos": "118",
-      "P+": "-28",
-      "Artist and Title": "Teddy Swims - Mr. Know It All",
-      "Days": "157",
-      "Pk": "66",
-      "(x?)": "",
-      "Streams": "79,333",
-      "Streams+": "+216",
-      "7Day": "571,783",
-      "7Day+": "-6,680",
-      "Total": "12,715,548",
-      "track_id": "2g5kPQh1EexoG8kGZH2nOZ",
-      "artist_ids": [
-        "33qOK5uJ8AR2xuQQAhHump"
-      ]
-    },
-    {
-      "Pos": "119",
-      "P+": "-22",
-      "Artist and Title": "Adèle Castillon - Sdk",
-      "Days": "13",
-      "Pk": "94",
-      "(x?)": "",
-      "Streams": "78,822",
-      "Streams+": "+1,640",
-      "7Day": "520,833",
-      "7Day+": "+8,510",
-      "Total": "954,487",
-      "track_id": "0XkNrYM8C6wVIaHmictwQI",
-      "artist_ids": [
-        "4ueh4hmRvt62k4BgP8dIS0"
-      ]
-    },
-    {
-      "Pos": "120",
-      "P+": "-9",
-      "Artist and Title": "Eva - Sur la piste",
-      "Days": "97",
-      "Pk": "72",
-      "(x?)": "",
-      "Streams": "78,803",
-      "Streams+": "+5,513",
-      "7Day": "548,461",
-      "7Day+": "-4,905",
-      "Total": "7,125,173",
-      "track_id": "5L76wuAiLp3sOTTipca1ux",
-      "artist_ids": [
-        "5nH2klYTzn8CNvUv1GOGQO"
-      ]
-    },
-    {
-      "Pos": "121",
-      "P+": "+4",
-      "Artist and Title": "Ninho - Malcolm",
-      "Days": "45",
-      "Pk": "111",
-      "(x?)": "",
-      "Streams": "77,941",
-      "Streams+": "+9,493",
-      "7Day": "505,693",
-      "7Day+": "-333",
-      "Total": "2,056,372",
-      "track_id": "4cQsgP3Ikf91RYtZqnkCbY",
-      "artist_ids": [
-        "6Te49r3A6f5BiIgBRxH7FH"
-      ]
-    },
-    {
-      "Pos": "122",
-      "P+": "+34",
-      "Artist and Title": "PLK - Sex Model (w/ Theodora)",
-      "Days": "286",
-      "Pk": "3",
-      "(x?)": "(x5)",
-      "Streams": "77,752",
-      "Streams+": "+16,161",
-      "7Day": "463,966",
-      "7Day+": "+10,397",
-      "Total": "42,740,838",
-      "track_id": "6CzkWkgEjNQnvbxIStNqIX",
-      "artist_ids": [
-        "3DCWeG2J1fZeu0Oe6i5Q6m",
-        "3PpJbrAbphauEun8Xf9tD2"
-      ]
-    },
-    {
-      "Pos": "123",
-      "P+": "+23",
-      "Artist and Title": "Dominic Fike - Babydoll",
-      "Days": "305",
-      "Pk": "15",
-      "(x?)": "",
-      "Streams": "76,629",
-      "Streams+": "+13,156",
-      "7Day": "475,003",
-      "7Day+": "+8,496",
-      "Total": "38,599,212",
-      "track_id": "7yNf9YjeO5JXUE3JEBgnYc",
-      "artist_ids": [
-        "6USv9qhCn6zfxlBQIYJ9qs"
-      ]
-    },
-    {
-      "Pos": "124",
-      "P+": "+3",
-      "Artist and Title": "Damso - Pa Pa Paw (w/ SARAH SEY)",
-      "Days": "552",
-      "Pk": "5",
-      "(x?)": "",
-      "Streams": "76,442",
-      "Streams+": "+8,762",
-      "7Day": "491,078",
-      "7Day+": "+4,519",
-      "Total": "68,623,423",
-      "track_id": "7heoPFrtuH6JU6AcfzjWHp",
-      "artist_ids": [
-        "2UwqpfQtNuhBwviIC0f2ie",
-        "3PSGIWWzhs6TnocrDnG2qs"
-      ]
-    },
-    {
-      "Pos": "125",
-      "P+": "-18",
-      "Artist and Title": "Bouss - Différent",
-      "Days": "47",
-      "Pk": "52",
-      "(x?)": "",
-      "Streams": "75,798",
-      "Streams+": "+1,439",
-      "7Day": "543,385",
-      "7Day+": "+651",
-      "Total": "4,019,094",
-      "track_id": "2FuofUVE32dk7jRIvqirxU",
-      "artist_ids": [
-        "3hWQDRr1PqwvnHeiZlucBq"
-      ]
-    },
-    {
       "Pos": "126",
-      "P+": "+5",
-      "Artist and Title": "The Neighbourhood - Sweater Weather",
-      "Days": "754",
-      "Pk": "24",
+      "P+": "-18",
+      "Artist and Title": "Dua Lipa - Go Easy (from GTAVI: The Album) (w/ Grand Theft Auto VI)",
+      "Days": "12",
+      "Pk": "69",
       "(x?)": "",
-      "Streams": "75,630",
-      "Streams+": "+8,936",
-      "7Day": "484,905",
-      "7Day+": "+4,164",
-      "Total": "52,556,369",
-      "track_id": "2QjOHCTQ1Jl3zawyYOpxh6",
+      "Streams": "76,331",
+      "Streams+": "-6,812",
+      "7Day": "578,998",
+      "7Day+": "-12,270",
+      "Total": "979,610",
+      "track_id": "7koaKeYj2Xkw1vItkRUlX4",
       "artist_ids": [
-        "77SW9BnxLY8rJ0RciFqkHh"
+        "6M2wZ9GZgrQXHCFfjv46we",
+        "15o7qdDTBzs6xWRUYUtZc1"
       ]
     },
     {
       "Pos": "127",
-      "P+": "-29",
+      "P+": "=",
       "Artist and Title": "Jul - Ma préférée (w/ J Balvin)",
-      "Days": "13",
+      "Days": "14",
       "Pk": "14",
       "(x?)": "",
-      "Streams": "75,474",
-      "Streams+": "-1,553",
-      "7Day": "565,558",
-      "7Day+": "-16,483",
-      "Total": "1,227,271",
+      "Streams": "75,734",
+      "Streams+": "+260",
+      "7Day": "553,793",
+      "7Day+": "-11,765",
+      "Total": "1,303,005",
       "track_id": "3AwCviyAGjYBjeCYz5vWep",
       "artist_ids": [
         "3IW7ScrzXmPvZhB27hmfgy",
@@ -2215,101 +2216,102 @@
     },
     {
       "Pos": "128",
-      "P+": "-6",
-      "Artist and Title": "ADÉLA - Ain't In LA",
-      "Days": "66",
-      "Pk": "112",
+      "P+": "+54",
+      "Artist and Title": "RnBoi - AVEC MOI (w/ Nono La Grinta)",
+      "Days": "298",
+      "Pk": "4",
       "(x?)": "",
-      "Streams": "75,151",
-      "Streams+": "+5,105",
-      "7Day": "497,306",
-      "7Day+": "+3,291",
-      "Total": "4,450,495",
-      "track_id": "6U9VpmP3dEinuezxCJ2Zg9",
+      "Streams": "75,676",
+      "Streams+": "+13,415",
+      "7Day": "137,937",
+      "7Day+": "+75,676",
+      "Total": "52,656,602",
+      "track_id": "5t1LPk2QiG9O7JdL0oAsou",
       "artist_ids": [
-        "2qanRMyA5bNuTvz1dK45OP"
+        "4yPFe6ZiSjH5mgjDwiYZgc",
+        "4P2HohWBtvSxxwabNDdYXN"
       ]
     },
     {
       "Pos": "129",
-      "P+": "+1",
-      "Artist and Title": "Andy Williams - It's the Most Wonderful Time of the Year",
-      "Days": "143",
-      "Pk": "3",
-      "(x?)": "(x1)",
-      "Streams": "74,940",
-      "Streams+": "+8,164",
-      "7Day": "340,456",
-      "7Day+": "+74,940",
-      "Total": "16,554,451",
-      "track_id": "1IcR6RlgvDczfvoWJSSY2A",
+      "P+": "+6",
+      "Artist and Title": "Tiakola - Mode de vie",
+      "Days": "70",
+      "Pk": "17",
+      "(x?)": "",
+      "Streams": "75,624",
+      "Streams+": "+2,095",
+      "7Day": "509,647",
+      "7Day+": "+8,416",
+      "Total": "6,392,852",
+      "track_id": "7j6Gf8nRaGFP9AITp30nHn",
       "artist_ids": [
-        "4sj6D0zlMOl25nprDJBiU9"
+        "3vUMXQ9kPnZAQkMkZZ7Hfh"
       ]
     },
     {
       "Pos": "130",
-      "P+": "+17",
-      "Artist and Title": "Jul - J'oublie tout",
-      "Days": "1246",
-      "Pk": "21",
+      "P+": "-5",
+      "Artist and Title": "Bouss - Différent",
+      "Days": "48",
+      "Pk": "52",
       "(x?)": "",
-      "Streams": "74,868",
-      "Streams+": "+11,540",
-      "7Day": "488,475",
-      "7Day+": "+5,383",
-      "Total": "92,717,223",
-      "track_id": "0SKNkEMV313mE6oYsgVCgm",
+      "Streams": "75,325",
+      "Streams+": "-473",
+      "7Day": "538,922",
+      "7Day+": "-4,463",
+      "Total": "4,094,419",
+      "track_id": "2FuofUVE32dk7jRIvqirxU",
       "artist_ids": [
-        "3IW7ScrzXmPvZhB27hmfgy"
+        "3hWQDRr1PqwvnHeiZlucBq"
       ]
     },
     {
       "Pos": "131",
-      "P+": "+12",
-      "Artist and Title": "Timar - EXPLICIT 69",
-      "Days": "87",
-      "Pk": "70",
+      "P+": "-14",
+      "Artist and Title": "Eddy de Pretto - sous influence",
+      "Days": "34",
+      "Pk": "101",
       "(x?)": "",
-      "Streams": "74,724",
-      "Streams+": "+10,429",
-      "7Day": "473,041",
-      "7Day+": "+8,766",
-      "Total": "6,227,016",
-      "track_id": "5j1XxBRRoYYdL4l85Xj5WP",
+      "Streams": "75,176",
+      "Streams+": "-4,538",
+      "7Day": "540,137",
+      "7Day+": "+17,117",
+      "Total": "2,266,161",
+      "track_id": "5Sj7ykVPBZsbviXmpcJ3NO",
       "artist_ids": [
-        "4BUeuxQIWI69tEYuvzbv6D"
+        "7rFugkk9ZvVB1zXHg8h0rj"
       ]
     },
     {
       "Pos": "132",
-      "P+": "-15",
-      "Artist and Title": "Tom Odell - Another Love",
-      "Days": "2107",
-      "Pk": "15",
-      "(x?)": "",
-      "Streams": "74,463",
-      "Streams+": "+3,157",
-      "7Day": "505,404",
-      "7Day+": "+402",
-      "Total": "158,916,290",
-      "track_id": "7jtQIBanIiJOMS6RyCx6jZ",
+      "P+": "+15",
+      "Artist and Title": "Ninho - Goutte d'eau",
+      "Days": "1051",
+      "Pk": "3",
+      "(x?)": "(x1)",
+      "Streams": "75,034",
+      "Streams+": "+5,354",
+      "7Day": "455,931",
+      "7Day+": "+10,498",
+      "Total": "83,073,209",
+      "track_id": "0rQbvQpjQ6QeeCAnVRzokf",
       "artist_ids": [
-        "2txHhyCwHjUEpJjWrEyqyX"
+        "6Te49r3A6f5BiIgBRxH7FH"
       ]
     },
     {
       "Pos": "133",
-      "P+": "+5",
+      "P+": "=",
       "Artist and Title": "TRIANGLE DES BERMUDES - Balek (w/ Aya Nakamura, MC YOSHI, Mauvais djo, Kokosvoice)",
-      "Days": "240",
+      "Days": "241",
       "Pk": "19",
       "(x?)": "",
-      "Streams": "74,176",
-      "Streams+": "+8,894",
-      "7Day": "489,833",
-      "7Day+": "+13,884",
-      "Total": "29,134,439",
+      "Streams": "74,581",
+      "Streams+": "+405",
+      "7Day": "505,813",
+      "7Day+": "+15,980",
+      "Total": "29,209,020",
       "track_id": "6FyIByL10DzsD0xMKsa4hL",
       "artist_ids": [
         "3HmSuQk0VaGhv9hX22h10J",
@@ -2321,84 +2323,84 @@
     },
     {
       "Pos": "134",
-      "P+": "+5",
-      "Artist and Title": "sombr - back to friends",
-      "Days": "492",
-      "Pk": "52",
+      "P+": "+8",
+      "Artist and Title": "Ariana Grande - hate that i made you love me",
+      "Days": "188",
+      "Pk": "14",
       "(x?)": "",
-      "Streams": "73,930",
-      "Streams+": "+8,857",
-      "7Day": "460,278",
-      "7Day+": "+5,889",
-      "Total": "38,351,167",
-      "track_id": "7qjZnBKE73H4Oxkopwulqe",
+      "Streams": "74,208",
+      "Streams+": "+1,840",
+      "7Day": "483,970",
+      "7Day+": "+5,126",
+      "Total": "17,298,009",
+      "track_id": "3iy2QuCtCzpWnR6tia39AB",
       "artist_ids": [
-        "4G9NDjRyZFDlJKMRL8hx3S"
+        "66CXWjxzNUsdJxJ2JdwvnR"
       ]
     },
     {
       "Pos": "135",
-      "P+": "-11",
-      "Artist and Title": "Tiakola - Mode de vie",
-      "Days": "69",
-      "Pk": "17",
-      "(x?)": "",
-      "Streams": "73,529",
-      "Streams+": "+4,507",
-      "7Day": "501,231",
-      "7Day+": "-1,042",
-      "Total": "6,317,228",
-      "track_id": "7j6Gf8nRaGFP9AITp30nHn",
+      "P+": "+37",
+      "Artist and Title": "RnBoi - ELLE VOULAIT",
+      "Days": "251",
+      "Pk": "1",
+      "(x?)": "(x1)",
+      "Streams": "74,149",
+      "Streams+": "+9,632",
+      "7Day": "379,172",
+      "7Day+": "+14,340",
+      "Total": "46,292,704",
+      "track_id": "3vU9V5EzwpsqI2zHbKmHi9",
       "artist_ids": [
-        "3vUMXQ9kPnZAQkMkZZ7Hfh"
+        "4yPFe6ZiSjH5mgjDwiYZgc"
       ]
     },
     {
       "Pos": "136",
-      "P+": "+9",
-      "Artist and Title": "Niska - Chasse à l'homme",
-      "Days": "501",
-      "Pk": "9",
-      "(x?)": "",
-      "Streams": "72,981",
-      "Streams+": "+9,292",
-      "7Day": "471,085",
-      "7Day+": "+6,790",
-      "Total": "28,872,200",
-      "track_id": "518c5Dr5EmpzACX268Aeqs",
+      "P+": "+4",
+      "Artist and Title": "PLK - Nouvelles",
+      "Days": "1239",
+      "Pk": "3",
+      "(x?)": "(x4)",
+      "Streams": "73,227",
+      "Streams+": "+543",
+      "7Day": "466,045",
+      "7Day+": "+11,669",
+      "Total": "124,305,162",
+      "track_id": "7d391WfC0HtftRcetDFQUy",
       "artist_ids": [
-        "7CUFPNi1TU8RowpnFRSsZV"
+        "3DCWeG2J1fZeu0Oe6i5Q6m"
       ]
     },
     {
       "Pos": "137",
-      "P+": "+16",
-      "Artist and Title": "Djo - End of Beginning",
-      "Days": "452",
-      "Pk": "7",
+      "P+": "+2",
+      "Artist and Title": "Werenoi - Solitaire",
+      "Days": "1266",
+      "Pk": "13",
       "(x?)": "",
-      "Streams": "72,871",
-      "Streams+": "+10,881",
-      "7Day": "465,524",
-      "7Day+": "+4,936",
-      "Total": "51,401,663",
-      "track_id": "3qhlB30KknSejmIvZZLjOD",
+      "Streams": "72,638",
+      "Streams+": "-54",
+      "7Day": "459,936",
+      "7Day+": "+11,865",
+      "Total": "122,778,712",
+      "track_id": "3kzXT2poHInDISrXOgT1PR",
       "artist_ids": [
-        "5p9HO3XC5P3BLxJs5Mtrhm"
+        "3YBJLs7RqR0aPGBgU27nDh"
       ]
     },
     {
       "Pos": "138",
-      "P+": "-9",
+      "P+": "=",
       "Artist and Title": "Dadju - Compliqué",
-      "Days": "644",
+      "Days": "645",
       "Pk": "6",
       "(x?)": "",
-      "Streams": "72,697",
-      "Streams+": "+5,239",
-      "7Day": "496,862",
-      "7Day+": "+2,024",
-      "Total": "53,014,939",
+      "Streams": "72,324",
+      "Streams+": "-373",
+      "7Day": "500,914",
+      "7Day+": "+4,052",
+      "Total": "53,087,263",
       "track_id": "2On7uB8PN8JJmBNsms8unQ",
       "artist_ids": [
         "4sbXXFzEWJY2zsZjelerjX"
@@ -2406,172 +2408,118 @@
     },
     {
       "Pos": "139",
-      "P+": "+22",
-      "Artist and Title": "Werenoi - Solitaire",
-      "Days": "1265",
-      "Pk": "13",
+      "P+": "-13",
+      "Artist and Title": "The Neighbourhood - Sweater Weather",
+      "Days": "755",
+      "Pk": "24",
       "(x?)": "",
-      "Streams": "72,692",
-      "Streams+": "+12,019",
-      "7Day": "448,071",
-      "7Day+": "+4,944",
-      "Total": "122,706,074",
-      "track_id": "3kzXT2poHInDISrXOgT1PR",
+      "Streams": "72,066",
+      "Streams+": "-3,564",
+      "7Day": "488,035",
+      "7Day+": "+3,130",
+      "Total": "52,628,435",
+      "track_id": "2QjOHCTQ1Jl3zawyYOpxh6",
       "artist_ids": [
-        "3YBJLs7RqR0aPGBgU27nDh"
+        "77SW9BnxLY8rJ0RciFqkHh"
       ]
     },
     {
       "Pos": "140",
-      "P+": "+14",
-      "Artist and Title": "PLK - Nouvelles",
-      "Days": "1238",
-      "Pk": "3",
-      "(x?)": "(x4)",
-      "Streams": "72,684",
-      "Streams+": "+10,878",
-      "7Day": "454,376",
-      "7Day+": "+7,214",
-      "Total": "124,231,935",
-      "track_id": "7d391WfC0HtftRcetDFQUy",
+      "P+": "-12",
+      "Artist and Title": "ADÉLA - Ain't In LA",
+      "Days": "67",
+      "Pk": "112",
+      "(x?)": "",
+      "Streams": "71,741",
+      "Streams+": "-3,410",
+      "7Day": "498,054",
+      "7Day+": "+748",
+      "Total": "4,522,236",
+      "track_id": "6U9VpmP3dEinuezxCJ2Zg9",
       "artist_ids": [
-        "3DCWeG2J1fZeu0Oe6i5Q6m"
+        "2qanRMyA5bNuTvz1dK45OP"
       ]
     },
     {
       "Pos": "141",
-      "P+": "+7",
-      "Artist and Title": "Bello&Dallas - Belvedere",
-      "Days": "103",
-      "Pk": "14",
+      "P+": "-9",
+      "Artist and Title": "Tom Odell - Another Love",
+      "Days": "2108",
+      "Pk": "15",
       "(x?)": "",
-      "Streams": "72,604",
-      "Streams+": "+9,343",
-      "7Day": "497,070",
-      "7Day+": "+3,472",
-      "Total": "12,149,375",
-      "track_id": "5HjHYoZgZCeNvxG0IgmSNE",
+      "Streams": "71,172",
+      "Streams+": "-3,291",
+      "7Day": "504,560",
+      "7Day+": "-844",
+      "Total": "158,987,462",
+      "track_id": "7jtQIBanIiJOMS6RyCx6jZ",
       "artist_ids": [
-        "2zW6nGPGBEaGNENvqaw9lo"
+        "2txHhyCwHjUEpJjWrEyqyX"
       ]
     },
     {
       "Pos": "142",
-      "P+": "-8",
-      "Artist and Title": "Ariana Grande - hate that i made you love me",
-      "Days": "187",
-      "Pk": "14",
+      "P+": "-23",
+      "Artist and Title": "Adèle Castillon - Sdk",
+      "Days": "14",
+      "Pk": "94",
       "(x?)": "",
-      "Streams": "72,368",
-      "Streams+": "+6,533",
-      "7Day": "478,844",
-      "7Day+": "+2,017",
-      "Total": "17,223,801",
-      "track_id": "3iy2QuCtCzpWnR6tia39AB",
+      "Streams": "71,169",
+      "Streams+": "-7,653",
+      "7Day": "521,430",
+      "7Day+": "+597",
+      "Total": "1,025,656",
+      "track_id": "0XkNrYM8C6wVIaHmictwQI",
       "artist_ids": [
-        "66CXWjxzNUsdJxJ2JdwvnR"
+        "4ueh4hmRvt62k4BgP8dIS0"
       ]
     },
     {
       "Pos": "143",
-      "P+": "+1",
-      "Artist and Title": "Tayc - Réanymé (w/ Anyme023)",
-      "Days": "160",
-      "Pk": "14",
+      "P+": "-13",
+      "Artist and Title": "Jul - J'oublie tout",
+      "Days": "1247",
+      "Pk": "21",
       "(x?)": "",
-      "Streams": "71,186",
-      "Streams+": "+7,402",
-      "7Day": "486,739",
-      "7Day+": "+1,411",
-      "Total": "16,719,788",
-      "track_id": "5IiX5KMLfVLpdFTopU9n9o",
+      "Streams": "70,801",
+      "Streams+": "-4,067",
+      "7Day": "491,284",
+      "7Day+": "+2,809",
+      "Total": "92,788,024",
+      "track_id": "0SKNkEMV313mE6oYsgVCgm",
       "artist_ids": [
-        "7gU9VyFRN3JWPJ5oHOil60",
-        "2XoNHBh5o3I1Niqsr5uA3P"
+        "3IW7ScrzXmPvZhB27hmfgy"
       ]
     },
     {
       "Pos": "144",
-      "P+": "-11",
-      "Artist and Title": "Michael Bublé - It's Beginning to Look a Lot like Christmas",
-      "Days": "177",
-      "Pk": "4",
+      "P+": "-13",
+      "Artist and Title": "Timar - EXPLICIT 69",
+      "Days": "88",
+      "Pk": "70",
       "(x?)": "",
-      "Streams": "71,117",
-      "Streams+": "+4,820",
-      "7Day": "321,027",
-      "7Day+": "+71,117",
-      "Total": "16,465,041",
-      "track_id": "1rv46mRwDqMEhOBZ7vODg3",
+      "Streams": "70,558",
+      "Streams+": "-4,166",
+      "7Day": "480,322",
+      "7Day+": "+7,281",
+      "Total": "6,297,574",
+      "track_id": "5j1XxBRRoYYdL4l85Xj5WP",
       "artist_ids": [
-        "1GxkXlMwML1oSg5eLPiAz3"
+        "4BUeuxQIWI69tEYuvzbv6D"
       ]
     },
     {
       "Pos": "145",
-      "P+": "-8",
-      "Artist and Title": "P!nk - Just Give Me a Reason (w/ Nate Ruess)",
-      "Days": "54",
-      "Pk": "98",
-      "(x?)": "",
-      "Streams": "70,397",
-      "Streams+": "+5,030",
-      "7Day": "461,573",
-      "7Day+": "+2,131",
-      "Total": "3,644,262",
-      "track_id": "1mKXFLRA179hdOWQBwUk9e",
-      "artist_ids": [
-        "1KCSPY1glIKqW2TotWuXOR",
-        "1qUjOF5fzrpoNycD36b2jZ"
-      ]
-    },
-    {
-      "Pos": "146",
-      "P+": "+9",
-      "Artist and Title": "Free-B - On M'appelle (w/ Merveille)",
-      "Days": "2",
-      "Pk": "146",
-      "(x?)": "",
-      "Streams": "69,882",
-      "Streams+": "+8,096",
-      "7Day": "131,668",
-      "7Day+": "+69,882",
-      "Total": "131,668",
-      "track_id": "2D5fOZIFcCDHJURmvA59wL",
-      "artist_ids": [
-        "59smr0LT44HccJ5cgqGaGZ",
-        "6a4YQ8ebVHffAYNkHn9nc8"
-      ]
-    },
-    {
-      "Pos": "147",
-      "P+": "+17",
-      "Artist and Title": "Ninho - Goutte d'eau",
-      "Days": "1050",
-      "Pk": "3",
-      "(x?)": "(x1)",
-      "Streams": "69,680",
-      "Streams+": "+9,539",
-      "7Day": "445,433",
-      "7Day+": "+2,003",
-      "Total": "82,998,175",
-      "track_id": "0rQbvQpjQ6QeeCAnVRzokf",
-      "artist_ids": [
-        "6Te49r3A6f5BiIgBRxH7FH"
-      ]
-    },
-    {
-      "Pos": "148",
-      "P+": "-7",
+      "P+": "+3",
       "Artist and Title": "BEN plg - Histoire sans fin (w/ MATHILDE)",
-      "Days": "82",
+      "Days": "83",
       "Pk": "15",
       "(x?)": "",
-      "Streams": "69,588",
-      "Streams+": "+4,937",
-      "7Day": "466,166",
-      "7Day+": "+2,369",
-      "Total": "6,560,215",
+      "Streams": "69,983",
+      "Streams+": "+395",
+      "7Day": "468,146",
+      "7Day+": "+1,980",
+      "Total": "6,630,198",
       "track_id": "2gTe2vJGraAc2fpJcofMDY",
       "artist_ids": [
         "4Q4yUu2v7zN40G0LtsnY98",
@@ -2579,176 +2527,34 @@
       ]
     },
     {
-      "Pos": "149",
-      "P+": "+10",
-      "Artist and Title": "Hanoa - BLACK BLEU (w/ LGZ_03)",
-      "Days": "29",
-      "Pk": "119",
-      "(x?)": "",
-      "Streams": "69,585",
-      "Streams+": "+8,490",
-      "7Day": "475,167",
-      "7Day+": "-2,862",
-      "Total": "1,941,557",
-      "track_id": "4o9mSLZEKiMRdq0aYcdnLX",
-      "artist_ids": [
-        "2GNVR6z0k9CYjMlqEGBB9U",
-        "3Pf5cqkDmEUffHonR9PckN"
-      ]
-    },
-    {
-      "Pos": "150",
-      "P+": "+12",
-      "Artist and Title": "TRIANGLE DES BERMUDES - Qu'on s'attache (w/ MC YOSHI, Mauvais djo, Kokosvoice)",
-      "Days": "63",
-      "Pk": "36",
-      "(x?)": "",
-      "Streams": "69,488",
-      "Streams+": "+9,233",
-      "7Day": "475,695",
-      "7Day+": "+20",
-      "Total": "5,796,460",
-      "track_id": "2dvChuAwfrlqZdJumaeATh",
-      "artist_ids": [
-        "3HmSuQk0VaGhv9hX22h10J",
-        "33zatJq0MdffoK8tEpWVFu",
-        "51OKuyM4BiiYxFm8Mi6fa9",
-        "2z7DJIoCCkzCqCjBhKXzHB"
-      ]
-    },
-    {
-      "Pos": "151",
-      "P+": "+18",
-      "Artist and Title": "Michael Jackson - Billie Jean",
-      "Days": "308",
-      "Pk": "4",
-      "(x?)": "",
-      "Streams": "69,487",
-      "Streams+": "+10,397",
-      "7Day": "462,974",
-      "7Day+": "+2,928",
-      "Total": "33,606,108",
-      "track_id": "7J1uxwnxfQLu4APicE5Rnj",
-      "artist_ids": [
-        "3fMbdgg4jU18AjLCKBhRSm"
-      ]
-    },
-    {
-      "Pos": "152",
-      "P+": "+14",
+      "Pos": "146",
+      "P+": "+6",
       "Artist and Title": "PNL - Hasta la vista",
-      "Days": "672",
+      "Days": "673",
       "Pk": "6",
       "(x?)": "",
-      "Streams": "69,131",
-      "Streams+": "+9,212",
-      "7Day": "443,285",
-      "7Day+": "+5,414",
-      "Total": "46,775,968",
+      "Streams": "69,772",
+      "Streams+": "+641",
+      "7Day": "453,085",
+      "7Day+": "+9,800",
+      "Total": "46,845,740",
       "track_id": "6YHnhfw8yMCx4vZvsgem3D",
       "artist_ids": [
         "3NH8t45zOTqzlZgBvZRjvB"
       ]
     },
     {
-      "Pos": "153",
-      "P+": "+10",
-      "Artist and Title": "Franglish - Génération impolie (w/ KeBlack)",
-      "Days": "411",
-      "Pk": "3",
-      "(x?)": "(x1)",
-      "Streams": "68,503",
-      "Streams+": "+8,325",
-      "7Day": "398,904",
-      "7Day+": "+5,352",
-      "Total": "73,846,067",
-      "track_id": "7EyB1sN9IUO1YXIoHTyZRk",
-      "artist_ids": [
-        "4uJNQGa3L2frXDxwgouTIw",
-        "7x3eTVPlBiPjXHn3qotY86"
-      ]
-    },
-    {
-      "Pos": "154",
-      "P+": "-12",
-      "Artist and Title": "Lagui - CIRO",
-      "Days": "79",
-      "Pk": "129",
-      "(x?)": "",
-      "Streams": "68,440",
-      "Streams+": "+3,884",
-      "7Day": "472,875",
-      "7Day+": "+2,941",
-      "Total": "5,144,172",
-      "track_id": "03k3q2HNQoqTwWD4O0UItF",
-      "artist_ids": [
-        "3TP2Ucsow6rW1s24aq9gb4"
-      ]
-    },
-    {
-      "Pos": "155",
-      "P+": "+5",
-      "Artist and Title": "The Ronettes - Sleigh Ride",
-      "Days": "101",
-      "Pk": "6",
-      "(x?)": "",
-      "Streams": "67,900",
-      "Streams+": "+7,099",
-      "7Day": "306,632",
-      "7Day+": "+67,900",
-      "Total": "11,720,251",
-      "track_id": "7fUYUcWy853HS8YJn0b3Sr",
-      "artist_ids": [
-        "7CyeXFnOrfC1N6z4naIpgo"
-      ]
-    },
-    {
-      "Pos": "156",
-      "P+": "-24",
-      "Artist and Title": "Tove Lo - des fleurs x stromae (w/ Stromae)",
-      "Days": "119",
-      "Pk": "88",
-      "(x?)": "",
-      "Streams": "67,683",
-      "Streams+": "+1,330",
-      "7Day": "480,233",
-      "7Day+": "-4,539",
-      "Total": "8,673,741",
-      "track_id": "6wd7B81g0ESsv9SmteNSDM",
-      "artist_ids": [
-        "4NHQUGzhtTLFvgF5SZesLK",
-        "5j4HeCoUlzhfWtjAfM1acR"
-      ]
-    },
-    {
-      "Pos": "157",
-      "P+": "+8",
-      "Artist and Title": "Booba - 92i veyron",
-      "Days": "1037",
-      "Pk": "9",
-      "(x?)": "",
-      "Streams": "67,562",
-      "Streams+": "+7,605",
-      "7Day": "441,195",
-      "7Day+": "+5,570",
-      "Total": "55,398,209",
-      "track_id": "6Wpgf0xNuBIUpJF2uH7swL",
-      "artist_ids": [
-        "58wXmynHaAWI5hwlPZP3qL"
-      ]
-    },
-    {
-      "Pos": "158",
-      "P+": "-22",
+      "Pos": "147",
+      "P+": "+11",
       "Artist and Title": "GENER8ION - STORM II (w/ Yung Lean)",
-      "Days": "66",
+      "Days": "67",
       "Pk": "65",
       "(x?)": "",
-      "Streams": "67,501",
-      "Streams+": "+2,120",
-      "7Day": "468,971",
-      "7Day+": "+469",
-      "Total": "5,323,449",
+      "Streams": "69,407",
+      "Streams+": "+1,906",
+      "7Day": "469,670",
+      "7Day+": "+699",
+      "Total": "5,392,856",
       "track_id": "4ipD5CMmWkehabGlAGTOBB",
       "artist_ids": [
         "5xXSrTidFvVRJmiam2Zh1o",
@@ -2756,34 +2562,316 @@
       ]
     },
     {
-      "Pos": "159",
-      "P+": "+19",
+      "Pos": "148",
+      "P+": "-5",
+      "Artist and Title": "Tayc - Réanymé (w/ Anyme023)",
+      "Days": "161",
+      "Pk": "14",
+      "(x?)": "",
+      "Streams": "69,397",
+      "Streams+": "-1,789",
+      "7Day": "490,416",
+      "7Day+": "+3,677",
+      "Total": "16,789,185",
+      "track_id": "5IiX5KMLfVLpdFTopU9n9o",
+      "artist_ids": [
+        "7gU9VyFRN3JWPJ5oHOil60",
+        "2XoNHBh5o3I1Niqsr5uA3P"
+      ]
+    },
+    {
+      "Pos": "149",
+      "P+": "+8",
+      "Artist and Title": "Booba - 92i veyron",
+      "Days": "1038",
+      "Pk": "9",
+      "(x?)": "",
+      "Streams": "69,035",
+      "Streams+": "+1,473",
+      "7Day": "447,852",
+      "7Day+": "+6,657",
+      "Total": "55,467,244",
+      "track_id": "6Wpgf0xNuBIUpJF2uH7swL",
+      "artist_ids": [
+        "58wXmynHaAWI5hwlPZP3qL"
+      ]
+    },
+    {
+      "Pos": "150",
+      "P+": "+1",
+      "Artist and Title": "Michael Jackson - Billie Jean",
+      "Days": "309",
+      "Pk": "4",
+      "(x?)": "",
+      "Streams": "68,666",
+      "Streams+": "-821",
+      "7Day": "470,614",
+      "7Day+": "+7,640",
+      "Total": "33,674,774",
+      "track_id": "7J1uxwnxfQLu4APicE5Rnj",
+      "artist_ids": [
+        "3fMbdgg4jU18AjLCKBhRSm"
+      ]
+    },
+    {
+      "Pos": "151",
+      "P+": "+5",
+      "Artist and Title": "Tove Lo - des fleurs x stromae (w/ Stromae)",
+      "Days": "120",
+      "Pk": "88",
+      "(x?)": "",
+      "Streams": "68,648",
+      "Streams+": "+965",
+      "7Day": "477,453",
+      "7Day+": "-2,780",
+      "Total": "8,742,389",
+      "track_id": "6wd7B81g0ESsv9SmteNSDM",
+      "artist_ids": [
+        "4NHQUGzhtTLFvgF5SZesLK",
+        "5j4HeCoUlzhfWtjAfM1acR"
+      ]
+    },
+    {
+      "Pos": "152",
+      "P+": "+1",
+      "Artist and Title": "Franglish - Génération impolie (w/ KeBlack)",
+      "Days": "412",
+      "Pk": "3",
+      "(x?)": "(x1)",
+      "Streams": "67,240",
+      "Streams+": "-1,263",
+      "7Day": "466,144",
+      "7Day+": "+67,240",
+      "Total": "73,913,307",
+      "track_id": "7EyB1sN9IUO1YXIoHTyZRk",
+      "artist_ids": [
+        "4uJNQGa3L2frXDxwgouTIw",
+        "7x3eTVPlBiPjXHn3qotY86"
+      ]
+    },
+    {
+      "Pos": "153",
+      "P+": "-17",
+      "Artist and Title": "Niska - Chasse à l'homme",
+      "Days": "502",
+      "Pk": "9",
+      "(x?)": "",
+      "Streams": "67,175",
+      "Streams+": "-5,806",
+      "7Day": "474,500",
+      "7Day+": "+3,415",
+      "Total": "28,939,375",
+      "track_id": "518c5Dr5EmpzACX268Aeqs",
+      "artist_ids": [
+        "7CUFPNi1TU8RowpnFRSsZV"
+      ]
+    },
+    {
+      "Pos": "154",
+      "P+": "+7",
+      "Artist and Title": "R2 - RUINART",
+      "Days": "535",
+      "Pk": "1",
+      "(x?)": "(x14)",
+      "Streams": "67,051",
+      "Streams+": "+253",
+      "7Day": "445,875",
+      "7Day+": "+7,056",
+      "Total": "114,516,260",
+      "track_id": "4ffqxU54Ll4YRz5NVBe77w",
+      "artist_ids": [
+        "2D8Vb8JwQhndC6H6heA1kD"
+      ]
+    },
+    {
+      "Pos": "155",
+      "P+": "-1",
+      "Artist and Title": "Lagui - CIRO",
+      "Days": "80",
+      "Pk": "129",
+      "(x?)": "",
+      "Streams": "66,879",
+      "Streams+": "-1,561",
+      "7Day": "474,269",
+      "7Day+": "+1,394",
+      "Total": "5,211,051",
+      "track_id": "03k3q2HNQoqTwWD4O0UItF",
+      "artist_ids": [
+        "3TP2Ucsow6rW1s24aq9gb4"
+      ]
+    },
+    {
+      "Pos": "156",
+      "P+": "+3",
       "Artist and Title": "Werenoi - Laboratoire",
-      "Days": "1301",
+      "Days": "1302",
       "Pk": "7",
       "(x?)": "",
-      "Streams": "67,212",
-      "Streams+": "+10,085",
-      "7Day": "417,320",
-      "7Day+": "+6,570",
-      "Total": "160,496,116",
+      "Streams": "66,679",
+      "Streams+": "-533",
+      "7Day": "426,303",
+      "7Day+": "+8,983",
+      "Total": "160,562,795",
       "track_id": "7wOgZ1otoKYDvKyQKP1sNZ",
       "artist_ids": [
         "3YBJLs7RqR0aPGBgU27nDh"
       ]
     },
     {
+      "Pos": "157",
+      "P+": "-16",
+      "Artist and Title": "Bello&Dallas - Belvedere",
+      "Days": "104",
+      "Pk": "14",
+      "(x?)": "",
+      "Streams": "66,679",
+      "Streams+": "-5,925",
+      "7Day": "494,473",
+      "7Day+": "-2,597",
+      "Total": "12,216,054",
+      "track_id": "5HjHYoZgZCeNvxG0IgmSNE",
+      "artist_ids": [
+        "2zW6nGPGBEaGNENvqaw9lo"
+      ]
+    },
+    {
+      "Pos": "158",
+      "P+": "+12",
+      "Artist and Title": "Damso - Δ. Dieu ne ment jamais",
+      "Days": "1389",
+      "Pk": "6",
+      "(x?)": "",
+      "Streams": "66,427",
+      "Streams+": "+1,768",
+      "7Day": "369,830",
+      "7Day+": "+6,953",
+      "Total": "105,248,737",
+      "track_id": "6YWjskKykdPsBuiTBOg1VK",
+      "artist_ids": [
+        "2UwqpfQtNuhBwviIC0f2ie"
+      ]
+    },
+    {
+      "Pos": "159",
+      "P+": "-14",
+      "Artist and Title": "P!nk - Just Give Me a Reason (w/ Nate Ruess)",
+      "Days": "55",
+      "Pk": "98",
+      "(x?)": "",
+      "Streams": "66,099",
+      "Streams+": "-4,298",
+      "7Day": "462,238",
+      "7Day+": "+665",
+      "Total": "3,710,361",
+      "track_id": "1mKXFLRA179hdOWQBwUk9e",
+      "artist_ids": [
+        "1KCSPY1glIKqW2TotWuXOR",
+        "1qUjOF5fzrpoNycD36b2jZ"
+      ]
+    },
+    {
       "Pos": "160",
-      "P+": "-9",
+      "P+": "-14",
+      "Artist and Title": "Free-B - On M'appelle (w/ Merveille)",
+      "Days": "3",
+      "Pk": "146",
+      "(x?)": "",
+      "Streams": "65,927",
+      "Streams+": "-3,955",
+      "7Day": "197,595",
+      "7Day+": "+65,927",
+      "Total": "197,595",
+      "track_id": "2D5fOZIFcCDHJURmvA59wL",
+      "artist_ids": [
+        "59smr0LT44HccJ5cgqGaGZ",
+        "6a4YQ8ebVHffAYNkHn9nc8"
+      ]
+    },
+    {
+      "Pos": "161",
+      "P+": "+15",
+      "Artist and Title": "Booba - Dolce Camara (w/ SDM)",
+      "Days": "1027",
+      "Pk": "2",
+      "(x?)": "(x3)",
+      "Streams": "65,296",
+      "Streams+": "+2,014",
+      "7Day": "371,582",
+      "7Day+": "+5,789",
+      "Total": "139,199,615",
+      "track_id": "15vGti1ooNZFlDUdlLukX6",
+      "artist_ids": [
+        "58wXmynHaAWI5hwlPZP3qL",
+        "0LKAV3zJ8a8AIGnyc5OvfB"
+      ]
+    },
+    {
+      "Pos": "162",
+      "P+": "+4",
+      "Artist and Title": "Alex Warren - Ordinary",
+      "Days": "606",
+      "Pk": "10",
+      "(x?)": "",
+      "Streams": "65,009",
+      "Streams+": "-794",
+      "7Day": "432,805",
+      "7Day+": "+3,916",
+      "Total": "82,978,002",
+      "track_id": "2RkZ5LkEzeHGRsmDqKwmaJ",
+      "artist_ids": [
+        "0fTSzq9jAh4c36UVb4V7CB"
+      ]
+    },
+    {
+      "Pos": "163",
+      "P+": "RE",
+      "Artist and Title": "Macklemore & Ryan Lewis - Can't Hold Us (w/ Macklemore, Ryan Lewis, Ray Dalton)",
+      "Days": "1702",
+      "Pk": "8",
+      "(x?)": "",
+      "Streams": "64,668",
+      "Streams+": "",
+      "7Day": "183,076",
+      "7Day+": "+8,124",
+      "Total": "142,164,117",
+      "track_id": "22skzmqfdWrjJylampe0kt",
+      "artist_ids": [
+        "5BcAKTbp20cv7tC5VqPFoC",
+        "3JhNCzhSMTxs9WLGJJxWOY",
+        "4myTppRgh0rojLxx8RycOp",
+        "4e0nWw2r4BoQSKPQ2zpU13"
+      ]
+    },
+    {
+      "Pos": "164",
+      "P+": "+5",
+      "Artist and Title": "Bleu Soleil - Soleil Bleu (w/ LUIZA)",
+      "Days": "535",
+      "Pk": "2",
+      "(x?)": "(x23)",
+      "Streams": "64,218",
+      "Streams+": "-809",
+      "7Day": "434,996",
+      "7Day+": "+3,778",
+      "Total": "92,983,653",
+      "track_id": "7xWvRVssTTECvWCDNgCzSH",
+      "artist_ids": [
+        "2HSmynRDUgRfom3fditkjf",
+        "3K5sYlHk7RZimjYhUWej8D"
+      ]
+    },
+    {
+      "Pos": "165",
+      "P+": "-5",
       "Artist and Title": "TRIANGLE DES BERMUDES - Nao entende (w/ Francis Mercier, MC YOSHI, Mauvais djo, Kokosvoice)",
-      "Days": "27",
+      "Days": "28",
       "Pk": "122",
       "(x?)": "",
-      "Streams": "67,024",
-      "Streams+": "+4,627",
-      "7Day": "336,687",
-      "7Day+": "+67,024",
-      "Total": "1,709,589",
+      "Streams": "64,200",
+      "Streams+": "-2,824",
+      "7Day": "400,887",
+      "7Day+": "+64,200",
+      "Total": "1,773,789",
       "track_id": "2N5ZUC7lM114Fk10YFveRj",
       "artist_ids": [
         "3HmSuQk0VaGhv9hX22h10J",
@@ -2794,346 +2882,51 @@
       ]
     },
     {
-      "Pos": "161",
-      "P+": "+24",
-      "Artist and Title": "R2 - RUINART",
-      "Days": "534",
-      "Pk": "1",
-      "(x?)": "(x14)",
-      "Streams": "66,798",
-      "Streams+": "+10,265",
-      "7Day": "438,819",
-      "7Day+": "+3,054",
-      "Total": "114,449,209",
-      "track_id": "4ffqxU54Ll4YRz5NVBe77w",
-      "artist_ids": [
-        "2D8Vb8JwQhndC6H6heA1kD"
-      ]
-    },
-    {
-      "Pos": "162",
-      "P+": "-47",
-      "Artist and Title": "SDM - GRAND PALACE",
-      "Days": "20",
-      "Pk": "9",
-      "(x?)": "",
-      "Streams": "66,747",
-      "Streams+": "-5,742",
-      "7Day": "558,155",
-      "7Day+": "-23,375",
-      "Total": "2,107,213",
-      "track_id": "6EEW7FUUoQhEJXQNpQ4xfv",
-      "artist_ids": [
-        "0LKAV3zJ8a8AIGnyc5OvfB"
-      ]
-    },
-    {
-      "Pos": "163",
-      "P+": "-28",
-      "Artist and Title": "Ninho - BRACELET (w/ La Rvfleuze)",
-      "Days": "57",
-      "Pk": "10",
-      "(x?)": "",
-      "Streams": "66,152",
-      "Streams+": "+704",
-      "7Day": "463,865",
-      "7Day+": "-9,695",
-      "Total": "5,571,342",
-      "track_id": "6S8erJASTt3KImpljxcQiR",
-      "artist_ids": [
-        "6Te49r3A6f5BiIgBRxH7FH",
-        "6k9F0oaxCXxbdTFDTdZihN"
-      ]
-    },
-    {
-      "Pos": "164",
-      "P+": "-7",
-      "Artist and Title": "Dean Martin - Let It Snow! Let It Snow! Let It Snow!",
-      "Days": "158",
-      "Pk": "3",
-      "(x?)": "(x4)",
-      "Streams": "66,074",
-      "Streams+": "+4,627",
-      "7Day": "291,127",
-      "7Day+": "+66,074",
-      "Total": "18,424,069",
-      "track_id": "2uFaJJtFpPDc5Pa95XzTvg",
-      "artist_ids": [
-        "49e4v89VmlDcFCMyDv9wQ9"
-      ]
-    },
-    {
-      "Pos": "165",
-      "P+": "RE",
-      "Artist and Title": "Jul - Tu la love",
-      "Days": "918",
-      "Pk": "32",
-      "(x?)": "",
-      "Streams": "65,879",
-      "Streams+": "",
-      "7Day": "366,806",
-      "7Day+": "+1,430",
-      "Total": "69,845,940",
-      "track_id": "5I2FIj9EDp0Fz32CJ9lZNF",
-      "artist_ids": [
-        "3IW7ScrzXmPvZhB27hmfgy"
-      ]
-    },
-    {
       "Pos": "166",
-      "P+": "+1",
-      "Artist and Title": "Alex Warren - Ordinary",
-      "Days": "605",
-      "Pk": "10",
-      "(x?)": "",
-      "Streams": "65,803",
-      "Streams+": "+5,993",
-      "7Day": "428,889",
-      "7Day+": "+3,722",
-      "Total": "82,912,993",
-      "track_id": "2RkZ5LkEzeHGRsmDqKwmaJ",
+      "P+": "+34",
+      "Artist and Title": "Ninho - M.I.L.S 2.0",
+      "Days": "355",
+      "Pk": "1",
+      "(x?)": "(x7)",
+      "Streams": "63,756",
+      "Streams+": "+4,663",
+      "7Day": "122,849",
+      "7Day+": "+63,756",
+      "Total": "23,076,916",
+      "track_id": "1qRZfv2ZbAZGPnfbIV3YvD",
       "artist_ids": [
-        "0fTSzq9jAh4c36UVb4V7CB"
+        "6Te49r3A6f5BiIgBRxH7FH"
       ]
     },
     {
       "Pos": "167",
-      "P+": "-18",
-      "Artist and Title": "SIENNA SPIRO - Great Expectation",
-      "Days": "12",
-      "Pk": "149",
+      "P+": "RE",
+      "Artist and Title": "Bouss - J'béou",
+      "Days": "58",
+      "Pk": "102",
       "(x?)": "",
-      "Streams": "65,513",
-      "Streams+": "+2,558",
-      "7Day": "373,970",
-      "7Day+": "-337",
-      "Total": "735,503",
-      "track_id": "7ujApz6iFP3PmKIDGcaGbe",
+      "Streams": "63,744",
+      "Streams+": "",
+      "7Day": "119,201",
+      "7Day+": "+4,975",
+      "Total": "3,643,889",
+      "track_id": "3xEsfzW8o15q0s7Q9YXmlm",
       "artist_ids": [
-        "02gSuSAWEdWa5UOvqzjX6v"
+        "3hWQDRr1PqwvnHeiZlucBq"
       ]
     },
     {
       "Pos": "168",
-      "P+": "RE",
-      "Artist and Title": "Bad Bunny - NUEVAYoL",
-      "Days": "601",
-      "Pk": "5",
-      "(x?)": "",
-      "Streams": "65,186",
-      "Streams+": "",
-      "7Day": "255,466",
-      "7Day+": "+8,241",
-      "Total": "79,987,781",
-      "track_id": "5TFD2bmFKGhoCRbX61nXY5",
-      "artist_ids": [
-        "4q3ewBCX7sLwd24euuV69X"
-      ]
-    },
-    {
-      "Pos": "169",
-      "P+": "+21",
-      "Artist and Title": "Bleu Soleil - Soleil Bleu (w/ LUIZA)",
-      "Days": "534",
-      "Pk": "2",
-      "(x?)": "(x23)",
-      "Streams": "65,027",
-      "Streams+": "+9,264",
-      "7Day": "431,218",
-      "7Day+": "+1,670",
-      "Total": "92,919,435",
-      "track_id": "7xWvRVssTTECvWCDNgCzSH",
-      "artist_ids": [
-        "2HSmynRDUgRfom3fditkjf",
-        "3K5sYlHk7RZimjYhUWej8D"
-      ]
-    },
-    {
-      "Pos": "170",
-      "P+": "+2",
-      "Artist and Title": "Damso - Δ. Dieu ne ment jamais",
-      "Days": "1388",
-      "Pk": "6",
-      "(x?)": "",
-      "Streams": "64,659",
-      "Streams+": "+6,658",
-      "7Day": "362,877",
-      "7Day+": "+2,715",
-      "Total": "105,182,310",
-      "track_id": "6YWjskKykdPsBuiTBOg1VK",
-      "artist_ids": [
-        "2UwqpfQtNuhBwviIC0f2ie"
-      ]
-    },
-    {
-      "Pos": "171",
-      "P+": "+24",
-      "Artist and Title": "GIMS - PARISIENNE (w/ La Mano 1.9)",
-      "Days": "489",
-      "Pk": "1",
-      "(x?)": "(x50)",
-      "Streams": "64,543",
-      "Streams+": "+9,399",
-      "7Day": "516,574",
-      "7Day+": "-14,012",
-      "Total": "124,376,083",
-      "track_id": "0wLCA75tmsos5ZcVzqHFQ1",
-      "artist_ids": [
-        "0GOx72r5AAEKRGQFn3xqXK",
-        "78iJ2FMbYAFY3djO4PbWZi"
-      ]
-    },
-    {
-      "Pos": "172",
-      "P+": "+20",
-      "Artist and Title": "RnBoi - ELLE VOULAIT",
-      "Days": "250",
-      "Pk": "1",
-      "(x?)": "(x1)",
-      "Streams": "64,517",
-      "Streams+": "+8,989",
-      "7Day": "364,832",
-      "7Day+": "+1,239",
-      "Total": "46,218,555",
-      "track_id": "3vU9V5EzwpsqI2zHbKmHi9",
-      "artist_ids": [
-        "4yPFe6ZiSjH5mgjDwiYZgc"
-      ]
-    },
-    {
-      "Pos": "173",
-      "P+": "+1",
-      "Artist and Title": "Jul - Pour un violet",
-      "Days": "149",
-      "Pk": "124",
-      "(x?)": "",
-      "Streams": "64,315",
-      "Streams+": "+6,665",
-      "7Day": "300,110",
-      "7Day+": "+3,658",
-      "Total": "9,709,821",
-      "track_id": "4YxgYZJeC91vmJrDRdfnZG",
-      "artist_ids": [
-        "3IW7ScrzXmPvZhB27hmfgy"
-      ]
-    },
-    {
-      "Pos": "174",
-      "P+": "+2",
-      "Artist and Title": "Werenoi - Pyramide (w/ Damso)",
-      "Days": "929",
-      "Pk": "1",
-      "(x?)": "(x12)",
-      "Streams": "64,087",
-      "Streams+": "+6,783",
-      "7Day": "230,159",
-      "7Day+": "+64,087",
-      "Total": "91,393,193",
-      "track_id": "0xVMWYKYXKpiKqejjCIMDQ",
-      "artist_ids": [
-        "3YBJLs7RqR0aPGBgU27nDh",
-        "2UwqpfQtNuhBwviIC0f2ie"
-      ]
-    },
-    {
-      "Pos": "175",
-      "P+": "+6",
-      "Artist and Title": "Koba LaD - Demain j’arrête",
-      "Days": "38",
-      "Pk": "41",
-      "(x?)": "",
-      "Streams": "64,031",
-      "Streams+": "+7,112",
-      "7Day": "426,259",
-      "7Day+": "-781",
-      "Total": "2,239,341",
-      "track_id": "73c4MNYSywG10SZRQXyFlA",
-      "artist_ids": [
-        "1q7T9rFQ2a2ukA1PU51fo3"
-      ]
-    },
-    {
-      "Pos": "176",
-      "P+": "+3",
-      "Artist and Title": "Booba - Dolce Camara (w/ SDM)",
-      "Days": "1026",
-      "Pk": "2",
-      "(x?)": "(x3)",
-      "Streams": "63,282",
-      "Streams+": "+6,160",
-      "7Day": "365,793",
-      "7Day+": "+4,588",
-      "Total": "139,134,319",
-      "track_id": "15vGti1ooNZFlDUdlLukX6",
-      "artist_ids": [
-        "58wXmynHaAWI5hwlPZP3qL",
-        "0LKAV3zJ8a8AIGnyc5OvfB"
-      ]
-    },
-    {
-      "Pos": "177",
-      "P+": "+17",
-      "Artist and Title": "Aya Nakamura - Réponds",
-      "Days": "66",
-      "Pk": "101",
-      "(x?)": "",
-      "Streams": "63,248",
-      "Streams+": "+7,952",
-      "7Day": "424,081",
-      "7Day+": "+430",
-      "Total": "4,440,447",
-      "track_id": "2ffsmzPmhSoBpSSRVVdZXM",
-      "artist_ids": [
-        "7IlRNXHjoOCgEAWN5qYksg"
-      ]
-    },
-    {
-      "Pos": "178",
-      "P+": "-52",
-      "Artist and Title": "SDM - DES PHOTOS DE TOI",
-      "Days": "20",
-      "Pk": "32",
-      "(x?)": "",
-      "Streams": "62,894",
-      "Streams+": "-5,419",
-      "7Day": "511,134",
-      "7Day+": "-27,965",
-      "Total": "1,961,426",
-      "track_id": "4xDDyAoBBKd1AvA3DAXiz3",
-      "artist_ids": [
-        "0LKAV3zJ8a8AIGnyc5OvfB"
-      ]
-    },
-    {
-      "Pos": "179",
-      "P+": "+14",
-      "Artist and Title": "La Mano 1.9 - MMA (w/ Konieur)",
-      "Days": "25",
-      "Pk": "96",
-      "(x?)": "",
-      "Streams": "62,878",
-      "Streams+": "+7,421",
-      "7Day": "118,335",
-      "7Day+": "+4,885",
-      "Total": "1,702,509",
-      "track_id": "4kYg0MZhFIjdOaGFL3aRRh",
-      "artist_ids": [
-        "78iJ2FMbYAFY3djO4PbWZi",
-        "3OFleM2K9wTLzf0wry6He3"
-      ]
-    },
-    {
-      "Pos": "180",
-      "P+": "RE",
+      "P+": "+12",
       "Artist and Title": "Leto - Macaroni (w/ Ninho)",
-      "Days": "469",
+      "Days": "470",
       "Pk": "2",
       "(x?)": "(x12)",
-      "Streams": "62,754",
-      "Streams+": "",
-      "7Day": "116,597",
-      "7Day+": "+62,754",
-      "Total": "42,817,753",
+      "Streams": "63,689",
+      "Streams+": "+935",
+      "7Day": "180,286",
+      "7Day+": "+63,689",
+      "Total": "42,881,442",
       "track_id": "4Z9CNGHElj2rLkB8mQdvnA",
       "artist_ids": [
         "6HCBnyTBSLdb3TFn2ayulY",
@@ -3141,17 +2934,192 @@
       ]
     },
     {
-      "Pos": "181",
+      "Pos": "169",
       "P+": "RE",
-      "Artist and Title": "Jok'air - Nos souvenirs (w/ Chilla, Yseult)",
+      "Artist and Title": "Bad Bunny - DtMF",
+      "Days": "617",
+      "Pk": "1",
+      "(x?)": "(x4)",
+      "Streams": "63,475",
+      "Streams+": "",
+      "7Day": "63,475",
+      "7Day+": "+63,475",
+      "Total": "82,820,306",
+      "track_id": "3sK8wGT43QFpWrvNQsrQya",
+      "artist_ids": [
+        "4q3ewBCX7sLwd24euuV69X"
+      ]
+    },
+    {
+      "Pos": "170",
+      "P+": "-3",
+      "Artist and Title": "SIENNA SPIRO - Great Expectation",
+      "Days": "13",
+      "Pk": "149",
+      "(x?)": "",
+      "Streams": "63,389",
+      "Streams+": "-2,124",
+      "7Day": "372,832",
+      "7Day+": "-1,138",
+      "Total": "798,892",
+      "track_id": "7ujApz6iFP3PmKIDGcaGbe",
+      "artist_ids": [
+        "02gSuSAWEdWa5UOvqzjX6v"
+      ]
+    },
+    {
+      "Pos": "171",
+      "P+": "RE",
+      "Artist and Title": "ANOTR - Talk To You (ft. 54 Ultra) (w/ 54 Ultra)",
+      "Days": "105",
+      "Pk": "27",
+      "(x?)": "",
+      "Streams": "62,847",
+      "Streams+": "",
+      "7Day": "309,923",
+      "7Day+": "+2,446",
+      "Total": "9,039,097",
+      "track_id": "0eUP3XYOCAj7lGoz4LOhyQ",
+      "artist_ids": [
+        "4p5WgeiPSPpqPDs7T6OkWf",
+        "6X5L6rmyvrWWu60Gx6exiZ"
+      ]
+    },
+    {
+      "Pos": "172",
+      "P+": "+13",
+      "Artist and Title": "Vance Joy - Riptide",
+      "Days": "1520",
+      "Pk": "22",
+      "(x?)": "",
+      "Streams": "62,676",
+      "Streams+": "+669",
+      "7Day": "419,124",
+      "7Day+": "+5,719",
+      "Total": "73,934,969",
+      "track_id": "7yq4Qj7cqayVTp3FF9CWbm",
+      "artist_ids": [
+        "10exVja0key0uqUkk6LJRT"
+      ]
+    },
+    {
+      "Pos": "173",
+      "P+": "RE",
+      "Artist and Title": "Werenoi - Triple V (w/ Damso, Ninho)",
       "Days": "354",
+      "Pk": "1",
+      "(x?)": "(x7)",
+      "Streams": "62,570",
+      "Streams+": "",
+      "7Day": "62,570",
+      "7Day+": "+62,570",
+      "Total": "37,273,449",
+      "track_id": "6e1T28Wkr7r8xciTXcwhKJ",
+      "artist_ids": [
+        "3YBJLs7RqR0aPGBgU27nDh",
+        "2UwqpfQtNuhBwviIC0f2ie",
+        "6Te49r3A6f5BiIgBRxH7FH"
+      ]
+    },
+    {
+      "Pos": "174",
+      "P+": "-9",
+      "Artist and Title": "Jul - Tu la love",
+      "Days": "919",
+      "Pk": "32",
+      "(x?)": "",
+      "Streams": "62,034",
+      "Streams+": "-3,845",
+      "7Day": "372,781",
+      "7Day+": "+5,975",
+      "Total": "69,907,974",
+      "track_id": "5I2FIj9EDp0Fz32CJ9lZNF",
+      "artist_ids": [
+        "3IW7ScrzXmPvZhB27hmfgy"
+      ]
+    },
+    {
+      "Pos": "175",
+      "P+": "+12",
+      "Artist and Title": "Mosimann - Soon (w/ Gaëtan Roussel)",
+      "Days": "63",
+      "Pk": "90",
+      "(x?)": "",
+      "Streams": "61,984",
+      "Streams+": "+358",
+      "7Day": "451,841",
+      "7Day+": "-8,645",
+      "Total": "4,482,023",
+      "track_id": "4vbuk1D3adU4GjFLAjIYwQ",
+      "artist_ids": [
+        "7sAqpkrQBaOkddsv1Tz1XK",
+        "2FDsdMev4pzIXwoJGXi9zf"
+      ]
+    },
+    {
+      "Pos": "176",
+      "P+": "-3",
+      "Artist and Title": "Jul - Pour un violet",
+      "Days": "150",
+      "Pk": "124",
+      "(x?)": "",
+      "Streams": "61,953",
+      "Streams+": "-2,362",
+      "7Day": "302,245",
+      "7Day+": "+2,135",
+      "Total": "9,771,774",
+      "track_id": "4YxgYZJeC91vmJrDRdfnZG",
+      "artist_ids": [
+        "3IW7ScrzXmPvZhB27hmfgy"
+      ]
+    },
+    {
+      "Pos": "177",
+      "P+": "RE",
+      "Artist and Title": "Meryl - Shatta Confessions (w/ N'Ken)",
+      "Days": "486",
+      "Pk": "22",
+      "(x?)": "",
+      "Streams": "61,902",
+      "Streams+": "",
+      "7Day": "200,351",
+      "7Day+": "+5,560",
+      "Total": "45,581,825",
+      "track_id": "6nzLuOkmiFvLfy78OlDXy6",
+      "artist_ids": [
+        "1AT8NKdQOU0EVPu6ehN4NA",
+        "7CiDghduh4uqMn0zSkPx1p"
+      ]
+    },
+    {
+      "Pos": "178",
+      "P+": "RE",
+      "Artist and Title": "Naïka - ONE TRACK MIND",
+      "Days": "278",
+      "Pk": "24",
+      "(x?)": "",
+      "Streams": "61,680",
+      "Streams+": "",
+      "7Day": "245,652",
+      "7Day+": "+3,748",
+      "Total": "28,344,483",
+      "track_id": "34BzcgDQc4mnP8A2umJiu9",
+      "artist_ids": [
+        "4tk2WUKBOS9nKZj7bPQIXT"
+      ]
+    },
+    {
+      "Pos": "179",
+      "P+": "+2",
+      "Artist and Title": "Jok'air - Nos souvenirs (w/ Chilla, Yseult)",
+      "Days": "355",
       "Pk": "52",
       "(x?)": "",
-      "Streams": "62,687",
-      "Streams+": "",
-      "7Day": "230,702",
-      "7Day+": "+62,687",
-      "Total": "27,208,054",
+      "Streams": "61,518",
+      "Streams+": "-1,169",
+      "7Day": "236,487",
+      "7Day+": "+5,785",
+      "Total": "27,269,572",
       "track_id": "7CUAGxYmpmSJv9pbLgqVjy",
       "artist_ids": [
         "2kIs76sEGiulKeqetZq6ua",
@@ -3160,122 +3128,34 @@
       ]
     },
     {
-      "Pos": "182",
-      "P+": "RE",
-      "Artist and Title": "RnBoi - AVEC MOI (w/ Nono La Grinta)",
-      "Days": "297",
-      "Pk": "4",
+      "Pos": "180",
+      "P+": "+16",
+      "Artist and Title": "Werenoi - Mauvaise",
+      "Days": "576",
+      "Pk": "18",
       "(x?)": "",
-      "Streams": "62,261",
-      "Streams+": "",
-      "7Day": "62,261",
-      "7Day+": "+5,629",
-      "Total": "52,580,926",
-      "track_id": "5t1LPk2QiG9O7JdL0oAsou",
+      "Streams": "61,404",
+      "Streams+": "+1,533",
+      "7Day": "121,275",
+      "7Day+": "+61,404",
+      "Total": "48,002,849",
+      "track_id": "4v9cohT8ERXNMbYs34JI7V",
       "artist_ids": [
-        "4yPFe6ZiSjH5mgjDwiYZgc",
-        "4P2HohWBtvSxxwabNDdYXN"
+        "3YBJLs7RqR0aPGBgU27nDh"
       ]
     },
     {
-      "Pos": "183",
-      "P+": "-3",
-      "Artist and Title": "Kim - Love & Lové (w/ Gazo)",
-      "Days": "234",
-      "Pk": "36",
-      "(x?)": "",
-      "Streams": "62,247",
-      "Streams+": "+5,190",
-      "7Day": "296,025",
-      "7Day+": "+62,247",
-      "Total": "16,930,842",
-      "track_id": "3QZ0iZsciyfyQfV0qEQgLI",
-      "artist_ids": [
-        "1bufaOa1xsdvxGxeqQJtzW",
-        "5gqmbbfjcikQBzPB5Hv13I"
-      ]
-    },
-    {
-      "Pos": "184",
-      "P+": "+5",
-      "Artist and Title": "Saïf - Le taf du loup",
-      "Days": "124",
-      "Pk": "57",
-      "(x?)": "",
-      "Streams": "62,193",
-      "Streams+": "+6,401",
-      "7Day": "487,569",
-      "7Day+": "-8,897",
-      "Total": "10,289,477",
-      "track_id": "2kp4i1IJXmmPcanUa6ncU6",
-      "artist_ids": [
-        "1bbr3P3o6BGIdvTWKb6rxL"
-      ]
-    },
-    {
-      "Pos": "185",
-      "P+": "-15",
-      "Artist and Title": "Vance Joy - Riptide",
-      "Days": "1519",
-      "Pk": "22",
-      "(x?)": "",
-      "Streams": "62,007",
-      "Streams+": "+3,470",
-      "7Day": "413,405",
-      "7Day+": "+4,488",
-      "Total": "73,872,293",
-      "track_id": "7yq4Qj7cqayVTp3FF9CWbm",
-      "artist_ids": [
-        "10exVja0key0uqUkk6LJRT"
-      ]
-    },
-    {
-      "Pos": "186",
-      "P+": "+13",
-      "Artist and Title": "Vegedream - Tu m'as menti",
-      "Days": "104",
-      "Pk": "42",
-      "(x?)": "",
-      "Streams": "61,968",
-      "Streams+": "+7,598",
-      "7Day": "357,071",
-      "7Day+": "+364",
-      "Total": "8,766,093",
-      "track_id": "1DpXS9b1F41FQD3j0us3P5",
-      "artist_ids": [
-        "4eYnorQRhVHT2KBl2UyHHd"
-      ]
-    },
-    {
-      "Pos": "187",
-      "P+": "-29",
-      "Artist and Title": "Mosimann - Soon (w/ Gaëtan Roussel)",
-      "Days": "62",
-      "Pk": "90",
-      "(x?)": "",
-      "Streams": "61,626",
-      "Streams+": "+315",
-      "7Day": "460,486",
-      "7Day+": "-10,130",
-      "Total": "4,420,039",
-      "track_id": "4vbuk1D3adU4GjFLAjIYwQ",
-      "artist_ids": [
-        "7sAqpkrQBaOkddsv1Tz1XK",
-        "2FDsdMev4pzIXwoJGXi9zf"
-      ]
-    },
-    {
-      "Pos": "188",
-      "P+": "-20",
+      "Pos": "181",
+      "P+": "+7",
       "Artist and Title": "DJ Goja - Mi Chico - Official - Jason Derulo x Melody (w/ Jason Derulo, Melody)",
-      "Days": "124",
+      "Days": "125",
       "Pk": "39",
       "(x?)": "",
-      "Streams": "61,348",
-      "Streams+": "+2,167",
-      "7Day": "380,452",
-      "7Day+": "-6,310",
-      "Total": "11,367,598",
+      "Streams": "61,235",
+      "Streams+": "-113",
+      "7Day": "373,972",
+      "7Day+": "-6,480",
+      "Total": "11,428,833",
       "track_id": "6c2ZcdXHkEFdsNArdJXrHX",
       "artist_ids": [
         "2bHWbDN72wdIF0Y48669zg",
@@ -3284,102 +3164,35 @@
       ]
     },
     {
-      "Pos": "189",
-      "P+": "RE",
-      "Artist and Title": "Niska - Adriano",
-      "Days": "451",
-      "Pk": "2",
-      "(x?)": "(x1)",
-      "Streams": "61,289",
-      "Streams+": "",
-      "7Day": "246,973",
-      "7Day+": "+4,519",
-      "Total": "64,444,879",
-      "track_id": "16nyxKShgXn5qrh9zaHCGX",
-      "artist_ids": [
-        "7CUFPNi1TU8RowpnFRSsZV"
-      ]
-    },
-    {
-      "Pos": "190",
-      "P+": "RE",
-      "Artist and Title": "Hamza - KYKY2BONDY",
-      "Days": "577",
+      "Pos": "182",
+      "P+": "-8",
+      "Artist and Title": "Werenoi - Pyramide (w/ Damso)",
+      "Days": "930",
       "Pk": "1",
-      "(x?)": "(x42)",
-      "Streams": "60,588",
-      "Streams+": "",
-      "7Day": "299,718",
-      "7Day+": "+2,068",
-      "Total": "102,743,028",
-      "track_id": "3e2dR2180mZlz7dIrXZVi6",
+      "(x?)": "(x12)",
+      "Streams": "61,235",
+      "Streams+": "-2,852",
+      "7Day": "236,431",
+      "7Day+": "+6,272",
+      "Total": "91,454,428",
+      "track_id": "0xVMWYKYXKpiKqejjCIMDQ",
       "artist_ids": [
-        "5gs4Sm2WQUkcGeikMcVHbh"
+        "3YBJLs7RqR0aPGBgU27nDh",
+        "2UwqpfQtNuhBwviIC0f2ie"
       ]
     },
     {
-      "Pos": "191",
-      "P+": "=",
-      "Artist and Title": "Booba - Scarface",
-      "Days": "201",
-      "Pk": "69",
-      "(x?)": "",
-      "Streams": "60,560",
-      "Streams+": "+4,829",
-      "7Day": "222,275",
-      "7Day+": "+60,560",
-      "Total": "12,807,530",
-      "track_id": "2lIBT5vhgGXKMUoCFeFJvZ",
-      "artist_ids": [
-        "58wXmynHaAWI5hwlPZP3qL"
-      ]
-    },
-    {
-      "Pos": "192",
-      "P+": "-4",
-      "Artist and Title": "Gadboy - DEUX",
-      "Days": "8",
-      "Pk": "168",
-      "(x?)": "",
-      "Streams": "60,239",
-      "Streams+": "+4,411",
-      "7Day": "351,841",
-      "7Day+": "+3,122",
-      "Total": "463,395",
-      "track_id": "2SqJV8Y1JIuOh30dlpZaDP",
-      "artist_ids": [
-        "3bzi8jSs3K7vBq3ZhZTCYg"
-      ]
-    },
-    {
-      "Pos": "193",
-      "P+": "+4",
-      "Artist and Title": "PNL - Bené",
-      "Days": "913",
-      "Pk": "3",
-      "(x?)": "(x2)",
-      "Streams": "60,209",
-      "Streams+": "+5,111",
-      "7Day": "223,002",
-      "7Day+": "+3,349",
-      "Total": "44,913,132",
-      "track_id": "00X2yv2vrtritPt2CZnUTZ",
-      "artist_ids": [
-        "3NH8t45zOTqzlZgBvZRjvB"
-      ]
-    },
-    {
-      "Pos": "194",
-      "P+": "RE",
+      "Pos": "183",
+      "P+": "+11",
       "Artist and Title": "Jul - C'est la cité (w/ Naps)",
-      "Days": "293",
+      "Days": "294",
       "Pk": "13",
       "(x?)": "",
-      "Streams": "60,170",
-      "Streams+": "",
-      "7Day": "124,729",
-      "7Day+": "+3,162",
-      "Total": "26,416,774",
+      "Streams": "60,647",
+      "Streams+": "+477",
+      "7Day": "185,376",
+      "7Day+": "+60,647",
+      "Total": "26,477,421",
       "track_id": "787pJlm5f43sODotPcNfNp",
       "artist_ids": [
         "3IW7ScrzXmPvZhB27hmfgy",
@@ -3387,17 +3200,159 @@
       ]
     },
     {
-      "Pos": "195",
+      "Pos": "184",
+      "P+": "-22",
+      "Artist and Title": "SDM - GRAND PALACE",
+      "Days": "21",
+      "Pk": "9",
+      "(x?)": "",
+      "Streams": "60,468",
+      "Streams+": "-6,279",
+      "7Day": "524,008",
+      "7Day+": "-34,147",
+      "Total": "2,167,681",
+      "track_id": "6EEW7FUUoQhEJXQNpQ4xfv",
+      "artist_ids": [
+        "0LKAV3zJ8a8AIGnyc5OvfB"
+      ]
+    },
+    {
+      "Pos": "185",
       "P+": "RE",
+      "Artist and Title": "Ninho - Maman ne le sait pas (w/ Niska)",
+      "Days": "1155",
+      "Pk": "1",
+      "(x?)": "(x1)",
+      "Streams": "60,210",
+      "Streams+": "",
+      "7Day": "60,210",
+      "7Day+": "+60,210",
+      "Total": "98,909,643",
+      "track_id": "5c2HadbVTsMKjja4gohEFI",
+      "artist_ids": [
+        "6Te49r3A6f5BiIgBRxH7FH",
+        "7CUFPNi1TU8RowpnFRSsZV"
+      ]
+    },
+    {
+      "Pos": "186",
+      "P+": "-15",
+      "Artist and Title": "GIMS - PARISIENNE (w/ La Mano 1.9)",
+      "Days": "490",
+      "Pk": "1",
+      "(x?)": "(x50)",
+      "Streams": "60,162",
+      "Streams+": "-4,381",
+      "7Day": "503,364",
+      "7Day+": "-13,210",
+      "Total": "124,436,245",
+      "track_id": "0wLCA75tmsos5ZcVzqHFQ1",
+      "artist_ids": [
+        "0GOx72r5AAEKRGQFn3xqXK",
+        "78iJ2FMbYAFY3djO4PbWZi"
+      ]
+    },
+    {
+      "Pos": "187",
+      "P+": "+2",
+      "Artist and Title": "Niska - Adriano",
+      "Days": "452",
+      "Pk": "2",
+      "(x?)": "(x1)",
+      "Streams": "60,065",
+      "Streams+": "-1,224",
+      "7Day": "250,987",
+      "7Day+": "+4,014",
+      "Total": "64,504,944",
+      "track_id": "16nyxKShgXn5qrh9zaHCGX",
+      "artist_ids": [
+        "7CUFPNi1TU8RowpnFRSsZV"
+      ]
+    },
+    {
+      "Pos": "188",
+      "P+": "-4",
+      "Artist and Title": "Saïf - Le taf du loup",
+      "Days": "125",
+      "Pk": "57",
+      "(x?)": "",
+      "Streams": "59,906",
+      "Streams+": "-2,287",
+      "7Day": "480,954",
+      "7Day+": "-6,615",
+      "Total": "10,349,383",
+      "track_id": "2kp4i1IJXmmPcanUa6ncU6",
+      "artist_ids": [
+        "1bbr3P3o6BGIdvTWKb6rxL"
+      ]
+    },
+    {
+      "Pos": "189",
+      "P+": "RE",
+      "Artist and Title": "Werenoi - All eyes on me",
+      "Days": "812",
+      "Pk": "49",
+      "(x?)": "",
+      "Streams": "59,905",
+      "Streams+": "",
+      "7Day": "59,905",
+      "7Day+": "+59,905",
+      "Total": "64,642,765",
+      "track_id": "3oLn9QmwHO8Yu7NRCdAfIj",
+      "artist_ids": [
+        "3YBJLs7RqR0aPGBgU27nDh"
+      ]
+    },
+    {
+      "Pos": "190",
+      "P+": "-40",
+      "Artist and Title": "TRIANGLE DES BERMUDES - Qu'on s'attache (w/ MC YOSHI, Mauvais djo, Kokosvoice)",
+      "Days": "64",
+      "Pk": "36",
+      "(x?)": "",
+      "Streams": "59,716",
+      "Streams+": "-9,772",
+      "7Day": "473,629",
+      "7Day+": "-2,066",
+      "Total": "5,856,176",
+      "track_id": "2dvChuAwfrlqZdJumaeATh",
+      "artist_ids": [
+        "3HmSuQk0VaGhv9hX22h10J",
+        "33zatJq0MdffoK8tEpWVFu",
+        "51OKuyM4BiiYxFm8Mi6fa9",
+        "2z7DJIoCCkzCqCjBhKXzHB"
+      ]
+    },
+    {
+      "Pos": "191",
+      "P+": "RE",
+      "Artist and Title": "Soolking - Tour du monde (w/ L2B)",
+      "Days": "465",
+      "Pk": "5",
+      "(x?)": "",
+      "Streams": "59,365",
+      "Streams+": "",
+      "7Day": "122,522",
+      "7Day+": "+59,365",
+      "Total": "69,276,235",
+      "track_id": "5dnM53F6iHQZbyu8k5HUSg",
+      "artist_ids": [
+        "0GgY7hjMoGDsX8ZDe2mwds",
+        "4hYxvgmTzS29XAXlo5adgM"
+      ]
+    },
+    {
+      "Pos": "192",
+      "P+": "+3",
       "Artist and Title": "Dadju - Grand bain (w/ Ninho)",
-      "Days": "549",
+      "Days": "550",
       "Pk": "1",
       "(x?)": "(x5)",
-      "Streams": "59,927",
-      "Streams+": "",
-      "7Day": "59,927",
-      "7Day+": "+59,927",
-      "Total": "66,405,297",
+      "Streams": "59,289",
+      "Streams+": "-638",
+      "7Day": "119,216",
+      "7Day+": "+59,289",
+      "Total": "66,464,586",
       "track_id": "1fyVvRQsa095P7QK5Um7xH",
       "artist_ids": [
         "4sbXXFzEWJY2zsZjelerjX",
@@ -3405,88 +3360,140 @@
       ]
     },
     {
-      "Pos": "196",
+      "Pos": "193",
       "P+": "RE",
-      "Artist and Title": "Werenoi - Mauvaise",
-      "Days": "575",
-      "Pk": "18",
+      "Artist and Title": "Justin Bieber - Beauty And A Beat (w/ Nicki Minaj)",
+      "Days": "196",
+      "Pk": "9",
       "(x?)": "",
-      "Streams": "59,871",
+      "Streams": "59,150",
       "Streams+": "",
-      "7Day": "59,871",
-      "7Day+": "+59,871",
-      "Total": "47,941,445",
-      "track_id": "4v9cohT8ERXNMbYs34JI7V",
+      "7Day": "59,150",
+      "7Day+": "+59,150",
+      "Total": "21,548,877",
+      "track_id": "6QFCMUUq1T2Vf5sFUXcuQ7",
       "artist_ids": [
-        "3YBJLs7RqR0aPGBgU27nDh"
+        "1uNFoZAHBGtllmzznpCI3s",
+        "0hCNtLu0JehylgoiP8L4Gh"
+      ]
+    },
+    {
+      "Pos": "194",
+      "P+": "RE",
+      "Artist and Title": "RAYE - WHERE IS MY HUSBAND!",
+      "Days": "426",
+      "Pk": "12",
+      "(x?)": "",
+      "Streams": "59,098",
+      "Streams+": "",
+      "7Day": "59,098",
+      "7Day+": "+59,098",
+      "Total": "53,910,309",
+      "track_id": "55lijDD6OAjLFFUHU9tcDm",
+      "artist_ids": [
+        "5KKpBU5eC2tJDzf0wmlRp2"
+      ]
+    },
+    {
+      "Pos": "195",
+      "P+": "-5",
+      "Artist and Title": "Hamza - KYKY2BONDY",
+      "Days": "578",
+      "Pk": "1",
+      "(x?)": "(x42)",
+      "Streams": "58,758",
+      "Streams+": "-1,830",
+      "7Day": "303,311",
+      "7Day+": "+3,593",
+      "Total": "102,801,786",
+      "track_id": "3e2dR2180mZlz7dIrXZVi6",
+      "artist_ids": [
+        "5gs4Sm2WQUkcGeikMcVHbh"
+      ]
+    },
+    {
+      "Pos": "196",
+      "P+": "-67",
+      "Artist and Title": "Andy Williams - It's the Most Wonderful Time of the Year",
+      "Days": "144",
+      "Pk": "3",
+      "(x?)": "(x1)",
+      "Streams": "58,372",
+      "Streams+": "-16,568",
+      "7Day": "398,828",
+      "7Day+": "+58,372",
+      "Total": "16,612,823",
+      "track_id": "1IcR6RlgvDczfvoWJSSY2A",
+      "artist_ids": [
+        "4sj6D0zlMOl25nprDJBiU9"
       ]
     },
     {
       "Pos": "197",
-      "P+": "-14",
-      "Artist and Title": "TeddyBear - Le Plus Beau",
-      "Days": "69",
-      "Pk": "68",
-      "(x?)": "",
-      "Streams": "59,716",
-      "Streams+": "+2,963",
-      "7Day": "418,001",
-      "7Day+": "-556",
-      "Total": "5,016,706",
-      "track_id": "5YryHqBkM7sYe3Vr16Rj5a",
+      "P+": "-4",
+      "Artist and Title": "PNL - Bené",
+      "Days": "914",
+      "Pk": "3",
+      "(x?)": "(x2)",
+      "Streams": "58,247",
+      "Streams+": "-1,962",
+      "7Day": "281,249",
+      "7Day+": "+58,247",
+      "Total": "44,971,379",
+      "track_id": "00X2yv2vrtritPt2CZnUTZ",
       "artist_ids": [
-        "2wMA0cyQGggqKOjMfUNenu"
+        "3NH8t45zOTqzlZgBvZRjvB"
       ]
     },
     {
       "Pos": "198",
       "P+": "RE",
-      "Artist and Title": "Bello&Dallas - Arena de Cuba",
-      "Days": "198",
-      "Pk": "23",
-      "(x?)": "",
-      "Streams": "59,675",
+      "Artist and Title": "Ninho - Jefe",
+      "Days": "830",
+      "Pk": "1",
+      "(x?)": "(x90)",
+      "Streams": "58,235",
       "Streams+": "",
-      "7Day": "114,666",
-      "7Day+": "+59,675",
-      "Total": "19,050,234",
-      "track_id": "5aIp2IBhStp31hkyLG6ssZ",
+      "7Day": "58,235",
+      "7Day+": "+58,235",
+      "Total": "113,491,882",
+      "track_id": "6HTJgY7iWWlVLSDHsfHePf",
       "artist_ids": [
-        "2zW6nGPGBEaGNENvqaw9lo"
+        "6Te49r3A6f5BiIgBRxH7FH"
       ]
     },
     {
       "Pos": "199",
-      "P+": "+1",
-      "Artist and Title": "Kelly Clarkson - Underneath the Tree",
+      "P+": "-24",
+      "Artist and Title": "Koba LaD - Demain j’arrête",
       "Days": "39",
-      "Pk": "18",
+      "Pk": "41",
       "(x?)": "",
-      "Streams": "59,519",
-      "Streams+": "+5,207",
-      "7Day": "255,925",
-      "7Day+": "+59,519",
-      "Total": "4,278,193",
-      "track_id": "3nAp4IvdMPPWEH9uuXFFV5",
+      "Streams": "58,016",
+      "Streams+": "-6,015",
+      "7Day": "425,145",
+      "7Day+": "-1,114",
+      "Total": "2,297,357",
+      "track_id": "73c4MNYSywG10SZRQXyFlA",
       "artist_ids": [
-        "3BmGtnKgCSGYIUhmivXKWX"
+        "1q7T9rFQ2a2ukA1PU51fo3"
       ]
     },
     {
       "Pos": "200",
       "P+": "RE",
-      "Artist and Title": "Ninho - M.I.L.S 2.0",
-      "Days": "354",
-      "Pk": "1",
-      "(x?)": "(x7)",
-      "Streams": "59,093",
+      "Artist and Title": "Bouss - Nowhere 2",
+      "Days": "113",
+      "Pk": "51",
+      "(x?)": "",
+      "Streams": "57,947",
       "Streams+": "",
-      "7Day": "59,093",
-      "7Day+": "+59,093",
-      "Total": "23,013,160",
-      "track_id": "1qRZfv2ZbAZGPnfbIV3YvD",
+      "7Day": "57,947",
+      "7Day+": "+57,947",
+      "Total": "9,021,072",
+      "track_id": "2zpcE21SuB8FsuwcYZMArD",
       "artist_ids": [
-        "6Te49r3A6f5BiIgBRxH7FH"
+        "3hWQDRr1PqwvnHeiZlucBq"
       ]
     }
   ]
