@@ -1,17 +1,17 @@
 {
   "source": "https://kworb.net/spotify/country/ve_weekly.html",
-  "title": "Spotify Weekly Chart - Venezuela - 2026/12/17",
+  "title": "Spotify Weekly Chart - Venezuela - 2026/12/24",
   "chart": [
     {
       "Pos": "1",
       "P+": "=",
       "Artist and Title": "BTS - SWIM",
-      "Wks": "39",
+      "Wks": "40",
       "Pk": "1",
-      "(x?)": "(x39)",
-      "Streams": "313,030",
-      "Streams+": "-7,998",
-      "Total": "15,762,961",
+      "(x?)": "(x40)",
+      "Streams": "289,489",
+      "Streams+": "-23,541",
+      "Total": "16,052,450",
       "track_id": "68lbSrXDORS51pmyjZv712",
       "artist_ids": [
         "3Nrfpe0tUJi4K4DXYWgMUX"
@@ -19,14 +19,29 @@
     },
     {
       "Pos": "2",
-      "P+": "=",
+      "P+": "+1",
+      "Artist and Title": "Anuel AA - Vuelve",
+      "Wks": "11",
+      "Pk": "2",
+      "(x?)": "(x1)",
+      "Streams": "242,759",
+      "Streams+": "+48,808",
+      "Total": "1,276,062",
+      "track_id": "4ahIZE1DJMjXcbw2DbXn3l",
+      "artist_ids": [
+        "2R21vXR83lH98kGeO99Y66"
+      ]
+    },
+    {
+      "Pos": "3",
+      "P+": "-1",
       "Artist and Title": "Anuel AA - Sexo Nama (w/ De La Rose)",
-      "Wks": "3",
+      "Wks": "4",
       "Pk": "2",
       "(x?)": "(x3)",
-      "Streams": "195,933",
-      "Streams+": "-38,287",
-      "Total": "681,693",
+      "Streams": "192,301",
+      "Streams+": "-3,632",
+      "Total": "873,994",
       "track_id": "0quNm8c3QIzX86qnIXp5in",
       "artist_ids": [
         "2R21vXR83lH98kGeO99Y66",
@@ -34,61 +49,15 @@
       ]
     },
     {
-      "Pos": "3",
-      "P+": "+1",
-      "Artist and Title": "Anuel AA - Vuelve",
-      "Wks": "10",
-      "Pk": "3",
-      "(x?)": "(x2)",
-      "Streams": "193,951",
-      "Streams+": "+17,105",
-      "Total": "1,033,303",
-      "track_id": "4ahIZE1DJMjXcbw2DbXn3l",
-      "artist_ids": [
-        "2R21vXR83lH98kGeO99Y66"
-      ]
-    },
-    {
       "Pos": "4",
-      "P+": "+27",
-      "Artist and Title": "Rawayana - Inglés En Miami (w/ Manuel Turizo)",
-      "Wks": "50",
-      "Pk": "2",
-      "(x?)": "(x4)",
-      "Streams": "166,655",
-      "Streams+": "+78,163",
-      "Total": "6,090,286",
-      "track_id": "3Y1xjjepdqMP141ipYCAqA",
-      "artist_ids": [
-        "2AbQwU2cuEGfD465wCXlg2",
-        "0tmwSHipWxN12fsoLcFU3B"
-      ]
-    },
-    {
-      "Pos": "5",
-      "P+": "-2",
-      "Artist and Title": "BTS - NORMAL",
-      "Wks": "39",
-      "Pk": "2",
-      "(x?)": "(x4)",
-      "Streams": "165,558",
-      "Streams+": "-17,710",
-      "Total": "6,181,327",
-      "track_id": "4B4Q7zfd0aHcuhQBfCRnH5",
-      "artist_ids": [
-        "3Nrfpe0tUJi4K4DXYWgMUX"
-      ]
-    },
-    {
-      "Pos": "6",
-      "P+": "-1",
+      "P+": "+2",
       "Artist and Title": "Anuel AA - Neblina (w/ Ovy On The Drums)",
-      "Wks": "3",
+      "Wks": "4",
       "Pk": "4",
       "(x?)": "",
-      "Streams": "162,556",
-      "Streams+": "-2,650",
-      "Total": "525,780",
+      "Streams": "177,239",
+      "Streams+": "+14,683",
+      "Total": "703,019",
       "track_id": "3DaqQ9fD4CAWrGCN3pWiso",
       "artist_ids": [
         "2R21vXR83lH98kGeO99Y66",
@@ -96,15 +65,46 @@
       ]
     },
     {
-      "Pos": "7",
+      "Pos": "5",
       "P+": "-1",
+      "Artist and Title": "Rawayana - Inglés En Miami (w/ Manuel Turizo)",
+      "Wks": "51",
+      "Pk": "2",
+      "(x?)": "(x4)",
+      "Streams": "171,204",
+      "Streams+": "+4,549",
+      "Total": "6,261,490",
+      "track_id": "3Y1xjjepdqMP141ipYCAqA",
+      "artist_ids": [
+        "2AbQwU2cuEGfD465wCXlg2",
+        "0tmwSHipWxN12fsoLcFU3B"
+      ]
+    },
+    {
+      "Pos": "6",
+      "P+": "-1",
+      "Artist and Title": "BTS - NORMAL",
+      "Wks": "40",
+      "Pk": "2",
+      "(x?)": "(x4)",
+      "Streams": "149,314",
+      "Streams+": "-16,244",
+      "Total": "6,330,641",
+      "track_id": "4B4Q7zfd0aHcuhQBfCRnH5",
+      "artist_ids": [
+        "3Nrfpe0tUJi4K4DXYWgMUX"
+      ]
+    },
+    {
+      "Pos": "7",
+      "P+": "=",
       "Artist and Title": "Køddy G - Peli De Terror (w/ THE FAVORITES)",
-      "Wks": "13",
+      "Wks": "14",
       "Pk": "2",
       "(x?)": "(x5)",
-      "Streams": "140,138",
-      "Streams+": "-9,883",
-      "Total": "2,027,301",
+      "Streams": "139,753",
+      "Streams+": "-385",
+      "Total": "2,167,054",
       "track_id": "23XDZWXMOiRrm0qoKXCPbf",
       "artist_ids": [
         "4N1uqOIvymj2CbBSH33cks",
@@ -113,14 +113,14 @@
     },
     {
       "Pos": "8",
-      "P+": "-1",
+      "P+": "=",
       "Artist and Title": "Alleh - carita linda ;)",
-      "Wks": "6",
+      "Wks": "7",
       "Pk": "7",
       "(x?)": "",
-      "Streams": "132,313",
-      "Streams+": "-10,130",
-      "Total": "687,452",
+      "Streams": "139,487",
+      "Streams+": "+7,174",
+      "Total": "826,939",
       "track_id": "3zbvljUN8GNsqgDWVXUpas",
       "artist_ids": [
         "3DeOmVSmpv7WknXoo1OS8p"
@@ -128,14 +128,14 @@
     },
     {
       "Pos": "9",
-      "P+": "+38",
+      "P+": "=",
       "Artist and Title": "Rawayana - Se Vienen Cositas",
-      "Wks": "50",
+      "Wks": "51",
       "Pk": "9",
       "(x?)": "",
-      "Streams": "131,674",
-      "Streams+": "+60,320",
-      "Total": "3,285,342",
+      "Streams": "133,658",
+      "Streams+": "+1,984",
+      "Total": "3,419,000",
       "track_id": "7ulDhf05iMrq4IFWNbTrbI",
       "artist_ids": [
         "2AbQwU2cuEGfD465wCXlg2"
@@ -143,14 +143,14 @@
     },
     {
       "Pos": "10",
-      "P+": "-1",
+      "P+": "=",
       "Artist and Title": "Anuel AA - Las mas bonitas son p#tas",
-      "Wks": "25",
+      "Wks": "26",
       "Pk": "7",
       "(x?)": "",
-      "Streams": "124,050",
-      "Streams+": "-6,783",
-      "Total": "2,261,007",
+      "Streams": "133,026",
+      "Streams+": "+8,976",
+      "Total": "2,394,033",
       "track_id": "4vJaNTSA8fYLLLSauHmkLe",
       "artist_ids": [
         "2R21vXR83lH98kGeO99Y66"
@@ -158,29 +158,29 @@
     },
     {
       "Pos": "11",
-      "P+": "+22",
-      "Artist and Title": "Hades66 - LNMLDM",
-      "Wks": "2",
+      "P+": "+5",
+      "Artist and Title": "Myke Towers - Te Imagino",
+      "Wks": "8",
       "Pk": "11",
       "(x?)": "",
-      "Streams": "118,975",
-      "Streams+": "+35,073",
-      "Total": "202,877",
-      "track_id": "1de7emDdxWXW0muEv8Jkmq",
+      "Streams": "132,029",
+      "Streams+": "+23,268",
+      "Total": "715,817",
+      "track_id": "2zMwhxsn38rjCCnIwpaoh4",
       "artist_ids": [
-        "4CQdcx66F116k2db2Y0rjE"
+        "7iK8PXO48WeuP03g8YR51W"
       ]
     },
     {
       "Pos": "12",
-      "P+": "-2",
+      "P+": "=",
       "Artist and Title": "KAROL G - BbY WOW (w/ Judeline, rusowsky)",
-      "Wks": "19",
+      "Wks": "20",
       "Pk": "2",
       "(x?)": "(x8)",
-      "Streams": "118,355",
-      "Streams+": "-3,677",
-      "Total": "3,548,101",
+      "Streams": "122,767",
+      "Streams+": "+4,412",
+      "Total": "3,670,868",
       "track_id": "3h5T5JypYU7huFiVYhv1dr",
       "artist_ids": [
         "790FomKkXshlbRYZFtlgla",
@@ -190,44 +190,106 @@
     },
     {
       "Pos": "13",
-      "P+": "+19",
+      "P+": "+4",
+      "Artist and Title": "Omar Courtz - KOKO",
+      "Wks": "44",
+      "Pk": "3",
+      "(x?)": "(x14)",
+      "Streams": "121,090",
+      "Streams+": "+12,690",
+      "Total": "7,293,658",
+      "track_id": "1tz7RZirwiuaJw2p0jbdHb",
+      "artist_ids": [
+        "3E12tRURRvPfHz0hAMCFYc"
+      ]
+    },
+    {
+      "Pos": "14",
+      "P+": "+15",
+      "Artist and Title": "Omar Courtz - POR SI MAÑANA NO ESTOY",
+      "Wks": "44",
+      "Pk": "4",
+      "(x?)": "",
+      "Streams": "119,021",
+      "Streams+": "+21,127",
+      "Total": "5,875,279",
+      "track_id": "595wwjQiad6e6lSTScmXvz",
+      "artist_ids": [
+        "3E12tRURRvPfHz0hAMCFYc"
+      ]
+    },
+    {
+      "Pos": "15",
+      "P+": "-4",
+      "Artist and Title": "Hades66 - LNMLDM",
+      "Wks": "3",
+      "Pk": "11",
+      "(x?)": "",
+      "Streams": "116,110",
+      "Streams+": "-2,865",
+      "Total": "318,987",
+      "track_id": "1de7emDdxWXW0muEv8Jkmq",
+      "artist_ids": [
+        "4CQdcx66F116k2db2Y0rjE"
+      ]
+    },
+    {
+      "Pos": "16",
+      "P+": "+8",
+      "Artist and Title": "Jay Wheeler - De Lejitos - Remix (w/ Omar Courtz)",
+      "Wks": "30",
+      "Pk": "2",
+      "(x?)": "(x3)",
+      "Streams": "114,505",
+      "Streams+": "+12,434",
+      "Total": "3,969,781",
+      "track_id": "5dgREmLlxVJn6h8U0CofEo",
+      "artist_ids": [
+        "2cPqdH7XMvwaBJEVjheH8g",
+        "3E12tRURRvPfHz0hAMCFYc"
+      ]
+    },
+    {
+      "Pos": "17",
+      "P+": "-4",
       "Artist and Title": "Alleh - por ahora",
-      "Wks": "2",
+      "Wks": "3",
       "Pk": "13",
       "(x?)": "",
-      "Streams": "112,031",
-      "Streams+": "+26,081",
-      "Total": "197,981",
+      "Streams": "114,184",
+      "Streams+": "+2,153",
+      "Total": "312,165",
       "track_id": "0MdhWxYI72kK8kCkc3rprQ",
       "artist_ids": [
         "3DeOmVSmpv7WknXoo1OS8p"
       ]
     },
     {
-      "Pos": "14",
-      "P+": "+67",
-      "Artist and Title": "Rawayana - Dame Un Break",
-      "Wks": "165",
-      "Pk": "9",
-      "(x?)": "",
-      "Streams": "110,783",
-      "Streams+": "+54,839",
-      "Total": "8,649,106",
-      "track_id": "64CxbY7HD7nOtmfoaiWYMT",
+      "Pos": "18",
+      "P+": "+7",
+      "Artist and Title": "Alleh - capaz (merengueton) (w/ Yorghaki)",
+      "Wks": "110",
+      "Pk": "1",
+      "(x?)": "(x3)",
+      "Streams": "114,003",
+      "Streams+": "+12,114",
+      "Total": "16,568,244",
+      "track_id": "4DnrAI8WyUY6gkOwl8GlPN",
       "artist_ids": [
-        "2AbQwU2cuEGfD465wCXlg2"
+        "3DeOmVSmpv7WknXoo1OS8p",
+        "4eq1q0o9XPyNq9RG3fNDD1"
       ]
     },
     {
-      "Pos": "15",
-      "P+": "+75",
+      "Pos": "19",
+      "P+": "-4",
       "Artist and Title": "Rawayana - Domingo Familiar (w/ Jowell & Randy)",
-      "Wks": "40",
+      "Wks": "41",
       "Pk": "4",
       "(x?)": "",
-      "Streams": "109,606",
-      "Streams+": "+55,522",
-      "Total": "3,585,584",
+      "Streams": "113,256",
+      "Streams+": "+3,650",
+      "Total": "3,698,840",
       "track_id": "6s5fdTesXo77NneP3tn3Km",
       "artist_ids": [
         "2AbQwU2cuEGfD465wCXlg2",
@@ -235,45 +297,45 @@
       ]
     },
     {
-      "Pos": "16",
-      "P+": "+2",
-      "Artist and Title": "Myke Towers - Te Imagino",
-      "Wks": "7",
-      "Pk": "16",
+      "Pos": "20",
+      "P+": "=",
+      "Artist and Title": "Rawayana - Bendito",
+      "Wks": "28",
+      "Pk": "6",
       "(x?)": "",
-      "Streams": "108,761",
-      "Streams+": "+4,907",
-      "Total": "583,788",
-      "track_id": "2zMwhxsn38rjCCnIwpaoh4",
+      "Streams": "113,123",
+      "Streams+": "+7,792",
+      "Total": "2,331,741",
+      "track_id": "6f00ixRBopYCszGmKhOUyp",
       "artist_ids": [
-        "7iK8PXO48WeuP03g8YR51W"
+        "2AbQwU2cuEGfD465wCXlg2"
       ]
     },
     {
-      "Pos": "17",
-      "P+": "+2",
-      "Artist and Title": "Omar Courtz - KOKO",
-      "Wks": "43",
+      "Pos": "21",
+      "P+": "+48",
+      "Artist and Title": "Maracaibo 15 - Amparito",
+      "Wks": "41",
       "Pk": "3",
-      "(x?)": "(x14)",
-      "Streams": "108,400",
-      "Streams+": "+6,455",
-      "Total": "7,172,568",
-      "track_id": "1tz7RZirwiuaJw2p0jbdHb",
+      "(x?)": "(x1)",
+      "Streams": "112,943",
+      "Streams+": "+49,933",
+      "Total": "2,505,826",
+      "track_id": "7JROzRIIqOlXCLeqKUMhb2",
       "artist_ids": [
-        "3E12tRURRvPfHz0hAMCFYc"
+        "1V6FooKFiokndcPHKJ4Tmz"
       ]
     },
     {
-      "Pos": "18",
-      "P+": "-6",
+      "Pos": "22",
+      "P+": "-4",
       "Artist and Title": "El Bogueto - Cuando No Era Cantante RMX - Remix (w/ Anuel AA, Fuerza Regida, Yung Beef)",
-      "Wks": "27",
+      "Wks": "28",
       "Pk": "7",
       "(x?)": "",
-      "Streams": "106,877",
-      "Streams+": "-2,988",
-      "Total": "2,234,506",
+      "Streams": "112,888",
+      "Streams+": "+6,011",
+      "Total": "2,347,394",
       "track_id": "56V7nzrqr6Sq1uFym4odwa",
       "artist_ids": [
         "3S9Hg7sRKhmtWunFZ2yAYP",
@@ -283,76 +345,15 @@
       ]
     },
     {
-      "Pos": "19",
-      "P+": "+4",
-      "Artist and Title": "Alleh - MUY RÁPIDO",
-      "Wks": "3",
-      "Pk": "19",
-      "(x?)": "",
-      "Streams": "105,363",
-      "Streams+": "+7,239",
-      "Total": "247,045",
-      "track_id": "2HoMYpIdOfnnYZp7TbDKM7",
-      "artist_ids": [
-        "3DeOmVSmpv7WknXoo1OS8p"
-      ]
-    },
-    {
-      "Pos": "20",
-      "P+": "+94",
-      "Artist and Title": "Rawayana - Bendito",
-      "Wks": "27",
-      "Pk": "6",
-      "(x?)": "",
-      "Streams": "105,331",
-      "Streams+": "+54,894",
-      "Total": "2,218,618",
-      "track_id": "6f00ixRBopYCszGmKhOUyp",
-      "artist_ids": [
-        "2AbQwU2cuEGfD465wCXlg2"
-      ]
-    },
-    {
-      "Pos": "21",
-      "P+": "-13",
-      "Artist and Title": "Jimin - Who",
-      "Wks": "122",
-      "Pk": "1",
-      "(x?)": "(x45)",
-      "Streams": "104,470",
-      "Streams+": "-35,648",
-      "Total": "33,879,930",
-      "track_id": "7tI8dRuH2Yc6RuoTjxo4dU",
-      "artist_ids": [
-        "1oSPZhvZMIrWW5I41kPkkY"
-      ]
-    },
-    {
-      "Pos": "22",
-      "P+": "+86",
-      "Artist and Title": "Rawayana - Veneka (w/ Akapellah)",
-      "Wks": "64",
-      "Pk": "1",
-      "(x?)": "(x3)",
-      "Streams": "102,979",
-      "Streams+": "+51,531",
-      "Total": "5,044,482",
-      "track_id": "2nWlJ8gwkn5KPADD07zcmw",
-      "artist_ids": [
-        "2AbQwU2cuEGfD465wCXlg2",
-        "6fMZytDgX1Q9OV6ndSugym"
-      ]
-    },
-    {
       "Pos": "23",
-      "P+": "+174",
+      "P+": "=",
       "Artist and Title": "Rawayana - Se Presta",
-      "Wks": "16",
+      "Wks": "17",
       "Pk": "10",
       "(x?)": "",
-      "Streams": "102,268",
-      "Streams+": "+63,662",
-      "Total": "1,140,139",
+      "Streams": "107,948",
+      "Streams+": "+5,680",
+      "Total": "1,248,087",
       "track_id": "5curpTPf1vBRXUyDYRQJEV",
       "artist_ids": [
         "2AbQwU2cuEGfD465wCXlg2"
@@ -360,46 +361,44 @@
     },
     {
       "Pos": "24",
-      "P+": "-10",
-      "Artist and Title": "Jay Wheeler - De Lejitos - Remix (w/ Omar Courtz)",
-      "Wks": "29",
-      "Pk": "2",
-      "(x?)": "(x3)",
-      "Streams": "102,071",
-      "Streams+": "-5,594",
-      "Total": "3,855,276",
-      "track_id": "5dgREmLlxVJn6h8U0CofEo",
+      "P+": "-5",
+      "Artist and Title": "Alleh - MUY RÁPIDO",
+      "Wks": "4",
+      "Pk": "19",
+      "(x?)": "",
+      "Streams": "105,255",
+      "Streams+": "-108",
+      "Total": "352,300",
+      "track_id": "2HoMYpIdOfnnYZp7TbDKM7",
       "artist_ids": [
-        "2cPqdH7XMvwaBJEVjheH8g",
-        "3E12tRURRvPfHz0hAMCFYc"
+        "3DeOmVSmpv7WknXoo1OS8p"
       ]
     },
     {
       "Pos": "25",
       "P+": "+3",
-      "Artist and Title": "Alleh - capaz (merengueton) (w/ Yorghaki)",
-      "Wks": "109",
-      "Pk": "1",
-      "(x?)": "(x3)",
-      "Streams": "101,889",
-      "Streams+": "+10,332",
-      "Total": "16,454,241",
-      "track_id": "4DnrAI8WyUY6gkOwl8GlPN",
+      "Artist and Title": "Alleh - amoureux",
+      "Wks": "27",
+      "Pk": "6",
+      "(x?)": "",
+      "Streams": "105,041",
+      "Streams+": "+6,543",
+      "Total": "2,321,796",
+      "track_id": "172YRaBrecw8yp15qJhnzd",
       "artist_ids": [
-        "3DeOmVSmpv7WknXoo1OS8p",
-        "4eq1q0o9XPyNq9RG3fNDD1"
+        "3DeOmVSmpv7WknXoo1OS8p"
       ]
     },
     {
       "Pos": "26",
       "P+": "=",
       "Artist and Title": "Danny Ocean - Me Rehúso",
-      "Wks": "248",
+      "Wks": "249",
       "Pk": "7",
       "(x?)": "",
-      "Streams": "101,299",
-      "Streams+": "+6,700",
-      "Total": "14,643,884",
+      "Streams": "104,995",
+      "Streams+": "+3,696",
+      "Total": "14,748,879",
       "track_id": "6ifUES3keWjwXgae8pXI3o",
       "artist_ids": [
         "5H1nN1SzW0qNeUEZvuXjAj"
@@ -407,75 +406,29 @@
     },
     {
       "Pos": "27",
-      "P+": "-16",
-      "Artist and Title": "Anuel AA - Amanece (w/ Haze)",
-      "Wks": "183",
-      "Pk": "5",
+      "P+": "-13",
+      "Artist and Title": "Rawayana - Dame Un Break",
+      "Wks": "166",
+      "Pk": "9",
       "(x?)": "",
-      "Streams": "99,988",
-      "Streams+": "-14,418",
-      "Total": "7,218,469",
-      "track_id": "1LiN0Z98FkR1t0m8KmLcAH",
-      "artist_ids": [
-        "2R21vXR83lH98kGeO99Y66",
-        "77iZVjeYoYSl5P0K9mIiUE"
-      ]
-    },
-    {
-      "Pos": "28",
-      "P+": "-15",
-      "Artist and Title": "Alleh - amoureux",
-      "Wks": "26",
-      "Pk": "6",
-      "(x?)": "",
-      "Streams": "98,498",
-      "Streams+": "-9,214",
-      "Total": "2,216,755",
-      "track_id": "172YRaBrecw8yp15qJhnzd",
-      "artist_ids": [
-        "3DeOmVSmpv7WknXoo1OS8p"
-      ]
-    },
-    {
-      "Pos": "29",
-      "P+": "-14",
-      "Artist and Title": "Omar Courtz - POR SI MAÑANA NO ESTOY",
-      "Wks": "43",
-      "Pk": "4",
-      "(x?)": "",
-      "Streams": "97,894",
-      "Streams+": "-9,403",
-      "Total": "5,756,258",
-      "track_id": "595wwjQiad6e6lSTScmXvz",
-      "artist_ids": [
-        "3E12tRURRvPfHz0hAMCFYc"
-      ]
-    },
-    {
-      "Pos": "30",
-      "P+": "+83",
-      "Artist and Title": "Rawayana - Feriado",
-      "Wks": "114",
-      "Pk": "30",
-      "(x?)": "",
-      "Streams": "96,563",
-      "Streams+": "+45,968",
-      "Total": "4,862,205",
-      "track_id": "0CyhLA1qjIinJAGnJYk1oK",
+      "Streams": "104,995",
+      "Streams+": "-5,788",
+      "Total": "8,754,101",
+      "track_id": "64CxbY7HD7nOtmfoaiWYMT",
       "artist_ids": [
         "2AbQwU2cuEGfD465wCXlg2"
       ]
     },
     {
-      "Pos": "31",
-      "P+": "-7",
+      "Pos": "28",
+      "P+": "+3",
       "Artist and Title": "Bulin 47 - Dame Hombro (w/ Kevin Wai, Breyco En Producidera)",
-      "Wks": "9",
+      "Wks": "10",
       "Pk": "6",
       "(x?)": "",
-      "Streams": "96,342",
-      "Streams+": "-1,717",
-      "Total": "894,361",
+      "Streams": "99,535",
+      "Streams+": "+3,193",
+      "Total": "993,896",
       "track_id": "1FXksRH3lFxHPlBauolc3C",
       "artist_ids": [
         "4J0m1OquRGY8HYHxMocXfy",
@@ -484,77 +437,155 @@
       ]
     },
     {
-      "Pos": "32",
-      "P+": "-16",
-      "Artist and Title": "Omar Courtz - ⁠LUCES DE COLORES",
-      "Wks": "117",
-      "Pk": "7",
-      "(x?)": "",
-      "Streams": "92,043",
-      "Streams+": "-12,120",
-      "Total": "9,789,350",
-      "track_id": "5dDlknAL9imbXXl7uG7oqe",
+      "Pos": "29",
+      "P+": "-7",
+      "Artist and Title": "Rawayana - Veneka (w/ Akapellah)",
+      "Wks": "65",
+      "Pk": "1",
+      "(x?)": "(x3)",
+      "Streams": "95,639",
+      "Streams+": "-7,340",
+      "Total": "5,140,121",
+      "track_id": "2nWlJ8gwkn5KPADD07zcmw",
       "artist_ids": [
-        "3E12tRURRvPfHz0hAMCFYc"
+        "2AbQwU2cuEGfD465wCXlg2",
+        "6fMZytDgX1Q9OV6ndSugym"
       ]
     },
     {
-      "Pos": "33",
-      "P+": "-11",
+      "Pos": "30",
+      "P+": "+3",
       "Artist and Title": "Alleh - DesOrden",
-      "Wks": "32",
+      "Wks": "33",
       "Pk": "4",
       "(x?)": "",
-      "Streams": "90,516",
-      "Streams+": "-7,613",
-      "Total": "2,501,156",
+      "Streams": "94,977",
+      "Streams+": "+4,461",
+      "Total": "2,596,133",
       "track_id": "2Fd7PA5quhm73Aw7H3FwwN",
       "artist_ids": [
         "3DeOmVSmpv7WknXoo1OS8p"
       ]
     },
     {
-      "Pos": "34",
-      "P+": "+155",
+      "Pos": "31",
+      "P+": "-4",
+      "Artist and Title": "Anuel AA - Amanece (w/ Haze)",
+      "Wks": "184",
+      "Pk": "5",
+      "(x?)": "",
+      "Streams": "90,905",
+      "Streams+": "-9,083",
+      "Total": "7,309,374",
+      "track_id": "1LiN0Z98FkR1t0m8KmLcAH",
+      "artist_ids": [
+        "2R21vXR83lH98kGeO99Y66",
+        "77iZVjeYoYSl5P0K9mIiUE"
+      ]
+    },
+    {
+      "Pos": "32",
+      "P+": "+87",
+      "Artist and Title": "Gran Coquivacoa - Sin Rencor (w/ El Binomio De Oro)",
+      "Wks": "6",
+      "Pk": "32",
+      "(x?)": "",
+      "Streams": "89,856",
+      "Streams+": "+38,665",
+      "Total": "324,609",
+      "track_id": "1Sgeoxy1AifzaPrbxpQWor",
+      "artist_ids": [
+        "0D8yIOlFPxp7OL6n6UzJ38",
+        "3UAKLTcX8CgkxCHPEM4Arn"
+      ]
+    },
+    {
+      "Pos": "33",
+      "P+": "+1",
       "Artist and Title": "Rawayana - Reyimiller",
-      "Wks": "25",
+      "Wks": "26",
       "Pk": "14",
       "(x?)": "",
-      "Streams": "88,799",
-      "Streams+": "+49,066",
-      "Total": "1,620,212",
+      "Streams": "89,730",
+      "Streams+": "+931",
+      "Total": "1,709,942",
       "track_id": "2wBrtYgA27EDPE7Fpyzpdx",
       "artist_ids": [
         "2AbQwU2cuEGfD465wCXlg2"
       ]
     },
     {
-      "Pos": "35",
-      "P+": "-14",
-      "Artist and Title": "Anuel AA - Instagram (w/ Blessd, Wisin)",
-      "Wks": "3",
+      "Pos": "34",
+      "P+": "+86",
+      "Artist and Title": "Cardenales Del Exito - Mi Ranchito",
+      "Wks": "40",
       "Pk": "13",
       "(x?)": "",
-      "Streams": "87,230",
-      "Streams+": "-11,782",
-      "Total": "313,026",
-      "track_id": "0Sm5KZ72No0IxfzkRj9myP",
+      "Streams": "89,227",
+      "Streams+": "+38,048",
+      "Total": "1,929,791",
+      "track_id": "2XmQZfSx6TietDGoE7ng1K",
       "artist_ids": [
-        "2R21vXR83lH98kGeO99Y66",
-        "1TA5sGRlKUJXBN4ZyJuDIX",
-        "3E6xrwgnVfYCrCs0ePERDz"
+        "1ilPCPLdwKDEbCPtYJLpWv"
+      ]
+    },
+    {
+      "Pos": "35",
+      "P+": "-3",
+      "Artist and Title": "Omar Courtz - ⁠LUCES DE COLORES",
+      "Wks": "118",
+      "Pk": "7",
+      "(x?)": "",
+      "Streams": "88,393",
+      "Streams+": "-3,650",
+      "Total": "9,877,743",
+      "track_id": "5dDlknAL9imbXXl7uG7oqe",
+      "artist_ids": [
+        "3E12tRURRvPfHz0hAMCFYc"
       ]
     },
     {
       "Pos": "36",
-      "P+": "-9",
-      "Artist and Title": "W Sound - Happy Monday - W Sound 10 (w/ Hades66, Ovy On The Drums)",
+      "P+": "+1",
+      "Artist and Title": "Fuerza Regida - Suzuki (from GTAVI: The Album) (w/ Grand Theft Auto VI)",
       "Wks": "8",
+      "Pk": "11",
+      "(x?)": "",
+      "Streams": "86,670",
+      "Streams+": "+3,492",
+      "Total": "669,753",
+      "track_id": "6VDw2mGBIa4csypjOhS6JT",
+      "artist_ids": [
+        "0ys2OFYzWYB5hRDLCsBqxt",
+        "15o7qdDTBzs6xWRUYUtZc1"
+      ]
+    },
+    {
+      "Pos": "37",
+      "P+": "+7",
+      "Artist and Title": "Fuerza Regida - COQUETA (w/ Grupo Frontera)",
+      "Wks": "71",
+      "Pk": "21",
+      "(x?)": "",
+      "Streams": "84,722",
+      "Streams+": "+7,759",
+      "Total": "4,204,713",
+      "track_id": "1PREzVLuDT6PSE9sej4wnV",
+      "artist_ids": [
+        "0ys2OFYzWYB5hRDLCsBqxt",
+        "6XkjpgcEsYab502Vr1bBeW"
+      ]
+    },
+    {
+      "Pos": "38",
+      "P+": "-2",
+      "Artist and Title": "W Sound - Happy Monday - W Sound 10 (w/ Hades66, Ovy On The Drums)",
+      "Wks": "9",
       "Pk": "5",
       "(x?)": "",
-      "Streams": "87,138",
-      "Streams+": "-5,806",
-      "Total": "823,830",
+      "Streams": "84,096",
+      "Streams+": "-3,042",
+      "Total": "907,926",
       "track_id": "3IOUSbYmye1CFqdUjXYLFF",
       "artist_ids": [
         "5uwa6tAMMfNbBFIHiI6NV4",
@@ -563,92 +594,30 @@
       ]
     },
     {
-      "Pos": "37",
-      "P+": "-8",
-      "Artist and Title": "Fuerza Regida - Suzuki (from GTAVI: The Album) (w/ Grand Theft Auto VI)",
-      "Wks": "7",
-      "Pk": "11",
-      "(x?)": "",
-      "Streams": "83,178",
-      "Streams+": "-7,815",
-      "Total": "583,083",
-      "track_id": "6VDw2mGBIa4csypjOhS6JT",
-      "artist_ids": [
-        "0ys2OFYzWYB5hRDLCsBqxt",
-        "15o7qdDTBzs6xWRUYUtZc1"
-      ]
-    },
-    {
-      "Pos": "38",
-      "P+": "-13",
-      "Artist and Title": "CODE KUNST - Love is Blind (Feat. Jung Kook of BTS) (w/ Jung Kook)",
-      "Wks": "2",
-      "Pk": "25",
-      "(x?)": "",
-      "Streams": "82,389",
-      "Streams+": "-14,235",
-      "Total": "179,013",
-      "track_id": "6DBSLZM0XwIeRtlb5RaFw7",
-      "artist_ids": [
-        "4WnO2VmlwdTX77ANsThWLQ",
-        "6HaGTQPmzraVmaVxvz6EUc"
-      ]
-    },
-    {
       "Pos": "39",
-      "P+": "-19",
-      "Artist and Title": "Alleh - uno+1",
-      "Wks": "9",
-      "Pk": "20",
-      "(x?)": "",
-      "Streams": "81,944",
-      "Streams+": "-18,204",
-      "Total": "592,571",
-      "track_id": "1KKzN6CcBtSSL480YmG76k",
-      "artist_ids": [
-        "3DeOmVSmpv7WknXoo1OS8p"
-      ]
-    },
-    {
-      "Pos": "40",
-      "P+": "+5",
+      "P+": "+1",
       "Artist and Title": "Alleh - solo por hoy",
-      "Wks": "2",
-      "Pk": "40",
+      "Wks": "3",
+      "Pk": "39",
       "(x?)": "",
-      "Streams": "79,930",
-      "Streams+": "+7,202",
-      "Total": "152,658",
+      "Streams": "83,706",
+      "Streams+": "+3,776",
+      "Total": "236,364",
       "track_id": "518h3ccsOm55nLYp53WCb6",
       "artist_ids": [
         "3DeOmVSmpv7WknXoo1OS8p"
       ]
     },
     {
-      "Pos": "41",
-      "P+": "-6",
-      "Artist and Title": "Alleh - confundida?",
-      "Wks": "2",
-      "Pk": "35",
-      "(x?)": "",
-      "Streams": "78,948",
-      "Streams+": "-2,729",
-      "Total": "160,625",
-      "track_id": "0wag75tv1k9PXGXdC2vZLk",
-      "artist_ids": [
-        "3DeOmVSmpv7WknXoo1OS8p"
-      ]
-    },
-    {
-      "Pos": "42",
-      "P+": "-8",
+      "Pos": "40",
+      "P+": "+2",
       "Artist and Title": "ROA - VAMO A VEL (w/ Anuel AA)",
-      "Wks": "13",
+      "Wks": "14",
       "Pk": "8",
       "(x?)": "",
-      "Streams": "77,311",
-      "Streams+": "-4,760",
-      "Total": "1,047,040",
+      "Streams": "83,556",
+      "Streams+": "+6,245",
+      "Total": "1,130,596",
       "track_id": "10NP7LyY0Hs7p6xqAckosJ",
       "artist_ids": [
         "4cYbf45YbZptNISnhay0xH",
@@ -656,15 +625,170 @@
       ]
     },
     {
+      "Pos": "41",
+      "P+": "+12",
+      "Artist and Title": "Omar Courtz - WO OH OH (w/ ROA)",
+      "Wks": "44",
+      "Pk": "3",
+      "(x?)": "(x1)",
+      "Streams": "83,127",
+      "Streams+": "+11,473",
+      "Total": "5,243,804",
+      "track_id": "0h54mLixODOqU6vTcZMqVM",
+      "artist_ids": [
+        "3E12tRURRvPfHz0hAMCFYc",
+        "4cYbf45YbZptNISnhay0xH"
+      ]
+    },
+    {
+      "Pos": "42",
+      "P+": "+3",
+      "Artist and Title": "Plan B - Es un Secreto",
+      "Wks": "249",
+      "Pk": "7",
+      "(x?)": "",
+      "Streams": "81,161",
+      "Streams+": "+5,420",
+      "Total": "16,368,157",
+      "track_id": "3KZCP2StVGdWkOKyRZNWA4",
+      "artist_ids": [
+        "2jSGzJw0ebJLu7OLVSOcBP"
+      ]
+    },
+    {
       "Pos": "43",
-      "P+": "-1",
+      "P+": "+40",
+      "Artist and Title": "Alleh - BISOHTIK (en tu voz)",
+      "Wks": "3",
+      "Pk": "43",
+      "(x?)": "",
+      "Streams": "80,303",
+      "Streams+": "+21,781",
+      "Total": "183,270",
+      "track_id": "4nooNSAr2vxeb05MD4cBsy",
+      "artist_ids": [
+        "3DeOmVSmpv7WknXoo1OS8p"
+      ]
+    },
+    {
+      "Pos": "44",
+      "P+": "-9",
+      "Artist and Title": "Anuel AA - Instagram (w/ Blessd, Wisin)",
+      "Wks": "4",
+      "Pk": "13",
+      "(x?)": "",
+      "Streams": "79,617",
+      "Streams+": "-7,613",
+      "Total": "392,643",
+      "track_id": "0Sm5KZ72No0IxfzkRj9myP",
+      "artist_ids": [
+        "2R21vXR83lH98kGeO99Y66",
+        "1TA5sGRlKUJXBN4ZyJuDIX",
+        "3E6xrwgnVfYCrCs0ePERDz"
+      ]
+    },
+    {
+      "Pos": "45",
+      "P+": "-6",
+      "Artist and Title": "Alleh - uno+1",
+      "Wks": "10",
+      "Pk": "20",
+      "(x?)": "",
+      "Streams": "79,251",
+      "Streams+": "-2,693",
+      "Total": "671,822",
+      "track_id": "1KKzN6CcBtSSL480YmG76k",
+      "artist_ids": [
+        "3DeOmVSmpv7WknXoo1OS8p"
+      ]
+    },
+    {
+      "Pos": "46",
+      "P+": "+116",
+      "Artist and Title": "Maracaibo 15 - La Moza",
+      "Wks": "8",
+      "Pk": "46",
+      "(x?)": "",
+      "Streams": "78,968",
+      "Streams+": "+33,477",
+      "Total": "395,242",
+      "track_id": "3zu8fee3Fk0IFjCbU71cuZ",
+      "artist_ids": [
+        "1V6FooKFiokndcPHKJ4Tmz"
+      ]
+    },
+    {
+      "Pos": "47",
+      "P+": "+113",
+      "Artist and Title": "VHG - La Voy a Tocar a Pie",
+      "Wks": "30",
+      "Pk": "22",
+      "(x?)": "",
+      "Streams": "78,948",
+      "Streams+": "+32,743",
+      "Total": "1,282,382",
+      "track_id": "1UBZ1Lv34lqXEy62vMNGXB",
+      "artist_ids": [
+        "4k58gxZQzf8npWlsOVSn1g"
+      ]
+    },
+    {
+      "Pos": "48",
+      "P+": "+25",
+      "Artist and Title": "Omar Courtz - L a k e n o s h i",
+      "Wks": "44",
+      "Pk": "7",
+      "(x?)": "",
+      "Streams": "78,246",
+      "Streams+": "+16,818",
+      "Total": "4,372,284",
+      "track_id": "6OoYmAP9oZtBiSomWpDTWP",
+      "artist_ids": [
+        "3E12tRURRvPfHz0hAMCFYc"
+      ]
+    },
+    {
+      "Pos": "49",
+      "P+": "+109",
+      "Artist and Title": "Maracaibo 15 - Viejo Año",
+      "Wks": "37",
+      "Pk": "10",
+      "(x?)": "",
+      "Streams": "78,102",
+      "Streams+": "+31,860",
+      "Total": "1,969,474",
+      "track_id": "7qThJQYcDMwvEFTcQQHEHV",
+      "artist_ids": [
+        "1V6FooKFiokndcPHKJ4Tmz"
+      ]
+    },
+    {
+      "Pos": "50",
+      "P+": "+13",
+      "Artist and Title": "Bad Bunny - VeLDÁ (w/ Omar Courtz, Dei V)",
+      "Wks": "103",
+      "Pk": "1",
+      "(x?)": "(x6)",
+      "Streams": "77,326",
+      "Streams+": "+12,137",
+      "Total": "14,050,574",
+      "track_id": "7d6yK8v8J484SWH5prIQiE",
+      "artist_ids": [
+        "4q3ewBCX7sLwd24euuV69X",
+        "3E12tRURRvPfHz0hAMCFYc",
+        "2YRyPiW98bpkARAS4B3OQP"
+      ]
+    },
+    {
+      "Pos": "51",
+      "P+": "-8",
       "Artist and Title": "Blessd - YOGURCITO REMIX (w/ Anuel AA, Yan Block, Luar La L, Kris R., ROA)",
-      "Wks": "69",
+      "Wks": "70",
       "Pk": "4",
       "(x?)": "",
-      "Streams": "77,132",
-      "Streams+": "+3,412",
-      "Total": "7,079,317",
+      "Streams": "75,415",
+      "Streams+": "-1,717",
+      "Total": "7,154,732",
       "track_id": "7nrd0eIftH3NQLfgk20Qp9",
       "artist_ids": [
         "1TA5sGRlKUJXBN4ZyJuDIX",
@@ -676,140 +800,15 @@
       ]
     },
     {
-      "Pos": "44",
-      "P+": "-5",
-      "Artist and Title": "Fuerza Regida - COQUETA (w/ Grupo Frontera)",
-      "Wks": "70",
-      "Pk": "21",
-      "(x?)": "",
-      "Streams": "76,963",
-      "Streams+": "-920",
-      "Total": "4,119,991",
-      "track_id": "1PREzVLuDT6PSE9sej4wnV",
-      "artist_ids": [
-        "0ys2OFYzWYB5hRDLCsBqxt",
-        "6XkjpgcEsYab502Vr1bBeW"
-      ]
-    },
-    {
-      "Pos": "45",
-      "P+": "-7",
-      "Artist and Title": "Plan B - Es un Secreto",
-      "Wks": "248",
-      "Pk": "7",
-      "(x?)": "",
-      "Streams": "75,741",
-      "Streams+": "-3,033",
-      "Total": "16,286,996",
-      "track_id": "3KZCP2StVGdWkOKyRZNWA4",
-      "artist_ids": [
-        "2jSGzJw0ebJLu7OLVSOcBP"
-      ]
-    },
-    {
-      "Pos": "46",
-      "P+": "+147",
-      "Artist and Title": "Rawayana - Hora Loca (w/ Monsieur Periné)",
-      "Wks": "126",
-      "Pk": "15",
-      "(x?)": "",
-      "Streams": "75,570",
-      "Streams+": "+36,234",
-      "Total": "6,815,513",
-      "track_id": "3lfjd8A0DkB84yrvjzkbry",
-      "artist_ids": [
-        "2AbQwU2cuEGfD465wCXlg2",
-        "36KsCCwgI0Dep97yVJWmkK"
-      ]
-    },
-    {
-      "Pos": "47",
-      "P+": "-10",
-      "Artist and Title": "Alleh - Monalisa",
-      "Wks": "2",
-      "Pk": "37",
-      "(x?)": "",
-      "Streams": "74,779",
-      "Streams+": "-4,032",
-      "Total": "153,590",
-      "track_id": "6v2DAJjJHUZzpMRyweCS6W",
-      "artist_ids": [
-        "3DeOmVSmpv7WknXoo1OS8p"
-      ]
-    },
-    {
-      "Pos": "48",
-      "P+": "-7",
-      "Artist and Title": "Alleh - princesa <3",
-      "Wks": "2",
-      "Pk": "41",
-      "(x?)": "",
-      "Streams": "73,750",
-      "Streams+": "-383",
-      "Total": "147,883",
-      "track_id": "3T90p1DwZuLMvFRlvthZbf",
-      "artist_ids": [
-        "3DeOmVSmpv7WknXoo1OS8p"
-      ]
-    },
-    {
-      "Pos": "49",
-      "P+": "-6",
-      "Artist and Title": "Bryant Myers - Esclava - Remix (w/ Anuel AA, Anonimus, Almighty)",
-      "Wks": "74",
-      "Pk": "22",
-      "(x?)": "",
-      "Streams": "73,126",
-      "Streams+": "-81",
-      "Total": "4,157,695",
-      "track_id": "2Mgur7BKnpr7OG3izSNFTA",
-      "artist_ids": [
-        "6w9ToX5slZ4uIdmD17hJ3c",
-        "2R21vXR83lH98kGeO99Y66",
-        "62lbdm09j0QUbWB7SqCJvt",
-        "6P6GTRTigHBp8ZesNtpCKH"
-      ]
-    },
-    {
-      "Pos": "50",
-      "P+": "-4",
-      "Artist and Title": "Maluma - Borro Cassette",
-      "Wks": "143",
-      "Pk": "21",
-      "(x?)": "",
-      "Streams": "72,218",
-      "Streams+": "-498",
-      "Total": "7,414,152",
-      "track_id": "6DUdDIRgLqCGq1DwkNWQTN",
-      "artist_ids": [
-        "1r4hJ1h58CWwUQe3MxPuau"
-      ]
-    },
-    {
-      "Pos": "51",
-      "P+": "RE",
-      "Artist and Title": "Rawayana - Qué Rico PR!",
-      "Wks": "26",
-      "Pk": "5",
-      "(x?)": "",
-      "Streams": "72,072",
-      "Streams+": "",
-      "Total": "2,194,374",
-      "track_id": "08C6m4alGcRaXEbm6IMsNs",
-      "artist_ids": [
-        "2AbQwU2cuEGfD465wCXlg2"
-      ]
-    },
-    {
       "Pos": "52",
-      "P+": "-3",
+      "P+": "=",
       "Artist and Title": "Lucho RK - RIGHT NOW",
-      "Wks": "5",
+      "Wks": "6",
       "Pk": "49",
       "(x?)": "",
-      "Streams": "72,008",
-      "Streams+": "+1,309",
-      "Total": "309,524",
+      "Streams": "75,147",
+      "Streams+": "+3,139",
+      "Total": "384,671",
       "track_id": "5DQlWplGHmjCRPZtZyet4i",
       "artist_ids": [
         "1y6tVxTqgNfqxTayfohSKJ"
@@ -817,110 +816,105 @@
     },
     {
       "Pos": "53",
-      "P+": "-13",
-      "Artist and Title": "Omar Courtz - WO OH OH (w/ ROA)",
-      "Wks": "43",
-      "Pk": "3",
-      "(x?)": "(x1)",
-      "Streams": "71,654",
-      "Streams+": "-4,277",
-      "Total": "5,160,677",
-      "track_id": "0h54mLixODOqU6vTcZMqVM",
+      "P+": "-23",
+      "Artist and Title": "Rawayana - Feriado",
+      "Wks": "115",
+      "Pk": "30",
+      "(x?)": "",
+      "Streams": "75,008",
+      "Streams+": "-21,555",
+      "Total": "4,937,213",
+      "track_id": "0CyhLA1qjIinJAGnJYk1oK",
       "artist_ids": [
-        "3E12tRURRvPfHz0hAMCFYc",
-        "4cYbf45YbZptNISnhay0xH"
+        "2AbQwU2cuEGfD465wCXlg2"
       ]
     },
     {
       "Pos": "54",
-      "P+": "-3",
-      "Artist and Title": "J Balvin - LA CANCIÓN (w/ Bad Bunny)",
-      "Wks": "248",
-      "Pk": "13",
-      "(x?)": "",
-      "Streams": "71,507",
-      "Streams+": "+1,087",
-      "Total": "13,211,435",
-      "track_id": "0fea68AdmYNygeTGI4RC18",
-      "artist_ids": [
-        "1vyhD5VmyZ7KMfW5gqLgo5",
-        "4q3ewBCX7sLwd24euuV69X"
-      ]
-    },
-    {
-      "Pos": "55",
-      "P+": "-25",
-      "Artist and Title": "Anuel AA - Los Diablos (w/ Cosculluela, Chris Jedi)",
+      "P+": "-13",
+      "Artist and Title": "Alleh - confundida?",
       "Wks": "3",
-      "Pk": "8",
+      "Pk": "35",
       "(x?)": "",
-      "Streams": "71,173",
-      "Streams+": "-18,765",
-      "Total": "322,374",
-      "track_id": "5uEAwz0xd8qsvVmWs5O5nQ",
-      "artist_ids": [
-        "2R21vXR83lH98kGeO99Y66",
-        "00me4Ke1LsvMxt5kydlMyU",
-        "0qTZZWLzuD59Un5r1speHm"
-      ]
-    },
-    {
-      "Pos": "56",
-      "P+": "-39",
-      "Artist and Title": "Anuel AA - Tal Vez Un Ignorante Fui (w/ ROA)",
-      "Wks": "3",
-      "Pk": "12",
-      "(x?)": "",
-      "Streams": "71,107",
-      "Streams+": "-32,875",
-      "Total": "305,307",
-      "track_id": "3rU1WJzA8NNQjwZJGGVfsC",
-      "artist_ids": [
-        "2R21vXR83lH98kGeO99Y66",
-        "4cYbf45YbZptNISnhay0xH"
-      ]
-    },
-    {
-      "Pos": "57",
-      "P+": "RE",
-      "Artist and Title": "Rawayana - Binikini (w/ Danny Ocean)",
-      "Wks": "164",
-      "Pk": "36",
-      "(x?)": "",
-      "Streams": "70,128",
-      "Streams+": "",
-      "Total": "7,304,561",
-      "track_id": "0P0BTqkBQuAlzbwbTEV57m",
-      "artist_ids": [
-        "2AbQwU2cuEGfD465wCXlg2",
-        "5H1nN1SzW0qNeUEZvuXjAj"
-      ]
-    },
-    {
-      "Pos": "58",
-      "P+": "-2",
-      "Artist and Title": "Alleh - angelical",
-      "Wks": "2",
-      "Pk": "56",
-      "(x?)": "",
-      "Streams": "70,047",
-      "Streams+": "+3,325",
-      "Total": "136,769",
-      "track_id": "3Ufr36qtNUSRLSqoVoWrYU",
+      "Streams": "74,099",
+      "Streams+": "-4,849",
+      "Total": "234,724",
+      "track_id": "0wag75tv1k9PXGXdC2vZLk",
       "artist_ids": [
         "3DeOmVSmpv7WknXoo1OS8p"
       ]
     },
     {
+      "Pos": "55",
+      "P+": "-8",
+      "Artist and Title": "Alleh - Monalisa",
+      "Wks": "3",
+      "Pk": "37",
+      "(x?)": "",
+      "Streams": "73,365",
+      "Streams+": "-1,414",
+      "Total": "226,955",
+      "track_id": "6v2DAJjJHUZzpMRyweCS6W",
+      "artist_ids": [
+        "3DeOmVSmpv7WknXoo1OS8p"
+      ]
+    },
+    {
+      "Pos": "56",
+      "P+": "+110",
+      "Artist and Title": "Gaiteros de Pillopo - Pa' que Luis",
+      "Wks": "36",
+      "Pk": "16",
+      "(x?)": "",
+      "Streams": "73,220",
+      "Streams+": "+28,454",
+      "Total": "1,623,610",
+      "track_id": "03qkDom9tLmAt1e8tBijkK",
+      "artist_ids": [
+        "0Gcgzrheia2zEtiKkZTbzA"
+      ]
+    },
+    {
+      "Pos": "57",
+      "P+": "-19",
+      "Artist and Title": "CODE KUNST - Love is Blind (Feat. Jung Kook of BTS) (w/ Jung Kook)",
+      "Wks": "3",
+      "Pk": "25",
+      "(x?)": "",
+      "Streams": "73,193",
+      "Streams+": "-9,196",
+      "Total": "252,206",
+      "track_id": "6DBSLZM0XwIeRtlb5RaFw7",
+      "artist_ids": [
+        "4WnO2VmlwdTX77ANsThWLQ",
+        "6HaGTQPmzraVmaVxvz6EUc"
+      ]
+    },
+    {
+      "Pos": "58",
+      "P+": "+128",
+      "Artist and Title": "Gran Coquivacoa - Gaita Onomatopéyica",
+      "Wks": "33",
+      "Pk": "13",
+      "(x?)": "",
+      "Streams": "73,153",
+      "Streams+": "+31,827",
+      "Total": "1,546,640",
+      "track_id": "2BZUWYA2NcvrtWdStRn1KX",
+      "artist_ids": [
+        "0D8yIOlFPxp7OL6n6UzJ38"
+      ]
+    },
+    {
       "Pos": "59",
-      "P+": "-9",
+      "P+": "=",
       "Artist and Title": "Alex Rose - Toda - Remix (w/ Rauw Alejandro, Lenny Tavárez, Lyanno, Cazzu)",
-      "Wks": "37",
+      "Wks": "38",
       "Pk": "20",
       "(x?)": "",
-      "Streams": "69,219",
-      "Streams+": "-1,344",
-      "Total": "1,854,086",
+      "Streams": "72,594",
+      "Streams+": "+3,375",
+      "Total": "1,926,680",
       "track_id": "6RRnUWV7wemVRFZjPRQo66",
       "artist_ids": [
         "2DspEsT7UXGKd2VaaedgG4",
@@ -932,44 +926,29 @@
     },
     {
       "Pos": "60",
-      "P+": "-1",
-      "Artist and Title": "Plan B - Candy",
-      "Wks": "82",
-      "Pk": "28",
-      "(x?)": "",
-      "Streams": "67,803",
-      "Streams+": "+2,745",
-      "Total": "3,959,681",
-      "track_id": "2ctjDCCg1wHoQSjIJ8p6U4",
-      "artist_ids": [
-        "2jSGzJw0ebJLu7OLVSOcBP"
-      ]
-    },
-    {
-      "Pos": "61",
-      "P+": "-8",
+      "P+": "+1",
       "Artist and Title": "Bad Bunny - EoO",
-      "Wks": "102",
+      "Wks": "103",
       "Pk": "6",
       "(x?)": "",
-      "Streams": "66,596",
-      "Streams+": "-2,223",
-      "Total": "10,256,950",
+      "Streams": "72,029",
+      "Streams+": "+5,433",
+      "Total": "10,328,979",
       "track_id": "6J5kc12BW5HuP3d7C3vvx8",
       "artist_ids": [
         "4q3ewBCX7sLwd24euuV69X"
       ]
     },
     {
-      "Pos": "62",
-      "P+": "-18",
+      "Pos": "61",
+      "P+": "+1",
       "Artist and Title": "Blessd - CAPCANA COCOA (w/ Anuel AA)",
-      "Wks": "15",
+      "Wks": "16",
       "Pk": "21",
       "(x?)": "",
-      "Streams": "65,755",
-      "Streams+": "-7,104",
-      "Total": "923,218",
+      "Streams": "71,632",
+      "Streams+": "+5,877",
+      "Total": "994,850",
       "track_id": "5Otq7hczby9xJIplVweLBI",
       "artist_ids": [
         "1TA5sGRlKUJXBN4ZyJuDIX",
@@ -977,47 +956,156 @@
       ]
     },
     {
-      "Pos": "63",
-      "P+": "-6",
-      "Artist and Title": "Bad Bunny - VeLDÁ (w/ Omar Courtz, Dei V)",
-      "Wks": "102",
-      "Pk": "1",
-      "(x?)": "(x6)",
-      "Streams": "65,189",
-      "Streams+": "-1,475",
-      "Total": "13,973,248",
-      "track_id": "7d6yK8v8J484SWH5prIQiE",
+      "Pos": "62",
+      "P+": "+129",
+      "Artist and Title": "Maracaibo 15 - El 18 de Noviembre",
+      "Wks": "36",
+      "Pk": "21",
+      "(x?)": "",
+      "Streams": "71,508",
+      "Streams+": "+30,612",
+      "Total": "1,698,370",
+      "track_id": "1zlc4xSO57XTrIohoteOPm",
       "artist_ids": [
-        "4q3ewBCX7sLwd24euuV69X",
-        "3E12tRURRvPfHz0hAMCFYc",
-        "2YRyPiW98bpkARAS4B3OQP"
+        "1V6FooKFiokndcPHKJ4Tmz"
       ]
     },
     {
-      "Pos": "64",
-      "P+": "RE",
-      "Artist and Title": "Rawayana - Si Te Pica Es Porque Eres Tú",
-      "Wks": "9",
-      "Pk": "7",
+      "Pos": "63",
+      "P+": "-12",
+      "Artist and Title": "Rawayana - Qué Rico PR!",
+      "Wks": "27",
+      "Pk": "5",
       "(x?)": "",
-      "Streams": "65,152",
-      "Streams+": "",
-      "Total": "678,659",
-      "track_id": "4LIpeIN0AxFMRhnm5tR0HJ",
+      "Streams": "71,420",
+      "Streams+": "-652",
+      "Total": "2,265,794",
+      "track_id": "08C6m4alGcRaXEbm6IMsNs",
       "artist_ids": [
         "2AbQwU2cuEGfD465wCXlg2"
       ]
     },
     {
+      "Pos": "64",
+      "P+": "-7",
+      "Artist and Title": "Rawayana - Binikini (w/ Danny Ocean)",
+      "Wks": "165",
+      "Pk": "36",
+      "(x?)": "",
+      "Streams": "71,395",
+      "Streams+": "+1,267",
+      "Total": "7,375,956",
+      "track_id": "0P0BTqkBQuAlzbwbTEV57m",
+      "artist_ids": [
+        "2AbQwU2cuEGfD465wCXlg2",
+        "5H1nN1SzW0qNeUEZvuXjAj"
+      ]
+    },
+    {
       "Pos": "65",
-      "P+": "-13",
+      "P+": "+9",
+      "Artist and Title": "Boza - orióN (w/ ELENA ROSE)",
+      "Wks": "88",
+      "Pk": "35",
+      "(x?)": "",
+      "Streams": "70,844",
+      "Streams+": "+9,529",
+      "Total": "5,414,287",
+      "track_id": "4feh4Ak3ZJfC6ibxkNzlkE",
+      "artist_ids": [
+        "2NfSBtmWe7oPw1EmetJVso",
+        "0zO8yNnw5GQgutcIyXfGBY"
+      ]
+    },
+    {
+      "Pos": "66",
+      "P+": "+13",
+      "Artist and Title": "Bad Bunny - KLOuFRENS",
+      "Wks": "103",
+      "Pk": "10",
+      "(x?)": "",
+      "Streams": "70,252",
+      "Streams+": "+10,476",
+      "Total": "9,538,501",
+      "track_id": "4MUrUT38U98olfnyzMBCzm",
+      "artist_ids": [
+        "4q3ewBCX7sLwd24euuV69X"
+      ]
+    },
+    {
+      "Pos": "67",
+      "P+": "+8",
+      "Artist and Title": "Bad Bunny - BAILE INoLVIDABLE",
+      "Wks": "103",
+      "Pk": "4",
+      "(x?)": "",
+      "Streams": "69,459",
+      "Streams+": "+8,277",
+      "Total": "10,981,400",
+      "track_id": "2lTm559tuIvatlT1u0JYG2",
+      "artist_ids": [
+        "4q3ewBCX7sLwd24euuV69X"
+      ]
+    },
+    {
+      "Pos": "68",
+      "P+": "-22",
+      "Artist and Title": "Rawayana - Hora Loca (w/ Monsieur Periné)",
+      "Wks": "127",
+      "Pk": "15",
+      "(x?)": "",
+      "Streams": "69,393",
+      "Streams+": "-6,177",
+      "Total": "6,884,906",
+      "track_id": "3lfjd8A0DkB84yrvjzkbry",
+      "artist_ids": [
+        "2AbQwU2cuEGfD465wCXlg2",
+        "36KsCCwgI0Dep97yVJWmkK"
+      ]
+    },
+    {
+      "Pos": "69",
+      "P+": "-20",
+      "Artist and Title": "Bryant Myers - Esclava - Remix (w/ Anuel AA, Anonimus, Almighty)",
+      "Wks": "75",
+      "Pk": "22",
+      "(x?)": "",
+      "Streams": "69,226",
+      "Streams+": "-3,900",
+      "Total": "4,226,921",
+      "track_id": "2Mgur7BKnpr7OG3izSNFTA",
+      "artist_ids": [
+        "6w9ToX5slZ4uIdmD17hJ3c",
+        "2R21vXR83lH98kGeO99Y66",
+        "62lbdm09j0QUbWB7SqCJvt",
+        "6P6GTRTigHBp8ZesNtpCKH"
+      ]
+    },
+    {
+      "Pos": "70",
+      "P+": "-20",
+      "Artist and Title": "Maluma - Borro Cassette",
+      "Wks": "144",
+      "Pk": "21",
+      "(x?)": "",
+      "Streams": "69,041",
+      "Streams+": "-3,177",
+      "Total": "7,483,193",
+      "track_id": "6DUdDIRgLqCGq1DwkNWQTN",
+      "artist_ids": [
+        "1r4hJ1h58CWwUQe3MxPuau"
+      ]
+    },
+    {
+      "Pos": "71",
+      "P+": "-6",
       "Artist and Title": "Héctor \"El Father\" - El Telefono (w/ Wisin & Yandel)",
-      "Wks": "66",
+      "Wks": "67",
       "Pk": "17",
       "(x?)": "",
-      "Streams": "64,486",
-      "Streams+": "-4,928",
-      "Total": "4,567,108",
+      "Streams": "69,016",
+      "Streams+": "+4,530",
+      "Total": "4,636,124",
       "track_id": "614NVFo5csQqRnryl4jXs2",
       "artist_ids": [
         "2TjgzYcbTdsZjbT9OItIeB",
@@ -1025,45 +1113,107 @@
       ]
     },
     {
-      "Pos": "66",
-      "P+": "-30",
-      "Artist and Title": "Anuel AA - Se Toco El T#tito Con Mi Gl*ck",
-      "Wks": "4",
-      "Pk": "10",
+      "Pos": "72",
+      "P+": "-24",
+      "Artist and Title": "Alleh - princesa <3",
+      "Wks": "3",
+      "Pk": "41",
       "(x?)": "",
-      "Streams": "64,305",
-      "Streams+": "-15,095",
-      "Total": "372,944",
-      "track_id": "1LUCL6kxvKLeg5DHVJuOBJ",
+      "Streams": "68,448",
+      "Streams+": "-5,302",
+      "Total": "216,331",
+      "track_id": "3T90p1DwZuLMvFRlvthZbf",
       "artist_ids": [
-        "2R21vXR83lH98kGeO99Y66"
+        "3DeOmVSmpv7WknXoo1OS8p"
       ]
     },
     {
-      "Pos": "67",
-      "P+": "+5",
+      "Pos": "73",
+      "P+": "+16",
+      "Artist and Title": "Jay Wheeler - Fuga",
+      "Wks": "30",
+      "Pk": "6",
+      "(x?)": "",
+      "Streams": "67,794",
+      "Streams+": "+10,835",
+      "Total": "2,293,700",
+      "track_id": "1nsSptqJG7xzP6vDgeoJ41",
+      "artist_ids": [
+        "2cPqdH7XMvwaBJEVjheH8g"
+      ]
+    },
+    {
+      "Pos": "74",
+      "P+": "-2",
+      "Artist and Title": "Rawayana - Bienvenidos A La Tierra (w/ DannyLux)",
+      "Wks": "16",
+      "Pk": "20",
+      "(x?)": "",
+      "Streams": "67,394",
+      "Streams+": "+4,831",
+      "Total": "1,123,299",
+      "track_id": "4xDTwjCmUFh6P5fsiJdvwU",
+      "artist_ids": [
+        "2AbQwU2cuEGfD465wCXlg2",
+        "6ElqtIfQsAkEYypgfJIjeK"
+      ]
+    },
+    {
+      "Pos": "75",
+      "P+": "-11",
+      "Artist and Title": "Rawayana - Si Te Pica Es Porque Eres Tú",
+      "Wks": "10",
+      "Pk": "7",
+      "(x?)": "",
+      "Streams": "67,177",
+      "Streams+": "+2,025",
+      "Total": "745,836",
+      "track_id": "4LIpeIN0AxFMRhnm5tR0HJ",
+      "artist_ids": [
+        "2AbQwU2cuEGfD465wCXlg2"
+      ]
+    },
+    {
+      "Pos": "76",
+      "P+": "-9",
       "Artist and Title": "Romeo Santos - Imitadora",
-      "Wks": "89",
+      "Wks": "90",
       "Pk": "43",
       "(x?)": "",
-      "Streams": "63,707",
-      "Streams+": "+4,587",
-      "Total": "4,360,496",
+      "Streams": "67,147",
+      "Streams+": "+3,440",
+      "Total": "4,427,643",
       "track_id": "6r46lnXFbE9fr2d3KNaGbe",
       "artist_ids": [
         "5lwmRuXgjX8xIwlnauTZIP"
       ]
     },
     {
-      "Pos": "68",
-      "P+": "RE",
+      "Pos": "77",
+      "P+": "NEW",
+      "Artist and Title": "Feid - Romansexx del Ruido (w/ Alvaro Diaz)",
+      "Wks": "1",
+      "Pk": "77",
+      "(x?)": "",
+      "Streams": "67,004",
+      "Streams+": "",
+      "Total": "67,004",
+      "track_id": "0dYOvGgHgR8ADJXEB6h0mV",
+      "artist_ids": [
+        "2LRoIwlKmHjgvigdNGBHNo",
+        "5J7rXWjtn5HzUkJ4Jet8Fr"
+      ]
+    },
+    {
+      "Pos": "78",
+      "P+": "-10",
       "Artist and Title": "Rawayana - Naguará (w/ ELENA ROSE)",
-      "Wks": "20",
+      "Wks": "21",
       "Pk": "15",
       "(x?)": "",
-      "Streams": "63,466",
-      "Streams+": "",
-      "Total": "1,404,724",
+      "Streams": "66,349",
+      "Streams+": "+2,883",
+      "Total": "1,471,073",
       "track_id": "5JckkRJqnlHMvNa1BqU1AT",
       "artist_ids": [
         "2AbQwU2cuEGfD465wCXlg2",
@@ -1071,45 +1221,199 @@
       ]
     },
     {
-      "Pos": "69",
-      "P+": "-7",
-      "Artist and Title": "Maracaibo 15 - Amparito",
-      "Wks": "40",
-      "Pk": "3",
-      "(x?)": "(x1)",
-      "Streams": "63,010",
-      "Streams+": "-987",
-      "Total": "2,392,883",
-      "track_id": "7JROzRIIqOlXCLeqKUMhb2",
+      "Pos": "79",
+      "P+": "-1",
+      "Artist and Title": "Rawayana - High (w/ Apache)",
+      "Wks": "69",
+      "Pk": "70",
+      "(x?)": "",
+      "Streams": "65,971",
+      "Streams+": "+6,104",
+      "Total": "2,440,488",
+      "track_id": "5KQVSvivJ89ZFAPdsLLtyq",
+      "artist_ids": [
+        "2AbQwU2cuEGfD465wCXlg2",
+        "2pvyE8W9RWESQxkyAWZqgY"
+      ]
+    },
+    {
+      "Pos": "80",
+      "P+": "+25",
+      "Artist and Title": "Adolescent's Orquesta - Virgen",
+      "Wks": "108",
+      "Pk": "48",
+      "(x?)": "",
+      "Streams": "65,891",
+      "Streams+": "+11,932",
+      "Total": "3,733,936",
+      "track_id": "5HCGrYR7g9u2X9Ju83yQLm",
+      "artist_ids": [
+        "70nxnxEqDQIEWneRjg2Q4O"
+      ]
+    },
+    {
+      "Pos": "81",
+      "P+": "RE",
+      "Artist and Title": "Maracaibo 15 - Venga un Abrazo",
+      "Wks": "28",
+      "Pk": "20",
+      "(x?)": "",
+      "Streams": "65,458",
+      "Streams+": "",
+      "Total": "1,336,719",
+      "track_id": "2G2ZMxJ7Fqoocm3jQTfm8P",
       "artist_ids": [
         "1V6FooKFiokndcPHKJ4Tmz"
       ]
     },
     {
-      "Pos": "70",
-      "P+": "-10",
+      "Pos": "82",
+      "P+": "-27",
+      "Artist and Title": "Anuel AA - Los Diablos (w/ Cosculluela, Chris Jedi)",
+      "Wks": "4",
+      "Pk": "8",
+      "(x?)": "",
+      "Streams": "65,096",
+      "Streams+": "-6,077",
+      "Total": "387,470",
+      "track_id": "5uEAwz0xd8qsvVmWs5O5nQ",
+      "artist_ids": [
+        "2R21vXR83lH98kGeO99Y66",
+        "00me4Ke1LsvMxt5kydlMyU",
+        "0qTZZWLzuD59Un5r1speHm"
+      ]
+    },
+    {
+      "Pos": "83",
+      "P+": "RE",
+      "Artist and Title": "Cardenales Del Exito - Sentir Zuliano",
+      "Wks": "18",
+      "Pk": "44",
+      "(x?)": "",
+      "Streams": "64,757",
+      "Streams+": "",
+      "Total": "786,978",
+      "track_id": "6F5AF74ea4QZz3cSFBnYXJ",
+      "artist_ids": [
+        "1ilPCPLdwKDEbCPtYJLpWv"
+      ]
+    },
+    {
+      "Pos": "84",
+      "P+": "-3",
+      "Artist and Title": "Rawayana - Playa Pantaleta",
+      "Wks": "16",
+      "Pk": "22",
+      "(x?)": "",
+      "Streams": "64,733",
+      "Streams+": "+5,725",
+      "Total": "1,043,988",
+      "track_id": "3Eu6LVgWHm3iristXeOjWf",
+      "artist_ids": [
+        "2AbQwU2cuEGfD465wCXlg2"
+      ]
+    },
+    {
+      "Pos": "85",
+      "P+": "-15",
       "Artist and Title": "Anuel AA - ¿Qué Nos Pasó?",
-      "Wks": "81",
+      "Wks": "82",
       "Pk": "31",
       "(x?)": "",
-      "Streams": "62,884",
-      "Streams+": "-1,461",
-      "Total": "2,644,349",
+      "Streams": "64,156",
+      "Streams+": "+1,272",
+      "Total": "2,708,505",
       "track_id": "7k3qWn8D43a5ISa3x8lJux",
       "artist_ids": [
         "2R21vXR83lH98kGeO99Y66"
       ]
     },
     {
-      "Pos": "71",
-      "P+": "-7",
+      "Pos": "86",
+      "P+": "-28",
+      "Artist and Title": "Alleh - angelical",
+      "Wks": "3",
+      "Pk": "56",
+      "(x?)": "",
+      "Streams": "63,583",
+      "Streams+": "-6,464",
+      "Total": "200,352",
+      "track_id": "3Ufr36qtNUSRLSqoVoWrYU",
+      "artist_ids": [
+        "3DeOmVSmpv7WknXoo1OS8p"
+      ]
+    },
+    {
+      "Pos": "87",
+      "P+": "+16",
+      "Artist and Title": "Rawayana - Conga",
+      "Wks": "9",
+      "Pk": "59",
+      "(x?)": "",
+      "Streams": "63,417",
+      "Streams+": "+8,690",
+      "Total": "555,901",
+      "track_id": "0UEC4rkIvJrltplfWyJolT",
+      "artist_ids": [
+        "2AbQwU2cuEGfD465wCXlg2"
+      ]
+    },
+    {
+      "Pos": "88",
+      "P+": "NEW",
+      "Artist and Title": "Alitasia - La Gaita de Otrora",
+      "Wks": "1",
+      "Pk": "88",
+      "(x?)": "",
+      "Streams": "63,258",
+      "Streams+": "",
+      "Total": "63,258",
+      "track_id": "4TFw4o3RUJdlasdMEgQ9AV",
+      "artist_ids": [
+        "4J33tsbR21m58WoT2ROPad"
+      ]
+    },
+    {
+      "Pos": "89",
+      "P+": "+4",
+      "Artist and Title": "Omar Courtz - M U S A E L E V Á",
+      "Wks": "117",
+      "Pk": "26",
+      "(x?)": "",
+      "Streams": "63,212",
+      "Streams+": "+7,188",
+      "Total": "6,179,031",
+      "track_id": "7vPsviPvbWsFd9VuftF5JT",
+      "artist_ids": [
+        "3E12tRURRvPfHz0hAMCFYc"
+      ]
+    },
+    {
+      "Pos": "90",
+      "P+": "-14",
+      "Artist and Title": "Alleh - una noche (w/ Yorghaki)",
+      "Wks": "103",
+      "Pk": "15",
+      "(x?)": "",
+      "Streams": "63,074",
+      "Streams+": "+2,985",
+      "Total": "7,070,902",
+      "track_id": "634CTghcuEDy2FXcTsLG5m",
+      "artist_ids": [
+        "3DeOmVSmpv7WknXoo1OS8p",
+        "4eq1q0o9XPyNq9RG3fNDD1"
+      ]
+    },
+    {
+      "Pos": "91",
+      "P+": "-20",
       "Artist and Title": "Bad Bunny - Diles (w/ Ozuna, Farruko, Arcángel, Ñengo Flow, DJ Luian, Mambo Kingz)",
-      "Wks": "167",
+      "Wks": "168",
       "Pk": "20",
       "(x?)": "",
-      "Streams": "62,795",
-      "Streams+": "-987",
-      "Total": "7,542,141",
+      "Streams": "62,967",
+      "Streams+": "+172",
+      "Total": "7,605,108",
       "track_id": "6C1RD7YQVvt3YQj0CmuTeu",
       "artist_ids": [
         "4q3ewBCX7sLwd24euuV69X",
@@ -1122,230 +1426,108 @@
       ]
     },
     {
-      "Pos": "72",
+      "Pos": "92",
       "P+": "RE",
-      "Artist and Title": "Rawayana - Bienvenidos A La Tierra (w/ DannyLux)",
-      "Wks": "15",
-      "Pk": "20",
+      "Artist and Title": "Cardenales Del Exito - El Negrito Fullero",
+      "Wks": "23",
+      "Pk": "43",
       "(x?)": "",
-      "Streams": "62,563",
+      "Streams": "62,948",
       "Streams+": "",
-      "Total": "1,055,905",
-      "track_id": "4xDTwjCmUFh6P5fsiJdvwU",
+      "Total": "937,537",
+      "track_id": "0oiaSHMsgtACh1yx5B9GDf",
       "artist_ids": [
-        "2AbQwU2cuEGfD465wCXlg2",
-        "6ElqtIfQsAkEYypgfJIjeK"
+        "1ilPCPLdwKDEbCPtYJLpWv"
       ]
     },
     {
-      "Pos": "73",
-      "P+": "-18",
-      "Artist and Title": "Omar Courtz - L a k e n o s h i",
-      "Wks": "43",
-      "Pk": "7",
+      "Pos": "93",
+      "P+": "-37",
+      "Artist and Title": "Anuel AA - Tal Vez Un Ignorante Fui (w/ ROA)",
+      "Wks": "4",
+      "Pk": "12",
       "(x?)": "",
-      "Streams": "61,428",
-      "Streams+": "-6,447",
-      "Total": "4,294,038",
-      "track_id": "6OoYmAP9oZtBiSomWpDTWP",
+      "Streams": "62,823",
+      "Streams+": "-8,284",
+      "Total": "368,130",
+      "track_id": "3rU1WJzA8NNQjwZJGGVfsC",
+      "artist_ids": [
+        "2R21vXR83lH98kGeO99Y66",
+        "4cYbf45YbZptNISnhay0xH"
+      ]
+    },
+    {
+      "Pos": "94",
+      "P+": "+3",
+      "Artist and Title": "Oscar Maydon - Tu Boda (w/ Fuerza Regida)",
+      "Wks": "41",
+      "Pk": "41",
+      "(x?)": "",
+      "Streams": "62,335",
+      "Streams+": "+6,573",
+      "Total": "1,874,483",
+      "track_id": "1cOboCuWYI2osTOfolMRS6",
+      "artist_ids": [
+        "3l9G1G9MxH6DaRhwLklaf5",
+        "0ys2OFYzWYB5hRDLCsBqxt"
+      ]
+    },
+    {
+      "Pos": "95",
+      "P+": "-41",
+      "Artist and Title": "J Balvin - LA CANCIÓN (w/ Bad Bunny)",
+      "Wks": "249",
+      "Pk": "13",
+      "(x?)": "",
+      "Streams": "62,144",
+      "Streams+": "-9,363",
+      "Total": "13,273,579",
+      "track_id": "0fea68AdmYNygeTGI4RC18",
+      "artist_ids": [
+        "1vyhD5VmyZ7KMfW5gqLgo5",
+        "4q3ewBCX7sLwd24euuV69X"
+      ]
+    },
+    {
+      "Pos": "96",
+      "P+": "+10",
+      "Artist and Title": "Omar Courtz - SI ESTÁS CON ALGUIEN",
+      "Wks": "44",
+      "Pk": "5",
+      "(x?)": "",
+      "Streams": "62,103",
+      "Streams+": "+8,379",
+      "Total": "3,713,096",
+      "track_id": "7nyk5uxevcijIfl1FlJgmA",
       "artist_ids": [
         "3E12tRURRvPfHz0hAMCFYc"
       ]
     },
     {
-      "Pos": "74",
-      "P+": "+59",
-      "Artist and Title": "Boza - orióN (w/ ELENA ROSE)",
-      "Wks": "87",
-      "Pk": "35",
+      "Pos": "97",
+      "P+": "-37",
+      "Artist and Title": "Plan B - Candy",
+      "Wks": "83",
+      "Pk": "28",
       "(x?)": "",
-      "Streams": "61,315",
-      "Streams+": "+15,068",
-      "Total": "5,343,443",
-      "track_id": "4feh4Ak3ZJfC6ibxkNzlkE",
+      "Streams": "62,060",
+      "Streams+": "-5,743",
+      "Total": "4,021,741",
+      "track_id": "2ctjDCCg1wHoQSjIJ8p6U4",
       "artist_ids": [
-        "2NfSBtmWe7oPw1EmetJVso",
-        "0zO8yNnw5GQgutcIyXfGBY"
+        "2jSGzJw0ebJLu7OLVSOcBP"
       ]
     },
     {
-      "Pos": "75",
-      "P+": "-12",
-      "Artist and Title": "Bad Bunny - BAILE INoLVIDABLE",
-      "Wks": "102",
-      "Pk": "4",
-      "(x?)": "",
-      "Streams": "61,182",
-      "Streams+": "-2,749",
-      "Total": "10,911,941",
-      "track_id": "2lTm559tuIvatlT1u0JYG2",
-      "artist_ids": [
-        "4q3ewBCX7sLwd24euuV69X"
-      ]
-    },
-    {
-      "Pos": "76",
-      "P+": "+43",
-      "Artist and Title": "Alleh - una noche (w/ Yorghaki)",
-      "Wks": "102",
-      "Pk": "15",
-      "(x?)": "",
-      "Streams": "60,089",
-      "Streams+": "+10,522",
-      "Total": "7,007,828",
-      "track_id": "634CTghcuEDy2FXcTsLG5m",
-      "artist_ids": [
-        "3DeOmVSmpv7WknXoo1OS8p",
-        "4eq1q0o9XPyNq9RG3fNDD1"
-      ]
-    },
-    {
-      "Pos": "77",
-      "P+": "-12",
-      "Artist and Title": "BTS - Come Over",
-      "Wks": "27",
-      "Pk": "5",
-      "(x?)": "",
-      "Streams": "59,990",
-      "Streams+": "-3,519",
-      "Total": "1,986,768",
-      "track_id": "6uvw8GFIqdqaJ4Nr3kN8Rs",
-      "artist_ids": [
-        "3Nrfpe0tUJi4K4DXYWgMUX"
-      ]
-    },
-    {
-      "Pos": "78",
-      "P+": "RE",
-      "Artist and Title": "Rawayana - High (w/ Apache)",
-      "Wks": "68",
-      "Pk": "70",
-      "(x?)": "",
-      "Streams": "59,867",
-      "Streams+": "",
-      "Total": "2,374,517",
-      "track_id": "5KQVSvivJ89ZFAPdsLLtyq",
-      "artist_ids": [
-        "2AbQwU2cuEGfD465wCXlg2",
-        "2pvyE8W9RWESQxkyAWZqgY"
-      ]
-    },
-    {
-      "Pos": "79",
-      "P+": "+10",
-      "Artist and Title": "Bad Bunny - KLOuFRENS",
-      "Wks": "102",
-      "Pk": "10",
-      "(x?)": "",
-      "Streams": "59,776",
-      "Streams+": "+5,342",
-      "Total": "9,468,249",
-      "track_id": "4MUrUT38U98olfnyzMBCzm",
-      "artist_ids": [
-        "4q3ewBCX7sLwd24euuV69X"
-      ]
-    },
-    {
-      "Pos": "80",
-      "P+": "-3",
-      "Artist and Title": "Feid - LUNA (w/ ATL Jacob)",
-      "Wks": "159",
-      "Pk": "1",
-      "(x?)": "(x20)",
-      "Streams": "59,406",
-      "Streams+": "+2,818",
-      "Total": "18,911,891",
-      "track_id": "7bywjHOc0wSjGGbj04XbVi",
-      "artist_ids": [
-        "2LRoIwlKmHjgvigdNGBHNo",
-        "7jAs1uPnpfNmT6e5qtEPxq"
-      ]
-    },
-    {
-      "Pos": "81",
-      "P+": "RE",
-      "Artist and Title": "Rawayana - Playa Pantaleta",
-      "Wks": "15",
-      "Pk": "22",
-      "(x?)": "",
-      "Streams": "59,008",
-      "Streams+": "",
-      "Total": "979,255",
-      "track_id": "3Eu6LVgWHm3iristXeOjWf",
-      "artist_ids": [
-        "2AbQwU2cuEGfD465wCXlg2"
-      ]
-    },
-    {
-      "Pos": "82",
-      "P+": "-13",
-      "Artist and Title": "Quevedo - Columbia",
-      "Wks": "149",
-      "Pk": "1",
-      "(x?)": "(x8)",
-      "Streams": "58,877",
-      "Streams+": "-1,762",
-      "Total": "10,582,375",
-      "track_id": "6XbtvPmIpyCbjuT0e8cQtp",
-      "artist_ids": [
-        "52iwsT98xCoGgiGntTiR7K"
-      ]
-    },
-    {
-      "Pos": "83",
-      "P+": "+63",
-      "Artist and Title": "Alleh - BISOHTIK (en tu voz)",
-      "Wks": "2",
-      "Pk": "83",
-      "(x?)": "",
-      "Streams": "58,522",
-      "Streams+": "+14,077",
-      "Total": "102,967",
-      "track_id": "4nooNSAr2vxeb05MD4cBsy",
-      "artist_ids": [
-        "3DeOmVSmpv7WknXoo1OS8p"
-      ]
-    },
-    {
-      "Pos": "84",
-      "P+": "+8",
-      "Artist and Title": "Fuerza Regida - EXCESOS",
-      "Wks": "29",
-      "Pk": "81",
-      "(x?)": "",
-      "Streams": "57,930",
-      "Streams+": "+4,444",
-      "Total": "1,160,151",
-      "track_id": "6UtWwuheJr5LLDeVypPNx7",
-      "artist_ids": [
-        "0ys2OFYzWYB5hRDLCsBqxt"
-      ]
-    },
-    {
-      "Pos": "85",
-      "P+": "RE",
-      "Artist and Title": "Rawayana - Soltero",
-      "Wks": "14",
-      "Pk": "13",
-      "(x?)": "",
-      "Streams": "57,683",
-      "Streams+": "",
-      "Total": "1,030,793",
-      "track_id": "7tVRrUDjiGcyBpdvGPCid8",
-      "artist_ids": [
-        "2AbQwU2cuEGfD465wCXlg2"
-      ]
-    },
-    {
-      "Pos": "86",
+      "Pos": "98",
       "P+": "-12",
       "Artist and Title": "Omar Courtz - Q U E V A S H A C E R H O Y ? (w/ De La Rose)",
-      "Wks": "117",
+      "Wks": "118",
       "Pk": "1",
       "(x?)": "(x3)",
-      "Streams": "57,506",
-      "Streams+": "-1,133",
-      "Total": "11,170,529",
+      "Streams": "61,028",
+      "Streams+": "+3,522",
+      "Total": "11,231,557",
       "track_id": "0Sr7ssScx54yxdM2ols7nW",
       "artist_ids": [
         "3E12tRURRvPfHz0hAMCFYc",
@@ -1353,94 +1535,293 @@
       ]
     },
     {
-      "Pos": "87",
-      "P+": "-26",
-      "Artist and Title": "BTS - Body to Body",
-      "Wks": "39",
-      "Pk": "3",
-      "(x?)": "(x1)",
-      "Streams": "57,496",
-      "Streams+": "-6,602",
-      "Total": "3,634,543",
-      "track_id": "2rKkfc4VZ74FQDc1FF1Zo6",
+      "Pos": "99",
+      "P+": "+19",
+      "Artist and Title": "Danny Ocean - Imagínate (w/ Kapo)",
+      "Wks": "111",
+      "Pk": "7",
+      "(x?)": "",
+      "Streams": "60,341",
+      "Streams+": "+8,941",
+      "Total": "10,959,445",
+      "track_id": "4zbEItKoaRId1vRZkoO0Uh",
       "artist_ids": [
-        "3Nrfpe0tUJi4K4DXYWgMUX"
+        "5H1nN1SzW0qNeUEZvuXjAj",
+        "3UTF2no3muGdiFXVujl94i"
       ]
     },
     {
-      "Pos": "88",
-      "P+": "+14",
-      "Artist and Title": "ROA - ETA - RMX (w/ De La Rose, Luar La L, Yan Block, Omar Courtz)",
-      "Wks": "106",
-      "Pk": "14",
+      "Pos": "100",
+      "P+": "-15",
+      "Artist and Title": "Rawayana - Soltero",
+      "Wks": "15",
+      "Pk": "13",
       "(x?)": "",
-      "Streams": "57,098",
-      "Streams+": "+5,076",
-      "Total": "7,853,366",
-      "track_id": "3YrTrs2hJbLklaBdhr4TrH",
+      "Streams": "60,272",
+      "Streams+": "+2,589",
+      "Total": "1,091,065",
+      "track_id": "7tVRrUDjiGcyBpdvGPCid8",
       "artist_ids": [
-        "4cYbf45YbZptNISnhay0xH",
+        "2AbQwU2cuEGfD465wCXlg2"
+      ]
+    },
+    {
+      "Pos": "101",
+      "P+": "+20",
+      "Artist and Title": "Beéle - mi refe (w/ Ovy On The Drums)",
+      "Wks": "107",
+      "Pk": "2",
+      "(x?)": "(x8)",
+      "Streams": "60,071",
+      "Streams+": "+9,018",
+      "Total": "14,102,611",
+      "track_id": "4zhk2RS2EZODmBW6il55Qj",
+      "artist_ids": [
+        "7a0XAaPaK2aDSqa8p3QnC7",
+        "3m5qlPf2OkihLz3dRYnkPA"
+      ]
+    },
+    {
+      "Pos": "102",
+      "P+": "RE",
+      "Artist and Title": "Maracaibo 15 - Amigo",
+      "Wks": "24",
+      "Pk": "34",
+      "(x?)": "",
+      "Streams": "59,537",
+      "Streams+": "",
+      "Total": "978,433",
+      "track_id": "5XrIdN0TE6fKYVDOTbQX3Q",
+      "artist_ids": [
+        "1V6FooKFiokndcPHKJ4Tmz"
+      ]
+    },
+    {
+      "Pos": "103",
+      "P+": "-23",
+      "Artist and Title": "Feid - LUNA (w/ ATL Jacob)",
+      "Wks": "160",
+      "Pk": "1",
+      "(x?)": "(x20)",
+      "Streams": "59,510",
+      "Streams+": "+104",
+      "Total": "18,971,401",
+      "track_id": "7bywjHOc0wSjGGbj04XbVi",
+      "artist_ids": [
+        "2LRoIwlKmHjgvigdNGBHNo",
+        "7jAs1uPnpfNmT6e5qtEPxq"
+      ]
+    },
+    {
+      "Pos": "104",
+      "P+": "+33",
+      "Artist and Title": "Frankie Ruiz - Tu Con El",
+      "Wks": "42",
+      "Pk": "104",
+      "(x?)": "",
+      "Streams": "59,448",
+      "Streams+": "+10,884",
+      "Total": "1,605,912",
+      "track_id": "6cHHrFD3fmBG9MR3k8kvep",
+      "artist_ids": [
+        "4dLvccxeQIM5u80Ri0u9OV"
+      ]
+    },
+    {
+      "Pos": "105",
+      "P+": "-10",
+      "Artist and Title": "De La Rose - NUBES (w/ Omar Courtz)",
+      "Wks": "90",
+      "Pk": "8",
+      "(x?)": "",
+      "Streams": "58,569",
+      "Streams+": "+2,637",
+      "Total": "6,984,490",
+      "track_id": "31we7ZzWdSBEOKs5Ln6QVF",
+      "artist_ids": [
         "54seKvtsZauR1iauN0ptpo",
-        "4axKuDPr6WKcDCyh8vueTY",
-        "6TKygPpVT29oGUogu4J9Ec",
         "3E12tRURRvPfHz0hAMCFYc"
       ]
     },
     {
-      "Pos": "89",
-      "P+": "-19",
-      "Artist and Title": "Jay Wheeler - Fuga",
-      "Wks": "29",
-      "Pk": "6",
+      "Pos": "106",
+      "P+": "-40",
+      "Artist and Title": "Anuel AA - Se Toco El T#tito Con Mi Gl*ck",
+      "Wks": "5",
+      "Pk": "10",
       "(x?)": "",
-      "Streams": "56,959",
-      "Streams+": "-3,214",
-      "Total": "2,225,906",
-      "track_id": "1nsSptqJG7xzP6vDgeoJ41",
-      "artist_ids": [
-        "2cPqdH7XMvwaBJEVjheH8g"
-      ]
-    },
-    {
-      "Pos": "90",
-      "P+": "-17",
-      "Artist and Title": "BTS - Hooligan",
-      "Wks": "39",
-      "Pk": "4",
-      "(x?)": "",
-      "Streams": "56,257",
-      "Streams+": "-2,731",
-      "Total": "3,540,845",
-      "track_id": "20dAJsyno9ZoBLJtqgQnUI",
-      "artist_ids": [
-        "3Nrfpe0tUJi4K4DXYWgMUX"
-      ]
-    },
-    {
-      "Pos": "91",
-      "P+": "-43",
-      "Artist and Title": "Anuel AA - Odio Cuando Te Vas",
-      "Wks": "3",
-      "Pk": "17",
-      "(x?)": "",
-      "Streams": "56,192",
-      "Streams+": "-14,611",
-      "Total": "238,987",
-      "track_id": "47MXyoq9LJivP6rZ3grgDQ",
+      "Streams": "58,170",
+      "Streams+": "-6,135",
+      "Total": "431,114",
+      "track_id": "1LUCL6kxvKLeg5DHVJuOBJ",
       "artist_ids": [
         "2R21vXR83lH98kGeO99Y66"
       ]
     },
     {
-      "Pos": "92",
+      "Pos": "107",
+      "P+": "+5",
+      "Artist and Title": "Yandel - Encantadora",
+      "Wks": "105",
+      "Pk": "33",
+      "(x?)": "",
+      "Streams": "58,010",
+      "Streams+": "+5,903",
+      "Total": "4,680,998",
+      "track_id": "7LABrQFfRYcZUqUwng0Heb",
+      "artist_ids": [
+        "0eHQ9o50hj6ZDNBt6Ys1sD"
+      ]
+    },
+    {
+      "Pos": "108",
+      "P+": "RE",
+      "Artist and Title": "Cardenales Del Exito - Mi Nostalgia",
+      "Wks": "8",
+      "Pk": "71",
+      "(x?)": "",
+      "Streams": "57,999",
+      "Streams+": "",
+      "Total": "374,780",
+      "track_id": "77QDkt8AxRhKlbTCzrf5fV",
+      "artist_ids": [
+        "1ilPCPLdwKDEbCPtYJLpWv"
+      ]
+    },
+    {
+      "Pos": "109",
+      "P+": "+64",
+      "Artist and Title": "Ryan Castro - LA VILLA (w/ Kapo, Gangsta)",
+      "Wks": "53",
+      "Pk": "8",
+      "(x?)": "",
+      "Streams": "57,804",
+      "Streams+": "+13,648",
+      "Total": "3,842,971",
+      "track_id": "2ZyrAym0sRLwt4PhGotHuI",
+      "artist_ids": [
+        "7j6DKwmjbxvpQO8h914uEz",
+        "3UTF2no3muGdiFXVujl94i",
+        "5ayJu41CsIbLfnMldF6bj3"
+      ]
+    },
+    {
+      "Pos": "110",
+      "P+": "-1",
+      "Artist and Title": "Bad Bunny - NO ME QUIERO CASAR",
+      "Wks": "159",
+      "Pk": "20",
+      "(x?)": "",
+      "Streams": "57,484",
+      "Streams+": "+4,673",
+      "Total": "7,558,894",
+      "track_id": "39L3LdlHS3gqB62HPWaJRg",
+      "artist_ids": [
+        "4q3ewBCX7sLwd24euuV69X"
+      ]
+    },
+    {
+      "Pos": "111",
+      "P+": "-27",
+      "Artist and Title": "Fuerza Regida - EXCESOS",
+      "Wks": "30",
+      "Pk": "81",
+      "(x?)": "",
+      "Streams": "57,316",
+      "Streams+": "-614",
+      "Total": "1,217,467",
+      "track_id": "6UtWwuheJr5LLDeVypPNx7",
+      "artist_ids": [
+        "0ys2OFYzWYB5hRDLCsBqxt"
+      ]
+    },
+    {
+      "Pos": "112",
+      "P+": "-35",
+      "Artist and Title": "BTS - Come Over",
+      "Wks": "28",
+      "Pk": "5",
+      "(x?)": "",
+      "Streams": "57,241",
+      "Streams+": "-2,749",
+      "Total": "2,044,009",
+      "track_id": "6uvw8GFIqdqaJ4Nr3kN8Rs",
+      "artist_ids": [
+        "3Nrfpe0tUJi4K4DXYWgMUX"
+      ]
+    },
+    {
+      "Pos": "113",
+      "P+": "NEW",
+      "Artist and Title": "Feid - LOS TUYOS SI (w/ Alvaro Diaz)",
+      "Wks": "1",
+      "Pk": "113",
+      "(x?)": "",
+      "Streams": "57,158",
+      "Streams+": "",
+      "Total": "57,158",
+      "track_id": "3FOGV1d0K10jfUOoBgJUQw",
+      "artist_ids": [
+        "2LRoIwlKmHjgvigdNGBHNo",
+        "5J7rXWjtn5HzUkJ4Jet8Fr"
+      ]
+    },
+    {
+      "Pos": "114",
+      "P+": "+21",
+      "Artist and Title": "ARIA VEGA - CHÉVERE (premium_remix) (w/ Ryan Castro)",
+      "Wks": "45",
+      "Pk": "30",
+      "(x?)": "",
+      "Streams": "57,089",
+      "Streams+": "+8,369",
+      "Total": "2,730,839",
+      "track_id": "3CBEVPwR3kUXDoTx1lqFUQ",
+      "artist_ids": [
+        "3e9aKKEgSOjIQS9gv2Nr1X",
+        "7j6DKwmjbxvpQO8h914uEz"
+      ]
+    },
+    {
+      "Pos": "115",
+      "P+": "+14",
+      "Artist and Title": "Bad Bunny - DtMF",
+      "Wks": "103",
+      "Pk": "1",
+      "(x?)": "(x1)",
+      "Streams": "57,001",
+      "Streams+": "+7,022",
+      "Total": "9,709,781",
+      "track_id": "3sK8wGT43QFpWrvNQsrQya",
+      "artist_ids": [
+        "4q3ewBCX7sLwd24euuV69X"
+      ]
+    },
+    {
+      "Pos": "116",
+      "P+": "-16",
+      "Artist and Title": "Rawayana - La Noche Que No Había Uber",
+      "Wks": "15",
+      "Pk": "21",
+      "(x?)": "",
+      "Streams": "56,632",
+      "Streams+": "+1,171",
+      "Total": "958,347",
+      "track_id": "6gsBuViHBcCL3QNUanB5qy",
+      "artist_ids": [
+        "2AbQwU2cuEGfD465wCXlg2"
+      ]
+    },
+    {
+      "Pos": "117",
       "P+": "-25",
       "Artist and Title": "Køddy G - Hagalo (w/ Frvnz_la_F, Pty Audio, COLVISION COMPANY)",
-      "Wks": "12",
+      "Wks": "13",
       "Pk": "24",
       "(x?)": "",
-      "Streams": "56,104",
-      "Streams+": "-5,745",
-      "Total": "679,837",
+      "Streams": "56,147",
+      "Streams+": "+43",
+      "Total": "735,984",
       "track_id": "2uSSMgA8oCq7LkvvJWczSV",
       "artist_ids": [
         "4N1uqOIvymj2CbBSH33cks",
@@ -1450,108 +1831,30 @@
       ]
     },
     {
-      "Pos": "93",
-      "P+": "-35",
-      "Artist and Title": "Omar Courtz - M U S A E L E V Á",
-      "Wks": "116",
-      "Pk": "26",
-      "(x?)": "",
-      "Streams": "56,024",
-      "Streams+": "-9,125",
-      "Total": "6,115,819",
-      "track_id": "7vPsviPvbWsFd9VuftF5JT",
-      "artist_ids": [
-        "3E12tRURRvPfHz0hAMCFYc"
-      ]
-    },
-    {
-      "Pos": "94",
-      "P+": "-28",
-      "Artist and Title": "Ele A El Dominio - Hace Mucho Tiempo",
-      "Wks": "18",
-      "Pk": "35",
-      "(x?)": "",
-      "Streams": "55,987",
-      "Streams+": "-6,655",
-      "Total": "961,446",
-      "track_id": "3eIvjtwoYC16ElxYE6ph7J",
-      "artist_ids": [
-        "4SzD0wClEg9NKVJZbCRFqS"
-      ]
-    },
-    {
-      "Pos": "95",
-      "P+": "-15",
-      "Artist and Title": "De La Rose - NUBES (w/ Omar Courtz)",
-      "Wks": "89",
-      "Pk": "8",
-      "(x?)": "",
-      "Streams": "55,932",
-      "Streams+": "-142",
-      "Total": "6,925,921",
-      "track_id": "31we7ZzWdSBEOKs5Ln6QVF",
-      "artist_ids": [
-        "54seKvtsZauR1iauN0ptpo",
-        "3E12tRURRvPfHz0hAMCFYc"
-      ]
-    },
-    {
-      "Pos": "96",
+      "Pos": "118",
       "P+": "RE",
-      "Artist and Title": "Greeicy - Solecito Vení (w/ Rawayana)",
-      "Wks": "6",
-      "Pk": "68",
+      "Artist and Title": "Cardenales Del Exito - Son Mis Deseos",
+      "Wks": "15",
+      "Pk": "51",
       "(x?)": "",
-      "Streams": "55,815",
+      "Streams": "56,035",
       "Streams+": "",
-      "Total": "315,209",
-      "track_id": "6Ue84aBdSKDtyA493wcVfD",
+      "Total": "573,760",
+      "track_id": "6H1MQpCVkkwWPqBKxd8JGC",
       "artist_ids": [
-        "5dbaLmK5SHLLg8Z4CcTJpX",
-        "2AbQwU2cuEGfD465wCXlg2"
+        "1ilPCPLdwKDEbCPtYJLpWv"
       ]
     },
     {
-      "Pos": "97",
-      "P+": "-19",
-      "Artist and Title": "Oscar Maydon - Tu Boda (w/ Fuerza Regida)",
-      "Wks": "40",
-      "Pk": "41",
-      "(x?)": "",
-      "Streams": "55,762",
-      "Streams+": "-478",
-      "Total": "1,812,148",
-      "track_id": "1cOboCuWYI2osTOfolMRS6",
-      "artist_ids": [
-        "3l9G1G9MxH6DaRhwLklaf5",
-        "0ys2OFYzWYB5hRDLCsBqxt"
-      ]
-    },
-    {
-      "Pos": "98",
-      "P+": "-44",
-      "Artist and Title": "Anuel AA - Drogas y Depresion",
-      "Wks": "3",
-      "Pk": "19",
-      "(x?)": "",
-      "Streams": "55,565",
-      "Streams+": "-12,674",
-      "Total": "231,743",
-      "track_id": "0wzp82UN0YQMpEvgAXIGvX",
-      "artist_ids": [
-        "2R21vXR83lH98kGeO99Y66"
-      ]
-    },
-    {
-      "Pos": "99",
-      "P+": "-31",
+      "Pos": "119",
+      "P+": "-20",
       "Artist and Title": "Marc Seguí - Tiroteo - Remix (w/ Rauw Alejandro, Pol Granch)",
-      "Wks": "185",
+      "Wks": "186",
       "Pk": "36",
       "(x?)": "",
-      "Streams": "55,525",
-      "Streams+": "-6,086",
-      "Total": "7,323,138",
+      "Streams": "56,027",
+      "Streams+": "+502",
+      "Total": "7,379,165",
       "track_id": "4OwhwvKESFtuu06dTgct7i",
       "artist_ids": [
         "5FQ8tBUtIamA2hRtatrYUF",
@@ -1560,481 +1863,30 @@
       ]
     },
     {
-      "Pos": "100",
-      "P+": "RE",
-      "Artist and Title": "Rawayana - La Noche Que No Había Uber",
-      "Wks": "14",
-      "Pk": "21",
-      "(x?)": "",
-      "Streams": "55,461",
-      "Streams+": "",
-      "Total": "901,715",
-      "track_id": "6gsBuViHBcCL3QNUanB5qy",
-      "artist_ids": [
-        "2AbQwU2cuEGfD465wCXlg2"
-      ]
-    },
-    {
-      "Pos": "101",
-      "P+": "-19",
-      "Artist and Title": "Lucho RK - VAMOS PALLÁ (w/ Alleh)",
-      "Wks": "9",
-      "Pk": "82",
-      "(x?)": "",
-      "Streams": "55,143",
-      "Streams+": "-646",
-      "Total": "380,417",
-      "track_id": "4knOtGLKWSM0Nzcr0StpuK",
-      "artist_ids": [
-        "1y6tVxTqgNfqxTayfohSKJ",
-        "3DeOmVSmpv7WknXoo1OS8p"
-      ]
-    },
-    {
-      "Pos": "102",
-      "P+": "-31",
-      "Artist and Title": "KAROL G - Culpables (w/ Anuel AA)",
-      "Wks": "4",
-      "Pk": "54",
-      "(x?)": "",
-      "Streams": "54,938",
-      "Streams+": "-4,522",
-      "Total": "223,013",
-      "track_id": "6q8Lb50EtqNeeJXXe8mMAH",
-      "artist_ids": [
-        "790FomKkXshlbRYZFtlgla",
-        "2R21vXR83lH98kGeO99Y66"
-      ]
-    },
-    {
-      "Pos": "103",
-      "P+": "RE",
-      "Artist and Title": "Rawayana - Conga",
-      "Wks": "8",
-      "Pk": "59",
-      "(x?)": "",
-      "Streams": "54,727",
-      "Streams+": "",
-      "Total": "492,484",
-      "track_id": "0UEC4rkIvJrltplfWyJolT",
-      "artist_ids": [
-        "2AbQwU2cuEGfD465wCXlg2"
-      ]
-    },
-    {
-      "Pos": "104",
-      "P+": "-21",
-      "Artist and Title": "JHAYCO - No Me Conoce - Remix (w/ J Balvin, Bad Bunny)",
-      "Wks": "198",
-      "Pk": "48",
-      "(x?)": "",
-      "Streams": "54,108",
-      "Streams+": "-1,656",
-      "Total": "8,026,233",
-      "track_id": "2beS6dD5rovBxSA1zYoSHR",
-      "artist_ids": [
-        "6nVcHLIgY5pE2YCl8ubca1",
-        "1vyhD5VmyZ7KMfW5gqLgo5",
-        "4q3ewBCX7sLwd24euuV69X"
-      ]
-    },
-    {
-      "Pos": "105",
-      "P+": "-5",
-      "Artist and Title": "Adolescent's Orquesta - Virgen",
-      "Wks": "107",
-      "Pk": "48",
-      "(x?)": "",
-      "Streams": "53,959",
-      "Streams+": "+1,518",
-      "Total": "3,668,045",
-      "track_id": "5HCGrYR7g9u2X9Ju83yQLm",
-      "artist_ids": [
-        "70nxnxEqDQIEWneRjg2Q4O"
-      ]
-    },
-    {
-      "Pos": "106",
-      "P+": "-7",
-      "Artist and Title": "Omar Courtz - SI ESTÁS CON ALGUIEN",
-      "Wks": "43",
-      "Pk": "5",
-      "(x?)": "",
-      "Streams": "53,724",
-      "Streams+": "+1,213",
-      "Total": "3,650,993",
-      "track_id": "7nyk5uxevcijIfl1FlJgmA",
-      "artist_ids": [
-        "3E12tRURRvPfHz0hAMCFYc"
-      ]
-    },
-    {
-      "Pos": "107",
-      "P+": "-32",
-      "Artist and Title": "BTS - 2.0",
-      "Wks": "39",
-      "Pk": "7",
-      "(x?)": "",
-      "Streams": "53,464",
-      "Streams+": "-3,943",
-      "Total": "3,420,860",
-      "track_id": "3bmpXHVie1GTy37OkXJ7Vc",
-      "artist_ids": [
-        "3Nrfpe0tUJi4K4DXYWgMUX"
-      ]
-    },
-    {
-      "Pos": "108",
-      "P+": "-32",
-      "Artist and Title": "BTS - they don’t know ’bout us",
-      "Wks": "39",
-      "Pk": "12",
-      "(x?)": "",
-      "Streams": "52,858",
-      "Streams+": "-4,054",
-      "Total": "3,215,334",
-      "track_id": "0b61A7v9agI08BG21jJPQ9",
-      "artist_ids": [
-        "3Nrfpe0tUJi4K4DXYWgMUX"
-      ]
-    },
-    {
-      "Pos": "109",
-      "P+": "-11",
-      "Artist and Title": "Bad Bunny - NO ME QUIERO CASAR",
-      "Wks": "158",
-      "Pk": "20",
-      "(x?)": "",
-      "Streams": "52,811",
-      "Streams+": "+245",
-      "Total": "7,501,410",
-      "track_id": "39L3LdlHS3gqB62HPWaJRg",
-      "artist_ids": [
-        "4q3ewBCX7sLwd24euuV69X"
-      ]
-    },
-    {
-      "Pos": "110",
-      "P+": "-23",
-      "Artist and Title": "Køddy G - Bachateo (w/ COLVISION COMPANY, Pty Audio, Frvnz_la_F)",
-      "Wks": "10",
-      "Pk": "50",
-      "(x?)": "",
-      "Streams": "52,514",
-      "Streams+": "-2,005",
-      "Total": "495,506",
-      "track_id": "2uxr0pjA4XuAhprkOqPyNe",
-      "artist_ids": [
-        "4N1uqOIvymj2CbBSH33cks",
-        "2Tezebe9huIrSi15tUM6gE",
-        "6DkH4Ke70caDBhPODwoL7p",
-        "0kSMX4Vqm3seoW1nxD8efk"
-      ]
-    },
-    {
-      "Pos": "111",
-      "P+": "-25",
-      "Artist and Title": "Brytiago - Estoy Pa' Ti",
-      "Wks": "17",
-      "Pk": "8",
-      "(x?)": "",
-      "Streams": "52,216",
-      "Streams+": "-2,367",
-      "Total": "1,128,486",
-      "track_id": "4KYEVjuYfB2qaA5paEB4kn",
-      "artist_ids": [
-        "00XhexlJEXQstHimpZN910"
-      ]
-    },
-    {
-      "Pos": "112",
-      "P+": "+30",
-      "Artist and Title": "Yandel - Encantadora",
-      "Wks": "104",
-      "Pk": "33",
-      "(x?)": "",
-      "Streams": "52,107",
-      "Streams+": "+6,900",
-      "Total": "4,622,988",
-      "track_id": "7LABrQFfRYcZUqUwng0Heb",
-      "artist_ids": [
-        "0eHQ9o50hj6ZDNBt6Ys1sD"
-      ]
-    },
-    {
-      "Pos": "113",
-      "P+": "-8",
-      "Artist and Title": "Plan B - Fanatica Sensual",
-      "Wks": "68",
-      "Pk": "73",
-      "(x?)": "",
-      "Streams": "51,964",
-      "Streams+": "+298",
-      "Total": "2,896,530",
-      "track_id": "1DrDfpOx4P4LMxFhtOmeyD",
-      "artist_ids": [
-        "2jSGzJw0ebJLu7OLVSOcBP"
-      ]
-    },
-    {
-      "Pos": "114",
-      "P+": "-4",
-      "Artist and Title": "Yan Block - Yo sé (w/ TORRRES)",
-      "Wks": "115",
-      "Pk": "16",
-      "(x?)": "",
-      "Streams": "51,918",
-      "Streams+": "+854",
-      "Total": "9,542,151",
-      "track_id": "5DdLSEyKh8zgCrJq2hFj92",
-      "artist_ids": [
-        "6TKygPpVT29oGUogu4J9Ec",
-        "34PYzJSu4DHKEyhdBfsn0E"
-      ]
-    },
-    {
-      "Pos": "115",
-      "P+": "+72",
-      "Artist and Title": "Danny Ocean - Corazón",
-      "Wks": "67",
-      "Pk": "12",
-      "(x?)": "",
-      "Streams": "51,850",
-      "Streams+": "+11,914",
-      "Total": "4,722,729",
-      "track_id": "2339UOI2SU3L1nJtUnx0GF",
-      "artist_ids": [
-        "5H1nN1SzW0qNeUEZvuXjAj"
-      ]
-    },
-    {
-      "Pos": "116",
-      "P+": "-25",
-      "Artist and Title": "Tainy - MOJABI GHOST (w/ Bad Bunny)",
-      "Wks": "181",
-      "Pk": "1",
-      "(x?)": "(x1)",
-      "Streams": "51,849",
-      "Streams+": "-2,021",
-      "Total": "8,692,746",
-      "track_id": "46YjJXVXWHlQ21odKktg5e",
-      "artist_ids": [
-        "0GM7qgcRCORpGnfcN2tCiB",
-        "4q3ewBCX7sLwd24euuV69X"
-      ]
-    },
-    {
-      "Pos": "117",
-      "P+": "-11",
-      "Artist and Title": "Yan Block - 111",
-      "Wks": "95",
-      "Pk": "9",
-      "(x?)": "",
-      "Streams": "51,446",
-      "Streams+": "-129",
-      "Total": "7,739,124",
-      "track_id": "2SPBFiD8iITb8CKJGz1TEQ",
-      "artist_ids": [
-        "6TKygPpVT29oGUogu4J9Ec"
-      ]
-    },
-    {
-      "Pos": "118",
-      "P+": "+32",
-      "Artist and Title": "Danny Ocean - Imagínate (w/ Kapo)",
-      "Wks": "110",
-      "Pk": "7",
-      "(x?)": "",
-      "Streams": "51,400",
-      "Streams+": "+7,247",
-      "Total": "10,899,104",
-      "track_id": "4zbEItKoaRId1vRZkoO0Uh",
-      "artist_ids": [
-        "5H1nN1SzW0qNeUEZvuXjAj",
-        "3UTF2no3muGdiFXVujl94i"
-      ]
-    },
-    {
-      "Pos": "119",
-      "P+": "-8",
-      "Artist and Title": "Gran Coquivacoa - Sin Rencor (w/ El Binomio De Oro)",
-      "Wks": "5",
-      "Pk": "88",
-      "(x?)": "",
-      "Streams": "51,191",
-      "Streams+": "+140",
-      "Total": "234,753",
-      "track_id": "1Sgeoxy1AifzaPrbxpQWor",
-      "artist_ids": [
-        "0D8yIOlFPxp7OL6n6UzJ38",
-        "3UAKLTcX8CgkxCHPEM4Arn"
-      ]
-    },
-    {
       "Pos": "120",
-      "P+": "-19",
-      "Artist and Title": "Cardenales Del Exito - Mi Ranchito",
-      "Wks": "39",
-      "Pk": "13",
+      "P+": "RE",
+      "Artist and Title": "Rincon Morales - Orinoco",
+      "Wks": "23",
+      "Pk": "35",
       "(x?)": "",
-      "Streams": "51,179",
-      "Streams+": "-1,223",
-      "Total": "1,840,564",
-      "track_id": "2XmQZfSx6TietDGoE7ng1K",
+      "Streams": "55,970",
+      "Streams+": "",
+      "Total": "1,001,308",
+      "track_id": "09Xl4tfNJ9DQU8RkCRfOxT",
       "artist_ids": [
-        "1ilPCPLdwKDEbCPtYJLpWv"
+        "6aU7Kf1AfMuovF2uzuxQaX"
       ]
     },
     {
       "Pos": "121",
-      "P+": "-6",
-      "Artist and Title": "Beéle - mi refe (w/ Ovy On The Drums)",
-      "Wks": "106",
-      "Pk": "2",
-      "(x?)": "(x8)",
-      "Streams": "51,053",
-      "Streams+": "+767",
-      "Total": "14,042,540",
-      "track_id": "4zhk2RS2EZODmBW6il55Qj",
-      "artist_ids": [
-        "7a0XAaPaK2aDSqa8p3QnC7",
-        "3m5qlPf2OkihLz3dRYnkPA"
-      ]
-    },
-    {
-      "Pos": "122",
-      "P+": "-15",
-      "Artist and Title": "Alleh - FANTÁSTICO (se siente bien)",
-      "Wks": "2",
-      "Pk": "107",
-      "(x?)": "",
-      "Streams": "50,568",
-      "Streams+": "-908",
-      "Total": "102,044",
-      "track_id": "27hs3UGmpLpNrANljXquTY",
-      "artist_ids": [
-        "3DeOmVSmpv7WknXoo1OS8p"
-      ]
-    },
-    {
-      "Pos": "123",
-      "P+": "-30",
-      "Artist and Title": "BTS - Like Animals",
-      "Wks": "39",
-      "Pk": "10",
-      "(x?)": "",
-      "Streams": "50,334",
-      "Streams+": "-3,080",
-      "Total": "3,174,169",
-      "track_id": "2IFND3phjzIG1RcPnHh2hP",
-      "artist_ids": [
-        "3Nrfpe0tUJi4K4DXYWgMUX"
-      ]
-    },
-    {
-      "Pos": "124",
-      "P+": "-39",
-      "Artist and Title": "Yan Block - 444 (w/ Panda Black)",
-      "Wks": "131",
-      "Pk": "14",
-      "(x?)": "",
-      "Streams": "50,325",
-      "Streams+": "-4,398",
-      "Total": "9,469,963",
-      "track_id": "1o4xkdBe0RjSf2u6VXi4OI",
-      "artist_ids": [
-        "6TKygPpVT29oGUogu4J9Ec",
-        "1QcutbFtA6u8A2ZFTZuLSL"
-      ]
-    },
-    {
-      "Pos": "125",
-      "P+": "-37",
-      "Artist and Title": "Don Omar - Dile",
-      "Wks": "239",
-      "Pk": "41",
-      "(x?)": "",
-      "Streams": "50,137",
-      "Streams+": "-4,345",
-      "Total": "8,665,404",
-      "track_id": "69Ej1xrGjOcHvIMtMKxK0G",
-      "artist_ids": [
-        "33ScadVnbm2X8kkUqOkC6Z"
-      ]
-    },
-    {
-      "Pos": "126",
-      "P+": "-31",
-      "Artist and Title": "BTS - FYA",
-      "Wks": "39",
-      "Pk": "7",
-      "(x?)": "",
-      "Streams": "50,033",
-      "Streams+": "-3,227",
-      "Total": "3,227,060",
-      "track_id": "0KmrKOdScRDVYwWS8hkkdv",
-      "artist_ids": [
-        "3Nrfpe0tUJi4K4DXYWgMUX"
-      ]
-    },
-    {
-      "Pos": "127",
-      "P+": "-6",
-      "Artist and Title": "Rauw Alejandro - Khé? (w/ Romeo Santos)",
-      "Wks": "107",
-      "Pk": "1",
-      "(x?)": "(x3)",
-      "Streams": "50,030",
-      "Streams+": "+917",
-      "Total": "8,996,849",
-      "track_id": "1YYfyJ2yCvGFCxwjsIqEK9",
-      "artist_ids": [
-        "1mcTU81TzQhprhouKaTkpq",
-        "5lwmRuXgjX8xIwlnauTZIP"
-      ]
-    },
-    {
-      "Pos": "128",
-      "P+": "-44",
-      "Artist and Title": "Blessd - MERO TOTE (w/ De La Rose, Los Money Makers)",
-      "Wks": "26",
-      "Pk": "40",
-      "(x?)": "",
-      "Streams": "50,012",
-      "Streams+": "-4,867",
-      "Total": "1,301,479",
-      "track_id": "26wRv00loYD9urTl85LFbI",
-      "artist_ids": [
-        "1TA5sGRlKUJXBN4ZyJuDIX",
-        "54seKvtsZauR1iauN0ptpo",
-        "3xqON5f18PRtZ7jqPIXOHx"
-      ]
-    },
-    {
-      "Pos": "129",
-      "P+": "-50",
-      "Artist and Title": "Bad Bunny - DtMF",
-      "Wks": "102",
-      "Pk": "1",
-      "(x?)": "(x1)",
-      "Streams": "49,979",
-      "Streams+": "-6,144",
-      "Total": "9,652,780",
-      "track_id": "3sK8wGT43QFpWrvNQsrQya",
-      "artist_ids": [
-        "4q3ewBCX7sLwd24euuV69X"
-      ]
-    },
-    {
-      "Pos": "130",
-      "P+": "-34",
+      "P+": "+9",
       "Artist and Title": "Maluma - Cuatro Babys (w/ Trap Capos, Noriel, Bryant Myers, Juhn)",
-      "Wks": "101",
+      "Wks": "102",
       "Pk": "40",
       "(x?)": "",
-      "Streams": "49,645",
-      "Streams+": "-3,338",
-      "Total": "5,302,142",
+      "Streams": "55,692",
+      "Streams+": "+6,047",
+      "Total": "5,357,834",
       "track_id": "0JoHqmlqE0W0i9prt6kcHR",
       "artist_ids": [
         "1r4hJ1h58CWwUQe3MxPuau",
@@ -2045,185 +1897,155 @@
       ]
     },
     {
-      "Pos": "131",
-      "P+": "-37",
-      "Artist and Title": "BTS - Aliens",
-      "Wks": "39",
-      "Pk": "8",
+      "Pos": "122",
+      "P+": "+55",
+      "Artist and Title": "Feid - FERXXO 151 (w/ ICON)",
+      "Wks": "121",
+      "Pk": "15",
       "(x?)": "",
-      "Streams": "49,602",
-      "Streams+": "-3,683",
-      "Total": "3,321,301",
-      "track_id": "5tg21NdePCn5m8F9BXOEeJ",
+      "Streams": "55,553",
+      "Streams+": "+12,653",
+      "Total": "4,935,792",
+      "track_id": "2Cl4HCBmPddQNZEncdoXp0",
       "artist_ids": [
-        "3Nrfpe0tUJi4K4DXYWgMUX"
+        "2LRoIwlKmHjgvigdNGBHNo",
+        "0SSbTivuMrvdqgCt7ln6jD"
       ]
     },
     {
-      "Pos": "132",
+      "Pos": "123",
+      "P+": "-1",
+      "Artist and Title": "Alleh - FANTÁSTICO (se siente bien)",
+      "Wks": "3",
+      "Pk": "107",
+      "(x?)": "",
+      "Streams": "55,144",
+      "Streams+": "+4,576",
+      "Total": "157,188",
+      "track_id": "27hs3UGmpLpNrANljXquTY",
+      "artist_ids": [
+        "3DeOmVSmpv7WknXoo1OS8p"
+      ]
+    },
+    {
+      "Pos": "124",
+      "P+": "-36",
+      "Artist and Title": "ROA - ETA - RMX (w/ De La Rose, Luar La L, Yan Block, Omar Courtz)",
+      "Wks": "107",
+      "Pk": "14",
+      "(x?)": "",
+      "Streams": "55,133",
+      "Streams+": "-1,965",
+      "Total": "7,908,499",
+      "track_id": "3YrTrs2hJbLklaBdhr4TrH",
+      "artist_ids": [
+        "4cYbf45YbZptNISnhay0xH",
+        "54seKvtsZauR1iauN0ptpo",
+        "4axKuDPr6WKcDCyh8vueTY",
+        "6TKygPpVT29oGUogu4J9Ec",
+        "3E12tRURRvPfHz0hAMCFYc"
+      ]
+    },
+    {
+      "Pos": "125",
       "P+": "=",
-      "Artist and Title": "Arcángel - Pa' Que La Pases Bien",
-      "Wks": "134",
-      "Pk": "43",
+      "Artist and Title": "Don Omar - Dile",
+      "Wks": "240",
+      "Pk": "41",
       "(x?)": "",
-      "Streams": "49,590",
-      "Streams+": "+2,934",
-      "Total": "6,171,305",
-      "track_id": "1pLCpA1RN8avJxSD3ZCwhj",
+      "Streams": "54,830",
+      "Streams+": "+4,693",
+      "Total": "8,720,234",
+      "track_id": "69Ej1xrGjOcHvIMtMKxK0G",
       "artist_ids": [
-        "4SsVbpTthjScTS7U2hmr1X"
+        "33ScadVnbm2X8kkUqOkC6Z"
       ]
     },
     {
-      "Pos": "133",
-      "P+": "+8",
-      "Artist and Title": "Lil Naay - UNA BABY EN SANTIAGO",
-      "Wks": "38",
+      "Pos": "126",
+      "P+": "-11",
+      "Artist and Title": "Danny Ocean - Corazón",
+      "Wks": "68",
+      "Pk": "12",
+      "(x?)": "",
+      "Streams": "54,691",
+      "Streams+": "+2,841",
+      "Total": "4,777,420",
+      "track_id": "2339UOI2SU3L1nJtUnx0GF",
+      "artist_ids": [
+        "5H1nN1SzW0qNeUEZvuXjAj"
+      ]
+    },
+    {
+      "Pos": "127",
+      "P+": "+30",
+      "Artist and Title": "Zion & Lennox - La Player (Bandolera)",
+      "Wks": "78",
       "Pk": "28",
       "(x?)": "",
-      "Streams": "49,142",
-      "Streams+": "+3,776",
-      "Total": "2,308,879",
-      "track_id": "7CGUgOBXrfaXXvY73GzOXE",
+      "Streams": "54,641",
+      "Streams+": "+8,377",
+      "Total": "4,396,080",
+      "track_id": "0VKkyBKCXyR99navhVRqcP",
       "artist_ids": [
-        "3hfWiirwdO1ijoZQwj7uzZ"
+        "21451j1KhjAiaYKflxBjr1"
       ]
     },
     {
-      "Pos": "134",
-      "P+": "-31",
-      "Artist and Title": "Yan Block - 666 (w/ Cris MJ, Panda Black)",
-      "Wks": "35",
-      "Pk": "7",
+      "Pos": "128",
+      "P+": "RE",
+      "Artist and Title": "Maracaibo 15 - La Primavera",
+      "Wks": "20",
+      "Pk": "53",
       "(x?)": "",
-      "Streams": "48,744",
-      "Streams+": "-3,230",
-      "Total": "2,454,654",
-      "track_id": "5DSlJ0cO7WlcJcSK82yn20",
+      "Streams": "54,377",
+      "Streams+": "",
+      "Total": "769,807",
+      "track_id": "1pIOioLRqjY6fU84n68hU6",
       "artist_ids": [
-        "6TKygPpVT29oGUogu4J9Ec",
-        "1Yj5Xey7kTwvZla8sqdsdE",
-        "1QcutbFtA6u8A2ZFTZuLSL"
+        "1V6FooKFiokndcPHKJ4Tmz"
       ]
     },
     {
-      "Pos": "135",
-      "P+": "+50",
-      "Artist and Title": "ARIA VEGA - CHÉVERE (premium_remix) (w/ Ryan Castro)",
-      "Wks": "44",
-      "Pk": "30",
+      "Pos": "129",
+      "P+": "RE",
+      "Artist and Title": "Maracaibo 15 - Palo Palo",
+      "Wks": "13",
+      "Pk": "60",
       "(x?)": "",
-      "Streams": "48,720",
-      "Streams+": "+8,779",
-      "Total": "2,673,750",
-      "track_id": "3CBEVPwR3kUXDoTx1lqFUQ",
+      "Streams": "54,247",
+      "Streams+": "",
+      "Total": "523,117",
+      "track_id": "6HFjOxLERE1kx6fp4DjC05",
       "artist_ids": [
-        "3e9aKKEgSOjIQS9gv2Nr1X",
-        "7j6DKwmjbxvpQO8h914uEz"
+        "1V6FooKFiokndcPHKJ4Tmz"
       ]
     },
     {
-      "Pos": "136",
-      "P+": "-14",
-      "Artist and Title": "Jay Wheeler - Fuga - Extended",
-      "Wks": "3",
-      "Pk": "122",
+      "Pos": "130",
+      "P+": "-13",
+      "Artist and Title": "Yan Block - 111",
+      "Wks": "96",
+      "Pk": "9",
       "(x?)": "",
-      "Streams": "48,642",
-      "Streams+": "-58",
-      "Total": "141,052",
-      "track_id": "2PD2wIQTSGIKaBDphxiWnx",
+      "Streams": "54,243",
+      "Streams+": "+2,797",
+      "Total": "7,793,367",
+      "track_id": "2SPBFiD8iITb8CKJGz1TEQ",
       "artist_ids": [
-        "2cPqdH7XMvwaBJEVjheH8g"
+        "6TKygPpVT29oGUogu4J9Ec"
       ]
     },
     {
-      "Pos": "137",
-      "P+": "+7",
-      "Artist and Title": "Frankie Ruiz - Tu Con El",
-      "Wks": "41",
-      "Pk": "123",
-      "(x?)": "",
-      "Streams": "48,564",
-      "Streams+": "+3,643",
-      "Total": "1,546,464",
-      "track_id": "6cHHrFD3fmBG9MR3k8kvep",
-      "artist_ids": [
-        "4dLvccxeQIM5u80Ri0u9OV"
-      ]
-    },
-    {
-      "Pos": "138",
-      "P+": "+7",
-      "Artist and Title": "Daddy Yankee - Salgo Pa' la Calle (w/ Randy Nota Loca)",
-      "Wks": "33",
-      "Pk": "69",
-      "(x?)": "",
-      "Streams": "48,507",
-      "Streams+": "+3,641",
-      "Total": "1,333,970",
-      "track_id": "4WSCQzsVo8ucr3FwGmUkHw",
-      "artist_ids": [
-        "4VMYDCV2IEDYJArk749S6m",
-        "7qYeIN2r4H1kBvr0Gm9Iav"
-      ]
-    },
-    {
-      "Pos": "139",
-      "P+": "-8",
-      "Artist and Title": "Anuel AA - Tú No Lo Amas",
-      "Wks": "44",
-      "Pk": "66",
-      "(x?)": "",
-      "Streams": "48,496",
-      "Streams+": "+1,820",
-      "Total": "1,657,111",
-      "track_id": "0fLOPPoyIaPTe8dm2Mrft3",
-      "artist_ids": [
-        "2R21vXR83lH98kGeO99Y66"
-      ]
-    },
-    {
-      "Pos": "140",
-      "P+": "-12",
-      "Artist and Title": "Bad Bunny - Moscow Mule",
-      "Wks": "231",
-      "Pk": "1",
-      "(x?)": "(x1)",
-      "Streams": "48,490",
-      "Streams+": "+582",
-      "Total": "12,426,701",
-      "track_id": "6Xom58OOXk2SoU711L2IXO",
-      "artist_ids": [
-        "4q3ewBCX7sLwd24euuV69X"
-      ]
-    },
-    {
-      "Pos": "141",
-      "P+": "-37",
-      "Artist and Title": "Young Cister - QLOO* (w/ Kreamly)",
-      "Wks": "81",
-      "Pk": "6",
-      "(x?)": "",
-      "Streams": "48,419",
-      "Streams+": "-3,411",
-      "Total": "6,727,998",
-      "track_id": "2mdrVnxEnPR6iFijakkxQS",
-      "artist_ids": [
-        "0Yg29FX1M4ayqjXs0ttZFq",
-        "3g9MKjIP9xrMTY5Pbwr6Nk"
-      ]
-    },
-    {
-      "Pos": "142",
-      "P+": "-16",
+      "Pos": "131",
+      "P+": "+11",
       "Artist and Title": "Ya Ice Dilan - Dichavate (w/ Rey Tony, Helabusador, JipMusic Global, Dj Honda)",
-      "Wks": "35",
+      "Wks": "36",
       "Pk": "13",
       "(x?)": "",
-      "Streams": "48,407",
-      "Streams+": "+356",
-      "Total": "2,116,268",
+      "Streams": "54,129",
+      "Streams+": "+5,722",
+      "Total": "2,170,397",
       "track_id": "6Ab2trdJulkRRhaJ9zVGQa",
       "artist_ids": [
         "3EumQuYai5g1235jIBaPhA",
@@ -2234,107 +2056,264 @@
       ]
     },
     {
-      "Pos": "143",
-      "P+": "-31",
-      "Artist and Title": "BTS - Merry Go Round",
-      "Wks": "39",
-      "Pk": "11",
-      "(x?)": "",
-      "Streams": "48,123",
-      "Streams+": "-2,924",
-      "Total": "3,057,303",
-      "track_id": "3VegC0PZiHjGxb80DER8XU",
+      "Pos": "132",
+      "P+": "+24",
+      "Artist and Title": "Kapo - UWAIE",
+      "Wks": "123",
+      "Pk": "1",
+      "(x?)": "(x1)",
+      "Streams": "53,753",
+      "Streams+": "+7,355",
+      "Total": "9,681,315",
+      "track_id": "5QjmUqgpPQgXgg4606DqZF",
       "artist_ids": [
-        "3Nrfpe0tUJi4K4DXYWgMUX"
+        "3UTF2no3muGdiFXVujl94i"
+      ]
+    },
+    {
+      "Pos": "133",
+      "P+": "-39",
+      "Artist and Title": "Ele A El Dominio - Hace Mucho Tiempo",
+      "Wks": "19",
+      "Pk": "35",
+      "(x?)": "",
+      "Streams": "53,380",
+      "Streams+": "-2,607",
+      "Total": "1,014,826",
+      "track_id": "6QTckciPQ3qzXGnjrvVNbn",
+      "artist_ids": [
+        "4SzD0wClEg9NKVJZbCRFqS"
+      ]
+    },
+    {
+      "Pos": "134",
+      "P+": "-2",
+      "Artist and Title": "Arcángel - Pa' Que La Pases Bien",
+      "Wks": "135",
+      "Pk": "43",
+      "(x?)": "",
+      "Streams": "53,378",
+      "Streams+": "+3,788",
+      "Total": "6,224,683",
+      "track_id": "1pLCpA1RN8avJxSD3ZCwhj",
+      "artist_ids": [
+        "4SsVbpTthjScTS7U2hmr1X"
+      ]
+    },
+    {
+      "Pos": "135",
+      "P+": "-7",
+      "Artist and Title": "Blessd - MERO TOTE (w/ De La Rose, Los Money Makers)",
+      "Wks": "27",
+      "Pk": "40",
+      "(x?)": "",
+      "Streams": "52,731",
+      "Streams+": "+2,719",
+      "Total": "1,354,210",
+      "track_id": "26wRv00loYD9urTl85LFbI",
+      "artist_ids": [
+        "1TA5sGRlKUJXBN4ZyJuDIX",
+        "54seKvtsZauR1iauN0ptpo",
+        "3xqON5f18PRtZ7jqPIXOHx"
+      ]
+    },
+    {
+      "Pos": "136",
+      "P+": "-25",
+      "Artist and Title": "Brytiago - Estoy Pa' Ti",
+      "Wks": "18",
+      "Pk": "8",
+      "(x?)": "",
+      "Streams": "52,725",
+      "Streams+": "+509",
+      "Total": "1,181,211",
+      "track_id": "4KYEVjuYfB2qaA5paEB4kn",
+      "artist_ids": [
+        "00XhexlJEXQstHimpZN910"
+      ]
+    },
+    {
+      "Pos": "137",
+      "P+": "NEW",
+      "Artist and Title": "Gran Coquivacoa - Tamborera No. 9 (San Benito) (w/ El Binomio De Oro)",
+      "Wks": "1",
+      "Pk": "137",
+      "(x?)": "",
+      "Streams": "52,586",
+      "Streams+": "",
+      "Total": "52,586",
+      "track_id": "25jqXfA4ToNjgoDRLc5CBO",
+      "artist_ids": [
+        "0D8yIOlFPxp7OL6n6UzJ38",
+        "3UAKLTcX8CgkxCHPEM4Arn"
+      ]
+    },
+    {
+      "Pos": "138",
+      "P+": "-34",
+      "Artist and Title": "JHAYCO - No Me Conoce - Remix (w/ J Balvin, Bad Bunny)",
+      "Wks": "199",
+      "Pk": "48",
+      "(x?)": "",
+      "Streams": "52,370",
+      "Streams+": "-1,738",
+      "Total": "8,078,603",
+      "track_id": "2beS6dD5rovBxSA1zYoSHR",
+      "artist_ids": [
+        "6nVcHLIgY5pE2YCl8ubca1",
+        "1vyhD5VmyZ7KMfW5gqLgo5",
+        "4q3ewBCX7sLwd24euuV69X"
+      ]
+    },
+    {
+      "Pos": "139",
+      "P+": "-43",
+      "Artist and Title": "Greeicy - Solecito Vení (w/ Rawayana)",
+      "Wks": "7",
+      "Pk": "68",
+      "(x?)": "",
+      "Streams": "52,302",
+      "Streams+": "-3,513",
+      "Total": "367,511",
+      "track_id": "6Ue84aBdSKDtyA493wcVfD",
+      "artist_ids": [
+        "5dbaLmK5SHLLg8Z4CcTJpX",
+        "2AbQwU2cuEGfD465wCXlg2"
+      ]
+    },
+    {
+      "Pos": "140",
+      "P+": "-42",
+      "Artist and Title": "Anuel AA - Drogas y Depresion",
+      "Wks": "4",
+      "Pk": "19",
+      "(x?)": "",
+      "Streams": "52,167",
+      "Streams+": "-3,398",
+      "Total": "283,910",
+      "track_id": "0wzp82UN0YQMpEvgAXIGvX",
+      "artist_ids": [
+        "2R21vXR83lH98kGeO99Y66"
+      ]
+    },
+    {
+      "Pos": "141",
+      "P+": "+10",
+      "Artist and Title": "Rawayana - Amor De Contrabando (w/ Magic Juan, Mazzarri)",
+      "Wks": "10",
+      "Pk": "52",
+      "(x?)": "",
+      "Streams": "52,083",
+      "Streams+": "+4,779",
+      "Total": "605,036",
+      "track_id": "4JhaDzjLYWltheoerEitHb",
+      "artist_ids": [
+        "2AbQwU2cuEGfD465wCXlg2",
+        "4MKKSJyNbrGSBodc8R7vPK",
+        "5oMID6T6cW3OhZrWIDW3I9"
+      ]
+    },
+    {
+      "Pos": "142",
+      "P+": "-4",
+      "Artist and Title": "Daddy Yankee - Salgo Pa' la Calle (w/ Randy Nota Loca)",
+      "Wks": "34",
+      "Pk": "69",
+      "(x?)": "",
+      "Streams": "51,991",
+      "Streams+": "+3,484",
+      "Total": "1,385,961",
+      "track_id": "4WSCQzsVo8ucr3FwGmUkHw",
+      "artist_ids": [
+        "4VMYDCV2IEDYJArk749S6m",
+        "7qYeIN2r4H1kBvr0Gm9Iav"
+      ]
+    },
+    {
+      "Pos": "143",
+      "P+": "RE",
+      "Artist and Title": "Rincon Morales - Tarjeta De Navidad",
+      "Wks": "16",
+      "Pk": "46",
+      "(x?)": "",
+      "Streams": "51,756",
+      "Streams+": "",
+      "Total": "640,119",
+      "track_id": "0r3zcHHRMst9d6ftHbmFCQ",
+      "artist_ids": [
+        "6aU7Kf1AfMuovF2uzuxQaX"
       ]
     },
     {
       "Pos": "144",
-      "P+": "-26",
-      "Artist and Title": "BTS - One More Night",
-      "Wks": "39",
-      "Pk": "14",
+      "P+": "NEW",
+      "Artist and Title": "Neutro Shorty - Noches Eternas...",
+      "Wks": "1",
+      "Pk": "144",
       "(x?)": "",
-      "Streams": "47,937",
-      "Streams+": "-1,766",
-      "Total": "2,974,588",
-      "track_id": "6s3w7SUVtmm68Bw5KrKMh0",
+      "Streams": "51,694",
+      "Streams+": "",
+      "Total": "51,694",
+      "track_id": "2eZfSc0RGzjJ13j6Td7uga",
       "artist_ids": [
-        "3Nrfpe0tUJi4K4DXYWgMUX"
+        "5wUO3A6DT4tO5UDz21kE2Y"
       ]
     },
     {
       "Pos": "145",
-      "P+": "-5",
-      "Artist and Title": "ROA - ME GUSTAS CC",
-      "Wks": "103",
-      "Pk": "25",
-      "(x?)": "",
-      "Streams": "47,678",
-      "Streams+": "+2,220",
-      "Total": "6,813,619",
-      "track_id": "4Hkp1TiYqGYhknFwtUsbqd",
+      "P+": "-63",
+      "Artist and Title": "Quevedo - Columbia",
+      "Wks": "150",
+      "Pk": "1",
+      "(x?)": "(x8)",
+      "Streams": "51,549",
+      "Streams+": "-7,328",
+      "Total": "10,633,924",
+      "track_id": "6XbtvPmIpyCbjuT0e8cQtp",
       "artist_ids": [
-        "4cYbf45YbZptNISnhay0xH"
+        "52iwsT98xCoGgiGntTiR7K"
       ]
     },
     {
       "Pos": "146",
-      "P+": "-29",
-      "Artist and Title": "BTS - Please",
-      "Wks": "39",
-      "Pk": "15",
+      "P+": "RE",
+      "Artist and Title": "Maracaibo 15 - La Negra del Tamunangue",
+      "Wks": "3",
+      "Pk": "141",
       "(x?)": "",
-      "Streams": "47,650",
-      "Streams+": "-2,405",
-      "Total": "2,989,034",
-      "track_id": "1XpVhaI4HzWrhRWIpdfyJB",
+      "Streams": "51,337",
+      "Streams+": "",
+      "Total": "132,216",
+      "track_id": "27G89iy4nO8szBMWO7crch",
       "artist_ids": [
-        "3Nrfpe0tUJi4K4DXYWgMUX"
+        "1V6FooKFiokndcPHKJ4Tmz"
       ]
     },
     {
       "Pos": "147",
       "P+": "RE",
-      "Artist and Title": "Bomba Estéreo - Me Pasa (Piscis) (w/ Rawayana, ASTROPICAL)",
-      "Wks": "17",
-      "Pk": "38",
+      "Artist and Title": "Maracaibo 15 - El Cañonazo",
+      "Wks": "7",
+      "Pk": "80",
       "(x?)": "",
-      "Streams": "47,649",
+      "Streams": "51,148",
       "Streams+": "",
-      "Total": "949,772",
-      "track_id": "63ZVyUi9weRwuMf1QsbDnY",
+      "Total": "298,252",
+      "track_id": "5IkUQ5XQ2VfJODo6ZiYed7",
       "artist_ids": [
-        "5n9bMYfz9qss2VOW89EVs2",
-        "2AbQwU2cuEGfD465wCXlg2",
-        "4PLRnJfNKiel5v2GEZPItz"
+        "1V6FooKFiokndcPHKJ4Tmz"
       ]
     },
     {
       "Pos": "148",
-      "P+": "-32",
-      "Artist and Title": "BTS - Into the Sun",
-      "Wks": "39",
-      "Pk": "16",
-      "(x?)": "",
-      "Streams": "47,523",
-      "Streams+": "-2,684",
-      "Total": "2,993,441",
-      "track_id": "1ZNolq7VI7efGlh2hb2VVr",
-      "artist_ids": [
-        "3Nrfpe0tUJi4K4DXYWgMUX"
-      ]
-    },
-    {
-      "Pos": "149",
-      "P+": "-26",
+      "P+": "+1",
       "Artist and Title": "Yan Block - 444 - Remix (w/ De La Rose, Hades66, Ñengo Flow)",
-      "Wks": "59",
+      "Wks": "60",
       "Pk": "20",
       "(x?)": "",
-      "Streams": "47,423",
-      "Streams+": "-1,267",
-      "Total": "3,700,586",
+      "Streams": "51,089",
+      "Streams+": "+3,666",
+      "Total": "3,751,675",
       "track_id": "5AK6QqM8aUXXTk6oY00ZRh",
       "artist_ids": [
         "6TKygPpVT29oGUogu4J9Ec",
@@ -2344,47 +2323,376 @@
       ]
     },
     {
-      "Pos": "150",
-      "P+": "-12",
-      "Artist and Title": "Maluma - El Perdedor",
-      "Wks": "58",
-      "Pk": "114",
+      "Pos": "149",
+      "P+": "-16",
+      "Artist and Title": "Lil Naay - UNA BABY EN SANTIAGO",
+      "Wks": "39",
+      "Pk": "28",
       "(x?)": "",
-      "Streams": "47,387",
-      "Streams+": "+1,384",
-      "Total": "2,234,675",
-      "track_id": "1iEwyiSLAunPR6uouANE0O",
+      "Streams": "50,889",
+      "Streams+": "+1,747",
+      "Total": "2,359,768",
+      "track_id": "7CGUgOBXrfaXXvY73GzOXE",
       "artist_ids": [
-        "1r4hJ1h58CWwUQe3MxPuau"
+        "3hfWiirwdO1ijoZQwj7uzZ"
+      ]
+    },
+    {
+      "Pos": "150",
+      "P+": "-59",
+      "Artist and Title": "Anuel AA - Odio Cuando Te Vas",
+      "Wks": "4",
+      "Pk": "17",
+      "(x?)": "",
+      "Streams": "50,885",
+      "Streams+": "-5,307",
+      "Total": "289,872",
+      "track_id": "47MXyoq9LJivP6rZ3grgDQ",
+      "artist_ids": [
+        "2R21vXR83lH98kGeO99Y66"
       ]
     },
     {
       "Pos": "151",
-      "P+": "RE",
-      "Artist and Title": "Rawayana - Amor De Contrabando (w/ Magic Juan, Mazzarri)",
-      "Wks": "9",
-      "Pk": "52",
-      "(x?)": "",
-      "Streams": "47,304",
-      "Streams+": "",
-      "Total": "552,953",
-      "track_id": "4JhaDzjLYWltheoerEitHb",
+      "P+": "-35",
+      "Artist and Title": "Tainy - MOJABI GHOST (w/ Bad Bunny)",
+      "Wks": "182",
+      "Pk": "1",
+      "(x?)": "(x1)",
+      "Streams": "50,841",
+      "Streams+": "-1,008",
+      "Total": "8,743,587",
+      "track_id": "46YjJXVXWHlQ21odKktg5e",
       "artist_ids": [
-        "2AbQwU2cuEGfD465wCXlg2",
-        "4MKKSJyNbrGSBodc8R7vPK",
-        "5oMID6T6cW3OhZrWIDW3I9"
+        "0GM7qgcRCORpGnfcN2tCiB",
+        "4q3ewBCX7sLwd24euuV69X"
       ]
     },
     {
       "Pos": "152",
-      "P+": "+5",
+      "P+": "+27",
+      "Artist and Title": "Omar Courtz - VAMOaCOCHI",
+      "Wks": "44",
+      "Pk": "7",
+      "(x?)": "",
+      "Streams": "50,674",
+      "Streams+": "+8,043",
+      "Total": "3,960,502",
+      "track_id": "1oghNMGW42IhtQPNU6leZz",
+      "artist_ids": [
+        "3E12tRURRvPfHz0hAMCFYc"
+      ]
+    },
+    {
+      "Pos": "153",
+      "P+": "-63",
+      "Artist and Title": "BTS - Hooligan",
+      "Wks": "40",
+      "Pk": "4",
+      "(x?)": "",
+      "Streams": "50,576",
+      "Streams+": "-5,681",
+      "Total": "3,591,421",
+      "track_id": "20dAJsyno9ZoBLJtqgQnUI",
+      "artist_ids": [
+        "3Nrfpe0tUJi4K4DXYWgMUX"
+      ]
+    },
+    {
+      "Pos": "154",
+      "P+": "-133",
+      "Artist and Title": "Jimin - Who",
+      "Wks": "123",
+      "Pk": "1",
+      "(x?)": "(x45)",
+      "Streams": "50,575",
+      "Streams+": "-53,895",
+      "Total": "33,930,505",
+      "track_id": "7tI8dRuH2Yc6RuoTjxo4dU",
+      "artist_ids": [
+        "1oSPZhvZMIrWW5I41kPkkY"
+      ]
+    },
+    {
+      "Pos": "155",
+      "P+": "+34",
+      "Artist and Title": "Beéle - no tiene sentido",
+      "Wks": "84",
+      "Pk": "1",
+      "(x?)": "(x4)",
+      "Streams": "50,472",
+      "Streams+": "+9,446",
+      "Total": "9,873,132",
+      "track_id": "1HEwEN64NjgTaHmo7LfkX8",
+      "artist_ids": [
+        "7a0XAaPaK2aDSqa8p3QnC7"
+      ]
+    },
+    {
+      "Pos": "156",
+      "P+": "-69",
+      "Artist and Title": "BTS - Body to Body",
+      "Wks": "40",
+      "Pk": "3",
+      "(x?)": "(x1)",
+      "Streams": "50,423",
+      "Streams+": "-7,073",
+      "Total": "3,684,966",
+      "track_id": "2rKkfc4VZ74FQDc1FF1Zo6",
+      "artist_ids": [
+        "3Nrfpe0tUJi4K4DXYWgMUX"
+      ]
+    },
+    {
+      "Pos": "157",
+      "P+": "-43",
+      "Artist and Title": "Yan Block - Yo sé (w/ TORRRES)",
+      "Wks": "116",
+      "Pk": "16",
+      "(x?)": "",
+      "Streams": "50,314",
+      "Streams+": "-1,604",
+      "Total": "9,592,465",
+      "track_id": "5DdLSEyKh8zgCrJq2hFj92",
+      "artist_ids": [
+        "6TKygPpVT29oGUogu4J9Ec",
+        "34PYzJSu4DHKEyhdBfsn0E"
+      ]
+    },
+    {
+      "Pos": "158",
+      "P+": "RE",
+      "Artist and Title": "Anuel AA - Sola (Remix) (w/ Daddy Yankee, Zion & Lennox, Farruko, Wisin)",
+      "Wks": "184",
+      "Pk": "76",
+      "(x?)": "",
+      "Streams": "50,277",
+      "Streams+": "",
+      "Total": "6,686,583",
+      "track_id": "5q2JbCNi4FcnglgPfxcV65",
+      "artist_ids": [
+        "2R21vXR83lH98kGeO99Y66",
+        "4VMYDCV2IEDYJArk749S6m",
+        "21451j1KhjAiaYKflxBjr1",
+        "329e4yvIujISKGKz1BZZbO",
+        "3E6xrwgnVfYCrCs0ePERDz"
+      ]
+    },
+    {
+      "Pos": "159",
+      "P+": "+11",
+      "Artist and Title": "Alleh - desaparecer",
+      "Wks": "3",
+      "Pk": "136",
+      "(x?)": "",
+      "Streams": "50,249",
+      "Streams+": "+5,838",
+      "Total": "140,855",
+      "track_id": "1B0fUC1HT4G7FmCBwBbZNu",
+      "artist_ids": [
+        "3DeOmVSmpv7WknXoo1OS8p"
+      ]
+    },
+    {
+      "Pos": "160",
+      "P+": "-50",
+      "Artist and Title": "Køddy G - Bachateo (w/ COLVISION COMPANY, Pty Audio, Frvnz_la_F)",
+      "Wks": "11",
+      "Pk": "50",
+      "(x?)": "",
+      "Streams": "50,232",
+      "Streams+": "-2,282",
+      "Total": "545,738",
+      "track_id": "2uxr0pjA4XuAhprkOqPyNe",
+      "artist_ids": [
+        "4N1uqOIvymj2CbBSH33cks",
+        "2Tezebe9huIrSi15tUM6gE",
+        "6DkH4Ke70caDBhPODwoL7p",
+        "0kSMX4Vqm3seoW1nxD8efk"
+      ]
+    },
+    {
+      "Pos": "161",
+      "P+": "-37",
+      "Artist and Title": "Yan Block - 444 (w/ Panda Black)",
+      "Wks": "132",
+      "Pk": "14",
+      "(x?)": "",
+      "Streams": "49,990",
+      "Streams+": "-335",
+      "Total": "9,519,953",
+      "track_id": "1o4xkdBe0RjSf2u6VXi4OI",
+      "artist_ids": [
+        "6TKygPpVT29oGUogu4J9Ec",
+        "1QcutbFtA6u8A2ZFTZuLSL"
+      ]
+    },
+    {
+      "Pos": "162",
+      "P+": "NEW",
+      "Artist and Title": "Feid - Dualingo (w/ Alvaro Diaz)",
+      "Wks": "1",
+      "Pk": "162",
+      "(x?)": "",
+      "Streams": "49,518",
+      "Streams+": "",
+      "Total": "49,518",
+      "track_id": "3GCA6V6wYrQYue9snyIAjR",
+      "artist_ids": [
+        "2LRoIwlKmHjgvigdNGBHNo",
+        "5J7rXWjtn5HzUkJ4Jet8Fr"
+      ]
+    },
+    {
+      "Pos": "163",
+      "P+": "-2",
+      "Artist and Title": "Fuerza Regida - Marlboro Rojo",
+      "Wks": "4",
+      "Pk": "161",
+      "(x?)": "",
+      "Streams": "49,459",
+      "Streams+": "+3,836",
+      "Total": "160,981",
+      "track_id": "3hpm0fTeSqlhJbnqAgaLZs",
+      "artist_ids": [
+        "0ys2OFYzWYB5hRDLCsBqxt"
+      ]
+    },
+    {
+      "Pos": "164",
+      "P+": "+1",
+      "Artist and Title": "Rawayana - Coronando (w/ Justin Quiles)",
+      "Wks": "10",
+      "Pk": "27",
+      "(x?)": "",
+      "Streams": "49,365",
+      "Streams+": "+4,550",
+      "Total": "656,322",
+      "track_id": "6ErYCJLhcgPtjk9pEJW8w0",
+      "artist_ids": [
+        "2AbQwU2cuEGfD465wCXlg2",
+        "14zUHaJZo1mnYtn6IBRaRP"
+      ]
+    },
+    {
+      "Pos": "165",
+      "P+": "-26",
+      "Artist and Title": "Anuel AA - Tú No Lo Amas",
+      "Wks": "45",
+      "Pk": "66",
+      "(x?)": "",
+      "Streams": "49,357",
+      "Streams+": "+861",
+      "Total": "1,706,468",
+      "track_id": "0fLOPPoyIaPTe8dm2Mrft3",
+      "artist_ids": [
+        "2R21vXR83lH98kGeO99Y66"
+      ]
+    },
+    {
+      "Pos": "166",
+      "P+": "+14",
+      "Artist and Title": "Conep - After",
+      "Wks": "25",
+      "Pk": "6",
+      "(x?)": "",
+      "Streams": "49,304",
+      "Streams+": "+6,956",
+      "Total": "1,740,545",
+      "track_id": "6xNVBgIRbb9cHKR1ipzIfm",
+      "artist_ids": [
+        "5kCv5opFav2P7nPl8FiEQx"
+      ]
+    },
+    {
+      "Pos": "167",
+      "P+": "-60",
+      "Artist and Title": "BTS - 2.0",
+      "Wks": "40",
+      "Pk": "7",
+      "(x?)": "",
+      "Streams": "48,847",
+      "Streams+": "-4,617",
+      "Total": "3,469,707",
+      "track_id": "3bmpXHVie1GTy37OkXJ7Vc",
+      "artist_ids": [
+        "3Nrfpe0tUJi4K4DXYWgMUX"
+      ]
+    },
+    {
+      "Pos": "168",
+      "P+": "RE",
+      "Artist and Title": "Tito Rojas Y Su Orquesta - Siempre Sere",
+      "Wks": "2",
+      "Pk": "168",
+      "(x?)": "",
+      "Streams": "48,802",
+      "Streams+": "",
+      "Total": "81,746",
+      "track_id": "4ZGk5h0sIfeunWEKzXEoHr",
+      "artist_ids": [
+        "0i9gejdCzP2q0iCqs0XO29"
+      ]
+    },
+    {
+      "Pos": "169",
+      "P+": "NEW",
+      "Artist and Title": "Feid - GS VOL 2 (w/ Alvaro Diaz)",
+      "Wks": "1",
+      "Pk": "169",
+      "(x?)": "",
+      "Streams": "48,779",
+      "Streams+": "",
+      "Total": "48,779",
+      "track_id": "25teklN0VDQwbuIjgEH5qb",
+      "artist_ids": [
+        "2LRoIwlKmHjgvigdNGBHNo",
+        "5J7rXWjtn5HzUkJ4Jet8Fr"
+      ]
+    },
+    {
+      "Pos": "170",
+      "P+": "RE",
+      "Artist and Title": "Omar Courtz - FOREVER TU GANTEL (w/ Ñengo Flow)",
+      "Wks": "43",
+      "Pk": "2",
+      "(x?)": "(x1)",
+      "Streams": "48,771",
+      "Streams+": "",
+      "Total": "3,986,656",
+      "track_id": "1YAWMfsmduIrpqrjP45pFn",
+      "artist_ids": [
+        "3E12tRURRvPfHz0hAMCFYc",
+        "12vb80Km0Ew53ABfJOepVz"
+      ]
+    },
+    {
+      "Pos": "171",
+      "P+": "-37",
+      "Artist and Title": "Yan Block - 666 (w/ Cris MJ, Panda Black)",
+      "Wks": "36",
+      "Pk": "7",
+      "(x?)": "",
+      "Streams": "48,713",
+      "Streams+": "-31",
+      "Total": "2,503,367",
+      "track_id": "5DSlJ0cO7WlcJcSK82yn20",
+      "artist_ids": [
+        "6TKygPpVT29oGUogu4J9Ec",
+        "1Yj5Xey7kTwvZla8sqdsdE",
+        "1QcutbFtA6u8A2ZFTZuLSL"
+      ]
+    },
+    {
+      "Pos": "172",
+      "P+": "-20",
       "Artist and Title": "Rauw Alejandro - Qué Pasaría... (w/ Bad Bunny)",
-      "Wks": "109",
+      "Wks": "110",
       "Pk": "1",
       "(x?)": "(x1)",
-      "Streams": "47,164",
-      "Streams+": "+3,621",
-      "Total": "10,130,065",
+      "Streams": "48,421",
+      "Streams+": "+1,257",
+      "Total": "10,178,486",
       "track_id": "0l0vcZMU7AOeQmUIREoI2U",
       "artist_ids": [
         "1mcTU81TzQhprhouKaTkpq",
@@ -2392,45 +2700,61 @@
       ]
     },
     {
-      "Pos": "153",
-      "P+": "-29",
-      "Artist and Title": "KAROL G - Si Antes Te Hubiera Conocido",
-      "Wks": "130",
-      "Pk": "1",
-      "(x?)": "(x5)",
-      "Streams": "46,944",
-      "Streams+": "-1,344",
-      "Total": "12,309,453",
-      "track_id": "6WatFBLVB0x077xWeoVc2k",
-      "artist_ids": [
-        "790FomKkXshlbRYZFtlgla"
-      ]
-    },
-    {
-      "Pos": "154",
-      "P+": "+2",
-      "Artist and Title": "Romeo Santos - Propuesta Indecente",
-      "Wks": "89",
-      "Pk": "65",
+      "Pos": "173",
+      "P+": "+21",
+      "Artist and Title": "Rels B - TU VAS SIN (fav)",
+      "Wks": "71",
+      "Pk": "25",
       "(x?)": "",
-      "Streams": "46,943",
-      "Streams+": "+3,341",
-      "Total": "3,408,313",
-      "track_id": "5PycBIeabfvX3n9ILG7Vrv",
+      "Streams": "48,391",
+      "Streams+": "+7,667",
+      "Total": "4,149,409",
+      "track_id": "6uiQ0DqbXTBc8tl0AUKZkR",
       "artist_ids": [
-        "5lwmRuXgjX8xIwlnauTZIP"
+        "2IMZYfNi21MGqxopj9fWx8"
       ]
     },
     {
-      "Pos": "155",
-      "P+": "+7",
+      "Pos": "174",
+      "P+": "-24",
+      "Artist and Title": "Maluma - El Perdedor",
+      "Wks": "59",
+      "Pk": "114",
+      "(x?)": "",
+      "Streams": "48,376",
+      "Streams+": "+989",
+      "Total": "2,283,051",
+      "track_id": "1iEwyiSLAunPR6uouANE0O",
+      "artist_ids": [
+        "1r4hJ1h58CWwUQe3MxPuau"
+      ]
+    },
+    {
+      "Pos": "175",
+      "P+": "RE",
+      "Artist and Title": "El Bogueto - Cuando No Era Cantante (w/ Yung Beef)",
+      "Wks": "56",
+      "Pk": "37",
+      "(x?)": "",
+      "Streams": "48,308",
+      "Streams+": "",
+      "Total": "3,183,931",
+      "track_id": "44xDy4h27s4ENaC8fKnCoC",
+      "artist_ids": [
+        "3S9Hg7sRKhmtWunFZ2yAYP",
+        "1rTUwYS38LkQTlT2fhikch"
+      ]
+    },
+    {
+      "Pos": "176",
+      "P+": "-21",
       "Artist and Title": "Alleh - el ingeniero (w/ Yorghaki)",
-      "Wks": "80",
+      "Wks": "81",
       "Pk": "13",
       "(x?)": "",
-      "Streams": "46,472",
-      "Streams+": "+3,778",
-      "Total": "5,753,904",
+      "Streams": "47,861",
+      "Streams+": "+1,389",
+      "Total": "5,801,765",
       "track_id": "6TT5rB0Rwneb6ZaopHQir4",
       "artist_ids": [
         "3DeOmVSmpv7WknXoo1OS8p",
@@ -2438,138 +2762,76 @@
       ]
     },
     {
-      "Pos": "156",
-      "P+": "+32",
-      "Artist and Title": "Kapo - UWAIE",
-      "Wks": "122",
+      "Pos": "177",
+      "P+": "-37",
+      "Artist and Title": "Bad Bunny - Moscow Mule",
+      "Wks": "232",
       "Pk": "1",
       "(x?)": "(x1)",
-      "Streams": "46,398",
-      "Streams+": "+6,594",
-      "Total": "9,627,562",
-      "track_id": "5QjmUqgpPQgXgg4606DqZF",
+      "Streams": "47,799",
+      "Streams+": "-691",
+      "Total": "12,474,500",
+      "track_id": "6Xom58OOXk2SoU711L2IXO",
       "artist_ids": [
-        "3UTF2no3muGdiFXVujl94i"
+        "4q3ewBCX7sLwd24euuV69X"
       ]
     },
     {
-      "Pos": "157",
-      "P+": "+6",
-      "Artist and Title": "Zion & Lennox - La Player (Bandolera)",
-      "Wks": "77",
-      "Pk": "28",
+      "Pos": "178",
+      "P+": "+10",
+      "Artist and Title": "Omar Courtz - WHAT U NEED? (SexPlaylist 2) (w/ Myke Towers)",
+      "Wks": "44",
+      "Pk": "11",
       "(x?)": "",
-      "Streams": "46,264",
-      "Streams+": "+3,678",
-      "Total": "4,341,439",
-      "track_id": "0VKkyBKCXyR99navhVRqcP",
-      "artist_ids": [
-        "21451j1KhjAiaYKflxBjr1"
-      ]
-    },
-    {
-      "Pos": "158",
-      "P+": "-33",
-      "Artist and Title": "Maracaibo 15 - Viejo Año",
-      "Wks": "36",
-      "Pk": "10",
-      "(x?)": "",
-      "Streams": "46,242",
-      "Streams+": "-1,949",
-      "Total": "1,891,372",
-      "track_id": "7qThJQYcDMwvEFTcQQHEHV",
-      "artist_ids": [
-        "1V6FooKFiokndcPHKJ4Tmz"
-      ]
-    },
-    {
-      "Pos": "159",
-      "P+": "+19",
-      "Artist and Title": "Omar Courtz - Kyoto (w/ De La Rose, Haze)",
-      "Wks": "132",
-      "Pk": "7",
-      "(x?)": "",
-      "Streams": "46,207",
-      "Streams+": "+5,367",
-      "Total": "10,245,257",
-      "track_id": "7eNwwoxDR8KVzNAuGvliAO",
+      "Streams": "47,785",
+      "Streams+": "+6,703",
+      "Total": "2,928,650",
+      "track_id": "7jnSlMG2jKJmKvAWxufk2I",
       "artist_ids": [
         "3E12tRURRvPfHz0hAMCFYc",
-        "54seKvtsZauR1iauN0ptpo",
-        "77iZVjeYoYSl5P0K9mIiUE"
+        "7iK8PXO48WeuP03g8YR51W"
       ]
     },
     {
-      "Pos": "160",
-      "P+": "-31",
-      "Artist and Title": "VHG - La Voy a Tocar a Pie",
-      "Wks": "29",
-      "Pk": "22",
+      "Pos": "179",
+      "P+": "NEW",
+      "Artist and Title": "Ricardo Cepeda - El Barrio de Mis Andanzas",
+      "Wks": "1",
+      "Pk": "179",
       "(x?)": "",
-      "Streams": "46,205",
-      "Streams+": "-1,566",
-      "Total": "1,203,434",
-      "track_id": "1UBZ1Lv34lqXEy62vMNGXB",
-      "artist_ids": [
-        "4k58gxZQzf8npWlsOVSn1g"
-      ]
-    },
-    {
-      "Pos": "161",
-      "P+": "RE",
-      "Artist and Title": "Fuerza Regida - Marlboro Rojo",
-      "Wks": "3",
-      "Pk": "161",
-      "(x?)": "",
-      "Streams": "45,623",
+      "Streams": "47,560",
       "Streams+": "",
-      "Total": "111,522",
-      "track_id": "3hpm0fTeSqlhJbnqAgaLZs",
+      "Total": "47,560",
+      "track_id": "5sNsLiqnoW1YDwl1ifFOLh",
       "artist_ids": [
-        "0ys2OFYzWYB5hRDLCsBqxt"
+        "4mCnOwWBz6JhX5wcZMvsmE"
       ]
     },
     {
-      "Pos": "162",
-      "P+": "-23",
-      "Artist and Title": "Maracaibo 15 - La Moza",
-      "Wks": "7",
-      "Pk": "102",
+      "Pos": "180",
+      "P+": "+7",
+      "Artist and Title": "Ele A El Dominio - No Contesta",
+      "Wks": "21",
+      "Pk": "46",
       "(x?)": "",
-      "Streams": "45,491",
-      "Streams+": "-53",
-      "Total": "316,274",
-      "track_id": "3zu8fee3Fk0IFjCbU71cuZ",
+      "Streams": "47,521",
+      "Streams+": "+6,414",
+      "Total": "1,027,884",
+      "track_id": "2QB2S8wIrOwI7PoaNkS3dS",
       "artist_ids": [
-        "1V6FooKFiokndcPHKJ4Tmz"
+        "4SzD0wClEg9NKVJZbCRFqS"
       ]
     },
     {
-      "Pos": "163",
-      "P+": "-4",
-      "Artist and Title": "Mr Plata - Las Muñequitas (w/ El Americano 4KT)",
-      "Wks": "46",
-      "Pk": "12",
-      "(x?)": "",
-      "Streams": "45,199",
-      "Streams+": "+1,955",
-      "Total": "3,680,806",
-      "track_id": "3yidFe42tke37g3KP7wzZr",
-      "artist_ids": [
-        "0UWiPOyp26dwNCEKRwo7qO",
-        "7JGdIwHe5RyFZvLEuRdR7N"
-      ]
-    },
-    {
-      "Pos": "164",
-      "P+": "RE",
+      "Pos": "181",
+      "P+": "-17",
       "Artist and Title": "Rawayana - Como De Sol A Sol (w/ Carín León, Grupo Frontera)",
-      "Wks": "8",
+      "Wks": "9",
       "Pk": "66",
       "(x?)": "",
-      "Streams": "44,833",
-      "Streams+": "",
-      "Total": "476,892",
+      "Streams": "47,504",
+      "Streams+": "+2,671",
+      "Total": "524,396",
       "track_id": "74yeYD6XNdGWGb2FeihqCa",
       "artist_ids": [
         "2AbQwU2cuEGfD465wCXlg2",
@@ -2578,298 +2840,80 @@
       ]
     },
     {
-      "Pos": "165",
-      "P+": "RE",
-      "Artist and Title": "Rawayana - Coronando (w/ Justin Quiles)",
-      "Wks": "9",
-      "Pk": "27",
-      "(x?)": "",
-      "Streams": "44,815",
-      "Streams+": "",
-      "Total": "606,957",
-      "track_id": "6ErYCJLhcgPtjk9pEJW8w0",
-      "artist_ids": [
-        "2AbQwU2cuEGfD465wCXlg2",
-        "14zUHaJZo1mnYtn6IBRaRP"
-      ]
-    },
-    {
-      "Pos": "166",
-      "P+": "-13",
-      "Artist and Title": "Gaiteros de Pillopo - Pa' que Luis",
-      "Wks": "35",
-      "Pk": "16",
-      "(x?)": "",
-      "Streams": "44,766",
-      "Streams+": "+861",
-      "Total": "1,550,390",
-      "track_id": "03qkDom9tLmAt1e8tBijkK",
-      "artist_ids": [
-        "0Gcgzrheia2zEtiKkZTbzA"
-      ]
-    },
-    {
-      "Pos": "167",
-      "P+": "+9",
-      "Artist and Title": "Fuerza Regida - TU SANCHO",
-      "Wks": "34",
-      "Pk": "60",
-      "(x?)": "",
-      "Streams": "44,713",
-      "Streams+": "+3,808",
-      "Total": "1,527,105",
-      "track_id": "6eLQXa6uk2EW8drsiKbABZ",
-      "artist_ids": [
-        "0ys2OFYzWYB5hRDLCsBqxt"
-      ]
-    },
-    {
-      "Pos": "168",
-      "P+": "+28",
-      "Artist and Title": "Romeo Santos - Eres Mía",
-      "Wks": "74",
-      "Pk": "89",
-      "(x?)": "",
-      "Streams": "44,656",
-      "Streams+": "+6,028",
-      "Total": "2,909,928",
-      "track_id": "6I86RF3odBlcuZA9Vfjzeq",
-      "artist_ids": [
-        "5lwmRuXgjX8xIwlnauTZIP"
-      ]
-    },
-    {
-      "Pos": "169",
-      "P+": "-60",
-      "Artist and Title": "Tainy - Adicto (w/ Anuel AA, Ozuna)",
-      "Wks": "22",
-      "Pk": "61",
-      "(x?)": "",
-      "Streams": "44,538",
-      "Streams+": "-6,766",
-      "Total": "807,946",
-      "track_id": "3jbT1Y5MoPwEIpZndDDwVq",
-      "artist_ids": [
-        "0GM7qgcRCORpGnfcN2tCiB",
-        "2R21vXR83lH98kGeO99Y66",
-        "1i8SpTcr7yvPOmcqrbnVXY"
-      ]
-    },
-    {
-      "Pos": "170",
-      "P+": "-34",
-      "Artist and Title": "Alleh - desaparecer",
-      "Wks": "2",
-      "Pk": "136",
-      "(x?)": "",
-      "Streams": "44,411",
-      "Streams+": "-1,784",
-      "Total": "90,606",
-      "track_id": "1B0fUC1HT4G7FmCBwBbZNu",
-      "artist_ids": [
-        "3DeOmVSmpv7WknXoo1OS8p"
-      ]
-    },
-    {
-      "Pos": "171",
-      "P+": "-51",
-      "Artist and Title": "Feid - PARADIXE (w/ El Americano 4KT, Pirlo)",
-      "Wks": "12",
-      "Pk": "26",
-      "(x?)": "",
-      "Streams": "44,292",
-      "Streams+": "-5,131",
-      "Total": "672,015",
-      "track_id": "1SibbsD9N244CWhIL9FzjN",
-      "artist_ids": [
-        "2LRoIwlKmHjgvigdNGBHNo",
-        "7JGdIwHe5RyFZvLEuRdR7N",
-        "7GQDI5Vmxs92RsIRZzYT11"
-      ]
-    },
-    {
-      "Pos": "172",
-      "P+": "-37",
-      "Artist and Title": "BTS - No. 29",
-      "Wks": "39",
-      "Pk": "13",
-      "(x?)": "",
-      "Streams": "44,272",
-      "Streams+": "-1,940",
-      "Total": "2,857,531",
-      "track_id": "3plyGpDgzfrnZbpElpfioV",
-      "artist_ids": [
-        "3Nrfpe0tUJi4K4DXYWgMUX"
-      ]
-    },
-    {
-      "Pos": "173",
-      "P+": "+17",
-      "Artist and Title": "Ryan Castro - LA VILLA (w/ Kapo, Gangsta)",
-      "Wks": "52",
-      "Pk": "8",
-      "(x?)": "",
-      "Streams": "44,156",
-      "Streams+": "+4,592",
-      "Total": "3,785,167",
-      "track_id": "2ZyrAym0sRLwt4PhGotHuI",
-      "artist_ids": [
-        "7j6DKwmjbxvpQO8h914uEz",
-        "3UTF2no3muGdiFXVujl94i",
-        "5ayJu41CsIbLfnMldF6bj3"
-      ]
-    },
-    {
-      "Pos": "174",
-      "P+": "-44",
-      "Artist and Title": "Aitana - SUPERESTRELLA",
-      "Wks": "22",
-      "Pk": "7",
-      "(x?)": "",
-      "Streams": "43,863",
-      "Streams+": "-3,906",
-      "Total": "1,380,188",
-      "track_id": "6hpuesKPNa3WhV48O7Fa47",
-      "artist_ids": [
-        "7eLcDZDYHXZCebtQmVFL25"
-      ]
-    },
-    {
-      "Pos": "175",
-      "P+": "-10",
-      "Artist and Title": "ELENA ROSE - TUTUTU (w/ Alleh)",
-      "Wks": "23",
-      "Pk": "25",
-      "(x?)": "",
-      "Streams": "43,770",
-      "Streams+": "+1,634",
-      "Total": "1,623,371",
-      "track_id": "6Og7yuXfE5KyE8dSHU8yap",
-      "artist_ids": [
-        "0zO8yNnw5GQgutcIyXfGBY",
-        "3DeOmVSmpv7WknXoo1OS8p"
-      ]
-    },
-    {
-      "Pos": "176",
-      "P+": "-27",
-      "Artist and Title": "Duque - Playa de los Corazones (w/ Kidsun)",
-      "Wks": "9",
-      "Pk": "91",
-      "(x?)": "",
-      "Streams": "43,167",
-      "Streams+": "-1,115",
-      "Total": "393,068",
-      "track_id": "1kmUdeuzeYQkXm5JG3sBvK",
-      "artist_ids": [
-        "2noepbIssf4XVrIgcEnE7M",
-        "61HKd7bdB606SY0WeIIVx6"
-      ]
-    },
-    {
-      "Pos": "177",
-      "P+": "RE",
-      "Artist and Title": "Feid - FERXXO 151 (w/ ICON)",
-      "Wks": "120",
-      "Pk": "15",
-      "(x?)": "",
-      "Streams": "42,900",
-      "Streams+": "",
-      "Total": "4,880,239",
-      "track_id": "2Cl4HCBmPddQNZEncdoXp0",
-      "artist_ids": [
-        "2LRoIwlKmHjgvigdNGBHNo",
-        "0SSbTivuMrvdqgCt7ln6jD"
-      ]
-    },
-    {
-      "Pos": "178",
-      "P+": "-51",
-      "Artist and Title": "Køddy G - HAGALO - Remix (w/ Ryan Castro, THE FAVORITES)",
-      "Wks": "4",
-      "Pk": "124",
-      "(x?)": "",
-      "Streams": "42,732",
-      "Streams+": "-5,199",
-      "Total": "171,771",
-      "track_id": "5dKwSBvFI4VN4iJAp7jj4u",
-      "artist_ids": [
-        "4N1uqOIvymj2CbBSH33cks",
-        "7j6DKwmjbxvpQO8h914uEz",
-        "7xCeAo7w31Gmz29052qZ5I"
-      ]
-    },
-    {
-      "Pos": "179",
-      "P+": "-32",
-      "Artist and Title": "Omar Courtz - VAMOaCOCHI",
-      "Wks": "43",
-      "Pk": "7",
-      "(x?)": "",
-      "Streams": "42,631",
-      "Streams+": "-1,810",
-      "Total": "3,909,828",
-      "track_id": "1oghNMGW42IhtQPNU6leZz",
-      "artist_ids": [
-        "3E12tRURRvPfHz0hAMCFYc"
-      ]
-    },
-    {
-      "Pos": "180",
-      "P+": "-20",
-      "Artist and Title": "Conep - After",
-      "Wks": "24",
-      "Pk": "6",
-      "(x?)": "",
-      "Streams": "42,348",
-      "Streams+": "-768",
-      "Total": "1,691,241",
-      "track_id": "6xNVBgIRbb9cHKR1ipzIfm",
-      "artist_ids": [
-        "5kCv5opFav2P7nPl8FiEQx"
-      ]
-    },
-    {
-      "Pos": "181",
-      "P+": "-44",
-      "Artist and Title": "Milo j - Niño",
-      "Wks": "64",
-      "Pk": "44",
-      "(x?)": "",
-      "Streams": "42,323",
-      "Streams+": "-3,794",
-      "Total": "3,527,003",
-      "track_id": "4aDbrgm1ZaebS1Bb2dOXac",
-      "artist_ids": [
-        "19HM5j0ULGSmEoRcrSe5x3"
-      ]
-    },
-    {
       "Pos": "182",
-      "P+": "-31",
-      "Artist and Title": "La Factoria - Perdóname (w/ Eddy Lover)",
-      "Wks": "73",
-      "Pk": "82",
+      "P+": "RE",
+      "Artist and Title": "Zion - More (w/ Jory Boy, Ken-Y)",
+      "Wks": "34",
+      "Pk": "81",
       "(x?)": "",
-      "Streams": "41,752",
-      "Streams+": "-2,278",
-      "Total": "3,004,124",
-      "track_id": "6yLqoieklk9gwabLaUDJ4s",
+      "Streams": "47,229",
+      "Streams+": "",
+      "Total": "1,485,845",
+      "track_id": "0rKqFkLnkcZByHMjN60KAn",
       "artist_ids": [
-        "4VsbQvC84B8Z3IsBY1HLQy",
-        "7gR53ad9JjCweCv4f9MWEX"
+        "1pgDilWYDWLoOgGjf1iHNu",
+        "5lFhCi03HDneWzvCxGctrT",
+        "4DYFVNKZ1uixa6SQTvzQwJ"
       ]
     },
     {
       "Pos": "183",
-      "P+": "-19",
+      "P+": "-56",
+      "Artist and Title": "Rauw Alejandro - Khé? (w/ Romeo Santos)",
+      "Wks": "108",
+      "Pk": "1",
+      "(x?)": "(x3)",
+      "Streams": "47,225",
+      "Streams+": "-2,805",
+      "Total": "9,044,074",
+      "track_id": "1YYfyJ2yCvGFCxwjsIqEK9",
+      "artist_ids": [
+        "1mcTU81TzQhprhouKaTkpq",
+        "5lwmRuXgjX8xIwlnauTZIP"
+      ]
+    },
+    {
+      "Pos": "184",
+      "P+": "-25",
+      "Artist and Title": "Omar Courtz - Kyoto (w/ De La Rose, Haze)",
+      "Wks": "133",
+      "Pk": "7",
+      "(x?)": "",
+      "Streams": "46,804",
+      "Streams+": "+597",
+      "Total": "10,292,061",
+      "track_id": "7eNwwoxDR8KVzNAuGvliAO",
+      "artist_ids": [
+        "3E12tRURRvPfHz0hAMCFYc",
+        "54seKvtsZauR1iauN0ptpo",
+        "77iZVjeYoYSl5P0K9mIiUE"
+      ]
+    },
+    {
+      "Pos": "185",
+      "P+": "-72",
+      "Artist and Title": "Plan B - Fanatica Sensual",
+      "Wks": "69",
+      "Pk": "73",
+      "(x?)": "",
+      "Streams": "46,708",
+      "Streams+": "-5,256",
+      "Total": "2,943,238",
+      "track_id": "1DrDfpOx4P4LMxFhtOmeyD",
+      "artist_ids": [
+        "2jSGzJw0ebJLu7OLVSOcBP"
+      ]
+    },
+    {
+      "Pos": "186",
+      "P+": "-3",
       "Artist and Title": "Dalex - Hola - Remix (w/ Lenny Tavárez, Chencho Corleone, Juhn, Dímelo Flow)",
-      "Wks": "34",
+      "Wks": "35",
       "Pk": "82",
       "(x?)": "",
-      "Streams": "41,571",
-      "Streams+": "-704",
-      "Total": "1,330,415",
+      "Streams": "46,576",
+      "Streams+": "+5,005",
+      "Total": "1,376,991",
       "track_id": "5stPVcRqb4qixbafP9e8lt",
       "artist_ids": [
         "0KPX4Ucy9dk82uj4GpKesn",
@@ -2880,263 +2924,222 @@
       ]
     },
     {
-      "Pos": "184",
-      "P+": "-11",
-      "Artist and Title": "Grupo Frontera - un x100to (w/ Bad Bunny)",
-      "Wks": "72",
-      "Pk": "2",
-      "(x?)": "(x1)",
-      "Streams": "41,407",
-      "Streams+": "+37",
-      "Total": "3,745,661",
-      "track_id": "2yzshFeBIwH8tWIqHEFLeD",
-      "artist_ids": [
-        "6XkjpgcEsYab502Vr1bBeW",
-        "4q3ewBCX7sLwd24euuV69X"
-      ]
-    },
-    {
-      "Pos": "185",
-      "P+": "NEW",
-      "Artist and Title": "Neton Vega - Olimpo (w/ Fuerza Regida)",
-      "Wks": "1",
-      "Pk": "185",
+      "Pos": "187",
+      "P+": "-20",
+      "Artist and Title": "Fuerza Regida - TU SANCHO",
+      "Wks": "35",
+      "Pk": "60",
       "(x?)": "",
-      "Streams": "41,375",
-      "Streams+": "",
-      "Total": "41,375",
-      "track_id": "0vGKL7wzfkhzGEJScbYt7N",
+      "Streams": "46,517",
+      "Streams+": "+1,804",
+      "Total": "1,573,622",
+      "track_id": "6eLQXa6uk2EW8drsiKbABZ",
       "artist_ids": [
-        "6pV5zH2LzjOUHaAvENdMMa",
         "0ys2OFYzWYB5hRDLCsBqxt"
       ]
     },
     {
-      "Pos": "186",
-      "P+": "-16",
-      "Artist and Title": "Gran Coquivacoa - Gaita Onomatopéyica",
-      "Wks": "32",
-      "Pk": "13",
-      "(x?)": "",
-      "Streams": "41,326",
-      "Streams+": "-168",
-      "Total": "1,473,487",
-      "track_id": "2BZUWYA2NcvrtWdStRn1KX",
-      "artist_ids": [
-        "0D8yIOlFPxp7OL6n6UzJ38"
-      ]
-    },
-    {
-      "Pos": "187",
-      "P+": "-35",
-      "Artist and Title": "Ele A El Dominio - No Contesta",
-      "Wks": "20",
-      "Pk": "46",
-      "(x?)": "",
-      "Streams": "41,107",
-      "Streams+": "-2,891",
-      "Total": "980,363",
-      "track_id": "2QB2S8wIrOwI7PoaNkS3dS",
-      "artist_ids": [
-        "4SzD0wClEg9NKVJZbCRFqS"
-      ]
-    },
-    {
       "Pos": "188",
-      "P+": "-17",
-      "Artist and Title": "Omar Courtz - WHAT U NEED? (SexPlaylist 2) (w/ Myke Towers)",
-      "Wks": "43",
-      "Pk": "11",
+      "P+": "-12",
+      "Artist and Title": "Duque - Playa de los Corazones (w/ Kidsun)",
+      "Wks": "10",
+      "Pk": "91",
       "(x?)": "",
-      "Streams": "41,082",
-      "Streams+": "-375",
-      "Total": "2,880,865",
-      "track_id": "7jnSlMG2jKJmKvAWxufk2I",
+      "Streams": "46,455",
+      "Streams+": "+3,288",
+      "Total": "439,523",
+      "track_id": "1kmUdeuzeYQkXm5JG3sBvK",
       "artist_ids": [
-        "3E12tRURRvPfHz0hAMCFYc",
-        "7iK8PXO48WeuP03g8YR51W"
+        "2noepbIssf4XVrIgcEnE7M",
+        "61HKd7bdB606SY0WeIIVx6"
       ]
     },
     {
       "Pos": "189",
-      "P+": "-46",
-      "Artist and Title": "Beéle - no tiene sentido",
-      "Wks": "83",
-      "Pk": "1",
-      "(x?)": "(x4)",
-      "Streams": "41,026",
-      "Streams+": "-3,984",
-      "Total": "9,822,660",
-      "track_id": "1HEwEN64NjgTaHmo7LfkX8",
+      "P+": "RE",
+      "Artist and Title": "Mora - Volando - Remix (w/ Bad Bunny, Sech)",
+      "Wks": "168",
+      "Pk": "11",
+      "(x?)": "",
+      "Streams": "46,440",
+      "Streams+": "",
+      "Total": "5,820,985",
+      "track_id": "0G2zPzWqVjR68iNPmx2TBe",
       "artist_ids": [
-        "7a0XAaPaK2aDSqa8p3QnC7"
+        "0Q8NcsJwoCbZOHHW63su5S",
+        "4q3ewBCX7sLwd24euuV69X",
+        "77ziqFxp5gaInVrF2lj4ht"
       ]
     },
     {
       "Pos": "190",
       "P+": "RE",
-      "Artist and Title": "ROA - PPC (w/ Hades66)",
-      "Wks": "82",
-      "Pk": "41",
+      "Artist and Title": "Cardenales Del Exito - Madre Es Madre",
+      "Wks": "11",
+      "Pk": "50",
       "(x?)": "",
-      "Streams": "40,936",
+      "Streams": "46,360",
       "Streams+": "",
-      "Total": "3,813,361",
-      "track_id": "30ga1gIdpg6M6ZshWo7YgC",
+      "Total": "445,478",
+      "track_id": "7mPZFdTHxR4a6lKKsm3RSJ",
       "artist_ids": [
-        "4cYbf45YbZptNISnhay0xH",
-        "4CQdcx66F116k2db2Y0rjE"
+        "1ilPCPLdwKDEbCPtYJLpWv"
       ]
     },
     {
       "Pos": "191",
-      "P+": "-22",
-      "Artist and Title": "Maracaibo 15 - El 18 de Noviembre",
-      "Wks": "35",
-      "Pk": "21",
+      "P+": "-83",
+      "Artist and Title": "BTS - they don’t know ’bout us",
+      "Wks": "40",
+      "Pk": "12",
       "(x?)": "",
-      "Streams": "40,896",
-      "Streams+": "-760",
-      "Total": "1,626,862",
-      "track_id": "1zlc4xSO57XTrIohoteOPm",
+      "Streams": "46,291",
+      "Streams+": "-6,567",
+      "Total": "3,261,625",
+      "track_id": "0b61A7v9agI08BG21jJPQ9",
       "artist_ids": [
-        "1V6FooKFiokndcPHKJ4Tmz"
+        "3Nrfpe0tUJi4K4DXYWgMUX"
       ]
     },
     {
       "Pos": "192",
-      "P+": "-18",
-      "Artist and Title": "Jósean Log - Doma",
-      "Wks": "37",
-      "Pk": "32",
+      "P+": "NEW",
+      "Artist and Title": "Ozuna - Malas Ideas (w/ De La Rose)",
+      "Wks": "1",
+      "Pk": "192",
       "(x?)": "",
-      "Streams": "40,779",
-      "Streams+": "-523",
-      "Total": "1,971,826",
-      "track_id": "58cLm4PaHNt8DDr9ayZnNz",
+      "Streams": "46,264",
+      "Streams+": "",
+      "Total": "46,264",
+      "track_id": "5CeDoSrPFGkXnShucHydZv",
       "artist_ids": [
-        "1LMyTeRhjaitILs98h3MaF"
+        "1i8SpTcr7yvPOmcqrbnVXY",
+        "54seKvtsZauR1iauN0ptpo"
       ]
     },
     {
       "Pos": "193",
-      "P+": "RE",
-      "Artist and Title": "Rawayana - Mimir",
-      "Wks": "8",
-      "Pk": "54",
-      "(x?)": "",
-      "Streams": "40,729",
-      "Streams+": "",
-      "Total": "479,008",
-      "track_id": "0z1jQSf0teASFRsF6WkDht",
+      "P+": "-40",
+      "Artist and Title": "KAROL G - Si Antes Te Hubiera Conocido",
+      "Wks": "131",
+      "Pk": "1",
+      "(x?)": "(x5)",
+      "Streams": "46,159",
+      "Streams+": "-785",
+      "Total": "12,355,612",
+      "track_id": "6WatFBLVB0x077xWeoVc2k",
       "artist_ids": [
-        "2AbQwU2cuEGfD465wCXlg2"
+        "790FomKkXshlbRYZFtlgla"
       ]
     },
     {
       "Pos": "194",
-      "P+": "RE",
-      "Artist and Title": "Rels B - TU VAS SIN (fav)",
-      "Wks": "70",
-      "Pk": "25",
+      "P+": "-31",
+      "Artist and Title": "Mr Plata - Las Muñequitas (w/ El Americano 4KT)",
+      "Wks": "47",
+      "Pk": "12",
       "(x?)": "",
-      "Streams": "40,724",
-      "Streams+": "",
-      "Total": "4,101,018",
-      "track_id": "6uiQ0DqbXTBc8tl0AUKZkR",
+      "Streams": "46,109",
+      "Streams+": "+910",
+      "Total": "3,726,915",
+      "track_id": "3yidFe42tke37g3KP7wzZr",
       "artist_ids": [
-        "2IMZYfNi21MGqxopj9fWx8"
+        "0UWiPOyp26dwNCEKRwo7qO",
+        "7JGdIwHe5RyFZvLEuRdR7N"
       ]
     },
     {
       "Pos": "195",
-      "P+": "-28",
-      "Artist and Title": "JHAYCO - Ley Seca (w/ Anuel AA)",
-      "Wks": "45",
-      "Pk": "25",
+      "P+": "RE",
+      "Artist and Title": "Danny Ocean - Priti (w/ Sech)",
+      "Wks": "81",
+      "Pk": "5",
       "(x?)": "",
-      "Streams": "40,630",
-      "Streams+": "-1,173",
-      "Total": "1,096,743",
-      "track_id": "3JCaq3KDSROg3TXhdiDa9n",
+      "Streams": "45,968",
+      "Streams+": "",
+      "Total": "6,239,026",
+      "track_id": "5FLzweTtgQurkLPs0E7uEO",
       "artist_ids": [
-        "6nVcHLIgY5pE2YCl8ubca1",
-        "2R21vXR83lH98kGeO99Y66"
+        "5H1nN1SzW0qNeUEZvuXjAj",
+        "77ziqFxp5gaInVrF2lj4ht"
       ]
     },
     {
       "Pos": "196",
-      "P+": "RE",
-      "Artist and Title": "Danny Ocean - Volare",
-      "Wks": "160",
-      "Pk": "26",
+      "P+": "-55",
+      "Artist and Title": "Young Cister - QLOO* (w/ Kreamly)",
+      "Wks": "82",
+      "Pk": "6",
       "(x?)": "",
-      "Streams": "40,595",
-      "Streams+": "",
-      "Total": "6,663,548",
-      "track_id": "7nE9H4e4uPOis5sJY39fOc",
+      "Streams": "45,894",
+      "Streams+": "-2,525",
+      "Total": "6,773,892",
+      "track_id": "2mdrVnxEnPR6iFijakkxQS",
       "artist_ids": [
-        "5H1nN1SzW0qNeUEZvuXjAj"
+        "0Yg29FX1M4ayqjXs0ttZFq",
+        "3g9MKjIP9xrMTY5Pbwr6Nk"
       ]
     },
     {
       "Pos": "197",
-      "P+": "RE",
-      "Artist and Title": "Rawayana - 30K",
-      "Wks": "7",
-      "Pk": "93",
+      "P+": "NEW",
+      "Artist and Title": "Cardenales Del Exito - Entre Palos y Alegria",
+      "Wks": "1",
+      "Pk": "197",
       "(x?)": "",
-      "Streams": "40,435",
+      "Streams": "45,852",
       "Streams+": "",
-      "Total": "373,615",
-      "track_id": "6hkrmRK5Eg1tzSYUS1IntV",
+      "Total": "45,852",
+      "track_id": "36U40tEw4oTl3fPWAuNuvv",
       "artist_ids": [
-        "2AbQwU2cuEGfD465wCXlg2"
+        "1ilPCPLdwKDEbCPtYJLpWv"
       ]
     },
     {
       "Pos": "198",
-      "P+": "-26",
-      "Artist and Title": "Ozuna - Se Preparó",
-      "Wks": "31",
-      "Pk": "132",
+      "P+": "-16",
+      "Artist and Title": "La Factoria - Perdóname (w/ Eddy Lover)",
+      "Wks": "74",
+      "Pk": "82",
       "(x?)": "",
-      "Streams": "40,333",
-      "Streams+": "-1,113",
-      "Total": "1,122,346",
-      "track_id": "1m69ELEgE6k5ZWsap40ozt",
+      "Streams": "45,846",
+      "Streams+": "+4,094",
+      "Total": "3,049,970",
+      "track_id": "6yLqoieklk9gwabLaUDJ4s",
       "artist_ids": [
-        "1i8SpTcr7yvPOmcqrbnVXY"
+        "4VsbQvC84B8Z3IsBY1HLQy",
+        "7gR53ad9JjCweCv4f9MWEX"
       ]
     },
     {
       "Pos": "199",
-      "P+": "RE",
-      "Artist and Title": "Fuerza Regida - ANSIEDAD",
-      "Wks": "25",
-      "Pk": "116",
+      "P+": "NEW",
+      "Artist and Title": "Gran Coquivacoa - La Negra Cocoa Coa (w/ El Binomio De Oro)",
+      "Wks": "1",
+      "Pk": "199",
       "(x?)": "",
-      "Streams": "40,270",
+      "Streams": "45,689",
       "Streams+": "",
-      "Total": "911,364",
-      "track_id": "1a7onn7lPqqRWul5ogyMyX",
+      "Total": "45,689",
+      "track_id": "5nfgqQ4zyUqqAsbDOK5Ea0",
       "artist_ids": [
-        "0ys2OFYzWYB5hRDLCsBqxt"
+        "0D8yIOlFPxp7OL6n6UzJ38",
+        "3UAKLTcX8CgkxCHPEM4Arn"
       ]
     },
     {
       "Pos": "200",
-      "P+": "-39",
-      "Artist and Title": "Ozuna - Dile Que Tu Me Quieres",
-      "Wks": "10",
-      "Pk": "111",
+      "P+": "-55",
+      "Artist and Title": "ROA - ME GUSTAS CC",
+      "Wks": "104",
+      "Pk": "25",
       "(x?)": "",
-      "Streams": "40,190",
-      "Streams+": "-2,841",
-      "Total": "385,107",
-      "track_id": "7eWjKYlhZyM8kPz6JJ35aN",
+      "Streams": "45,531",
+      "Streams+": "-2,147",
+      "Total": "6,859,150",
+      "track_id": "4Hkp1TiYqGYhknFwtUsbqd",
       "artist_ids": [
-        "1i8SpTcr7yvPOmcqrbnVXY"
+        "4cYbf45YbZptNISnhay0xH"
       ]
     }
   ]

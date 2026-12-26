@@ -1,19 +1,484 @@
 {
   "source": "https://kworb.net/spotify/country/sk_daily.html",
-  "title": "Spotify Daily Chart - Slovakia - 2026/12/22",
+  "title": "Spotify Daily Chart - Slovakia - 2026/12/24",
   "chart": [
     {
       "Pos": "1",
       "P+": "=",
+      "Artist and Title": "Wham! - Last Christmas",
+      "Days": "553",
+      "Pk": "1",
+      "(x?)": "(x124)",
+      "Streams": "80,399",
+      "Streams+": "+30,913",
+      "7Day": "288,937",
+      "7Day+": "+55,163",
+      "Total": "6,256,584",
+      "track_id": "2FRnf9qhLbvw8fu4IBXx78",
+      "artist_ids": [
+        "5lpH0xAS4fVfLkACg9DAuM"
+      ]
+    },
+    {
+      "Pos": "2",
+      "P+": "=",
+      "Artist and Title": "Mariah Carey - All I Want for Christmas Is You",
+      "Days": "569",
+      "Pk": "1",
+      "(x?)": "(x27)",
+      "Streams": "64,513",
+      "Streams+": "+21,594",
+      "7Day": "249,680",
+      "7Day+": "+42,100",
+      "Total": "5,790,764",
+      "track_id": "0bYg9bo50gSsH3LtXe2SQn",
+      "artist_ids": [
+        "4iHNK0tOyZPYnBU7nGAgpQ"
+      ]
+    },
+    {
+      "Pos": "3",
+      "P+": "+4",
+      "Artist and Title": "Lojzo - Každý deň budú vraj Vianoce",
+      "Days": "237",
+      "Pk": "3",
+      "(x?)": "(x1)",
+      "Streams": "52,684",
+      "Streams+": "+23,820",
+      "7Day": "167,060",
+      "7Day+": "+40,160",
+      "Total": "2,178,359",
+      "track_id": "6dlkr04x93THYt2Cklv91b",
+      "artist_ids": [
+        "0F2Rp11bhMEtedfjoMh90L"
+      ]
+    },
+    {
+      "Pos": "4",
+      "P+": "+1",
+      "Artist and Title": "Bobby Helms - Jingle Bell Rock",
+      "Days": "416",
+      "Pk": "3",
+      "(x?)": "(x18)",
+      "Streams": "52,333",
+      "Streams+": "+17,680",
+      "7Day": "195,424",
+      "7Day+": "+35,150",
+      "Total": "4,027,672",
+      "track_id": "7vQbuQcyTflfCIOu3Uzzya",
+      "artist_ids": [
+        "38EmEgXkgK51MT2tPY0EoC"
+      ]
+    },
+    {
+      "Pos": "5",
+      "P+": "-2",
+      "Artist and Title": "Sia - Snowman",
+      "Days": "382",
+      "Pk": "3",
+      "(x?)": "(x7)",
+      "Streams": "52,034",
+      "Streams+": "+14,334",
+      "7Day": "218,306",
+      "7Day+": "+31,670",
+      "Total": "3,668,764",
+      "track_id": "7uoFMmxln0GPXQ0AcCBXRq",
+      "artist_ids": [
+        "5WUlDfRSoLAfcVSX1WnrxN"
+      ]
+    },
+    {
+      "Pos": "6",
+      "P+": "+2",
+      "Artist and Title": "I.M.T. Smile - Najkrajšie Vianoce",
+      "Days": "292",
+      "Pk": "4",
+      "(x?)": "",
+      "Streams": "51,724",
+      "Streams+": "+23,357",
+      "7Day": "165,347",
+      "7Day+": "+39,218",
+      "Total": "2,485,482",
+      "track_id": "6FNtYbye5zc3u15hex7H5V",
+      "artist_ids": [
+        "5RWHGrgwCmIrv1EJlYGIIl"
+      ]
+    },
+    {
+      "Pos": "7",
+      "P+": "-1",
+      "Artist and Title": "Brenda Lee - Rockin' Around The Christmas Tree",
+      "Days": "442",
+      "Pk": "3",
+      "(x?)": "(x64)",
+      "Streams": "49,252",
+      "Streams+": "+15,791",
+      "7Day": "181,152",
+      "7Day+": "+34,043",
+      "Total": "4,376,545",
+      "track_id": "2EjXfH91m7f8HiJN1yQg97",
+      "artist_ids": [
+        "4cPHsZM98sKzmV26wlwD2W"
+      ]
+    },
+    {
+      "Pos": "8",
+      "P+": "+7",
+      "Artist and Title": "Václav Neckář - Půlnoční (w/ Jan Neckář)",
+      "Days": "29",
+      "Pk": "8",
+      "(x?)": "",
+      "Streams": "42,252",
+      "Streams+": "+18,800",
+      "7Day": "135,346",
+      "7Day+": "+32,440",
+      "Total": "315,143",
+      "track_id": "2I1KRqVkVq6H9uJyTqYBll",
+      "artist_ids": [
+        "2pexGBYCYZadfQvlrmvjGt",
+        "5z3F9hYU4AcEhQXIi8tWgb"
+      ]
+    },
+    {
+      "Pos": "9",
+      "P+": "+7",
+      "Artist and Title": "Iveta Bartošová - Tři oříšky",
+      "Days": "95",
+      "Pk": "9",
+      "(x?)": "",
+      "Streams": "40,408",
+      "Streams+": "+17,866",
+      "7Day": "129,939",
+      "7Day+": "+30,558",
+      "Total": "947,860",
+      "track_id": "1R8epzsY34G3grJaSToxa2",
+      "artist_ids": [
+        "2jrhHIIt3pMkts71ja2vp3"
+      ]
+    },
+    {
+      "Pos": "10",
+      "P+": "=",
+      "Artist and Title": "José Feliciano - Feliz Navidad",
+      "Days": "358",
+      "Pk": "5",
+      "(x?)": "",
+      "Streams": "39,279",
+      "Streams+": "+11,777",
+      "7Day": "153,706",
+      "7Day+": "+26,300",
+      "Total": "2,633,209",
+      "track_id": "3qCeq0rWK67SoBDgFd2sId",
+      "artist_ids": [
+        "7K78lVZ8XzkjfRSI7570FF"
+      ]
+    },
+    {
+      "Pos": "11",
+      "P+": "+7",
+      "Artist and Title": "Dominika Mirgova - Stastne a vesele - Original Verzia",
+      "Days": "218",
+      "Pk": "7",
+      "(x?)": "",
+      "Streams": "38,004",
+      "Streams+": "+17,644",
+      "7Day": "123,312",
+      "7Day+": "+28,371",
+      "Total": "1,561,146",
+      "track_id": "6DVTBu9IYryPTncQvOATKK",
+      "artist_ids": [
+        "5FxqSK3bTstp7wa05O01jt"
+      ]
+    },
+    {
+      "Pos": "12",
+      "P+": "-3",
+      "Artist and Title": "Ariana Grande - Santa Tell Me",
+      "Days": "385",
+      "Pk": "5",
+      "(x?)": "",
+      "Streams": "37,744",
+      "Streams+": "+10,197",
+      "7Day": "153,895",
+      "7Day+": "+24,232",
+      "Total": "3,001,094",
+      "track_id": "0lizgQ7Qw35od7CYaoMBZb",
+      "artist_ids": [
+        "66CXWjxzNUsdJxJ2JdwvnR"
+      ]
+    },
+    {
+      "Pos": "13",
+      "P+": "-1",
+      "Artist and Title": "Dean Martin - Let It Snow! Let It Snow! Let It Snow!",
+      "Days": "358",
+      "Pk": "4",
+      "(x?)": "",
+      "Streams": "36,782",
+      "Streams+": "+10,939",
+      "7Day": "144,226",
+      "7Day+": "+24,536",
+      "Total": "3,220,702",
+      "track_id": "2uFaJJtFpPDc5Pa95XzTvg",
+      "artist_ids": [
+        "49e4v89VmlDcFCMyDv9wQ9"
+      ]
+    },
+    {
+      "Pos": "14",
+      "P+": "-1",
+      "Artist and Title": "Andy Williams - It's the Most Wonderful Time of the Year",
+      "Days": "388",
+      "Pk": "4",
+      "(x?)": "",
+      "Streams": "36,489",
+      "Streams+": "+10,793",
+      "7Day": "135,374",
+      "7Day+": "+26,154",
+      "Total": "2,917,725",
+      "track_id": "1IcR6RlgvDczfvoWJSSY2A",
+      "artist_ids": [
+        "4sj6D0zlMOl25nprDJBiU9"
+      ]
+    },
+    {
+      "Pos": "15",
+      "P+": "-4",
+      "Artist and Title": "Kelly Clarkson - Underneath the Tree",
+      "Days": "319",
+      "Pk": "10",
+      "(x?)": "",
+      "Streams": "35,693",
+      "Streams+": "+9,617",
+      "7Day": "143,798",
+      "7Day+": "+22,925",
+      "Total": "2,443,502",
+      "track_id": "3nAp4IvdMPPWEH9uuXFFV5",
+      "artist_ids": [
+        "3BmGtnKgCSGYIUhmivXKWX"
+      ]
+    },
+    {
+      "Pos": "16",
+      "P+": "-2",
+      "Artist and Title": "Michael Bublé - Holly Jolly Christmas",
+      "Days": "318",
+      "Pk": "12",
+      "(x?)": "",
+      "Streams": "35,221",
+      "Streams+": "+10,247",
+      "7Day": "134,231",
+      "7Day+": "+24,178",
+      "Total": "2,200,433",
+      "track_id": "6tjituizSxwSmBB5vtgHZE",
+      "artist_ids": [
+        "1GxkXlMwML1oSg5eLPiAz3"
+      ]
+    },
+    {
+      "Pos": "17",
+      "P+": "+5",
+      "Artist and Title": "Ewa Farna - Vanoce Na Miru",
+      "Days": "188",
+      "Pk": "13",
+      "(x?)": "",
+      "Streams": "33,418",
+      "Streams+": "+14,950",
+      "7Day": "106,943",
+      "7Day+": "+25,508",
+      "Total": "1,294,308",
+      "track_id": "3j30Y6jVypcZxFiWATyZ4Y",
+      "artist_ids": [
+        "6xajh3A5qhxsNffhhBNntC"
+      ]
+    },
+    {
+      "Pos": "18",
+      "P+": "+6",
+      "Artist and Title": "Lubomír Lipský - Těšíme Se Na Ježíška (w/ Jirí Malát)",
+      "Days": "193",
+      "Pk": "12",
+      "(x?)": "",
+      "Streams": "32,571",
+      "Streams+": "+14,792",
+      "7Day": "106,943",
+      "7Day+": "+24,254",
+      "Total": "1,291,655",
+      "track_id": "1n0AaosQcI0z1OOfXGf2Aa",
+      "artist_ids": [
+        "5MQx49kWhILP9auFoWuF0i",
+        "5bCpgwdTGejaWNGdS3ybOd"
+      ]
+    },
+    {
+      "Pos": "19",
+      "P+": "+7",
+      "Artist and Title": "Peter Nagy - Vianoce, Vianoce (w/ Jano Bocko)",
+      "Days": "174",
+      "Pk": "17",
+      "(x?)": "",
+      "Streams": "31,844",
+      "Streams+": "+14,747",
+      "7Day": "100,314",
+      "7Day+": "+24,565",
+      "Total": "1,108,064",
+      "track_id": "6GmgR0XfTXi47dzDchXH5i",
+      "artist_ids": [
+        "7nIVQDS2Apw7yagohjImhl",
+        "5okr9525nfsk9Lu6gWTK0z"
+      ]
+    },
+    {
+      "Pos": "20",
+      "P+": "-3",
+      "Artist and Title": "Michael Bublé - It's Beginning to Look a Lot like Christmas",
+      "Days": "384",
+      "Pk": "2",
+      "(x?)": "(x2)",
+      "Streams": "30,599",
+      "Streams+": "+8,706",
+      "7Day": "120,473",
+      "7Day+": "+19,718",
+      "Total": "2,969,278",
+      "track_id": "1rv46mRwDqMEhOBZ7vODg3",
+      "artist_ids": [
+        "1GxkXlMwML1oSg5eLPiAz3"
+      ]
+    },
+    {
+      "Pos": "21",
+      "P+": "-2",
+      "Artist and Title": "John Lennon - Happy Xmas (War Is Over) - Remastered 2010 (w/ Yoko Ono)",
+      "Days": "227",
+      "Pk": "15",
+      "(x?)": "",
+      "Streams": "29,376",
+      "Streams+": "+9,079",
+      "7Day": "120,220",
+      "7Day+": "+18,482",
+      "Total": "1,708,153",
+      "track_id": "27RYrbL6S02LNVhDWVl38b",
+      "artist_ids": [
+        "4x1nvY2FN8jxqAFA0DA02H",
+        "2s4tjL6W3qrblOe0raIzwJ"
+      ]
+    },
+    {
+      "Pos": "22",
+      "P+": "-2",
+      "Artist and Title": "The Ronettes - Sleigh Ride",
+      "Days": "292",
+      "Pk": "11",
+      "(x?)": "",
+      "Streams": "27,394",
+      "Streams+": "+7,167",
+      "7Day": "110,338",
+      "7Day+": "+17,673",
+      "Total": "1,935,783",
+      "track_id": "7fUYUcWy853HS8YJn0b3Sr",
+      "artist_ids": [
+        "7CyeXFnOrfC1N6z4naIpgo"
+      ]
+    },
+    {
+      "Pos": "23",
+      "P+": "+17",
+      "Artist and Title": "Robo Opatovsky - Cas Sviecok (w/ Jana Kirschner)",
+      "Days": "154",
+      "Pk": "23",
+      "(x?)": "",
+      "Streams": "26,244",
+      "Streams+": "+13,170",
+      "7Day": "79,788",
+      "7Day+": "+20,417",
+      "Total": "895,879",
+      "track_id": "3TzZIqZlG6C8J2MpvB51YT",
+      "artist_ids": [
+        "19Y9kfsVkKLLIVRvhDMdTa",
+        "3sakSn9xHMLlqQxOnQ57fB"
+      ]
+    },
+    {
+      "Pos": "24",
+      "P+": "-1",
+      "Artist and Title": "Shakin' Stevens - Merry Christmas Everyone",
+      "Days": "264",
+      "Pk": "7",
+      "(x?)": "",
+      "Streams": "24,731",
+      "Streams+": "+6,646",
+      "7Day": "105,138",
+      "7Day+": "+14,942",
+      "Total": "1,833,995",
+      "track_id": "2TE4xW3ImvpltVU0cPcKUn",
+      "artist_ids": [
+        "0wi4yTYlGtEnbGo4ltZTib"
+      ]
+    },
+    {
+      "Pos": "25",
+      "P+": "+17",
+      "Artist and Title": "Marie Rottrova - Skořápky Ořechů",
+      "Days": "170",
+      "Pk": "16",
+      "(x?)": "",
+      "Streams": "24,454",
+      "Streams+": "+11,895",
+      "7Day": "76,820",
+      "7Day+": "+18,648",
+      "Total": "1,017,920",
+      "track_id": "4NfGzMq1lwoePQU2Gu91qi",
+      "artist_ids": [
+        "1IXRME5YVY4xH9UtTejakx"
+      ]
+    },
+    {
+      "Pos": "26",
+      "P+": "+1",
+      "Artist and Title": "Darlene Love - Christmas (Baby Please Come Home)",
+      "Days": "208",
+      "Pk": "26",
+      "(x?)": "",
+      "Streams": "23,788",
+      "Streams+": "+6,768",
+      "7Day": "88,042",
+      "7Day+": "+16,651",
+      "Total": "1,016,727",
+      "track_id": "47ohYW8e7dxCYn9qbUMBCI",
+      "artist_ids": [
+        "391oLRVmoTkumiN79HkTWu"
+      ]
+    },
+    {
+      "Pos": "27",
+      "P+": "+17",
+      "Artist and Title": "Tereza Vágnerová - Vánoce, Vánoce Přicházejí (w/ Josef Vagner)",
+      "Days": "97",
+      "Pk": "24",
+      "(x?)": "",
+      "Streams": "23,654",
+      "Streams+": "+11,387",
+      "7Day": "73,362",
+      "7Day+": "+18,665",
+      "Total": "577,418",
+      "track_id": "0D3nsVGMB9wZJi8eh84Qnu",
+      "artist_ids": [
+        "0tMoJrbA94y4n7bR5HxVTG",
+        "24Jf15Srjt7CuybjmqCMiv"
+      ]
+    },
+    {
+      "Pos": "28",
+      "P+": "-24",
       "Artist and Title": "Calin - SuperStar (w/ Dollar Prync)",
-      "Days": "146",
+      "Days": "148",
       "Pk": "1",
       "(x?)": "(x103)",
-      "Streams": "37,661",
-      "Streams+": "+2,528",
-      "7Day": "249,941",
-      "7Day+": "+314",
-      "Total": "4,737,561",
+      "Streams": "23,131",
+      "Streams+": "-13,799",
+      "7Day": "237,939",
+      "7Day+": "-13,473",
+      "Total": "4,797,622",
       "track_id": "2R0pXrhBigrg6ZNb3Bv4MH",
       "artist_ids": [
         "5lEkQtWa3UKlI1hj7sktcd",
@@ -21,119 +486,382 @@
       ]
     },
     {
-      "Pos": "2",
-      "P+": "=",
-      "Artist and Title": "Wham! - Last Christmas",
-      "Days": "551",
-      "Pk": "1",
-      "(x?)": "(x122)",
-      "Streams": "35,023",
-      "Streams+": "+5,556",
-      "7Day": "206,775",
-      "7Day+": "+14,075",
-      "Total": "6,126,699",
-      "track_id": "2FRnf9qhLbvw8fu4IBXx78",
-      "artist_ids": [
-        "5lpH0xAS4fVfLkACg9DAuM"
-      ]
-    },
-    {
-      "Pos": "3",
-      "P+": "=",
-      "Artist and Title": "Mariah Carey - All I Want for Christmas Is You",
-      "Days": "567",
-      "Pk": "1",
-      "(x?)": "(x27)",
-      "Streams": "31,027",
-      "Streams+": "+4,755",
-      "7Day": "184,394",
-      "7Day+": "+12,513",
-      "Total": "5,683,332",
-      "track_id": "0bYg9bo50gSsH3LtXe2SQn",
-      "artist_ids": [
-        "4iHNK0tOyZPYnBU7nGAgpQ"
-      ]
-    },
-    {
-      "Pos": "4",
-      "P+": "=",
-      "Artist and Title": "Sia - Snowman",
-      "Days": "380",
-      "Pk": "3",
-      "(x?)": "(x6)",
-      "Streams": "27,833",
-      "Streams+": "+3,971",
-      "7Day": "166,962",
-      "7Day+": "+11,121",
-      "Total": "3,579,030",
-      "track_id": "7uoFMmxln0GPXQ0AcCBXRq",
-      "artist_ids": [
-        "5WUlDfRSoLAfcVSX1WnrxN"
-      ]
-    },
-    {
-      "Pos": "5",
-      "P+": "=",
-      "Artist and Title": "Bobby Helms - Jingle Bell Rock",
-      "Days": "414",
-      "Pk": "3",
-      "(x?)": "(x18)",
-      "Streams": "23,117",
-      "Streams+": "+3,255",
-      "7Day": "140,835",
-      "7Day+": "+8,163",
-      "Total": "3,940,686",
-      "track_id": "7vQbuQcyTflfCIOu3Uzzya",
-      "artist_ids": [
-        "38EmEgXkgK51MT2tPY0EoC"
-      ]
-    },
-    {
-      "Pos": "6",
-      "P+": "+1",
-      "Artist and Title": "Brenda Lee - Rockin' Around The Christmas Tree",
-      "Days": "440",
-      "Pk": "3",
-      "(x?)": "(x64)",
-      "Streams": "21,001",
-      "Streams+": "+2,961",
-      "7Day": "127,429",
-      "7Day+": "+7,897",
-      "Total": "4,293,832",
-      "track_id": "2EjXfH91m7f8HiJN1yQg97",
-      "artist_ids": [
-        "4cPHsZM98sKzmV26wlwD2W"
-      ]
-    },
-    {
-      "Pos": "7",
-      "P+": "+3",
-      "Artist and Title": "Ariana Grande - Santa Tell Me",
-      "Days": "383",
-      "Pk": "5",
+      "Pos": "29",
+      "P+": "+19",
+      "Artist and Title": "Karel Gott - Zvonky Štěstí (w/ Darina Rolincová)",
+      "Days": "160",
+      "Pk": "19",
       "(x?)": "",
-      "Streams": "19,570",
-      "Streams+": "+3,008",
-      "7Day": "114,049",
-      "7Day+": "+8,513",
-      "Total": "2,935,803",
-      "track_id": "0lizgQ7Qw35od7CYaoMBZb",
+      "Streams": "22,472",
+      "Streams+": "+10,873",
+      "7Day": "69,260",
+      "7Day+": "+17,550",
+      "Total": "836,965",
+      "track_id": "7m3RFdvEMjDiSJbIUld06r",
       "artist_ids": [
+        "4zaslnpNr10iUFJGx0XqpM",
+        "2vPsYuWFFe7mm37Qfypnk7"
+      ]
+    },
+    {
+      "Pos": "30",
+      "P+": "-1",
+      "Artist and Title": "Mykola Dmytrovych Leontovych - Carol of the Bells (w/ John Williams)",
+      "Days": "207",
+      "Pk": "9",
+      "(x?)": "",
+      "Streams": "22,172",
+      "Streams+": "+6,183",
+      "7Day": "89,729",
+      "7Day+": "+14,191",
+      "Total": "1,002,655",
+      "track_id": "4tHqQMWSqmL6YjXwsqthDI",
+      "artist_ids": [
+        "6lBN3Tzt61u8i9AJoAhKzF",
+        "3dRfiJ2650SZu6GbydcHNb"
+      ]
+    },
+    {
+      "Pos": "31",
+      "P+": "+18",
+      "Artist and Title": "Michal Dočolomanský - Zima na saniach",
+      "Days": "86",
+      "Pk": "22",
+      "(x?)": "",
+      "Streams": "21,966",
+      "Streams+": "+10,406",
+      "7Day": "68,268",
+      "7Day+": "+17,160",
+      "Total": "497,294",
+      "track_id": "67aKoX7wjODulBVTFC2b5B",
+      "artist_ids": [
+        "4iQZZef5UgC8obZcM4iDyx"
+      ]
+    },
+    {
+      "Pos": "32",
+      "P+": "=",
+      "Artist and Title": "Nat King Cole - The Christmas Song (Merry Christmas To You) - Remastered 1999",
+      "Days": "31",
+      "Pk": "15",
+      "(x?)": "",
+      "Streams": "21,099",
+      "Streams+": "+6,458",
+      "7Day": "80,506",
+      "7Day+": "+14,150",
+      "Total": "226,079",
+      "track_id": "1fzIMn5fBCUIQuSYqc7VCw",
+      "artist_ids": [
+        "7v4imS0moSyGdXyLgVTIV7"
+      ]
+    },
+    {
+      "Pos": "33",
+      "P+": "-3",
+      "Artist and Title": "Justin Bieber - Mistletoe",
+      "Days": "301",
+      "Pk": "19",
+      "(x?)": "",
+      "Streams": "20,401",
+      "Streams+": "+4,655",
+      "7Day": "88,501",
+      "7Day+": "+12,123",
+      "Total": "1,782,492",
+      "track_id": "7xapw9Oy21WpfEcib2ErSA",
+      "artist_ids": [
+        "1uNFoZAHBGtllmzznpCI3s"
+      ]
+    },
+    {
+      "Pos": "34",
+      "P+": "=",
+      "Artist and Title": "Chris Rea - Driving Home for Christmas - 2019 Remaster",
+      "Days": "256",
+      "Pk": "12",
+      "(x?)": "",
+      "Streams": "19,410",
+      "Streams+": "+5,016",
+      "7Day": "83,182",
+      "7Day+": "+11,483",
+      "Total": "1,685,418",
+      "track_id": "27qAMKrDdKEs8HDXcvR24R",
+      "artist_ids": [
+        "5KEG7G8LDYlHgFDqZyEEs2"
+      ]
+    },
+    {
+      "Pos": "35",
+      "P+": "+27",
+      "Artist and Title": "Tublatanka - Podme bratia do Betlehema",
+      "Days": "41",
+      "Pk": "32",
+      "(x?)": "",
+      "Streams": "17,995",
+      "Streams+": "+7,710",
+      "7Day": "44,786",
+      "7Day+": "+17,995",
+      "Total": "257,313",
+      "track_id": "33rWjlS98fiXLIqHu0EKQU",
+      "artist_ids": [
+        "0C3z9wx7oGwZ6SuJhrvBKM"
+      ]
+    },
+    {
+      "Pos": "36",
+      "P+": "+2",
+      "Artist and Title": "Ed Sheeran - Merry Christmas (w/ Elton John)",
+      "Days": "174",
+      "Pk": "22",
+      "(x?)": "",
+      "Streams": "17,618",
+      "Streams+": "+3,911",
+      "7Day": "72,959",
+      "7Day+": "+11,212",
+      "Total": "1,097,887",
+      "track_id": "0hz5PNF2wejwUKCMpesQWt",
+      "artist_ids": [
+        "6eUKZXaKkcviH0Ku9w2n3V",
+        "3PhoLpVuITZKcymswpck5b"
+      ]
+    },
+    {
+      "Pos": "37",
+      "P+": "+2",
+      "Artist and Title": "Paul McCartney - Wonderful Christmastime - Edited Version / Remastered 2011",
+      "Days": "203",
+      "Pk": "15",
+      "(x?)": "",
+      "Streams": "17,461",
+      "Streams+": "+4,225",
+      "7Day": "73,231",
+      "7Day+": "+10,681",
+      "Total": "1,273,879",
+      "track_id": "1SV1fxF65n9NhRHp3KlBuu",
+      "artist_ids": [
+        "4STHEaNw4mPZ2tzheohgXB"
+      ]
+    },
+    {
+      "Pos": "38",
+      "P+": "+43",
+      "Artist and Title": "Darina Rolincová - Vtedy sú Vianoce",
+      "Days": "30",
+      "Pk": "38",
+      "(x?)": "",
+      "Streams": "15,968",
+      "Streams+": "+7,269",
+      "7Day": "40,364",
+      "7Day+": "+15,968",
+      "Total": "194,564",
+      "track_id": "2eRYzjxSpJD8cYb3Pcf2Rf",
+      "artist_ids": [
+        "2vPsYuWFFe7mm37Qfypnk7"
+      ]
+    },
+    {
+      "Pos": "39",
+      "P+": "+7",
+      "Artist and Title": "Kelly Clarkson - Santa, Can’t You Hear Me (w/ Ariana Grande)",
+      "Days": "111",
+      "Pk": "39",
+      "(x?)": "",
+      "Streams": "15,177",
+      "Streams+": "+3,120",
+      "7Day": "68,800",
+      "7Day+": "+8,394",
+      "Total": "610,908",
+      "track_id": "2O3MQ6H3gjrIWDcpeTrikT",
+      "artist_ids": [
+        "3BmGtnKgCSGYIUhmivXKWX",
         "66CXWjxzNUsdJxJ2JdwvnR"
       ]
     },
     {
-      "Pos": "8",
-      "P+": "=",
+      "Pos": "40",
+      "P+": "+32",
+      "Artist and Title": "Kryštof - Vánoční (w/ Karel Gott)",
+      "Days": "97",
+      "Pk": "32",
+      "(x?)": "",
+      "Streams": "15,113",
+      "Streams+": "+5,893",
+      "7Day": "55,364",
+      "7Day+": "+10,678",
+      "Total": "480,212",
+      "track_id": "1qrpm14LqMOlDIV21wQ8aZ",
+      "artist_ids": [
+        "1S5J45qCGowVETVuq3vDyj",
+        "4zaslnpNr10iUFJGx0XqpM"
+      ]
+    },
+    {
+      "Pos": "41",
+      "P+": "+17",
+      "Artist and Title": "Frank Sinatra - Let It Snow! Let It Snow! Let It Snow! (w/ B. Swanson Quartet)",
+      "Days": "292",
+      "Pk": "3",
+      "(x?)": "(x1)",
+      "Streams": "14,555",
+      "Streams+": "+3,938",
+      "7Day": "55,589",
+      "7Day+": "+9,779",
+      "Total": "1,376,695",
+      "track_id": "4kKdvXD0ez7jp1296JmAts",
+      "artist_ids": [
+        "1Mxqyy3pSjf8kZZL4QVxS0",
+        "0JXiS2FrAg3wQYJHcmZdrc"
+      ]
+    },
+    {
+      "Pos": "42",
+      "P+": "+18",
+      "Artist and Title": "Pentatonix - Hallelujah",
+      "Days": "84",
+      "Pk": "42",
+      "(x?)": "",
+      "Streams": "13,984",
+      "Streams+": "+3,626",
+      "7Day": "54,979",
+      "7Day+": "+9,314",
+      "Total": "417,450",
+      "track_id": "550rQQCGkrTzvp4SfpOPzx",
+      "artist_ids": [
+        "26AHtbjWKiwYzsoGoUZq53"
+      ]
+    },
+    {
+      "Pos": "43",
+      "P+": "+16",
+      "Artist and Title": "Nat King Cole - Deck The Hall - Remastered 1999",
+      "Days": "29",
+      "Pk": "43",
+      "(x?)": "",
+      "Streams": "13,693",
+      "Streams+": "+3,081",
+      "7Day": "63,213",
+      "7Day+": "+7,732",
+      "Total": "192,768",
+      "track_id": "0gEB9vrVVCyXInp9BTY5Bf",
+      "artist_ids": [
+        "7v4imS0moSyGdXyLgVTIV7"
+      ]
+    },
+    {
+      "Pos": "44",
+      "P+": "+30",
+      "Artist and Title": "Miro Jaros - Nech uz nasneží (w/ Nela Pocisková)",
+      "Days": "27",
+      "Pk": "44",
+      "(x?)": "",
+      "Streams": "13,362",
+      "Streams+": "+4,307",
+      "7Day": "53,957",
+      "7Day+": "+8,004",
+      "Total": "152,869",
+      "track_id": "6fQ9wWQtrRRjaHUJiUtyK6",
+      "artist_ids": [
+        "3aVv8IZcgWybOL6NbkCy3z",
+        "7AgHNWVPK1t79mGOUanRes"
+      ]
+    },
+    {
+      "Pos": "45",
+      "P+": "+16",
+      "Artist and Title": "Chuck Berry - Run Rudolph Run - Single Version",
+      "Days": "199",
+      "Pk": "39",
+      "(x?)": "",
+      "Streams": "13,330",
+      "Streams+": "+3,020",
+      "7Day": "52,943",
+      "7Day+": "+8,364",
+      "Total": "782,549",
+      "track_id": "2pnPe4pJtq7689i5ydzvJJ",
+      "artist_ids": [
+        "293zczrfYafIItmnmM3coR"
+      ]
+    },
+    {
+      "Pos": "46",
+      "P+": "+25",
+      "Artist and Title": "Laufey - Winter Wonderland",
+      "Days": "33",
+      "Pk": "46",
+      "(x?)": "",
+      "Streams": "13,189",
+      "Streams+": "+3,969",
+      "7Day": "50,639",
+      "7Day+": "+13,189",
+      "Total": "190,463",
+      "track_id": "6eODMWDVi22dpEZJoqg5h7",
+      "artist_ids": [
+        "7gW0r5CkdEUMm42w9XpyZO"
+      ]
+    },
+    {
+      "Pos": "47",
+      "P+": "+42",
+      "Artist and Title": "Johny Machette - Vánoční (w/ Teri Blitzen)",
+      "Days": "41",
+      "Pk": "38",
+      "(x?)": "",
+      "Streams": "13,059",
+      "Streams+": "+4,788",
+      "7Day": "44,199",
+      "7Day+": "+13,059",
+      "Total": "260,141",
+      "track_id": "2eDK36OyLEXUYP0DxlTLIE",
+      "artist_ids": [
+        "2QZ60HlYJrsRqUACECzJ87",
+        "4IkxApSUvBr5Uq9GnpIu88"
+      ]
+    },
+    {
+      "Pos": "48",
+      "P+": "+17",
+      "Artist and Title": "Elton John - Step Into Christmas",
+      "Days": "104",
+      "Pk": "41",
+      "(x?)": "",
+      "Streams": "12,714",
+      "Streams+": "+2,803",
+      "7Day": "56,168",
+      "7Day+": "+7,065",
+      "Total": "427,526",
+      "track_id": "6sBWmE23q6xQHlnEZ8jYPT",
+      "artist_ids": [
+        "3PhoLpVuITZKcymswpck5b"
+      ]
+    },
+    {
+      "Pos": "49",
+      "P+": "+15",
+      "Artist and Title": "Band Aid - Do They Know It's Christmas? - 1984 Version",
+      "Days": "279",
+      "Pk": "7",
+      "(x?)": "",
+      "Streams": "12,598",
+      "Streams+": "+2,617",
+      "7Day": "61,743",
+      "7Day+": "+6,243",
+      "Total": "1,310,473",
+      "track_id": "4Yg2w0P29BBBMixyeNjDtj",
+      "artist_ids": [
+        "35S20clEkkSNUo23ViaslZ"
+      ]
+    },
+    {
+      "Pos": "50",
+      "P+": "-29",
       "Artist and Title": "Separ - Piráti na jachtách (w/ Raphael, Grimaso)",
-      "Days": "173",
+      "Days": "175",
       "Pk": "1",
       "(x?)": "(x62)",
-      "Streams": "19,049",
-      "Streams+": "+1,909",
-      "7Day": "119,205",
-      "7Day+": "+2,827",
-      "Total": "4,288,019",
+      "Streams": "12,305",
+      "Streams+": "-6,331",
+      "7Day": "116,774",
+      "7Day+": "-4,975",
+      "Total": "4,318,960",
       "track_id": "71Ojukv3JFat5iZ597nBcH",
       "artist_ids": [
         "3LujD0iQ9jRbSCMA39CGfO",
@@ -142,102 +870,136 @@
       ]
     },
     {
-      "Pos": "9",
-      "P+": "+2",
-      "Artist and Title": "José Feliciano - Feliz Navidad",
-      "Days": "356",
-      "Pk": "5",
+      "Pos": "51",
+      "P+": "+27",
+      "Artist and Title": "Frank Sinatra - Have Yourself A Merry Little Christmas - Remastered",
+      "Days": "49",
+      "Pk": "51",
       "(x?)": "",
-      "Streams": "19,007",
-      "Streams+": "+3,144",
-      "7Day": "111,758",
-      "7Day+": "+8,048",
-      "Total": "2,566,428",
-      "track_id": "3qCeq0rWK67SoBDgFd2sId",
+      "Streams": "12,226",
+      "Streams+": "+3,357",
+      "7Day": "42,599",
+      "7Day+": "+12,226",
+      "Total": "271,571",
+      "track_id": "2FPfeYlrbSBR8PwCU0zaqq",
       "artist_ids": [
-        "7K78lVZ8XzkjfRSI7570FF"
+        "1Mxqyy3pSjf8kZZL4QVxS0"
       ]
     },
     {
-      "Pos": "10",
-      "P+": "+4",
-      "Artist and Title": "I.M.T. Smile - Najkrajšie Vianoce",
-      "Days": "290",
-      "Pk": "4",
+      "Pos": "52",
+      "P+": "+63",
+      "Artist and Title": "Karel Gott - Kdepak, Ty Ptáčku, Hnízdo Máš?",
+      "Days": "73",
+      "Pk": "20",
       "(x?)": "",
-      "Streams": "18,610",
-      "Streams+": "+3,279",
-      "7Day": "108,826",
-      "7Day+": "+8,196",
-      "Total": "2,405,391",
-      "track_id": "6FNtYbye5zc3u15hex7H5V",
+      "Streams": "12,163",
+      "Streams+": "+5,251",
+      "7Day": "33,840",
+      "7Day+": "+12,163",
+      "Total": "460,639",
+      "track_id": "3zKimXqpNYHep3ma88JWmM",
       "artist_ids": [
-        "5RWHGrgwCmIrv1EJlYGIIl"
+        "4zaslnpNr10iUFJGx0XqpM"
       ]
     },
     {
-      "Pos": "11",
-      "P+": "+5",
-      "Artist and Title": "Lojzo - Každý deň budú vraj Vianoce",
-      "Days": "235",
-      "Pk": "5",
+      "Pos": "53",
+      "P+": "+111",
+      "Artist and Title": "Pavol Habera - Vianocny hymnus",
+      "Days": "2",
+      "Pk": "53",
       "(x?)": "",
-      "Streams": "18,473",
-      "Streams+": "+3,289",
-      "7Day": "109,101",
-      "7Day+": "+7,583",
-      "Total": "2,096,811",
-      "track_id": "6dlkr04x93THYt2Cklv91b",
+      "Streams": "12,107",
+      "Streams+": "+6,428",
+      "7Day": "17,786",
+      "7Day+": "+12,107",
+      "Total": "17,786",
+      "track_id": "5o9SitKCIp1bBauglt6W65",
       "artist_ids": [
-        "0F2Rp11bhMEtedfjoMh90L"
+        "4jPsY1s2yZz5GbsY3o7G1w"
       ]
     },
     {
-      "Pos": "12",
-      "P+": "-6",
-      "Artist and Title": "Calin - Oheň",
-      "Days": "3",
-      "Pk": "6",
+      "Pos": "54",
+      "P+": "+102",
+      "Artist and Title": "Kandráčovci - Šťastné Vianoce",
+      "Days": "53",
+      "Pk": "26",
       "(x?)": "",
-      "Streams": "18,062",
-      "Streams+": "-1,740",
-      "7Day": "44,073",
-      "7Day+": "+18,062",
-      "Total": "44,073",
-      "track_id": "1L2mon9AFKofCZt6w9Te8c",
+      "Streams": "12,059",
+      "Streams+": "+6,235",
+      "7Day": "27,328",
+      "7Day+": "+12,059",
+      "Total": "294,460",
+      "track_id": "6XgeZZ2jzDcUyq1Y0BqPKF",
       "artist_ids": [
-        "5lEkQtWa3UKlI1hj7sktcd"
+        "5lLpwQ6qv9uml76PIiRhxn"
       ]
     },
     {
-      "Pos": "13",
-      "P+": "+5",
-      "Artist and Title": "Kelly Clarkson - Underneath the Tree",
-      "Days": "317",
+      "Pos": "55",
+      "P+": "+27",
+      "Artist and Title": "Coldplay - Christmas Lights",
+      "Days": "180",
       "Pk": "10",
       "(x?)": "",
-      "Streams": "18,011",
-      "Streams+": "+2,924",
-      "7Day": "106,368",
-      "7Day+": "+7,117",
-      "Total": "2,381,733",
-      "track_id": "3nAp4IvdMPPWEH9uuXFFV5",
+      "Streams": "11,626",
+      "Streams+": "+2,962",
+      "7Day": "47,239",
+      "7Day+": "+11,626",
+      "Total": "608,853",
+      "track_id": "4fzyvSu73BhGvi96p2zwjL",
       "artist_ids": [
-        "3BmGtnKgCSGYIUhmivXKWX"
+        "4gzpq5DPGxSnKTe4SA8HAU"
       ]
     },
     {
-      "Pos": "14",
-      "P+": "-5",
+      "Pos": "56",
+      "P+": "+29",
+      "Artist and Title": "Eagles - Please Come Home for Christmas - Eagles 2013 Remaster",
+      "Days": "64",
+      "Pk": "51",
+      "(x?)": "",
+      "Streams": "11,399",
+      "Streams+": "+2,772",
+      "7Day": "49,158",
+      "7Day+": "+6,648",
+      "Total": "318,864",
+      "track_id": "3QIoEi8Enr9uHffwInGIsC",
+      "artist_ids": [
+        "0ECwFtbIWEVNwjlrfc6xoL"
+      ]
+    },
+    {
+      "Pos": "57",
+      "P+": "+31",
+      "Artist and Title": "Freya Skye - 2000 Miles - Spotify Singles Holiday",
+      "Days": "4",
+      "Pk": "57",
+      "(x?)": "",
+      "Streams": "11,346",
+      "Streams+": "+3,000",
+      "7Day": "30,084",
+      "7Day+": "+11,346",
+      "Total": "30,084",
+      "track_id": "1HftwnsmpwF97Q3hnbyYWg",
+      "artist_ids": [
+        "2puBSdvuiPd5L4ENw6mxsn"
+      ]
+    },
+    {
+      "Pos": "58",
+      "P+": "-27",
       "Artist and Title": "P T K - KURVY V POZORU (w/ Eclipse)",
-      "Days": "111",
+      "Days": "113",
       "Pk": "1",
       "(x?)": "(x7)",
-      "Streams": "17,964",
-      "Streams+": "+996",
-      "7Day": "116,524",
-      "7Day+": "+2,021",
-      "Total": "2,406,246",
+      "Streams": "11,142",
+      "Streams+": "-4,498",
+      "7Day": "109,730",
+      "7Day+": "-5,734",
+      "Total": "2,433,028",
       "track_id": "5sNrjyTnypj1YrPiDos8wr",
       "artist_ids": [
         "5iYtjtFv6SvHX95ny4fVEz",
@@ -245,259 +1007,243 @@
       ]
     },
     {
-      "Pos": "15",
-      "P+": "-3",
-      "Artist and Title": "Andy Williams - It's the Most Wonderful Time of the Year",
-      "Days": "386",
-      "Pk": "4",
+      "Pos": "59",
+      "P+": "+37",
+      "Artist and Title": "Brenda Lee - Rockin' Around the Christmas Tree - Rerecorded Version",
+      "Days": "28",
+      "Pk": "59",
       "(x?)": "",
-      "Streams": "17,687",
-      "Streams+": "+2,214",
-      "7Day": "92,887",
-      "7Day+": "+8,258",
-      "Total": "2,855,540",
-      "track_id": "1IcR6RlgvDczfvoWJSSY2A",
+      "Streams": "11,133",
+      "Streams+": "+3,535",
+      "7Day": "39,580",
+      "7Day+": "+11,133",
+      "Total": "155,962",
+      "track_id": "09OojFvtrM9YRzRjnXqJjA",
       "artist_ids": [
-        "4sj6D0zlMOl25nprDJBiU9"
+        "4cPHsZM98sKzmV26wlwD2W"
       ]
     },
     {
-      "Pos": "16",
-      "P+": "+1",
-      "Artist and Title": "Dean Martin - Let It Snow! Let It Snow! Let It Snow!",
-      "Days": "356",
-      "Pk": "4",
+      "Pos": "60",
+      "P+": "+70",
+      "Artist and Title": "Robo Opatovsky - Vianocna posta",
+      "Days": "6",
+      "Pk": "60",
       "(x?)": "",
-      "Streams": "17,679",
-      "Streams+": "+2,556",
-      "7Day": "104,876",
-      "7Day+": "+6,381",
-      "Total": "3,158,077",
-      "track_id": "2uFaJJtFpPDc5Pa95XzTvg",
+      "Streams": "11,002",
+      "Streams+": "+4,451",
+      "7Day": "17,553",
+      "7Day+": "+11,002",
+      "Total": "40,688",
+      "track_id": "1pdJJgKQzsswIbVxO0qunk",
       "artist_ids": [
-        "49e4v89VmlDcFCMyDv9wQ9"
+        "19Y9kfsVkKLLIVRvhDMdTa"
       ]
     },
     {
-      "Pos": "17",
-      "P+": "+4",
-      "Artist and Title": "Michael Bublé - Holly Jolly Christmas",
-      "Days": "316",
-      "Pk": "12",
+      "Pos": "61",
+      "P+": "+19",
+      "Artist and Title": "Perry Como - It's Beginning to Look a Lot Like Christmas (w/ The Fontane Sisters, Mitchell Ayres & His Orchestra)",
+      "Days": "236",
+      "Pk": "13",
       "(x?)": "",
-      "Streams": "16,225",
-      "Streams+": "+2,469",
-      "7Day": "94,992",
-      "7Day+": "+6,690",
-      "Total": "2,140,238",
-      "track_id": "6tjituizSxwSmBB5vtgHZE",
+      "Streams": "10,994",
+      "Streams+": "+2,263",
+      "7Day": "41,282",
+      "7Day+": "+10,994",
+      "Total": "926,370",
+      "track_id": "2pXpURmn6zC5ZYDMms6fwa",
       "artist_ids": [
-        "1GxkXlMwML1oSg5eLPiAz3"
+        "5v8jlSmAQfrkTjAlpUfWtu",
+        "1Ml4OuStDoympbREURAM15",
+        "0HS96tPggl2nwiz3gNWWI5"
       ]
     },
     {
-      "Pos": "18",
-      "P+": "+1",
+      "Pos": "62",
+      "P+": "+30",
+      "Artist and Title": "The Pogues - Fairytale of New York (w/ Kirsty MacColl)",
+      "Days": "69",
+      "Pk": "49",
+      "(x?)": "",
+      "Streams": "10,867",
+      "Streams+": "+2,896",
+      "7Day": "47,471",
+      "7Day+": "+6,323",
+      "Total": "232,732",
+      "track_id": "3VTNVsTTu05dmTsVFrmGpK",
+      "artist_ids": [
+        "2wzMOQwNT6ZvVB4amvhFAH",
+        "6UlNIFEuWlBqb4TvlVCekq"
+      ]
+    },
+    {
+      "Pos": "63",
+      "P+": "-38",
+      "Artist and Title": "Calin - Oheň",
+      "Days": "5",
+      "Pk": "6",
+      "(x?)": "",
+      "Streams": "10,718",
+      "Streams+": "-6,937",
+      "7Day": "72,446",
+      "7Day+": "+10,718",
+      "Total": "72,446",
+      "track_id": "1L2mon9AFKofCZt6w9Te8c",
+      "artist_ids": [
+        "5lEkQtWa3UKlI1hj7sktcd"
+      ]
+    },
+    {
+      "Pos": "64",
+      "P+": "+47",
+      "Artist and Title": "Kristína - Vianocna nalada",
+      "Days": "15",
+      "Pk": "64",
+      "(x?)": "",
+      "Streams": "10,566",
+      "Streams+": "+3,552",
+      "7Day": "26,879",
+      "7Day+": "+10,566",
+      "Total": "86,970",
+      "track_id": "7LJoDV4Y6AEeROxZaphgX6",
+      "artist_ids": [
+        "1FQH2EMSOEiOQlnCN2uI0m"
+      ]
+    },
+    {
+      "Pos": "65",
+      "P+": "+58",
+      "Artist and Title": "Emma Drobna - Vianočný čas",
+      "Days": "9",
+      "Pk": "65",
+      "(x?)": "",
+      "Streams": "10,313",
+      "Streams+": "+3,602",
+      "7Day": "21,687",
+      "7Day+": "+10,313",
+      "Total": "59,677",
+      "track_id": "1l2F9w1Y1tqdkV8eQx5u0e",
+      "artist_ids": [
+        "08vJe8xHzqcXV9xRuvcxEh"
+      ]
+    },
+    {
+      "Pos": "66",
+      "P+": "+87",
+      "Artist and Title": "Maria Cirova - Vianoce krásne sú",
+      "Days": "4",
+      "Pk": "66",
+      "(x?)": "",
+      "Streams": "10,264",
+      "Streams+": "+4,414",
+      "7Day": "16,114",
+      "7Day+": "+10,264",
+      "Total": "27,912",
+      "track_id": "6CH87W5sPNbHsr4xQ4HDoM",
+      "artist_ids": [
+        "3oURu2k7q6hmeftezvW6xJ"
+      ]
+    },
+    {
+      "Pos": "67",
+      "P+": "+17",
+      "Artist and Title": "Gwen Stefani - You Make It Feel Like Christmas (w/ Blake Shelton)",
+      "Days": "71",
+      "Pk": "67",
+      "(x?)": "",
+      "Streams": "10,173",
+      "Streams+": "+1,531",
+      "7Day": "39,747",
+      "7Day+": "+10,173",
+      "Total": "285,816",
+      "track_id": "2OQ6a4CfUeYskpTTgyawyJ",
+      "artist_ids": [
+        "4yiQZ8tQPux8cPriYMWUFP",
+        "1UTPBmNbXNTittyMJrNkvw"
+      ]
+    },
+    {
+      "Pos": "68",
+      "P+": "+27",
+      "Artist and Title": "Donny Hathaway - This Christmas",
+      "Days": "47",
+      "Pk": "68",
+      "(x?)": "",
+      "Streams": "10,122",
+      "Streams+": "+2,452",
+      "7Day": "22,423",
+      "7Day+": "+10,122",
+      "Total": "150,026",
+      "track_id": "7MSYSOobsombc1mbDWFxtD",
+      "artist_ids": [
+        "0HU0U9kdXEHZVxUNbuQe8S"
+      ]
+    },
+    {
+      "Pos": "69",
+      "P+": "+94",
+      "Artist and Title": "Pavol Habera - List Ježiškovi (w/ Peter Dvorsky)",
+      "Days": "4",
+      "Pk": "69",
+      "(x?)": "",
+      "Streams": "10,120",
+      "Streams+": "+4,426",
+      "7Day": "15,814",
+      "7Day+": "+10,120",
+      "Total": "30,976",
+      "track_id": "7nvVvWlg6Ky9Q5edbI2o8g",
+      "artist_ids": [
+        "4jPsY1s2yZz5GbsY3o7G1w",
+        "4eFsiE47fLjCiRARw4xfXu"
+      ]
+    },
+    {
+      "Pos": "70",
+      "P+": "-42",
       "Artist and Title": "ADÉLA - Ain't In LA",
-      "Days": "153",
+      "Days": "155",
       "Pk": "2",
       "(x?)": "(x28)",
-      "Streams": "15,850",
-      "Streams+": "+907",
-      "7Day": "103,337",
-      "7Day+": "+3,193",
-      "Total": "2,821,655",
+      "Streams": "9,881",
+      "Streams+": "-6,187",
+      "7Day": "101,114",
+      "7Day+": "-4,572",
+      "Total": "2,847,604",
       "track_id": "6U9VpmP3dEinuezxCJ2Zg9",
       "artist_ids": [
         "2qanRMyA5bNuTvz1dK45OP"
       ]
     },
     {
-      "Pos": "19",
-      "P+": "-6",
-      "Artist and Title": "Ben Cristovao - TANGO (w/ Separ)",
-      "Days": "33",
-      "Pk": "2",
-      "(x?)": "(x7)",
-      "Streams": "15,571",
-      "Streams+": "+101",
-      "7Day": "110,668",
-      "7Day+": "-1,900",
-      "Total": "628,146",
-      "track_id": "3KOAcLxIHkFfF5u9maJ3xJ",
-      "artist_ids": [
-        "1bpca6RQE5kp92pIwPMBE8",
-        "3LujD0iQ9jRbSCMA39CGfO"
-      ]
-    },
-    {
-      "Pos": "20",
-      "P+": "+3",
-      "Artist and Title": "Václav Neckář - Půlnoční (w/ Jan Neckář)",
-      "Days": "27",
-      "Pk": "16",
+      "Pos": "71",
+      "P+": "+30",
+      "Artist and Title": "Bruce Springsteen - Santa Claus Is Comin' to Town - Live at C.W. Post College, Greenvale, NY - December 1975",
+      "Days": "89",
+      "Pk": "10",
       "(x?)": "",
-      "Streams": "15,512",
-      "Streams+": "+2,689",
-      "7Day": "88,394",
-      "7Day+": "+6,761",
-      "Total": "249,439",
-      "track_id": "2I1KRqVkVq6H9uJyTqYBll",
+      "Streams": "9,614",
+      "Streams+": "+2,376",
+      "7Day": "38,893",
+      "7Day+": "+9,614",
+      "Total": "278,662",
+      "track_id": "6s2wpWPFPAgKg2LXxi1Oee",
       "artist_ids": [
-        "2pexGBYCYZadfQvlrmvjGt",
-        "5z3F9hYU4AcEhQXIi8tWgb"
+        "3eqjTLE0HfPfh78zjh6TqT"
       ]
     },
     {
-      "Pos": "21",
-      "P+": "+3",
-      "Artist and Title": "Michael Bublé - It's Beginning to Look a Lot like Christmas",
-      "Days": "382",
-      "Pk": "2",
-      "(x?)": "(x2)",
-      "Streams": "14,782",
-      "Streams+": "+2,260",
-      "7Day": "88,065",
-      "7Day+": "+5,644",
-      "Total": "2,916,786",
-      "track_id": "1rv46mRwDqMEhOBZ7vODg3",
-      "artist_ids": [
-        "1GxkXlMwML1oSg5eLPiAz3"
-      ]
-    },
-    {
-      "Pos": "22",
-      "P+": "=",
-      "Artist and Title": "John Lennon - Happy Xmas (War Is Over) - Remastered 2010 (w/ Yoko Ono)",
-      "Days": "225",
-      "Pk": "15",
-      "(x?)": "",
-      "Streams": "14,748",
-      "Streams+": "+1,802",
-      "7Day": "91,044",
-      "7Day+": "+5,710",
-      "Total": "1,658,480",
-      "track_id": "27RYrbL6S02LNVhDWVl38b",
-      "artist_ids": [
-        "4x1nvY2FN8jxqAFA0DA02H",
-        "2s4tjL6W3qrblOe0raIzwJ"
-      ]
-    },
-    {
-      "Pos": "23",
-      "P+": "+3",
-      "Artist and Title": "Iveta Bartošová - Tři oříšky",
-      "Days": "93",
-      "Pk": "11",
-      "(x?)": "",
-      "Streams": "14,479",
-      "Streams+": "+2,172",
-      "7Day": "85,601",
-      "7Day+": "+5,343",
-      "Total": "884,910",
-      "track_id": "1R8epzsY34G3grJaSToxa2",
-      "artist_ids": [
-        "2jrhHIIt3pMkts71ja2vp3"
-      ]
-    },
-    {
-      "Pos": "24",
-      "P+": "-4",
-      "Artist and Title": "Calin - Luana",
-      "Days": "146",
-      "Pk": "8",
-      "(x?)": "",
-      "Streams": "14,157",
-      "Streams+": "+162",
-      "7Day": "95,480",
-      "7Day+": "-194",
-      "Total": "1,520,480",
-      "track_id": "4CxXpegBmsRoBoH0BcRrvk",
-      "artist_ids": [
-        "5lEkQtWa3UKlI1hj7sktcd"
-      ]
-    },
-    {
-      "Pos": "25",
-      "P+": "+9",
-      "Artist and Title": "Dominika Mirgova - Stastne a vesele - Original Verzia",
-      "Days": "216",
-      "Pk": "7",
-      "(x?)": "",
-      "Streams": "13,901",
-      "Streams+": "+2,495",
-      "7Day": "83,353",
-      "7Day+": "+5,516",
-      "Total": "1,502,782",
-      "track_id": "6DVTBu9IYryPTncQvOATKK",
-      "artist_ids": [
-        "5FxqSK3bTstp7wa05O01jt"
-      ]
-    },
-    {
-      "Pos": "26",
-      "P+": "+5",
-      "Artist and Title": "Shakin' Stevens - Merry Christmas Everyone",
-      "Days": "262",
-      "Pk": "7",
-      "(x?)": "",
-      "Streams": "13,813",
-      "Streams+": "+1,992",
-      "7Day": "80,792",
-      "7Day+": "+6,490",
-      "Total": "1,791,179",
-      "track_id": "2TE4xW3ImvpltVU0cPcKUn",
-      "artist_ids": [
-        "0wi4yTYlGtEnbGo4ltZTib"
-      ]
-    },
-    {
-      "Pos": "27",
-      "P+": "+2",
-      "Artist and Title": "The Ronettes - Sleigh Ride",
-      "Days": "290",
-      "Pk": "11",
-      "(x?)": "",
-      "Streams": "13,598",
-      "Streams+": "+1,672",
-      "7Day": "81,260",
-      "7Day+": "+4,695",
-      "Total": "1,888,162",
-      "track_id": "7fUYUcWy853HS8YJn0b3Sr",
-      "artist_ids": [
-        "7CyeXFnOrfC1N6z4naIpgo"
-      ]
-    },
-    {
-      "Pos": "28",
-      "P+": "-13",
-      "Artist and Title": "Calin - Pistacie (w/ Sofian Medjmedj)",
-      "Days": "744",
-      "Pk": "1",
-      "(x?)": "(x95)",
-      "Streams": "13,551",
-      "Streams+": "-1,748",
-      "7Day": "100,712",
-      "7Day+": "-1,269",
-      "Total": "8,381,401",
-      "track_id": "5LG6E6hwx6u84X7hMVkpKp",
-      "artist_ids": [
-        "5lEkQtWa3UKlI1hj7sktcd",
-        "2ZHJEckf6HJXMSuD2icSSW"
-      ]
-    },
-    {
-      "Pos": "29",
-      "P+": "-4",
+      "Pos": "72",
+      "P+": "-31",
       "Artist and Title": "Danior - Move It (w/ Tunisino)",
-      "Days": "19",
+      "Days": "21",
       "Pk": "13",
       "(x?)": "",
-      "Streams": "13,370",
-      "Streams+": "+905",
-      "7Day": "87,144",
-      "7Day+": "+701",
-      "Total": "196,844",
+      "Streams": "9,201",
+      "Streams+": "-3,431",
+      "7Day": "83,820",
+      "7Day+": "-3,633",
+      "Total": "218,677",
       "track_id": "32E0jqQtzwZLeihNOyq473",
       "artist_ids": [
         "24h0R60ekkrC3dDH3J7R5H",
@@ -505,51 +1251,470 @@
       ]
     },
     {
-      "Pos": "30",
-      "P+": "+3",
+      "Pos": "73",
+      "P+": "-37",
+      "Artist and Title": "Calin - Luana",
+      "Days": "148",
+      "Pk": "8",
+      "(x?)": "",
+      "Streams": "9,047",
+      "Streams+": "-5,010",
+      "7Day": "90,319",
+      "7Day+": "-5,202",
+      "Total": "1,543,584",
+      "track_id": "4CxXpegBmsRoBoH0BcRrvk",
+      "artist_ids": [
+        "5lEkQtWa3UKlI1hj7sktcd"
+      ]
+    },
+    {
+      "Pos": "74",
+      "P+": "+44",
+      "Artist and Title": "Bleachers - Merry Christmas, Please Don't Call",
+      "Days": "7",
+      "Pk": "74",
+      "(x?)": "",
+      "Streams": "8,986",
+      "Streams+": "+2,147",
+      "7Day": "35,606",
+      "7Day+": "+8,986",
+      "Total": "40,801",
+      "track_id": "0UOG0zUn7t8m8QcxfzR7AH",
+      "artist_ids": [
+        "2eam0iDomRHGBypaDQLwWI"
+      ]
+    },
+    {
+      "Pos": "75",
+      "P+": "+39",
+      "Artist and Title": "Queen - Thank God It's Christmas",
+      "Days": "3",
+      "Pk": "75",
+      "(x?)": "",
+      "Streams": "8,949",
+      "Streams+": "+2,026",
+      "7Day": "20,755",
+      "7Day+": "+8,949",
+      "Total": "20,755",
+      "track_id": "2AEjZQblAZwdbcYA1qiexM",
+      "artist_ids": [
+        "1dfeR4HaWDbWqFHLkxsg1d"
+      ]
+    },
+    {
+      "Pos": "76",
+      "P+": "+41",
+      "Artist and Title": "Frank Sinatra - Jingle Bells - Remastered 1999",
+      "Days": "112",
+      "Pk": "46",
+      "(x?)": "",
+      "Streams": "8,922",
+      "Streams+": "+2,057",
+      "7Day": "29,771",
+      "7Day+": "+8,922",
+      "Total": "440,256",
+      "track_id": "4HEOgBHRCExyYVeTyrXsnL",
+      "artist_ids": [
+        "1Mxqyy3pSjf8kZZL4QVxS0"
+      ]
+    },
+    {
+      "Pos": "77",
+      "P+": "+26",
+      "Artist and Title": "Sabrina Carpenter - A Nonsense Christmas",
+      "Days": "25",
+      "Pk": "66",
+      "(x?)": "",
+      "Streams": "8,871",
+      "Streams+": "+1,688",
+      "7Day": "31,153",
+      "7Day+": "+8,871",
+      "Total": "142,956",
+      "track_id": "7yogx3TwxGwSxO2QITsT2q",
+      "artist_ids": [
+        "74KM79TiuVKeVCqs8QtB0B"
+      ]
+    },
+    {
+      "Pos": "78",
+      "P+": "-41",
+      "Artist and Title": "Calin - Pistacie (w/ Sofian Medjmedj)",
+      "Days": "746",
+      "Pk": "1",
+      "(x?)": "(x95)",
+      "Streams": "8,670",
+      "Streams+": "-5,252",
+      "7Day": "93,990",
+      "7Day+": "-6,008",
+      "Total": "8,403,993",
+      "track_id": "5LG6E6hwx6u84X7hMVkpKp",
+      "artist_ids": [
+        "5lEkQtWa3UKlI1hj7sktcd",
+        "2ZHJEckf6HJXMSuD2icSSW"
+      ]
+    },
+    {
+      "Pos": "79",
+      "P+": "-46",
+      "Artist and Title": "Ben Cristovao - TANGO (w/ Separ)",
+      "Days": "35",
+      "Pk": "2",
+      "(x?)": "(x7)",
+      "Streams": "8,657",
+      "Streams+": "-5,766",
+      "7Day": "99,763",
+      "7Day+": "-8,492",
+      "Total": "651,226",
+      "track_id": "3KOAcLxIHkFfF5u9maJ3xJ",
+      "artist_ids": [
+        "1bpca6RQE5kp92pIwPMBE8",
+        "3LujD0iQ9jRbSCMA39CGfO"
+      ]
+    },
+    {
+      "Pos": "80",
+      "P+": "-35",
+      "Artist and Title": "P T K - teď nebo nikdy (w/ Viktor Sheen)",
+      "Days": "45",
+      "Pk": "2",
+      "(x?)": "(x4)",
+      "Streams": "8,537",
+      "Streams+": "-3,693",
+      "7Day": "77,445",
+      "7Day+": "-3,483",
+      "Total": "644,992",
+      "track_id": "0ySASfIHtl663vyHARh74j",
+      "artist_ids": [
+        "5iYtjtFv6SvHX95ny4fVEz",
+        "4cG43cUBRJWWDsRh4SW48i"
+      ]
+    },
+    {
+      "Pos": "81",
+      "P+": "+43",
+      "Artist and Title": "Elvis Presley - Blue Christmas",
+      "Days": "153",
+      "Pk": "9",
+      "(x?)": "",
+      "Streams": "8,511",
+      "Streams+": "+1,806",
+      "7Day": "29,284",
+      "7Day+": "+8,511",
+      "Total": "467,319",
+      "track_id": "3QiAAp20rPC3dcAtKtMaqQ",
+      "artist_ids": [
+        "43ZHCT0cAZBISjO8DG9PnE"
+      ]
+    },
+    {
+      "Pos": "82",
+      "P+": "+26",
+      "Artist and Title": "Mariah Carey - Christmas (Baby Please Come Home)",
+      "Days": "140",
+      "Pk": "22",
+      "(x?)": "",
+      "Streams": "8,468",
+      "Streams+": "+1,416",
+      "7Day": "29,931",
+      "7Day+": "+8,468",
+      "Total": "501,086",
+      "track_id": "3PIDciSFdrQxSQSihim3hN",
+      "artist_ids": [
+        "4iHNK0tOyZPYnBU7nGAgpQ"
+      ]
+    },
+    {
+      "Pos": "83",
+      "P+": "+106",
+      "Artist and Title": "Vidiek - Vianoce '97",
+      "Days": "32",
+      "Pk": "52",
+      "(x?)": "",
+      "Streams": "8,418",
+      "Streams+": "+3,147",
+      "7Day": "13,689",
+      "7Day+": "+8,418",
+      "Total": "153,163",
+      "track_id": "4iDiUzlOo12TAjkw1ZHbFd",
+      "artist_ids": [
+        "5Gcpu5c7VJNaoSoAwzfqsY"
+      ]
+    },
+    {
+      "Pos": "84",
+      "P+": "+43",
+      "Artist and Title": "Bing Crosby - Mele Kalikimaka (Merry Christmas) (w/ The Andrews Sisters)",
+      "Days": "20",
+      "Pk": "84",
+      "(x?)": "",
+      "Streams": "8,369",
+      "Streams+": "+1,697",
+      "7Day": "15,041",
+      "7Day+": "+8,369",
+      "Total": "103,526",
+      "track_id": "04vLj9QUXoKdRlsp3gkURo",
+      "artist_ids": [
+        "6ZjFtWeHP9XN7FeKSUe80S",
+        "2NCGI6dLTxLdI9XHdv7QfM"
+      ]
+    },
+    {
+      "Pos": "85",
+      "P+": "RE",
+      "Artist and Title": "Lucie - Medvidek",
+      "Days": "2",
+      "Pk": "85",
+      "(x?)": "",
+      "Streams": "8,270",
+      "Streams+": "",
+      "7Day": "8,270",
+      "7Day+": "+8,270",
+      "Total": "11,835",
+      "track_id": "5L4eJvsjc2B8vy76NUOPrs",
+      "artist_ids": [
+        "2IfTz3tU7tNHhd2Z2TnES1"
+      ]
+    },
+    {
+      "Pos": "86",
+      "P+": "-35",
       "Artist and Title": "Season 25 - Shotta's.",
-      "Days": "64",
+      "Days": "66",
       "Pk": "15",
       "(x?)": "",
-      "Streams": "12,141",
-      "Streams+": "+653",
-      "7Day": "76,688",
-      "7Day+": "+1,890",
-      "Total": "553,987",
+      "Streams": "8,168",
+      "Streams+": "-2,993",
+      "7Day": "74,499",
+      "7Day+": "-2,786",
+      "Total": "573,316",
       "track_id": "1ApUYfDejOBvrTnar2Wyf3",
       "artist_ids": [
         "1WtceoonufhxRc6AnUSbat"
       ]
     },
     {
-      "Pos": "31",
-      "P+": "+8",
-      "Artist and Title": "Ewa Farna - Vanoce Na Miru",
-      "Days": "186",
-      "Pk": "13",
-      "(x?)": "",
-      "Streams": "12,003",
-      "Streams+": "+1,410",
-      "7Day": "70,038",
-      "7Day+": "+4,916",
-      "Total": "1,242,422",
-      "track_id": "3j30Y6jVypcZxFiWATyZ4Y",
+      "Pos": "87",
+      "P+": "-52",
+      "Artist and Title": "Separ - Celu noc (w/ Raphael)",
+      "Days": "176",
+      "Pk": "2",
+      "(x?)": "(x39)",
+      "Streams": "8,145",
+      "Streams+": "-5,964",
+      "7Day": "73,911",
+      "7Day+": "-1,944",
+      "Total": "3,038,333",
+      "track_id": "4DKOGc7GcjfTEiKE1u5VAl",
       "artist_ids": [
-        "6xajh3A5qhxsNffhhBNntC"
+        "3LujD0iQ9jRbSCMA39CGfO",
+        "3RryZO1NCx4BNG6TWyieTe"
       ]
     },
     {
-      "Pos": "32",
-      "P+": "-4",
+      "Pos": "88",
+      "P+": "+53",
+      "Artist and Title": "Bryan Adams - Christmas Time",
+      "Days": "24",
+      "Pk": "82",
+      "(x?)": "",
+      "Streams": "8,118",
+      "Streams+": "+1,984",
+      "7Day": "14,252",
+      "7Day+": "+8,118",
+      "Total": "111,943",
+      "track_id": "7LoFMtL7hxP9tr5HYyyUrJ",
+      "artist_ids": [
+        "3Z02hBLubJxuFJfhacLSDc"
+      ]
+    },
+    {
+      "Pos": "89",
+      "P+": "+39",
+      "Artist and Title": "Sia - Santa's Coming for Us",
+      "Days": "202",
+      "Pk": "33",
+      "(x?)": "",
+      "Streams": "8,103",
+      "Streams+": "+1,448",
+      "7Day": "29,102",
+      "7Day+": "+8,103",
+      "Total": "777,123",
+      "track_id": "1N1ZpYUJc9fwrqk53FGgWv",
+      "artist_ids": [
+        "5WUlDfRSoLAfcVSX1WnrxN"
+      ]
+    },
+    {
+      "Pos": "90",
+      "P+": "-47",
+      "Artist and Title": "Separ - Zub za zub (w/ Raphael)",
+      "Days": "567",
+      "Pk": "1",
+      "(x?)": "(x89)",
+      "Streams": "7,969",
+      "Streams+": "-4,458",
+      "7Day": "77,260",
+      "7Day+": "-2,897",
+      "Total": "9,362,223",
+      "track_id": "2CPkBjKdmuhiSInYPqIVDZ",
+      "artist_ids": [
+        "3LujD0iQ9jRbSCMA39CGfO",
+        "3RryZO1NCx4BNG6TWyieTe"
+      ]
+    },
+    {
+      "Pos": "91",
+      "P+": "RE",
+      "Artist and Title": "Miro Žbirka - Vianocna",
+      "Days": "42",
+      "Pk": "38",
+      "(x?)": "",
+      "Streams": "7,887",
+      "Streams+": "",
+      "7Day": "7,887",
+      "7Day+": "+7,887",
+      "Total": "157,202",
+      "track_id": "6OkEPwKbjlZTOvCheJcJEH",
+      "artist_ids": [
+        "38vf1Wys8uNYdbZQwtGpmr"
+      ]
+    },
+    {
+      "Pos": "92",
+      "P+": "NEW",
+      "Artist and Title": "Adam Ďurica - Na Vianoce",
+      "Days": "1",
+      "Pk": "92",
+      "(x?)": "",
+      "Streams": "7,878",
+      "Streams+": "",
+      "7Day": "7,878",
+      "7Day+": "+7,878",
+      "Total": "7,878",
+      "track_id": "68Vk9LUerU1Bp3xQ4hyIqf",
+      "artist_ids": [
+        "5mbnKib57qn8YUDAJdcz8l"
+      ]
+    },
+    {
+      "Pos": "93",
+      "P+": "RE",
+      "Artist and Title": "Darina Lasciaková - Ticha noc",
+      "Days": "5",
+      "Pk": "63",
+      "(x?)": "",
+      "Streams": "7,878",
+      "Streams+": "",
+      "7Day": "7,878",
+      "7Day+": "+7,878",
+      "Total": "36,185",
+      "track_id": "1KkwI1nxE0ApQk9glt8ZBs",
+      "artist_ids": [
+        "7CtXDuxQ1KjFQWntoRdQlw"
+      ]
+    },
+    {
+      "Pos": "94",
+      "P+": "RE",
+      "Artist and Title": "Robo Opatovsky - Vianoce (w/ Maria Cirova)",
+      "Days": "16",
+      "Pk": "56",
+      "(x?)": "",
+      "Streams": "7,775",
+      "Streams+": "",
+      "7Day": "7,775",
+      "7Day+": "+7,775",
+      "Total": "94,668",
+      "track_id": "1G0hpeUI8HbxPljF7CJeyS",
+      "artist_ids": [
+        "19Y9kfsVkKLLIVRvhDMdTa",
+        "3oURu2k7q6hmeftezvW6xJ"
+      ]
+    },
+    {
+      "Pos": "95",
+      "P+": "RE",
+      "Artist and Title": "Hana Zagorová - Zima, Zima (w/ Orchestr Václava Hybše)",
+      "Days": "3",
+      "Pk": "95",
+      "(x?)": "",
+      "Streams": "7,747",
+      "Streams+": "",
+      "7Day": "7,747",
+      "7Day+": "+7,747",
+      "Total": "23,267",
+      "track_id": "6erh6oHgoSUDNcAu3X6DIa",
+      "artist_ids": [
+        "4cFceELvzYd8CJBtN6WCBV",
+        "7CgGx8xGZRAQoHloXALSHG"
+      ]
+    },
+    {
+      "Pos": "96",
+      "P+": "-46",
+      "Artist and Title": "Danior - Lojalita (w/ Tunisino, Pokracuj)",
+      "Days": "126",
+      "Pk": "34",
+      "(x?)": "",
+      "Streams": "7,745",
+      "Streams+": "-3,484",
+      "7Day": "62,831",
+      "7Day+": "-159",
+      "Total": "770,626",
+      "track_id": "1SC7ULiOnwIxZcIgUmtt5L",
+      "artist_ids": [
+        "24h0R60ekkrC3dDH3J7R5H",
+        "4esVZA9CifXSS49Yzy5FUO",
+        "1wNW271PIczkdyom6UOX3B"
+      ]
+    },
+    {
+      "Pos": "97",
+      "P+": "RE",
+      "Artist and Title": "Marek Ztracený - Vánoce jako dřív (w/ Hana Zagorová)",
+      "Days": "14",
+      "Pk": "65",
+      "(x?)": "",
+      "Streams": "7,686",
+      "Streams+": "",
+      "7Day": "7,686",
+      "7Day+": "+7,686",
+      "Total": "81,002",
+      "track_id": "3CpohZA83EHkZESssbvvMe",
+      "artist_ids": [
+        "7s4NiavZ071gzNghPJVmUu",
+        "4cFceELvzYd8CJBtN6WCBV"
+      ]
+    },
+    {
+      "Pos": "98",
+      "P+": "+18",
+      "Artist and Title": "Jonas Brothers - Like It's Christmas",
+      "Days": "81",
+      "Pk": "57",
+      "(x?)": "",
+      "Streams": "7,584",
+      "Streams+": "+692",
+      "7Day": "28,861",
+      "7Day+": "+7,584",
+      "Total": "296,808",
+      "track_id": "1OjmlSFuzYflWjSMTCyTJv",
+      "artist_ids": [
+        "7gOdHgIoIKoe4i9Tta6qdD"
+      ]
+    },
+    {
+      "Pos": "99",
+      "P+": "-43",
       "Artist and Title": "WEN - Ruže (w/ Nuri, Luca Brassi10x, Samey)",
-      "Days": "208",
+      "Days": "210",
       "Pk": "1",
       "(x?)": "(x30)",
-      "Streams": "11,980",
-      "Streams+": "+13",
-      "7Day": "79,251",
-      "7Day+": "+101",
-      "Total": "3,241,448",
+      "Streams": "7,580",
+      "Streams+": "-3,304",
+      "7Day": "75,636",
+      "7Day+": "-3,702",
+      "Total": "3,259,912",
       "track_id": "3rrviuiB1FruypU8Cc7yQv",
       "artist_ids": [
         "4521qGQWk4pQU8lvGgjNUx",
@@ -559,105 +1724,52 @@
       ]
     },
     {
-      "Pos": "33",
-      "P+": "+12",
-      "Artist and Title": "Lubomír Lipský - Těšíme Se Na Ježíška (w/ Jirí Malát)",
+      "Pos": "100",
+      "P+": "+22",
+      "Artist and Title": "Olivia Rodrigo - take me home (4 christmas)",
+      "Days": "3",
+      "Pk": "100",
+      "(x?)": "",
+      "Streams": "7,571",
+      "Streams+": "+834",
+      "7Day": "19,153",
+      "7Day+": "+7,571",
+      "Total": "19,153",
+      "track_id": "4UjYZS6Jbt3lee27qmiNOu",
+      "artist_ids": [
+        "1McMsnEElThX1knmY4oliG"
+      ]
+    },
+    {
+      "Pos": "101",
+      "P+": "-38",
+      "Artist and Title": "Yzomandias - COUPÉ (w/ Sara Rikas)",
       "Days": "191",
-      "Pk": "12",
-      "(x?)": "",
-      "Streams": "11,895",
-      "Streams+": "+1,994",
-      "7Day": "72,335",
-      "7Day+": "+4,645",
-      "Total": "1,241,305",
-      "track_id": "1n0AaosQcI0z1OOfXGf2Aa",
-      "artist_ids": [
-        "5MQx49kWhILP9auFoWuF0i",
-        "5bCpgwdTGejaWNGdS3ybOd"
-      ]
-    },
-    {
-      "Pos": "34",
-      "P+": "-2",
-      "Artist and Title": "Calin - Safír (w/ Viktor Sheen)",
-      "Days": "1417",
       "Pk": "1",
-      "(x?)": "(x49)",
-      "Streams": "11,821",
-      "Streams+": "+94",
-      "7Day": "79,411",
-      "7Day+": "+1,345",
-      "Total": "12,999,459",
-      "track_id": "1tpWtFdAuY9chjl5YhzsTP",
+      "(x?)": "(x1)",
+      "Streams": "7,415",
+      "Streams+": "-2,714",
+      "7Day": "71,204",
+      "7Day+": "-3,730",
+      "Total": "2,115,651",
+      "track_id": "5dKhmVbvctqme1rfkuGAJz",
       "artist_ids": [
-        "5lEkQtWa3UKlI1hj7sktcd",
-        "4cG43cUBRJWWDsRh4SW48i"
+        "721o1Z0J6jQupyzLt9RnEk",
+        "4TwaN115hEDGfkAtJG0USo"
       ]
     },
     {
-      "Pos": "35",
-      "P+": "-8",
-      "Artist and Title": "P T K - teď nebo nikdy (w/ Viktor Sheen)",
-      "Days": "43",
-      "Pk": "2",
-      "(x?)": "(x4)",
-      "Streams": "11,719",
-      "Streams+": "-375",
-      "7Day": "80,410",
-      "7Day+": "-1,051",
-      "Total": "624,225",
-      "track_id": "0ySASfIHtl663vyHARh74j",
-      "artist_ids": [
-        "5iYtjtFv6SvHX95ny4fVEz",
-        "4cG43cUBRJWWDsRh4SW48i"
-      ]
-    },
-    {
-      "Pos": "36",
-      "P+": "-1",
-      "Artist and Title": "Calin - Pražský holky",
-      "Days": "146",
-      "Pk": "11",
-      "(x?)": "",
-      "Streams": "11,603",
-      "Streams+": "+453",
-      "7Day": "79,386",
-      "7Day+": "-1,431",
-      "Total": "1,244,458",
-      "track_id": "3aMAB9HR14SJ3jves85YqR",
-      "artist_ids": [
-        "5lEkQtWa3UKlI1hj7sktcd"
-      ]
-    },
-    {
-      "Pos": "37",
-      "P+": "+7",
-      "Artist and Title": "Justin Bieber - Mistletoe",
-      "Days": "299",
-      "Pk": "19",
-      "(x?)": "",
-      "Streams": "11,569",
-      "Streams+": "+1,625",
-      "7Day": "67,928",
-      "7Day+": "+4,662",
-      "Total": "1,746,345",
-      "track_id": "7xapw9Oy21WpfEcib2ErSA",
-      "artist_ids": [
-        "1uNFoZAHBGtllmzznpCI3s"
-      ]
-    },
-    {
-      "Pos": "38",
-      "P+": "=",
+      "Pos": "102",
+      "P+": "-55",
       "Artist and Title": "Yzomandias - french tip nails (w/ Calin, Luca Brassi10x, Raphael, NobodyListen)",
-      "Days": "189",
+      "Days": "191",
       "Pk": "1",
       "(x?)": "(x2)",
-      "Streams": "11,538",
-      "Streams+": "+830",
-      "7Day": "74,428",
-      "7Day+": "+1,149",
-      "Total": "2,082,688",
+      "Streams": "7,395",
+      "Streams+": "-4,432",
+      "7Day": "71,925",
+      "7Day+": "-3,615",
+      "Total": "2,101,910",
       "track_id": "0Y3KRjSVxpIDz77eRsWbGi",
       "artist_ids": [
         "721o1Z0J6jQupyzLt9RnEk",
@@ -668,124 +1780,176 @@
       ]
     },
     {
-      "Pos": "39",
-      "P+": "-3",
-      "Artist and Title": "Yzomandias - COUPÉ (w/ Sara Rikas)",
-      "Days": "189",
+      "Pos": "103",
+      "P+": "RE",
+      "Artist and Title": "Janek Ledecky - Sliby se maj plnit o Vánocích",
+      "Days": "26",
+      "Pk": "34",
+      "(x?)": "",
+      "Streams": "7,385",
+      "Streams+": "",
+      "7Day": "7,385",
+      "7Day+": "+7,385",
+      "Total": "106,153",
+      "track_id": "6NrF748CUGYJ7wS7GXUL7r",
+      "artist_ids": [
+        "79bOGlqgcX5k0XF1giVvNO"
+      ]
+    },
+    {
+      "Pos": "104",
+      "P+": "RE",
+      "Artist and Title": "Karel Gott - Jsou Svátky",
+      "Days": "12",
+      "Pk": "45",
+      "(x?)": "",
+      "Streams": "7,308",
+      "Streams+": "",
+      "7Day": "7,308",
+      "7Day+": "+7,308",
+      "Total": "80,265",
+      "track_id": "5ZI71VeOBFQ8DLF9YW4K1W",
+      "artist_ids": [
+        "4zaslnpNr10iUFJGx0XqpM"
+      ]
+    },
+    {
+      "Pos": "105",
+      "P+": "+63",
+      "Artist and Title": "Bing Crosby - White Christmas - 1947 Version (w/ Ken Darby Singers, John Scott Trotter & His Orchestra)",
+      "Days": "37",
+      "Pk": "59",
+      "(x?)": "",
+      "Streams": "7,017",
+      "Streams+": "+1,449",
+      "7Day": "12,585",
+      "7Day+": "+7,017",
+      "Total": "213,890",
+      "track_id": "3XsaSIPWvM61RIFfeb0BBR",
+      "artist_ids": [
+        "6ZjFtWeHP9XN7FeKSUe80S",
+        "69UfPJgUmFFAVT740qGVZi",
+        "735L650pvygCZZlPMyHqsN"
+      ]
+    },
+    {
+      "Pos": "106",
+      "P+": "-49",
+      "Artist and Title": "Yzomandias - Painkillers (w/ P T K, Luca Brassi10x)",
+      "Days": "764",
       "Pk": "1",
-      "(x?)": "(x1)",
-      "Streams": "11,530",
-      "Streams+": "+478",
-      "7Day": "75,592",
-      "7Day+": "-164",
-      "Total": "2,098,107",
-      "track_id": "5dKhmVbvctqme1rfkuGAJz",
+      "(x?)": "(x4)",
+      "Streams": "6,976",
+      "Streams+": "-3,696",
+      "7Day": "66,687",
+      "7Day+": "-2,399",
+      "Total": "7,403,808",
+      "track_id": "3QCRSIRZyCM2JjR4DTiwzF",
       "artist_ids": [
         "721o1Z0J6jQupyzLt9RnEk",
-        "4TwaN115hEDGfkAtJG0USo"
+        "5iYtjtFv6SvHX95ny4fVEz",
+        "33ngpBQcfq53FgLhpBDt8i"
       ]
     },
     {
-      "Pos": "40",
-      "P+": "-10",
-      "Artist and Title": "Separ - Zub za zub (w/ Raphael)",
-      "Days": "565",
-      "Pk": "1",
-      "(x?)": "(x89)",
-      "Streams": "11,223",
-      "Streams+": "-657",
-      "7Day": "78,417",
-      "7Day+": "+214",
-      "Total": "9,341,827",
-      "track_id": "2CPkBjKdmuhiSInYPqIVDZ",
-      "artist_ids": [
-        "3LujD0iQ9jRbSCMA39CGfO",
-        "3RryZO1NCx4BNG6TWyieTe"
-      ]
-    },
-    {
-      "Pos": "41",
-      "P+": "+11",
-      "Artist and Title": "Peter Nagy - Vianoce, Vianoce (w/ Jano Bocko)",
-      "Days": "172",
-      "Pk": "17",
+      "Pos": "107",
+      "P+": "+69",
+      "Artist and Title": "Train - Shake up Christmas",
+      "Days": "106",
+      "Pk": "26",
       "(x?)": "",
-      "Streams": "11,036",
-      "Streams+": "+1,862",
-      "7Day": "65,238",
-      "7Day+": "+4,481",
-      "Total": "1,059,123",
-      "track_id": "6GmgR0XfTXi47dzDchXH5i",
+      "Streams": "6,971",
+      "Streams+": "+1,483",
+      "7Day": "12,459",
+      "7Day+": "+6,971",
+      "Total": "296,942",
+      "track_id": "1NghHeg0wE32eBYrQBVQXL",
       "artist_ids": [
-        "7nIVQDS2Apw7yagohjImhl",
-        "5okr9525nfsk9Lu6gWTK0z"
+        "3FUY2gzHeIiaesXtOAdB7A"
       ]
     },
     {
-      "Pos": "42",
-      "P+": "+5",
-      "Artist and Title": "Chris Rea - Driving Home for Christmas - 2019 Remaster",
-      "Days": "254",
-      "Pk": "12",
+      "Pos": "108",
+      "P+": "-55",
+      "Artist and Title": "Calin - Pražský holky",
+      "Days": "148",
+      "Pk": "11",
       "(x?)": "",
-      "Streams": "10,952",
-      "Streams+": "+1,536",
-      "7Day": "64,377",
-      "7Day+": "+4,321",
-      "Total": "1,651,614",
-      "track_id": "27qAMKrDdKEs8HDXcvR24R",
+      "Streams": "6,939",
+      "Streams+": "-4,096",
+      "7Day": "73,480",
+      "7Day+": "-5,125",
+      "Total": "1,262,432",
+      "track_id": "3aMAB9HR14SJ3jves85YqR",
       "artist_ids": [
-        "5KEG7G8LDYlHgFDqZyEEs2"
+        "5lEkQtWa3UKlI1hj7sktcd"
       ]
     },
     {
-      "Pos": "43",
-      "P+": "+8",
-      "Artist and Title": "Mykola Dmytrovych Leontovych - Carol of the Bells (w/ John Williams)",
-      "Days": "205",
-      "Pk": "9",
+      "Pos": "109",
+      "P+": "+66",
+      "Artist and Title": "Eartha Kitt - Santa Baby (w/ Henri René and His Orchestra)",
+      "Days": "2",
+      "Pk": "109",
       "(x?)": "",
-      "Streams": "10,948",
-      "Streams+": "+1,749",
-      "7Day": "66,504",
-      "7Day+": "+4,916",
-      "Total": "964,494",
-      "track_id": "4tHqQMWSqmL6YjXwsqthDI",
+      "Streams": "6,904",
+      "Streams+": "+1,406",
+      "7Day": "12,402",
+      "7Day+": "+6,904",
+      "Total": "12,402",
+      "track_id": "3EO3fBZjoiiNPozbdplKJf",
       "artist_ids": [
-        "6lBN3Tzt61u8i9AJoAhKzF",
-        "3dRfiJ2650SZu6GbydcHNb"
+        "1AwO9pWEBSBoWdEZu28XDC",
+        "0oK8UXKZbQezeRhE0KeBAV"
       ]
     },
     {
-      "Pos": "44",
-      "P+": "-1",
-      "Artist and Title": "Lboy Bsc - BACKSEAT (w/ Dorian)",
-      "Days": "41",
-      "Pk": "23",
+      "Pos": "110",
+      "P+": "-40",
+      "Artist and Title": "Danior - Loyalita 2 (w/ Tunisino)",
+      "Days": "12",
+      "Pk": "55",
       "(x?)": "",
-      "Streams": "10,941",
-      "Streams+": "+874",
-      "7Day": "70,501",
-      "7Day+": "+1,381",
-      "Total": "347,278",
-      "track_id": "01w3dcqYpyB6wibYEjUjhE",
+      "Streams": "6,899",
+      "Streams+": "-2,537",
+      "7Day": "53,103",
+      "7Day+": "+367",
+      "Total": "81,789",
+      "track_id": "1CbbAfHvW6WgDLIHZJ3fFS",
       "artist_ids": [
-        "7HjHXYRxGom5mjP1lHKHW2",
-        "2vMxLcwqHKxvVdBtKRpyUY"
+        "24h0R60ekkrC3dDH3J7R5H",
+        "4esVZA9CifXSS49Yzy5FUO"
       ]
     },
     {
-      "Pos": "45",
-      "P+": "-8",
+      "Pos": "111",
+      "P+": "RE",
+      "Artist and Title": "Tereza Mašková - Tři oříšky",
+      "Days": "3",
+      "Pk": "88",
+      "(x?)": "",
+      "Streams": "6,843",
+      "Streams+": "",
+      "7Day": "6,843",
+      "7Day+": "+6,843",
+      "Total": "23,632",
+      "track_id": "5G5DDGXTUiSF15Ygi5iShl",
+      "artist_ids": [
+        "4m4vkJiLg3nbmwdxySeIVC"
+      ]
+    },
+    {
+      "Pos": "112",
+      "P+": "-60",
       "Artist and Title": "Justice - Flower In A Hurricane (w/ Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard)",
-      "Days": "50",
+      "Days": "52",
       "Pk": "2",
       "(x?)": "(x5)",
-      "Streams": "10,836",
-      "Streams+": "+32",
-      "7Day": "75,208",
-      "7Day+": "+21",
-      "Total": "567,689",
+      "Streams": "6,810",
+      "Streams+": "-4,342",
+      "7Day": "71,181",
+      "7Day+": "-4,168",
+      "Total": "585,651",
       "track_id": "4HCOHRCSQelz2GPX8iTamO",
       "artist_ids": [
         "1gR0gsQYfi6joyO1dlp76N",
@@ -796,213 +1960,34 @@
       ]
     },
     {
-      "Pos": "46",
-      "P+": "+8",
-      "Artist and Title": "Darlene Love - Christmas (Baby Please Come Home)",
-      "Days": "206",
-      "Pk": "27",
+      "Pos": "113",
+      "P+": "NEW",
+      "Artist and Title": "Smola a Hrušky - Na Vianoce Patríme K Sebe",
+      "Days": "1",
+      "Pk": "113",
       "(x?)": "",
-      "Streams": "10,696",
-      "Streams+": "+1,609",
-      "7Day": "60,747",
-      "7Day+": "+4,396",
-      "Total": "975,919",
-      "track_id": "47ohYW8e7dxCYn9qbUMBCI",
+      "Streams": "6,780",
+      "Streams+": "",
+      "7Day": "6,780",
+      "7Day+": "+6,780",
+      "Total": "6,780",
+      "track_id": "2zWpnLxA3GS2MN6qPQghJb",
       "artist_ids": [
-        "391oLRVmoTkumiN79HkTWu"
+        "25Bs7qvaW8a2beXWDwiulB"
       ]
     },
     {
-      "Pos": "47",
-      "P+": "-6",
-      "Artist and Title": "ADÉLA - Nicole Kidman",
-      "Days": "110",
-      "Pk": "3",
-      "(x?)": "(x2)",
-      "Streams": "10,644",
-      "Streams+": "+418",
-      "7Day": "69,631",
-      "7Day+": "+1,392",
-      "Total": "1,583,898",
-      "track_id": "70cHKK8bHAfJrOGVnfRG9J",
-      "artist_ids": [
-        "2qanRMyA5bNuTvz1dK45OP"
-      ]
-    },
-    {
-      "Pos": "48",
-      "P+": "-8",
-      "Artist and Title": "Separ - Celu noc (w/ Raphael)",
-      "Days": "174",
-      "Pk": "2",
-      "(x?)": "(x39)",
-      "Streams": "10,543",
-      "Streams+": "+190",
-      "7Day": "71,658",
-      "7Day+": "-123",
-      "Total": "3,016,079",
-      "track_id": "4DKOGc7GcjfTEiKE1u5VAl",
-      "artist_ids": [
-        "3LujD0iQ9jRbSCMA39CGfO",
-        "3RryZO1NCx4BNG6TWyieTe"
-      ]
-    },
-    {
-      "Pos": "49",
-      "P+": "-7",
-      "Artist and Title": "Yzomandias - Painkillers (w/ P T K, Luca Brassi10x)",
-      "Days": "762",
-      "Pk": "1",
-      "(x?)": "(x4)",
-      "Streams": "10,334",
-      "Streams+": "+194",
-      "7Day": "67,076",
-      "7Day+": "+981",
-      "Total": "7,386,160",
-      "track_id": "3QCRSIRZyCM2JjR4DTiwzF",
-      "artist_ids": [
-        "721o1Z0J6jQupyzLt9RnEk",
-        "5iYtjtFv6SvHX95ny4fVEz",
-        "33ngpBQcfq53FgLhpBDt8i"
-      ]
-    },
-    {
-      "Pos": "50",
-      "P+": "-4",
-      "Artist and Title": "P T K - KENPACHI&YACHIRU",
-      "Days": "246",
-      "Pk": "2",
-      "(x?)": "(x1)",
-      "Streams": "10,001",
-      "Streams+": "+424",
-      "7Day": "66,285",
-      "7Day+": "+565",
-      "Total": "1,778,744",
-      "track_id": "6QRyVEroDCbxGnFsnEgJl5",
-      "artist_ids": [
-        "5iYtjtFv6SvHX95ny4fVEz"
-      ]
-    },
-    {
-      "Pos": "51",
-      "P+": "-1",
-      "Artist and Title": "Tate McRae - Housewife",
-      "Days": "68",
-      "Pk": "3",
-      "(x?)": "(x5)",
-      "Streams": "9,665",
-      "Streams+": "+405",
-      "7Day": "62,962",
-      "7Day+": "+1,456",
-      "Total": "793,272",
-      "track_id": "2sFepQNyl1WjpROruP8bJ0",
-      "artist_ids": [
-        "45dkTj5sMRSjrmBSBeiHym"
-      ]
-    },
-    {
-      "Pos": "52",
-      "P+": "+3",
-      "Artist and Title": "Danior - Lojalita (w/ Tunisino, Pokracuj)",
-      "Days": "124",
-      "Pk": "34",
-      "(x?)": "",
-      "Streams": "9,619",
-      "Streams+": "+625",
-      "7Day": "59,255",
-      "7Day+": "+2,511",
-      "Total": "751,652",
-      "track_id": "1SC7ULiOnwIxZcIgUmtt5L",
-      "artist_ids": [
-        "24h0R60ekkrC3dDH3J7R5H",
-        "4esVZA9CifXSS49Yzy5FUO",
-        "1wNW271PIczkdyom6UOX3B"
-      ]
-    },
-    {
-      "Pos": "53",
-      "P+": "+8",
-      "Artist and Title": "Nat King Cole - The Christmas Song (Merry Christmas To You) - Remastered 1999",
-      "Days": "29",
-      "Pk": "15",
-      "(x?)": "",
-      "Streams": "9,618",
-      "Streams+": "+1,272",
-      "7Day": "58,148",
-      "7Day+": "+3,198",
-      "Total": "190,339",
-      "track_id": "1fzIMn5fBCUIQuSYqc7VCw",
-      "artist_ids": [
-        "7v4imS0moSyGdXyLgVTIV7"
-      ]
-    },
-    {
-      "Pos": "54",
-      "P+": "-6",
-      "Artist and Title": "Luca Brassi10x - KEBY SI VEDELA (w/ Shimmi, guapanova)",
-      "Days": "47",
-      "Pk": "2",
-      "(x?)": "(x1)",
-      "Streams": "9,554",
-      "Streams+": "+249",
-      "7Day": "62,824",
-      "7Day+": "+410",
-      "Total": "531,614",
-      "track_id": "4jZkRgsAnlJNSDs50DZPJZ",
-      "artist_ids": [
-        "33ngpBQcfq53FgLhpBDt8i",
-        "5QLfxY8Phcamadzx1r79ck",
-        "3cKe8c7z8w2nyYsaVKWJaC"
-      ]
-    },
-    {
-      "Pos": "55",
-      "P+": "+5",
-      "Artist and Title": "Danior - Loyalita 2 (w/ Tunisino)",
-      "Days": "10",
-      "Pk": "55",
-      "(x?)": "",
-      "Streams": "9,543",
-      "Streams+": "+1,164",
-      "7Day": "49,267",
-      "7Day+": "+4,013",
-      "Total": "65,454",
-      "track_id": "1CbbAfHvW6WgDLIHZJ3fFS",
-      "artist_ids": [
-        "24h0R60ekkrC3dDH3J7R5H",
-        "4esVZA9CifXSS49Yzy5FUO"
-      ]
-    },
-    {
-      "Pos": "56",
-      "P+": "+3",
-      "Artist and Title": "Calin - Cikády (w/ Viktor Sheen)",
-      "Days": "964",
-      "Pk": "6",
-      "(x?)": "",
-      "Streams": "9,534",
-      "Streams+": "+904",
-      "7Day": "62,417",
-      "7Day+": "-743",
-      "Total": "4,742,257",
-      "track_id": "4enbO9cZhJLSZ6Tf21LRnv",
-      "artist_ids": [
-        "5lEkQtWa3UKlI1hj7sktcd",
-        "4cG43cUBRJWWDsRh4SW48i"
-      ]
-    },
-    {
-      "Pos": "57",
-      "P+": "-1",
+      "Pos": "114",
+      "P+": "-47",
       "Artist and Title": "Sanchez22 - Naběhnu na Byt (w/ NAUME)",
-      "Days": "87",
+      "Days": "89",
       "Pk": "10",
       "(x?)": "",
-      "Streams": "9,467",
-      "Streams+": "+621",
-      "7Day": "59,319",
-      "7Day+": "+1,256",
-      "Total": "857,824",
+      "Streams": "6,703",
+      "Streams+": "-2,928",
+      "7Day": "59,152",
+      "7Day+": "-1,674",
+      "Total": "874,158",
       "track_id": "4ECKui3qnFOaqqSkqTbtyq",
       "artist_ids": [
         "4Mkunnaj0EsmtwYR1BypXO",
@@ -1010,122 +1995,69 @@
       ]
     },
     {
-      "Pos": "58",
-      "P+": "+9",
-      "Artist and Title": "Ed Sheeran - Merry Christmas (w/ Elton John)",
-      "Days": "172",
-      "Pk": "22",
-      "(x?)": "",
-      "Streams": "9,307",
-      "Streams+": "+1,299",
-      "7Day": "53,884",
-      "7Day+": "+3,497",
-      "Total": "1,066,562",
-      "track_id": "0hz5PNF2wejwUKCMpesQWt",
-      "artist_ids": [
-        "6eUKZXaKkcviH0Ku9w2n3V",
-        "3PhoLpVuITZKcymswpck5b"
-      ]
-    },
-    {
-      "Pos": "59",
-      "P+": "+7",
-      "Artist and Title": "Paul McCartney - Wonderful Christmastime - Edited Version / Remastered 2011",
-      "Days": "201",
-      "Pk": "15",
-      "(x?)": "",
-      "Streams": "8,969",
-      "Streams+": "+938",
-      "7Day": "55,272",
-      "7Day+": "+2,794",
-      "Total": "1,243,182",
-      "track_id": "1SV1fxF65n9NhRHp3KlBuu",
-      "artist_ids": [
-        "4STHEaNw4mPZ2tzheohgXB"
-      ]
-    },
-    {
-      "Pos": "60",
-      "P+": "+10",
-      "Artist and Title": "Kelly Clarkson - Santa, Can’t You Hear Me (w/ Ariana Grande)",
-      "Days": "109",
-      "Pk": "41",
-      "(x?)": "",
-      "Streams": "8,886",
-      "Streams+": "+1,201",
-      "7Day": "54,434",
-      "7Day+": "+3,018",
-      "Total": "583,674",
-      "track_id": "2O3MQ6H3gjrIWDcpeTrikT",
-      "artist_ids": [
-        "3BmGtnKgCSGYIUhmivXKWX",
-        "66CXWjxzNUsdJxJ2JdwvnR"
-      ]
-    },
-    {
-      "Pos": "61",
-      "P+": "+11",
-      "Artist and Title": "Sara Rikas - Tempo za 2 (w/ Raphael)",
-      "Days": "609",
-      "Pk": "2",
-      "(x?)": "(x3)",
-      "Streams": "8,883",
-      "Streams+": "+1,291",
-      "7Day": "54,196",
-      "7Day+": "+506",
-      "Total": "6,998,062",
-      "track_id": "2C7sayl5uG8XAuTfA05WYU",
-      "artist_ids": [
-        "4TwaN115hEDGfkAtJG0USo",
-        "3RryZO1NCx4BNG6TWyieTe"
-      ]
-    },
-    {
-      "Pos": "62",
-      "P+": "-9",
-      "Artist and Title": "Sara Rikas - Anjeli a démoni",
-      "Days": "34",
-      "Pk": "8",
-      "(x?)": "",
-      "Streams": "8,864",
-      "Streams+": "-229",
-      "7Day": "69,294",
-      "7Day+": "-3,681",
-      "Total": "305,998",
-      "track_id": "21Fk5jy1cV9ABAKHW3Ed2H",
-      "artist_ids": [
-        "4TwaN115hEDGfkAtJG0USo"
-      ]
-    },
-    {
-      "Pos": "63",
-      "P+": "-14",
-      "Artist and Title": "Calin - Hannah Montana",
-      "Days": "1627",
+      "Pos": "115",
+      "P+": "-60",
+      "Artist and Title": "Calin - Safír (w/ Viktor Sheen)",
+      "Days": "1419",
       "Pk": "1",
-      "(x?)": "(x132)",
-      "Streams": "8,858",
-      "Streams+": "-422",
-      "7Day": "60,710",
-      "7Day+": "+443",
-      "Total": "10,933,885",
-      "track_id": "2sXnat46y10FtAbW2A0ira",
+      "(x?)": "(x49)",
+      "Streams": "6,690",
+      "Streams+": "-4,322",
+      "7Day": "74,301",
+      "7Day+": "-4,868",
+      "Total": "13,017,161",
+      "track_id": "1tpWtFdAuY9chjl5YhzsTP",
       "artist_ids": [
-        "5lEkQtWa3UKlI1hj7sktcd"
+        "5lEkQtWa3UKlI1hj7sktcd",
+        "4cG43cUBRJWWDsRh4SW48i"
       ]
     },
     {
-      "Pos": "64",
-      "P+": "-7",
+      "Pos": "116",
+      "P+": "-62",
+      "Artist and Title": "ADÉLA - Nicole Kidman",
+      "Days": "112",
+      "Pk": "3",
+      "(x?)": "(x2)",
+      "Streams": "6,636",
+      "Streams+": "-4,388",
+      "7Day": "68,438",
+      "7Day+": "-3,012",
+      "Total": "1,601,558",
+      "track_id": "70cHKK8bHAfJrOGVnfRG9J",
+      "artist_ids": [
+        "2qanRMyA5bNuTvz1dK45OP"
+      ]
+    },
+    {
+      "Pos": "117",
+      "P+": "-42",
+      "Artist and Title": "P T K - KENPACHI&YACHIRU",
+      "Days": "248",
+      "Pk": "2",
+      "(x?)": "(x1)",
+      "Streams": "6,558",
+      "Streams+": "-2,441",
+      "7Day": "62,354",
+      "7Day+": "-3,313",
+      "Total": "1,794,301",
+      "track_id": "6QRyVEroDCbxGnFsnEgJl5",
+      "artist_ids": [
+        "5iYtjtFv6SvHX95ny4fVEz"
+      ]
+    },
+    {
+      "Pos": "118",
+      "P+": "-52",
       "Artist and Title": "Lboy Bsc - Vodka není voda (w/ Dorian, Freez247)",
-      "Days": "303",
+      "Days": "305",
       "Pk": "11",
       "(x?)": "",
-      "Streams": "8,806",
-      "Streams+": "-21",
-      "7Day": "57,312",
-      "7Day+": "+1,002",
-      "Total": "2,338,995",
+      "Streams": "6,556",
+      "Streams+": "-3,139",
+      "7Day": "58,023",
+      "7Day+": "-1,333",
+      "Total": "2,355,246",
       "track_id": "33l3BKJazySRMviJXQVTBJ",
       "artist_ids": [
         "7HjHXYRxGom5mjP1lHKHW2",
@@ -1134,191 +2066,554 @@
       ]
     },
     {
-      "Pos": "65",
-      "P+": "+14",
-      "Artist and Title": "Robo Opatovsky - Cas Sviecok (w/ Jana Kirschner)",
-      "Days": "152",
+      "Pos": "119",
+      "P+": "-51",
+      "Artist and Title": "Lboy Bsc - BACKSEAT (w/ Dorian)",
+      "Days": "43",
       "Pk": "23",
       "(x?)": "",
-      "Streams": "8,714",
-      "Streams+": "+1,636",
-      "7Day": "51,460",
-      "7Day+": "+3,771",
-      "Total": "856,561",
-      "track_id": "3TzZIqZlG6C8J2MpvB51YT",
+      "Streams": "6,525",
+      "Streams+": "-3,009",
+      "7Day": "66,112",
+      "7Day+": "-3,810",
+      "Total": "363,337",
+      "track_id": "01w3dcqYpyB6wibYEjUjhE",
       "artist_ids": [
-        "19Y9kfsVkKLLIVRvhDMdTa",
-        "3sakSn9xHMLlqQxOnQ57fB"
+        "7HjHXYRxGom5mjP1lHKHW2",
+        "2vMxLcwqHKxvVdBtKRpyUY"
       ]
     },
     {
-      "Pos": "66",
-      "P+": "-8",
-      "Artist and Title": "Separ - Sunset (w/ P T K)",
-      "Days": "1362",
-      "Pk": "1",
-      "(x?)": "(x109)",
-      "Streams": "8,688",
-      "Streams+": "-28",
-      "7Day": "62,872",
-      "7Day+": "+1,469",
-      "Total": "15,214,088",
-      "track_id": "4WXX611x1aCtwcqVJgA3xb",
-      "artist_ids": [
-        "3LujD0iQ9jRbSCMA39CGfO",
-        "5iYtjtFv6SvHX95ny4fVEz"
-      ]
-    },
-    {
-      "Pos": "67",
-      "P+": "-2",
-      "Artist and Title": "Ashe - Stop The Wedding!",
-      "Days": "86",
-      "Pk": "30",
+      "Pos": "120",
+      "P+": "+58",
+      "Artist and Title": "Burl Ives - A Holly Jolly Christmas - Single Version",
+      "Days": "212",
+      "Pk": "12",
       "(x?)": "",
-      "Streams": "8,574",
-      "Streams+": "+507",
-      "7Day": "55,005",
-      "7Day+": "+784",
-      "Total": "554,801",
-      "track_id": "7MOO89Qv9AV7VZkt5mcqA8",
+      "Streams": "6,495",
+      "Streams+": "+1,035",
+      "7Day": "11,955",
+      "7Day+": "+6,495",
+      "Total": "790,727",
+      "track_id": "77khP2fIVhSW23NwxrRluh",
       "artist_ids": [
-        "6P5NO5hzJbuOqSdyPB7SJM"
+        "0MHgLfmQdutffmvWe5XBTN"
       ]
     },
     {
-      "Pos": "68",
-      "P+": "+12",
-      "Artist and Title": "Marie Rottrova - Skořápky Ořechů",
-      "Days": "168",
-      "Pk": "16",
+      "Pos": "121",
+      "P+": "RE",
+      "Artist and Title": "Cifrovaná muzika - Narodil sa Kristus Pán v Betléme",
+      "Days": "9",
+      "Pk": "64",
       "(x?)": "",
-      "Streams": "8,359",
-      "Streams+": "+1,382",
-      "7Day": "50,770",
-      "7Day+": "+3,211",
-      "Total": "980,907",
-      "track_id": "4NfGzMq1lwoePQU2Gu91qi",
+      "Streams": "6,473",
+      "Streams+": "",
+      "7Day": "6,473",
+      "7Day+": "+6,473",
+      "Total": "52,766",
+      "track_id": "583X0bmTWzBvSGKa0VnGZF",
       "artist_ids": [
-        "1IXRME5YVY4xH9UtTejakx"
+        "4nyOfAyu3zZzbqLoFoVaKW"
       ]
     },
     {
-      "Pos": "69",
-      "P+": "+2",
-      "Artist and Title": "Band Aid - Do They Know It's Christmas? - 1984 Version",
-      "Days": "277",
-      "Pk": "7",
+      "Pos": "122",
+      "P+": "+45",
+      "Artist and Title": "Britney Spears - My Only Wish (This Year)",
+      "Days": "131",
+      "Pk": "19",
       "(x?)": "",
-      "Streams": "8,352",
-      "Streams+": "+685",
-      "7Day": "51,218",
-      "7Day+": "+3,919",
-      "Total": "1,287,894",
-      "track_id": "4Yg2w0P29BBBMixyeNjDtj",
+      "Streams": "6,298",
+      "Streams+": "+723",
+      "7Day": "11,873",
+      "7Day+": "+6,298",
+      "Total": "411,269",
+      "track_id": "0YWUHZPJVg4iujddsJDwhM",
       "artist_ids": [
-        "35S20clEkkSNUo23ViaslZ"
+        "26dSoYclwsYLMAKD3tpOr4"
       ]
     },
     {
-      "Pos": "70",
-      "P+": "+5",
-      "Artist and Title": "Nat King Cole - Deck The Hall - Remastered 1999",
-      "Days": "27",
-      "Pk": "45",
+      "Pos": "123",
+      "P+": "NEW",
+      "Artist and Title": "Pavol Habera - Tichá noc (w/ Peter Dvorsky)",
+      "Days": "1",
+      "Pk": "123",
       "(x?)": "",
-      "Streams": "8,341",
-      "Streams+": "+932",
-      "7Day": "50,225",
-      "7Day+": "+3,523",
-      "Total": "168,463",
-      "track_id": "0gEB9vrVVCyXInp9BTY5Bf",
+      "Streams": "6,102",
+      "Streams+": "",
+      "7Day": "6,102",
+      "7Day+": "+6,102",
+      "Total": "6,102",
+      "track_id": "7jmVAGtsX9e5dMwU1Kh0Fq",
       "artist_ids": [
-        "7v4imS0moSyGdXyLgVTIV7"
+        "4jPsY1s2yZz5GbsY3o7G1w",
+        "4eFsiE47fLjCiRARw4xfXu"
       ]
     },
     {
-      "Pos": "71",
-      "P+": "-8",
+      "Pos": "124",
+      "P+": "-48",
+      "Artist and Title": "Luca Brassi10x - KEBY SI VEDELA (w/ Shimmi, guapanova)",
+      "Days": "49",
+      "Pk": "2",
+      "(x?)": "(x1)",
+      "Streams": "6,088",
+      "Streams+": "-2,810",
+      "7Day": "59,672",
+      "7Day+": "-2,961",
+      "Total": "546,600",
+      "track_id": "4jZkRgsAnlJNSDs50DZPJZ",
+      "artist_ids": [
+        "33ngpBQcfq53FgLhpBDt8i",
+        "5QLfxY8Phcamadzx1r79ck",
+        "3cKe8c7z8w2nyYsaVKWJaC"
+      ]
+    },
+    {
+      "Pos": "125",
+      "P+": "NEW",
+      "Artist and Title": "Pavol Habera - List Jeziskovi",
+      "Days": "1",
+      "Pk": "125",
+      "(x?)": "",
+      "Streams": "5,985",
+      "Streams+": "",
+      "7Day": "5,985",
+      "7Day+": "+5,985",
+      "Total": "5,985",
+      "track_id": "1tdfLxZjUWVigf6dZNETiS",
+      "artist_ids": [
+        "4jPsY1s2yZz5GbsY3o7G1w"
+      ]
+    },
+    {
+      "Pos": "126",
+      "P+": "",
+      "Artist and Title": "Wham! - Last Christmas",
+      "Days": "",
+      "Pk": "",
+      "(x?)": "",
+      "Streams": "",
+      "Streams+": "",
+      "7Day": "",
+      "7Day+": "",
+      "Total": "",
+      "track_id": "2FRnf9qhLbvw8fu4IBXx78",
+      "artist_ids": [
+        "5lpH0xAS4fVfLkACg9DAuM"
+      ]
+    },
+    {
+      "Pos": "127",
+      "P+": "+59",
+      "Artist and Title": "Taylor Swift - Christmas Tree Farm",
+      "Days": "31",
+      "Pk": "90",
+      "(x?)": "",
+      "Streams": "5,937",
+      "Streams+": "+602",
+      "7Day": "11,272",
+      "7Day+": "+5,937",
+      "Total": "113,001",
+      "track_id": "2mvabkN1i2gLnGAPUVdwek",
+      "artist_ids": [
+        "06HL4z0CvFAxyc27GXpf02"
+      ]
+    },
+    {
+      "Pos": "128",
+      "P+": "NEW",
+      "Artist and Title": "The Drifters - White Christmas (w/ Ben E. King)",
+      "Days": "1",
+      "Pk": "128",
+      "(x?)": "",
+      "Streams": "5,872",
+      "Streams+": "",
+      "7Day": "5,872",
+      "7Day+": "+5,872",
+      "Total": "5,872",
+      "track_id": "3SxuHxO0Hpq4QiaV4VhBNG",
+      "artist_ids": [
+        "1FqqOl9itIUpXr4jZPIVoT",
+        "3plJVWt88EqjvtuB4ZDRV3"
+      ]
+    },
+    {
+      "Pos": "129",
+      "P+": "RE",
+      "Artist and Title": "Lucie Bílá - O Vánocích",
+      "Days": "7",
+      "Pk": "69",
+      "(x?)": "",
+      "Streams": "5,834",
+      "Streams+": "",
+      "7Day": "5,834",
+      "7Day+": "+5,834",
+      "Total": "43,866",
+      "track_id": "1Ko0sIoQ8TuIdVJqivCgKP",
+      "artist_ids": [
+        "6pkv72pSnhPBKqqFzhDe6f"
+      ]
+    },
+    {
+      "Pos": "130",
+      "P+": "RE",
+      "Artist and Title": "Jaromír Vomáčka - Veselé Vánoce (w/ Settler´s Club, Jaromír Vomáčka se svým orchestrem)",
+      "Days": "9",
+      "Pk": "72",
+      "(x?)": "",
+      "Streams": "5,831",
+      "Streams+": "",
+      "7Day": "5,831",
+      "7Day+": "+5,831",
+      "Total": "48,494",
+      "track_id": "5mdNRmqCc8052dYppz1RQn",
+      "artist_ids": [
+        "4iVtSWKeAiMFxdXD6wa1LV",
+        "0Z47UsUdTOQ5qZJ8uqOANq",
+        "4wGdgYOE2z7XJOYDchSgY2"
+      ]
+    },
+    {
+      "Pos": "131",
+      "P+": "NEW",
+      "Artist and Title": "Shakin' Stevens - Merry Christmas Everyone - Extended",
+      "Days": "1",
+      "Pk": "131",
+      "(x?)": "",
+      "Streams": "5,827",
+      "Streams+": "",
+      "7Day": "5,827",
+      "7Day+": "+5,827",
+      "Total": "5,827",
+      "track_id": "68XQmFcs1yR5RI1fWXfWkw",
+      "artist_ids": [
+        "0wi4yTYlGtEnbGo4ltZTib"
+      ]
+    },
+    {
+      "Pos": "132",
+      "P+": "RE",
+      "Artist and Title": "Gene Autry - Here Comes Santa Claus (Right Down Santa Claus Lane)",
+      "Days": "35",
+      "Pk": "73",
+      "(x?)": "",
+      "Streams": "5,773",
+      "Streams+": "",
+      "7Day": "5,773",
+      "7Day+": "+5,773",
+      "Total": "139,177",
+      "track_id": "25leEEaz1gIpp7o21Fqyjo",
+      "artist_ids": [
+        "5ixB75BQR3ADoWQkcHQJTs"
+      ]
+    },
+    {
+      "Pos": "133",
+      "P+": "-43",
       "Artist and Title": "Yzomandias - HIP THRUST",
-      "Days": "300",
+      "Days": "302",
       "Pk": "1",
       "(x?)": "(x13)",
-      "Streams": "8,201",
-      "Streams+": "-66",
-      "7Day": "54,170",
-      "7Day+": "+965",
-      "Total": "2,714,343",
+      "Streams": "5,748",
+      "Streams+": "-2,472",
+      "7Day": "52,738",
+      "7Day+": "-2,099",
+      "Total": "2,728,311",
       "track_id": "3kjReKinqmvImzc9CAXDGk",
       "artist_ids": [
         "721o1Z0J6jQupyzLt9RnEk"
       ]
     },
     {
-      "Pos": "72",
-      "P+": "-10",
-      "Artist and Title": "Marcus G - Vylízaný (w/ Chris Gladič)",
-      "Days": "190",
-      "Pk": "22",
+      "Pos": "134",
+      "P+": "RE",
+      "Artist and Title": "Dean Martin - Rudolph The Red-Nosed Reindeer",
+      "Days": "79",
+      "Pk": "44",
       "(x?)": "",
-      "Streams": "8,172",
-      "Streams+": "-102",
-      "7Day": "55,364",
-      "7Day+": "+1,198",
-      "Total": "981,008",
-      "track_id": "7DWLLv5Y9S38T7f0NsePfC",
+      "Streams": "5,732",
+      "Streams+": "",
+      "7Day": "5,732",
+      "7Day+": "+5,732",
+      "Total": "282,833",
+      "track_id": "2L9QLAhrvtP4EYg1lY0Tnw",
       "artist_ids": [
-        "23rQLztEeierpFCziSZPxW",
-        "1YzlIylRxZuiMfeSnWslXt"
+        "49e4v89VmlDcFCMyDv9wQ9"
       ]
     },
     {
-      "Pos": "73",
-      "P+": "+17",
-      "Artist and Title": "Tereza Vágnerová - Vánoce, Vánoce Přicházejí (w/ Josef Vagner)",
-      "Days": "95",
-      "Pk": "24",
+      "Pos": "135",
+      "P+": "RE",
+      "Artist and Title": "Michael Bublé - Santa Claus Is Coming to Town",
+      "Days": "106",
+      "Pk": "26",
       "(x?)": "",
-      "Streams": "7,971",
-      "Streams+": "+1,397",
-      "7Day": "47,014",
-      "7Day+": "+3,449",
-      "Total": "541,497",
-      "track_id": "0D3nsVGMB9wZJi8eh84Qnu",
+      "Streams": "5,725",
+      "Streams+": "",
+      "7Day": "5,725",
+      "7Day+": "+5,725",
+      "Total": "345,180",
+      "track_id": "5Ber68jZ7ytegr2UISEdb7",
       "artist_ids": [
-        "0tMoJrbA94y4n7bR5HxVTG",
-        "24Jf15Srjt7CuybjmqCMiv"
+        "1GxkXlMwML1oSg5eLPiAz3"
       ]
     },
     {
-      "Pos": "74",
-      "P+": "+22",
-      "Artist and Title": "Michal Dočolomanský - Zima na saniach",
-      "Days": "84",
-      "Pk": "22",
+      "Pos": "136",
+      "P+": "RE",
+      "Artist and Title": "Karel Gott - Bílé Vánoce",
+      "Days": "11",
+      "Pk": "55",
       "(x?)": "",
-      "Streams": "7,811",
-      "Streams+": "+1,384",
-      "7Day": "43,872",
-      "7Day+": "+7,811",
-      "Total": "463,768",
-      "track_id": "67aKoX7wjODulBVTFC2b5B",
+      "Streams": "5,679",
+      "Streams+": "",
+      "7Day": "5,679",
+      "7Day+": "+5,679",
+      "Total": "62,150",
+      "track_id": "01ubl6FX9IEeNHUjPHm2Nc",
       "artist_ids": [
-        "4iQZZef5UgC8obZcM4iDyx"
+        "4zaslnpNr10iUFJGx0XqpM"
       ]
     },
     {
-      "Pos": "75",
-      "P+": "+2",
+      "Pos": "137",
+      "P+": "RE",
+      "Artist and Title": "Miro Jaros - Vo vianocnej pekarni",
+      "Days": "6",
+      "Pk": "137",
+      "(x?)": "",
+      "Streams": "5,654",
+      "Streams+": "",
+      "7Day": "5,654",
+      "7Day+": "+5,654",
+      "Total": "27,796",
+      "track_id": "2WIrmSvJlTxsNetQnWVHiC",
+      "artist_ids": [
+        "3aVv8IZcgWybOL6NbkCy3z"
+      ]
+    },
+    {
+      "Pos": "138",
+      "P+": "-69",
+      "Artist and Title": "Calin - Cikády (w/ Viktor Sheen)",
+      "Days": "966",
+      "Pk": "6",
+      "(x?)": "",
+      "Streams": "5,611",
+      "Streams+": "-3,922",
+      "7Day": "58,571",
+      "7Day+": "-3,805",
+      "Total": "4,757,401",
+      "track_id": "4enbO9cZhJLSZ6Tf21LRnv",
+      "artist_ids": [
+        "5lEkQtWa3UKlI1hj7sktcd",
+        "4cG43cUBRJWWDsRh4SW48i"
+      ]
+    },
+    {
+      "Pos": "139",
+      "P+": "-60",
+      "Artist and Title": "Tate McRae - Housewife",
+      "Days": "70",
+      "Pk": "3",
+      "(x?)": "(x5)",
+      "Streams": "5,594",
+      "Streams+": "-3,258",
+      "7Day": "59,517",
+      "7Day+": "-3,596",
+      "Total": "807,718",
+      "track_id": "2sFepQNyl1WjpROruP8bJ0",
+      "artist_ids": [
+        "45dkTj5sMRSjrmBSBeiHym"
+      ]
+    },
+    {
+      "Pos": "140",
+      "P+": "-43",
+      "Artist and Title": "P T K - GÔŇO",
+      "Days": "108",
+      "Pk": "51",
+      "(x?)": "",
+      "Streams": "5,548",
+      "Streams+": "-2,013",
+      "7Day": "49,890",
+      "7Day+": "-2,313",
+      "Total": "571,538",
+      "track_id": "5MKb0FrtBOCLosD4sGKGcI",
+      "artist_ids": [
+        "5iYtjtFv6SvHX95ny4fVEz"
+      ]
+    },
+    {
+      "Pos": "141",
+      "P+": "NEW",
+      "Artist and Title": "Maria Cirova - Štedrý večer",
+      "Days": "1",
+      "Pk": "141",
+      "(x?)": "",
+      "Streams": "5,448",
+      "Streams+": "",
+      "7Day": "5,448",
+      "7Day+": "+5,448",
+      "Total": "5,448",
+      "track_id": "7GTZ17GPAWwMSi2EgoC4vy",
+      "artist_ids": [
+        "3oURu2k7q6hmeftezvW6xJ"
+      ]
+    },
+    {
+      "Pos": "142",
+      "P+": "-59",
+      "Artist and Title": "Sara Rikas - Tempo za 2 (w/ Raphael)",
+      "Days": "611",
+      "Pk": "2",
+      "(x?)": "(x3)",
+      "Streams": "5,439",
+      "Streams+": "-3,211",
+      "7Day": "52,771",
+      "7Day+": "-2,404",
+      "Total": "7,012,151",
+      "track_id": "2C7sayl5uG8XAuTfA05WYU",
+      "artist_ids": [
+        "4TwaN115hEDGfkAtJG0USo",
+        "3RryZO1NCx4BNG6TWyieTe"
+      ]
+    },
+    {
+      "Pos": "143",
+      "P+": "-70",
+      "Artist and Title": "Calin - Vítej mezi náma (w/ STEIN27)",
+      "Days": "626",
+      "Pk": "3",
+      "(x?)": "(x4)",
+      "Streams": "5,429",
+      "Streams+": "-3,667",
+      "7Day": "52,369",
+      "7Day+": "-3,034",
+      "Total": "4,029,241",
+      "track_id": "4oLJGn19J4OWAPC7fV5b5E",
+      "artist_ids": [
+        "5lEkQtWa3UKlI1hj7sktcd",
+        "2A3rmRL2kja5NoroAGdZPb"
+      ]
+    },
+    {
+      "Pos": "144",
+      "P+": "RE",
+      "Artist and Title": "Daryl Hall & John Oates - Jingle Bell Rock - Daryl's Version",
+      "Days": "161",
+      "Pk": "18",
+      "(x?)": "",
+      "Streams": "5,422",
+      "Streams+": "",
+      "7Day": "5,422",
+      "7Day+": "+5,422",
+      "Total": "499,112",
+      "track_id": "6pVW5LRWgeLaHudxauOTJU",
+      "artist_ids": [
+        "77tT1kLj6mCWtFNqiOmP9H"
+      ]
+    },
+    {
+      "Pos": "145",
+      "P+": "NEW",
+      "Artist and Title": "Hana Zagorová - Zima, zima, zima",
+      "Days": "1",
+      "Pk": "145",
+      "(x?)": "",
+      "Streams": "5,406",
+      "Streams+": "",
+      "7Day": "5,406",
+      "7Day+": "+5,406",
+      "Total": "5,406",
+      "track_id": "4PRbjMT7PoMFHKYySTDlJE",
+      "artist_ids": [
+        "4cFceELvzYd8CJBtN6WCBV"
+      ]
+    },
+    {
+      "Pos": "146",
+      "P+": "-69",
+      "Artist and Title": "Calin - Hannah Montana",
+      "Days": "1629",
+      "Pk": "1",
+      "(x?)": "(x132)",
+      "Streams": "5,399",
+      "Streams+": "-3,496",
+      "7Day": "57,831",
+      "7Day+": "-3,302",
+      "Total": "10,948,179",
+      "track_id": "2sXnat46y10FtAbW2A0ira",
+      "artist_ids": [
+        "5lEkQtWa3UKlI1hj7sktcd"
+      ]
+    },
+    {
+      "Pos": "147",
+      "P+": "RE",
+      "Artist and Title": "Laufey - Santa Baby",
+      "Days": "3",
+      "Pk": "147",
+      "(x?)": "",
+      "Streams": "5,388",
+      "Streams+": "",
+      "7Day": "5,388",
+      "7Day+": "+5,388",
+      "Total": "15,791",
+      "track_id": "2JiJRwhGRg20GhFGXd6JZX",
+      "artist_ids": [
+        "7gW0r5CkdEUMm42w9XpyZO"
+      ]
+    },
+    {
+      "Pos": "148",
+      "P+": "-57",
+      "Artist and Title": "Sara Rikas - Anjeli a démoni",
+      "Days": "36",
+      "Pk": "8",
+      "(x?)": "",
+      "Streams": "5,363",
+      "Streams+": "-2,840",
+      "7Day": "59,091",
+      "7Day+": "-6,110",
+      "Total": "319,564",
+      "track_id": "21Fk5jy1cV9ABAKHW3Ed2H",
+      "artist_ids": [
+        "4TwaN115hEDGfkAtJG0USo"
+      ]
+    },
+    {
+      "Pos": "149",
+      "P+": "RE",
+      "Artist and Title": "Ravyn Lenae - O Holy Night - Spotify Singles Holiday",
+      "Days": "2",
+      "Pk": "135",
+      "(x?)": "",
+      "Streams": "5,336",
+      "Streams+": "",
+      "7Day": "5,336",
+      "7Day+": "+5,336",
+      "Total": "11,852",
+      "track_id": "7L3OGWgJMQdXSbY3zgUt1Q",
+      "artist_ids": [
+        "5RTLRtXjbXI2lSXc6jxlAz"
+      ]
+    },
+    {
+      "Pos": "150",
+      "P+": "-51",
       "Artist and Title": "Danior - Cigan G (w/ Tunisino, Pokracuj, Rytmus)",
-      "Days": "138",
+      "Days": "140",
       "Pk": "42",
       "(x?)": "",
-      "Streams": "7,781",
-      "Streams+": "+474",
-      "7Day": "49,708",
-      "7Day+": "+891",
-      "Total": "779,686",
+      "Streams": "5,282",
+      "Streams+": "-2,139",
+      "7Day": "48,582",
+      "7Day+": "-1,841",
+      "Total": "792,389",
       "track_id": "06mP3Lam9C69IC8HaHMZr7",
       "artist_ids": [
         "24h0R60ekkrC3dDH3J7R5H",
@@ -1328,140 +2623,258 @@
       ]
     },
     {
-      "Pos": "76",
-      "P+": "+8",
-      "Artist and Title": "Separ - Hovorili mi že (w/ Raphael)",
-      "Days": "174",
-      "Pk": "3",
-      "(x?)": "(x16)",
-      "Streams": "7,768",
-      "Streams+": "+878",
-      "7Day": "48,360",
-      "7Day+": "+1,415",
-      "Total": "1,999,294",
-      "track_id": "0lZV2GBqqCK5LcL8JS2slW",
+      "Pos": "151",
+      "P+": "-64",
+      "Artist and Title": "Separ - Sunset (w/ P T K)",
+      "Days": "1364",
+      "Pk": "1",
+      "(x?)": "(x109)",
+      "Streams": "5,249",
+      "Streams+": "-3,113",
+      "7Day": "57,107",
+      "7Day+": "-4,553",
+      "Total": "15,227,699",
+      "track_id": "4WXX611x1aCtwcqVJgA3xb",
       "artist_ids": [
         "3LujD0iQ9jRbSCMA39CGfO",
-        "3RryZO1NCx4BNG6TWyieTe"
-      ]
-    },
-    {
-      "Pos": "77",
-      "P+": "-8",
-      "Artist and Title": "P T K - GÔŇO",
-      "Days": "106",
-      "Pk": "51",
-      "(x?)": "",
-      "Streams": "7,717",
-      "Streams+": "-64",
-      "7Day": "52,490",
-      "7Day+": "+1,103",
-      "Total": "558,429",
-      "track_id": "5MKb0FrtBOCLosD4sGKGcI",
-      "artist_ids": [
         "5iYtjtFv6SvHX95ny4fVEz"
       ]
     },
     {
-      "Pos": "78",
-      "P+": "+22",
-      "Artist and Title": "Karel Gott - Zvonky Štěstí (w/ Darina Rolincová)",
-      "Days": "158",
-      "Pk": "19",
+      "Pos": "152",
+      "P+": "NEW",
+      "Artist and Title": "The Beach Boys - Little Saint Nick - Stereo Version",
+      "Days": "1",
+      "Pk": "152",
       "(x?)": "",
-      "Streams": "7,535",
-      "Streams+": "+1,194",
-      "7Day": "44,614",
-      "7Day+": "+3,094",
-      "Total": "802,894",
-      "track_id": "7m3RFdvEMjDiSJbIUld06r",
+      "Streams": "5,238",
+      "Streams+": "",
+      "7Day": "5,238",
+      "7Day+": "+5,238",
+      "Total": "5,238",
+      "track_id": "13UjUPSn3ChD6935ZRNuic",
       "artist_ids": [
-        "4zaslnpNr10iUFJGx0XqpM",
-        "2vPsYuWFFe7mm37Qfypnk7"
+        "3oDbviiivRWhXwIE8hxkVV"
       ]
     },
     {
-      "Pos": "79",
-      "P+": "-3",
-      "Artist and Title": "Viktor Sheen - Rozdělený světy",
-      "Days": "1478",
-      "Pk": "4",
+      "Pos": "153",
+      "P+": "RE",
+      "Artist and Title": "Cifrovaná muzika - Búvaj Dieťa krásne",
+      "Days": "8",
+      "Pk": "79",
       "(x?)": "",
-      "Streams": "7,396",
-      "Streams+": "+77",
-      "7Day": "47,406",
-      "7Day+": "+28",
-      "Total": "5,473,739",
-      "track_id": "65sTVVVMDnczku5Gt2PTmt",
+      "Streams": "5,209",
+      "Streams+": "",
+      "7Day": "5,209",
+      "7Day+": "+5,209",
+      "Total": "44,513",
+      "track_id": "71tXZsv11Q9QZbUtAK7xgH",
       "artist_ids": [
-        "4cG43cUBRJWWDsRh4SW48i"
+        "4nyOfAyu3zZzbqLoFoVaKW"
       ]
     },
     {
-      "Pos": "80",
-      "P+": "+3",
-      "Artist and Title": "Raphael - 23",
-      "Days": "321",
-      "Pk": "1",
-      "(x?)": "(x31)",
-      "Streams": "7,318",
-      "Streams+": "+414",
-      "7Day": "47,624",
-      "7Day+": "+728",
-      "Total": "3,490,598",
-      "track_id": "4mgUD7Yz4YJRb4cr2NnKpu",
-      "artist_ids": [
-        "3RryZO1NCx4BNG6TWyieTe"
-      ]
-    },
-    {
-      "Pos": "81",
-      "P+": "-7",
-      "Artist and Title": "Annet X - UKA MI (w/ Sara Rikas)",
-      "Days": "62",
-      "Pk": "6",
+      "Pos": "154",
+      "P+": "RE",
+      "Artist and Title": "Chinaski - Milióóóny Přání (w/ Katarina Knechtova)",
+      "Days": "34",
+      "Pk": "36",
       "(x?)": "",
-      "Streams": "7,281",
-      "Streams+": "-225",
-      "7Day": "49,837",
-      "7Day+": "-383",
-      "Total": "602,330",
-      "track_id": "6rq30zIdhNNFiBEB1x5zEO",
+      "Streams": "5,203",
+      "Streams+": "",
+      "7Day": "5,203",
+      "7Day+": "+5,203",
+      "Total": "209,217",
+      "track_id": "6cHIlTBxzGoCivKNUs8fwD",
       "artist_ids": [
-        "3wTmekbMox022tiwirdy6F",
-        "4TwaN115hEDGfkAtJG0USo"
+        "5zAfxm1qJy2tnVNhRcKbGo",
+        "0z3P3pZfNH9PP0pMwVkSwh"
       ]
     },
     {
-      "Pos": "82",
-      "P+": "-18",
-      "Artist and Title": "Calin - Vítej mezi náma (w/ STEIN27)",
-      "Days": "624",
-      "Pk": "3",
-      "(x?)": "(x4)",
-      "Streams": "7,240",
-      "Streams+": "-952",
-      "7Day": "54,883",
-      "7Day+": "-384",
-      "Total": "4,014,716",
-      "track_id": "4oLJGn19J4OWAPC7fV5b5E",
+      "Pos": "155",
+      "P+": "RE",
+      "Artist and Title": "Michael Bublé - Christmas (Baby Please Come Home)",
+      "Days": "4",
+      "Pk": "92",
+      "(x?)": "",
+      "Streams": "5,095",
+      "Streams+": "",
+      "7Day": "5,095",
+      "7Day+": "+5,095",
+      "Total": "24,134",
+      "track_id": "66WPXyhXqMlkM1kZhyEXWK",
       "artist_ids": [
-        "5lEkQtWa3UKlI1hj7sktcd",
-        "2A3rmRL2kja5NoroAGdZPb"
+        "1GxkXlMwML1oSg5eLPiAz3"
       ]
     },
     {
-      "Pos": "83",
-      "P+": "-10",
+      "Pos": "156",
+      "P+": "RE",
+      "Artist and Title": "Sia - Ho Ho Ho",
+      "Days": "6",
+      "Pk": "146",
+      "(x?)": "",
+      "Streams": "5,067",
+      "Streams+": "",
+      "7Day": "5,067",
+      "7Day+": "+5,067",
+      "Total": "24,673",
+      "track_id": "22Vt9E25fsRcQdcUjNTUQr",
+      "artist_ids": [
+        "5WUlDfRSoLAfcVSX1WnrxN"
+      ]
+    },
+    {
+      "Pos": "157",
+      "P+": "RE",
+      "Artist and Title": "Dara Rolins - Vtedy Su Vianoce",
+      "Days": "15",
+      "Pk": "36",
+      "(x?)": "",
+      "Streams": "5,056",
+      "Streams+": "",
+      "7Day": "5,056",
+      "7Day+": "+5,056",
+      "Total": "49,644",
+      "track_id": "0VuwIQqjXKpJdMM5NMWmVx",
+      "artist_ids": [
+        "6Tv7lGZFGzalpRGE3aonac"
+      ]
+    },
+    {
+      "Pos": "158",
+      "P+": "RE",
+      "Artist and Title": "Sia - Candy Cane Lane",
+      "Days": "4",
+      "Pk": "131",
+      "(x?)": "",
+      "Streams": "5,040",
+      "Streams+": "",
+      "7Day": "5,040",
+      "7Day+": "+5,040",
+      "Total": "17,100",
+      "track_id": "4KevTcBXEIYxXVyPE78XXm",
+      "artist_ids": [
+        "5WUlDfRSoLAfcVSX1WnrxN"
+      ]
+    },
+    {
+      "Pos": "159",
+      "P+": "RE",
+      "Artist and Title": "Dominika Mirgova - Roztopim (Snehova Kralovna)",
+      "Days": "2",
+      "Pk": "159",
+      "(x?)": "",
+      "Streams": "5,006",
+      "Streams+": "",
+      "7Day": "5,006",
+      "7Day+": "+5,006",
+      "Total": "9,870",
+      "track_id": "3dWif6I16XvaoUkyjzm9cB",
+      "artist_ids": [
+        "5FxqSK3bTstp7wa05O01jt"
+      ]
+    },
+    {
+      "Pos": "160",
+      "P+": "RE",
+      "Artist and Title": "Melanie Thornton - Wonderful Dream (Holidays Are Coming) - Radio Version",
+      "Days": "22",
+      "Pk": "73",
+      "(x?)": "",
+      "Streams": "5,005",
+      "Streams+": "",
+      "7Day": "5,005",
+      "7Day+": "+5,005",
+      "Total": "93,118",
+      "track_id": "0SvD6EdetxVtXei2JhkV4B",
+      "artist_ids": [
+        "2apYMRrg5FxN4go0pfsCvf"
+      ]
+    },
+    {
+      "Pos": "161",
+      "P+": "RE",
+      "Artist and Title": "Frank Sinatra - Santa Claus Is Coming To Town",
+      "Days": "2",
+      "Pk": "153",
+      "(x?)": "",
+      "Streams": "5,002",
+      "Streams+": "",
+      "7Day": "5,002",
+      "7Day+": "+5,002",
+      "Total": "10,555",
+      "track_id": "6syO6UTl8QiiWADJy3Uy2d",
+      "artist_ids": [
+        "1Mxqyy3pSjf8kZZL4QVxS0"
+      ]
+    },
+    {
+      "Pos": "162",
+      "P+": "RE",
+      "Artist and Title": "John Williams - Main Title \"Somewhere in My Memory\" (From \"Home Alone\") - Voice (w/ Boston Pops Orchestra)",
+      "Days": "2",
+      "Pk": "162",
+      "(x?)": "",
+      "Streams": "4,995",
+      "Streams+": "",
+      "7Day": "4,995",
+      "7Day+": "+4,995",
+      "Total": "9,040",
+      "track_id": "1FlxqJmoZWS2q1uRlyZVur",
+      "artist_ids": [
+        "3dRfiJ2650SZu6GbydcHNb",
+        "7CIcEIOiWaZcEH35cpsdZq"
+      ]
+    },
+    {
+      "Pos": "163",
+      "P+": "NEW",
+      "Artist and Title": "Vince Guaraldi Trio - Christmas Time Is Here - Vocal / Remastered 2026",
+      "Days": "1",
+      "Pk": "163",
+      "(x?)": "",
+      "Streams": "4,967",
+      "Streams+": "",
+      "7Day": "4,967",
+      "7Day+": "+4,967",
+      "Total": "4,967",
+      "track_id": "7blMiCmiTPxpFuJVHWfCi8",
+      "artist_ids": [
+        "4ytkhMSAnrDP8XzRNlw9FS"
+      ]
+    },
+    {
+      "Pos": "164",
+      "P+": "RE",
+      "Artist and Title": "Mark Ambor - Run Rudolph Run - Spotify Singles Holiday",
+      "Days": "13",
+      "Pk": "80",
+      "(x?)": "",
+      "Streams": "4,959",
+      "Streams+": "",
+      "7Day": "4,959",
+      "7Day+": "+4,959",
+      "Total": "73,877",
+      "track_id": "6pheMGrfMwwnypqafU7d4k",
+      "artist_ids": [
+        "11p2E654TTU8e0nZWBR4AL"
+      ]
+    },
+    {
+      "Pos": "165",
+      "P+": "-52",
       "Artist and Title": "Sanchez22 - FURT PYTLE (w/ Press Premium)",
-      "Days": "118",
+      "Days": "120",
       "Pk": "25",
       "(x?)": "",
-      "Streams": "7,212",
-      "Streams+": "-349",
-      "7Day": "52,348",
-      "7Day+": "+746",
-      "Total": "680,058",
+      "Streams": "4,956",
+      "Streams+": "-1,995",
+      "7Day": "48,878",
+      "7Day+": "-2,950",
+      "Total": "691,965",
       "track_id": "59EAcjJDDQA7wAbRM4JDIw",
       "artist_ids": [
         "4Mkunnaj0EsmtwYR1BypXO",
@@ -1469,197 +2882,68 @@
       ]
     },
     {
-      "Pos": "84",
-      "P+": "+10",
-      "Artist and Title": "Luca Brassi10x - SEBAVEDOMÁ (w/ Nina Janova)",
-      "Days": "47",
-      "Pk": "2",
-      "(x?)": "(x2)",
-      "Streams": "7,209",
-      "Streams+": "+719",
-      "7Day": "45,889",
-      "7Day+": "+26",
-      "Total": "467,296",
-      "track_id": "0mbzf3yIaUkgKufHYOsWZm",
-      "artist_ids": [
-        "33ngpBQcfq53FgLhpBDt8i",
-        "69Uk6KRul4PsaZkC0MNvvN"
-      ]
-    },
-    {
-      "Pos": "85",
-      "P+": "+2",
-      "Artist and Title": "Raphael - Ready či ne!? (w/ Zayo)",
-      "Days": "689",
-      "Pk": "10",
+      "Pos": "166",
+      "P+": "RE",
+      "Artist and Title": "Cifrovaná muzika - Aký je to svit",
+      "Days": "8",
+      "Pk": "112",
       "(x?)": "",
-      "Streams": "7,192",
-      "Streams+": "+439",
-      "7Day": "46,735",
-      "7Day+": "+844",
-      "Total": "4,302,155",
-      "track_id": "7BYzdtr7IDLBxe81Wwat8n",
+      "Streams": "4,942",
+      "Streams+": "",
+      "7Day": "4,942",
+      "7Day+": "+4,942",
+      "Total": "35,825",
+      "track_id": "1BFF7hnl7sW2jvmLwgBp3D",
       "artist_ids": [
-        "3RryZO1NCx4BNG6TWyieTe",
-        "0lf8LVkrjg9GudchoppC5q"
+        "4nyOfAyu3zZzbqLoFoVaKW"
       ]
     },
     {
-      "Pos": "86",
-      "P+": "+17",
-      "Artist and Title": "Yzomandias - thank you based god (w/ Nik Tendo)",
-      "Days": "189",
-      "Pk": "2",
-      "(x?)": "(x1)",
-      "Streams": "7,181",
-      "Streams+": "+921",
-      "7Day": "45,404",
-      "7Day+": "+851",
-      "Total": "1,661,379",
-      "track_id": "6xBhTofgers7RYLwzyZM7e",
-      "artist_ids": [
-        "721o1Z0J6jQupyzLt9RnEk",
-        "6gvVFtkTV4OCyQSCzGgU1h"
-      ]
-    },
-    {
-      "Pos": "87",
-      "P+": "+22",
-      "Artist and Title": "Pentatonix - Hallelujah",
-      "Days": "82",
-      "Pk": "47",
+      "Pos": "167",
+      "P+": "RE",
+      "Artist and Title": "XINDL X - Stedry vecer nastal",
+      "Days": "7",
+      "Pk": "87",
       "(x?)": "",
-      "Streams": "7,158",
-      "Streams+": "+1,018",
-      "7Day": "39,623",
-      "7Day+": "+7,158",
-      "Total": "393,108",
-      "track_id": "550rQQCGkrTzvp4SfpOPzx",
+      "Streams": "4,932",
+      "Streams+": "",
+      "7Day": "4,932",
+      "7Day+": "+4,932",
+      "Total": "38,788",
+      "track_id": "37juTjuPcJj8fY5qePVOJ0",
       "artist_ids": [
-        "26AHtbjWKiwYzsoGoUZq53"
+        "2pQJyBmoLjRouM3bg8doKu"
       ]
     },
     {
-      "Pos": "88",
-      "P+": "+1",
-      "Artist and Title": "Viktor Sheen - Až na měsíc (w/ Calin, Hasan, Nik Tendo)",
-      "Days": "2505",
-      "Pk": "3",
-      "(x?)": "(x3)",
-      "Streams": "7,133",
-      "Streams+": "+527",
-      "7Day": "45,849",
-      "7Day+": "+556",
-      "Total": "9,071,184",
-      "track_id": "3rxHQ7HeJCpiei1d6ANDPW",
-      "artist_ids": [
-        "4cG43cUBRJWWDsRh4SW48i",
-        "5lEkQtWa3UKlI1hj7sktcd",
-        "2AHugDX8XYbm2SNxbvptQW",
-        "6gvVFtkTV4OCyQSCzGgU1h"
-      ]
-    },
-    {
-      "Pos": "89",
-      "P+": "-11",
-      "Artist and Title": "Sara Rikas - Cigarety (w/ Matej Turcer)",
-      "Days": "608",
-      "Pk": "3",
-      "(x?)": "(x2)",
-      "Streams": "7,114",
-      "Streams+": "-44",
-      "7Day": "49,456",
-      "7Day+": "+167",
-      "Total": "5,658,480",
-      "track_id": "1XIbDyk2cYuhmPa0cO0zqN",
-      "artist_ids": [
-        "4TwaN115hEDGfkAtJG0USo",
-        "1P1NFb4HKvz4xpSPlkgLlF"
-      ]
-    },
-    {
-      "Pos": "90",
-      "P+": "-8",
-      "Artist and Title": "Temper City - Self Aware",
-      "Days": "276",
-      "Pk": "4",
+      "Pos": "168",
+      "P+": "RE",
+      "Artist and Title": "Janek Ledecky - Ryba Rybě",
+      "Days": "20",
+      "Pk": "58",
       "(x?)": "",
-      "Streams": "7,073",
-      "Streams+": "+169",
-      "7Day": "47,284",
-      "7Day+": "+223",
-      "Total": "2,343,657",
-      "track_id": "4qW3BbQAwZsrnu8a3ZRdyT",
+      "Streams": "4,927",
+      "Streams+": "",
+      "7Day": "4,927",
+      "7Day+": "+4,927",
+      "Total": "99,151",
+      "track_id": "7zTFcEEtyeKxvRUrPIHT49",
       "artist_ids": [
-        "5mHUmlJWkcoOk1NbjfrXWz"
+        "79bOGlqgcX5k0XF1giVvNO"
       ]
     },
     {
-      "Pos": "91",
-      "P+": "+15",
-      "Artist and Title": "Sara Rikas - Iné Plemená (w/ Viktor Sheen)",
-      "Days": "741",
-      "Pk": "6",
-      "(x?)": "",
-      "Streams": "6,971",
-      "Streams+": "+789",
-      "7Day": "45,069",
-      "7Day+": "-228",
-      "Total": "6,875,759",
-      "track_id": "6WfjL1LncrRrm79gaZoi9v",
-      "artist_ids": [
-        "4TwaN115hEDGfkAtJG0USo",
-        "4cG43cUBRJWWDsRh4SW48i"
-      ]
-    },
-    {
-      "Pos": "92",
-      "P+": "-4",
-      "Artist and Title": "Nerieš - 10 Minút (w/ DMS)",
-      "Days": "2632",
-      "Pk": "22",
-      "(x?)": "",
-      "Streams": "6,965",
-      "Streams+": "+262",
-      "7Day": "48,436",
-      "7Day+": "+1,417",
-      "Total": "8,465,926",
-      "track_id": "3GAD4OTfUu4k5Y3euOFYat",
-      "artist_ids": [
-        "4qla74GaFZkhFIUQvGZAEN",
-        "74T1WwwA8A9fXkT3jhk49D"
-      ]
-    },
-    {
-      "Pos": "93",
-      "P+": "+6",
-      "Artist and Title": "Separ - Bbejbb (w/ Peter Pann)",
-      "Days": "1024",
-      "Pk": "1",
-      "(x?)": "(x23)",
-      "Streams": "6,944",
-      "Streams+": "+540",
-      "7Day": "45,002",
-      "7Day+": "+1,134",
-      "Total": "10,534,035",
-      "track_id": "3BQqSkF8Raj9lEzJdscmmu",
-      "artist_ids": [
-        "3LujD0iQ9jRbSCMA39CGfO",
-        "5RWzjEjUW2NWpSm00Ieo5X"
-      ]
-    },
-    {
-      "Pos": "94",
-      "P+": "-13",
+      "Pos": "169",
+      "P+": "-75",
       "Artist and Title": "Yzomandias - Svoboda (w/ P T K, Sara Rikas)",
-      "Days": "760",
+      "Days": "762",
       "Pk": "14",
       "(x?)": "",
-      "Streams": "6,930",
-      "Streams+": "-46",
-      "7Day": "48,594",
-      "7Day+": "-443",
-      "Total": "4,734,030",
+      "Streams": "4,914",
+      "Streams+": "-2,894",
+      "7Day": "46,534",
+      "7Day+": "-2,533",
+      "Total": "4,746,752",
       "track_id": "6QMXFOrO3SLcemX2lGRVP1",
       "artist_ids": [
         "721o1Z0J6jQupyzLt9RnEk",
@@ -1668,176 +2952,161 @@
       ]
     },
     {
-      "Pos": "95",
-      "P+": "-27",
-      "Artist and Title": "Calin - Praha/Vídeň",
-      "Days": "1361",
-      "Pk": "2",
-      "(x?)": "(x2)",
-      "Streams": "6,916",
-      "Streams+": "-955",
-      "7Day": "47,484",
-      "7Day+": "-281",
-      "Total": "7,292,125",
-      "track_id": "163UXyyrFlAIQapVN3DqIp",
-      "artist_ids": [
-        "5lEkQtWa3UKlI1hj7sktcd"
-      ]
-    },
-    {
-      "Pos": "96",
-      "P+": "+8",
-      "Artist and Title": "Elton John - Step Into Christmas",
-      "Days": "102",
-      "Pk": "41",
+      "Pos": "170",
+      "P+": "RE",
+      "Artist and Title": "Andy Williams - Happy Holiday / The Holiday Season",
+      "Days": "9",
+      "Pk": "103",
       "(x?)": "",
-      "Streams": "6,889",
-      "Streams+": "+693",
-      "7Day": "44,304",
-      "7Day+": "+1,666",
-      "Total": "404,901",
-      "track_id": "6sBWmE23q6xQHlnEZ8jYPT",
+      "Streams": "4,900",
+      "Streams+": "",
+      "7Day": "4,900",
+      "7Day+": "+4,900",
+      "Total": "42,145",
+      "track_id": "1Wf14bTyb6UeKojy8ykPYm",
       "artist_ids": [
-        "3PhoLpVuITZKcymswpck5b"
+        "4sj6D0zlMOl25nprDJBiU9"
       ]
     },
     {
-      "Pos": "97",
-      "P+": "+17",
-      "Artist and Title": "Pil C - NENI STRE$S (w/ Luca Brassi10x, Separ)",
-      "Days": "929",
-      "Pk": "1",
-      "(x?)": "(x130)",
-      "Streams": "6,829",
-      "Streams+": "+860",
-      "7Day": "43,320",
-      "7Day+": "+1,641",
-      "Total": "11,107,005",
-      "track_id": "1P8o6bOTyh1kEqe72JFzzO",
+      "Pos": "171",
+      "P+": "NEW",
+      "Artist and Title": "Ľudová hudba Duľovec - Búvaj, Dieťa krásne (w/ Janka Pavlíková, Rostislav Pavlík, Marek Lacko, Rudolf Pepucha)",
+      "Days": "1",
+      "Pk": "171",
+      "(x?)": "",
+      "Streams": "4,841",
+      "Streams+": "",
+      "7Day": "4,841",
+      "7Day+": "+4,841",
+      "Total": "4,841",
+      "track_id": "19ldf30xFqwOAFtwgXxMXm",
       "artist_ids": [
-        "2U1l35agymGrBDFeMIxVLG",
-        "33ngpBQcfq53FgLhpBDt8i",
-        "3LujD0iQ9jRbSCMA39CGfO"
+        "1hjObc5JcaYJxb2lNbQS14",
+        "0O7xzzUxftBemBaJ8l8Xpu",
+        "3q0hH2SevYC2J4CTBmCMjO",
+        "53lvwk0VBHjzmA05U8WH10",
+        "0r3SdpXJTKJZFPgMF6KUhd"
       ]
     },
     {
-      "Pos": "98",
-      "P+": "+9",
-      "Artist and Title": "Sara Rikas - Ups and downs",
-      "Days": "608",
+      "Pos": "172",
+      "P+": "NEW",
+      "Artist and Title": "John Legend - What Christmas Means to Me (w/ Stevie Wonder)",
+      "Days": "1",
+      "Pk": "172",
+      "(x?)": "",
+      "Streams": "4,829",
+      "Streams+": "",
+      "7Day": "4,829",
+      "7Day+": "+4,829",
+      "Total": "4,829",
+      "track_id": "4hnzXzE7JiU5QAZFF9OUsI",
+      "artist_ids": [
+        "5y2Xq6xcjJb2jVM54GHK3t",
+        "7guDJrEfX3qb6FEbdPA5qi"
+      ]
+    },
+    {
+      "Pos": "173",
+      "P+": "RE",
+      "Artist and Title": "Michael Bublé - White Christmas (duet with Shania Twain) (w/ Shania Twain)",
+      "Days": "8",
+      "Pk": "21",
+      "(x?)": "",
+      "Streams": "4,819",
+      "Streams+": "",
+      "7Day": "4,819",
+      "7Day+": "+4,819",
+      "Total": "25,998",
+      "track_id": "2gbCG4Rt9984UZ7Tc0dIFd",
+      "artist_ids": [
+        "1GxkXlMwML1oSg5eLPiAz3",
+        "5e4Dhzv426EvQe3aDb64jL"
+      ]
+    },
+    {
+      "Pos": "174",
+      "P+": "-48",
+      "Artist and Title": "Yzomandias - thank you based god (w/ Nik Tendo)",
+      "Days": "191",
       "Pk": "2",
       "(x?)": "(x1)",
-      "Streams": "6,712",
-      "Streams+": "+532",
-      "7Day": "41,785",
-      "7Day+": "+19",
-      "Total": "6,552,648",
-      "track_id": "2n9P4AL6xPVnoE1deBxHat",
+      "Streams": "4,799",
+      "Streams+": "-1,889",
+      "7Day": "43,922",
+      "7Day+": "-1,915",
+      "Total": "1,672,866",
+      "track_id": "6xBhTofgers7RYLwzyZM7e",
       "artist_ids": [
-        "4TwaN115hEDGfkAtJG0USo"
+        "721o1Z0J6jQupyzLt9RnEk",
+        "6gvVFtkTV4OCyQSCzGgU1h"
       ]
     },
     {
-      "Pos": "99",
-      "P+": "-7",
-      "Artist and Title": "Separ - Body to body (w/ French Montana, Peter Pann)",
-      "Days": "634",
-      "Pk": "1",
-      "(x?)": "(x60)",
-      "Streams": "6,696",
-      "Streams+": "+192",
-      "7Day": "46,271",
-      "7Day+": "+639",
-      "Total": "9,490,182",
-      "track_id": "58Kx48jdexHfT7reFY1TVE",
-      "artist_ids": [
-        "3LujD0iQ9jRbSCMA39CGfO",
-        "6vXTefBL93Dj5IqAWq6OTv",
-        "5RWzjEjUW2NWpSm00Ieo5X"
-      ]
-    },
-    {
-      "Pos": "100",
-      "P+": "+19",
-      "Artist and Title": "Frank Sinatra - Let It Snow! Let It Snow! Let It Snow! (w/ B. Swanson Quartet)",
-      "Days": "290",
-      "Pk": "3",
-      "(x?)": "(x1)",
-      "Streams": "6,675",
-      "Streams+": "+968",
-      "7Day": "39,435",
-      "7Day+": "+2,425",
-      "Total": "1,351,523",
-      "track_id": "4kKdvXD0ez7jp1296JmAts",
-      "artist_ids": [
-        "1Mxqyy3pSjf8kZZL4QVxS0",
-        "0JXiS2FrAg3wQYJHcmZdrc"
-      ]
-    },
-    {
-      "Pos": "101",
-      "P+": "-15",
-      "Artist and Title": "Calin - Podvod (Píseň k filmu Shoky & Morthy: Poslední velká akce)",
-      "Days": "58",
-      "Pk": "41",
+      "Pos": "175",
+      "P+": "RE",
+      "Artist and Title": "Stevie Wonder - What Christmas Means To Me",
+      "Days": "69",
+      "Pk": "59",
       "(x?)": "",
-      "Streams": "6,675",
-      "Streams+": "-93",
-      "7Day": "47,682",
-      "7Day+": "-1,334",
-      "Total": "270,585",
-      "track_id": "2Mn1UQics0dmGCMtpFeyJ8",
+      "Streams": "4,764",
+      "Streams+": "",
+      "7Day": "4,764",
+      "7Day+": "+4,764",
+      "Total": "196,468",
+      "track_id": "1V0qqWBbIWt8hlAjxTZedR",
       "artist_ids": [
-        "5lEkQtWa3UKlI1hj7sktcd"
+        "7guDJrEfX3qb6FEbdPA5qi"
       ]
     },
     {
-      "Pos": "102",
-      "P+": "+24",
-      "Artist and Title": "Luca Brassi10x - PUNO PARA PUNO PROBLEMA",
-      "Days": "110",
-      "Pk": "7",
+      "Pos": "176",
+      "P+": "NEW",
+      "Artist and Title": "Iné Kafe - Vianoce",
+      "Days": "1",
+      "Pk": "176",
       "(x?)": "",
-      "Streams": "6,622",
-      "Streams+": "+1,036",
-      "7Day": "41,104",
-      "7Day+": "-122",
-      "Total": "812,773",
-      "track_id": "20Vm5xcdfdHQ9VjIYrD5iH",
+      "Streams": "4,738",
+      "Streams+": "",
+      "7Day": "4,738",
+      "7Day+": "+4,738",
+      "Total": "4,738",
+      "track_id": "45KToWKnDXRZh1FlkxVCHr",
       "artist_ids": [
-        "33ngpBQcfq53FgLhpBDt8i"
+        "27mD3Omv4wLk7SlQ4m0CJZ"
       ]
     },
     {
-      "Pos": "103",
-      "P+": "-1",
-      "Artist and Title": "Kryštof - Vánoční (w/ Karel Gott)",
-      "Days": "95",
-      "Pk": "32",
+      "Pos": "177",
+      "P+": "-84",
+      "Artist and Title": "Raphael - Ready či ne!? (w/ Zayo)",
+      "Days": "691",
+      "Pk": "10",
       "(x?)": "",
-      "Streams": "6,606",
-      "Streams+": "+330",
-      "7Day": "35,466",
-      "7Day+": "+6,606",
-      "Total": "455,879",
-      "track_id": "1qrpm14LqMOlDIV21wQ8aZ",
+      "Streams": "4,728",
+      "Streams+": "-3,210",
+      "7Day": "45,887",
+      "7Day+": "-2,149",
+      "Total": "4,314,821",
+      "track_id": "7BYzdtr7IDLBxe81Wwat8n",
       "artist_ids": [
-        "1S5J45qCGowVETVuq3vDyj",
-        "4zaslnpNr10iUFJGx0XqpM"
+        "3RryZO1NCx4BNG6TWyieTe",
+        "0lf8LVkrjg9GudchoppC5q"
       ]
     },
     {
-      "Pos": "104",
-      "P+": "-19",
+      "Pos": "178",
+      "P+": "-74",
       "Artist and Title": "Sara Rikas - Talk2me (w/ Yzomandias)",
-      "Days": "616",
+      "Days": "618",
       "Pk": "1",
       "(x?)": "(x17)",
-      "Streams": "6,601",
-      "Streams+": "-270",
-      "7Day": "45,882",
-      "7Day+": "-534",
-      "Total": "6,662,982",
+      "Streams": "4,716",
+      "Streams+": "-2,414",
+      "7Day": "43,964",
+      "7Day+": "-2,079",
+      "Total": "6,674,828",
       "track_id": "1x1gDfbVvPYm8gaRVhDhIl",
       "artist_ids": [
         "4TwaN115hEDGfkAtJG0USo",
@@ -1845,388 +3114,51 @@
       ]
     },
     {
-      "Pos": "105",
-      "P+": "+6",
-      "Artist and Title": "Saul - Na Očiach Vyryté (w/ Viktor Sheen)",
-      "Days": "684",
-      "Pk": "2",
-      "(x?)": "(x26)",
-      "Streams": "6,572",
-      "Streams+": "+447",
-      "7Day": "43,364",
-      "7Day+": "+178",
-      "Total": "4,405,233",
-      "track_id": "1Qzgt6gOMrwhMlmiBl3jbc",
-      "artist_ids": [
-        "6xg3PSVEwviVyfnx3mtsPL",
-        "4cG43cUBRJWWDsRh4SW48i"
-      ]
-    },
-    {
-      "Pos": "106",
-      "P+": "-13",
-      "Artist and Title": "Viktor Sheen - Pátky",
-      "Days": "683",
-      "Pk": "6",
+      "Pos": "179",
+      "P+": "RE",
+      "Artist and Title": "The Jackson 5 - I Saw Mommy Kissing Santa Claus",
+      "Days": "24",
+      "Pk": "76",
       "(x?)": "",
-      "Streams": "6,525",
-      "Streams+": "+24",
-      "7Day": "44,121",
-      "7Day+": "+70",
-      "Total": "3,680,286",
-      "track_id": "1nwKq6t4wpKLK2bWkDVm3e",
+      "Streams": "4,709",
+      "Streams+": "",
+      "7Day": "4,709",
+      "7Day+": "+4,709",
+      "Total": "59,791",
+      "track_id": "3lkYS3iMpWMVpaJ0yJAFrJ",
       "artist_ids": [
-        "4cG43cUBRJWWDsRh4SW48i"
+        "2iE18Oxc8YSumAU232n4rW"
       ]
     },
     {
-      "Pos": "107",
-      "P+": "+26",
-      "Artist and Title": "The Pogues - Fairytale of New York (w/ Kirsty MacColl)",
-      "Days": "67",
-      "Pk": "49",
+      "Pos": "180",
+      "P+": "-94",
+      "Artist and Title": "Ashe - Stop The Wedding!",
+      "Days": "88",
+      "Pk": "30",
       "(x?)": "",
-      "Streams": "6,495",
-      "Streams+": "+1,014",
-      "7Day": "33,177",
-      "7Day+": "+6,495",
-      "Total": "213,894",
-      "track_id": "3VTNVsTTu05dmTsVFrmGpK",
+      "Streams": "4,688",
+      "Streams+": "-3,826",
+      "7Day": "52,596",
+      "7Day+": "-3,327",
+      "Total": "568,003",
+      "track_id": "7MOO89Qv9AV7VZkt5mcqA8",
       "artist_ids": [
-        "2wzMOQwNT6ZvVB4amvhFAH",
-        "6UlNIFEuWlBqb4TvlVCekq"
+        "6P5NO5hzJbuOqSdyPB7SJM"
       ]
     },
     {
-      "Pos": "108",
-      "P+": "-17",
-      "Artist and Title": "Icegergert - Не виновен (w/ A-THIS 52)",
-      "Days": "16",
-      "Pk": "91",
-      "(x?)": "",
-      "Streams": "6,459",
-      "Streams+": "-81",
-      "7Day": "41,959",
-      "7Day+": "+1,348",
-      "Total": "85,148",
-      "track_id": "2WeDu0QB8FlNel61v1VnoG",
-      "artist_ids": [
-        "4z3TiM4dsnvWDRcnqf3l0r",
-        "0UHqSfz7HUzhSAi1aq1euQ"
-      ]
-    },
-    {
-      "Pos": "109",
-      "P+": "+8",
-      "Artist and Title": "Miro Jaros - Nech uz nasneží (w/ Nela Pocisková)",
-      "Days": "25",
-      "Pk": "75",
-      "(x?)": "",
-      "Streams": "6,434",
-      "Streams+": "+662",
-      "7Day": "41,781",
-      "7Day+": "+1,693",
-      "Total": "130,452",
-      "track_id": "6fQ9wWQtrRRjaHUJiUtyK6",
-      "artist_ids": [
-        "3aVv8IZcgWybOL6NbkCy3z",
-        "7AgHNWVPK1t79mGOUanRes"
-      ]
-    },
-    {
-      "Pos": "110",
-      "P+": "-13",
-      "Artist and Title": "Sima - ASI CHCEM LÚBIŤ ŽENU",
-      "Days": "39",
-      "Pk": "6",
-      "(x?)": "",
-      "Streams": "6,418",
-      "Streams+": "-9",
-      "7Day": "43,798",
-      "7Day+": "-69",
-      "Total": "283,320",
-      "track_id": "2jSPjDtJVXKZOKRjmm6opL",
-      "artist_ids": [
-        "7gQ6tkspAoOOoDaCuVcSwH"
-      ]
-    },
-    {
-      "Pos": "111",
-      "P+": "-16",
-      "Artist and Title": "Luca Brassi10x - PAMÄTÁM (w/ Samey)",
-      "Days": "47",
-      "Pk": "5",
-      "(x?)": "",
-      "Streams": "6,398",
-      "Streams+": "-34",
-      "7Day": "45,144",
-      "7Day+": "-1,139",
-      "Total": "465,283",
-      "track_id": "4cVxaz6zw6xSwaAXb6GRie",
-      "artist_ids": [
-        "33ngpBQcfq53FgLhpBDt8i",
-        "0p0V7LW8i3S22J7xErqdmt"
-      ]
-    },
-    {
-      "Pos": "112",
-      "P+": "+13",
-      "Artist and Title": "Chuck Berry - Run Rudolph Run - Single Version",
-      "Days": "197",
-      "Pk": "39",
-      "(x?)": "",
-      "Streams": "6,389",
-      "Streams+": "+794",
-      "7Day": "38,561",
-      "7Day+": "+1,786",
-      "Total": "758,909",
-      "track_id": "2pnPe4pJtq7689i5ydzvJJ",
-      "artist_ids": [
-        "293zczrfYafIItmnmM3coR"
-      ]
-    },
-    {
-      "Pos": "113",
-      "P+": "+24",
-      "Artist and Title": "Separ - Aura (w/ Raphael, KG)",
-      "Days": "173",
-      "Pk": "4",
-      "(x?)": "",
-      "Streams": "6,381",
-      "Streams+": "+970",
-      "7Day": "40,151",
-      "7Day+": "+863",
-      "Total": "1,720,765",
-      "track_id": "6hvuuliWPr9lRxbdo1i1m0",
-      "artist_ids": [
-        "3LujD0iQ9jRbSCMA39CGfO",
-        "3RryZO1NCx4BNG6TWyieTe",
-        "7LyaFYlvjY2Qx3txvycVoU"
-      ]
-    },
-    {
-      "Pos": "114",
-      "P+": "+9",
-      "Artist and Title": "Eagles - Please Come Home for Christmas - Eagles 2013 Remaster",
-      "Days": "62",
-      "Pk": "51",
-      "(x?)": "",
-      "Streams": "6,321",
-      "Streams+": "+697",
-      "7Day": "38,209",
-      "7Day+": "+6,321",
-      "Total": "298,838",
-      "track_id": "3QIoEi8Enr9uHffwInGIsC",
-      "artist_ids": [
-        "0ECwFtbIWEVNwjlrfc6xoL"
-      ]
-    },
-    {
-      "Pos": "115",
-      "P+": "+28",
-      "Artist and Title": "Laufey - Winter Wonderland",
-      "Days": "31",
-      "Pk": "46",
-      "(x?)": "",
-      "Streams": "6,243",
-      "Streams+": "+888",
-      "7Day": "28,230",
-      "7Day+": "+6,243",
-      "Total": "168,054",
-      "track_id": "6eODMWDVi22dpEZJoqg5h7",
-      "artist_ids": [
-        "7gW0r5CkdEUMm42w9XpyZO"
-      ]
-    },
-    {
-      "Pos": "116",
-      "P+": "+44",
-      "Artist and Title": "Coldplay - Christmas Lights",
-      "Days": "178",
-      "Pk": "10",
-      "(x?)": "",
-      "Streams": "6,189",
-      "Streams+": "+1,061",
-      "7Day": "26,949",
-      "7Day+": "+6,189",
-      "Total": "588,563",
-      "track_id": "4fzyvSu73BhGvi96p2zwjL",
-      "artist_ids": [
-        "4gzpq5DPGxSnKTe4SA8HAU"
-      ]
-    },
-    {
-      "Pos": "117",
-      "P+": "+13",
-      "Artist and Title": "Raphael - PROBLEMA (w/ Luca Brassi10x)",
-      "Days": "425",
-      "Pk": "1",
-      "(x?)": "(x27)",
-      "Streams": "6,179",
-      "Streams+": "+654",
-      "7Day": "40,347",
-      "7Day+": "-305",
-      "Total": "4,506,142",
-      "track_id": "7z3S0D5k9yJ3xTCbbg6icz",
-      "artist_ids": [
-        "3RryZO1NCx4BNG6TWyieTe",
-        "33ngpBQcfq53FgLhpBDt8i"
-      ]
-    },
-    {
-      "Pos": "118",
-      "P+": "+24",
-      "Artist and Title": "Johny Machette - Vánoční (w/ Teri Blitzen)",
-      "Days": "39",
-      "Pk": "38",
-      "(x?)": "",
-      "Streams": "6,152",
-      "Streams+": "+796",
-      "7Day": "22,869",
-      "7Day+": "+6,152",
-      "Total": "238,811",
-      "track_id": "2eDK36OyLEXUYP0DxlTLIE",
-      "artist_ids": [
-        "2QZ60HlYJrsRqUACECzJ87",
-        "4IkxApSUvBr5Uq9GnpIu88"
-      ]
-    },
-    {
-      "Pos": "119",
-      "P+": "-11",
-      "Artist and Title": "Shimmi - emma watson",
-      "Days": "41",
-      "Pk": "3",
-      "(x?)": "(x1)",
-      "Streams": "6,108",
-      "Streams+": "-69",
-      "7Day": "43,260",
-      "7Day+": "-340",
-      "Total": "355,717",
-      "track_id": "4fcoTRbANWKBjn5i1COi3e",
-      "artist_ids": [
-        "5QLfxY8Phcamadzx1r79ck"
-      ]
-    },
-    {
-      "Pos": "120",
-      "P+": "-22",
-      "Artist and Title": "Sima - NECHCEM ŽIŤ BEZ TEBA (w/ Caris)",
-      "Days": "39",
-      "Pk": "25",
-      "(x?)": "",
-      "Streams": "6,094",
-      "Streams+": "-322",
-      "7Day": "45,132",
-      "7Day+": "-1,687",
-      "Total": "265,505",
-      "track_id": "4Cvax6gBelNMXAMS4zkKLF",
-      "artist_ids": [
-        "7gQ6tkspAoOOoDaCuVcSwH",
-        "0PliFaVZryPetoS5p34fh2"
-      ]
-    },
-    {
-      "Pos": "121",
-      "P+": "-11",
-      "Artist and Title": "Miki Goldy - Te Amo",
-      "Days": "293",
-      "Pk": "7",
-      "(x?)": "",
-      "Streams": "6,061",
-      "Streams+": "-78",
-      "7Day": "42,323",
-      "7Day+": "-1,003",
-      "Total": "1,551,922",
-      "track_id": "0woKdzamzKvMXps6AemWIV",
-      "artist_ids": [
-        "5Rlr2uNakCyP6CPOdw474I"
-      ]
-    },
-    {
-      "Pos": "122",
-      "P+": "+2",
-      "Artist and Title": "HUGEL - Movin' To The Sun (w/ Imael Angel, Ultra Naté)",
-      "Days": "203",
-      "Pk": "5",
-      "(x?)": "",
-      "Streams": "5,978",
-      "Streams+": "+357",
-      "7Day": "39,520",
-      "7Day+": "+765",
-      "Total": "1,710,022",
-      "track_id": "4vTsKN15Kqo3Geo9r7FhAN",
-      "artist_ids": [
-        "5PlfkPxwCpRRWQJBxCa0By",
-        "17yREPqyU875WJnX9U082A",
-        "1cK2Abwkni7m51wJCSGllN"
-      ]
-    },
-    {
-      "Pos": "123",
-      "P+": "+25",
-      "Artist and Title": "Separ - Tras tou (w/ Sawsane)",
-      "Days": "634",
-      "Pk": "4",
-      "(x?)": "",
-      "Streams": "5,964",
-      "Streams+": "+648",
-      "7Day": "39,518",
-      "7Day+": "-241",
-      "Total": "6,045,758",
-      "track_id": "37bzTXxhFeNN7K3fDFeGwU",
-      "artist_ids": [
-        "3LujD0iQ9jRbSCMA39CGfO",
-        "4RqCdNHpABy3V9tfKsf5QG"
-      ]
-    },
-    {
-      "Pos": "124",
-      "P+": "-4",
-      "Artist and Title": "MiyaGi & Endspiel - I Got Love (w/ Rem Digga)",
-      "Days": "649",
-      "Pk": "59",
-      "(x?)": "",
-      "Streams": "5,943",
-      "Streams+": "+251",
-      "7Day": "39,907",
-      "7Day+": "+289",
-      "Total": "1,679,291",
-      "track_id": "43wgyQXc2M9KmTDUqVzugM",
-      "artist_ids": [
-        "6L5bLEtpxwd0KOdOr3gtW4",
-        "2R1OELuSJzXjRm8lc8FjPC"
-      ]
-    },
-    {
-      "Pos": "125",
-      "P+": "-24",
-      "Artist and Title": "Ewa Farna - Neříkej, co má se stát",
-      "Days": "13",
-      "Pk": "101",
-      "(x?)": "",
-      "Streams": "5,939",
-      "Streams+": "-383",
-      "7Day": "41,375",
-      "7Day+": "+639",
-      "Total": "74,245",
-      "track_id": "5ZVg4ScDZijCiVwDjF8MmI",
-      "artist_ids": [
-        "6xajh3A5qhxsNffhhBNntC"
-      ]
-    },
-    {
-      "Pos": "126",
-      "P+": "-11",
+      "Pos": "181",
+      "P+": "-56",
       "Artist and Title": "Danior - Italiano,Cigan,Arab (w/ Tunisino)",
-      "Days": "369",
+      "Days": "371",
       "Pk": "6",
       "(x?)": "",
-      "Streams": "5,932",
-      "Streams+": "-14",
-      "7Day": "39,839",
-      "7Day+": "+749",
-      "Total": "2,194,113",
+      "Streams": "4,681",
+      "Streams+": "-2,011",
+      "7Day": "40,120",
+      "7Day+": "-945",
+      "Total": "2,205,486",
       "track_id": "0ByJbHq3o1ssNSTSWZAZi9",
       "artist_ids": [
         "24h0R60ekkrC3dDH3J7R5H",
@@ -2234,716 +3166,17 @@
       ]
     },
     {
-      "Pos": "127",
-      "P+": "-22",
-      "Artist and Title": "Calin - Balkan Paradise (w/ CA$HANOVA BULHAR)",
-      "Days": "107",
-      "Pk": "31",
-      "(x?)": "",
-      "Streams": "5,886",
-      "Streams+": "-310",
-      "7Day": "41,214",
-      "7Day+": "+152",
-      "Total": "558,016",
-      "track_id": "4Jzkzpf018hwnwNEpd0HU4",
-      "artist_ids": [
-        "5lEkQtWa3UKlI1hj7sktcd",
-        "3aBiDlzy0xIlHfbHAWYton"
-      ]
-    },
-    {
-      "Pos": "128",
-      "P+": "+8",
-      "Artist and Title": "Rihanna - Don't Stop The Music",
-      "Days": "747",
-      "Pk": "24",
-      "(x?)": "",
-      "Streams": "5,792",
-      "Streams+": "+366",
-      "7Day": "37,562",
-      "7Day+": "+547",
-      "Total": "3,804,391",
-      "track_id": "1Jo0Zg7XlrA6z0mFTZVdkn",
-      "artist_ids": [
-        "5pKCCKE2ajJHZ9KAiaK11H"
-      ]
-    },
-    {
-      "Pos": "129",
-      "P+": "+25",
-      "Artist and Title": "Mc Kenny - Jan Koller",
-      "Days": "139",
-      "Pk": "15",
-      "(x?)": "",
-      "Streams": "5,783",
-      "Streams+": "+561",
-      "7Day": "36,414",
-      "7Day+": "+1,338",
-      "Total": "856,447",
-      "track_id": "7bAHmn4F4qOjXk53gWJx7m",
-      "artist_ids": [
-        "4080d3GW1xemdMcw9cEju0"
-      ]
-    },
-    {
-      "Pos": "130",
-      "P+": "+40",
-      "Artist and Title": "Frank Sinatra - Have Yourself A Merry Little Christmas - Remastered",
-      "Days": "47",
-      "Pk": "54",
-      "(x?)": "",
-      "Streams": "5,719",
-      "Streams+": "+652",
-      "7Day": "21,504",
-      "7Day+": "+5,719",
-      "Total": "250,476",
-      "track_id": "2FPfeYlrbSBR8PwCU0zaqq",
-      "artist_ids": [
-        "1Mxqyy3pSjf8kZZL4QVxS0"
-      ]
-    },
-    {
-      "Pos": "131",
-      "P+": "-19",
-      "Artist and Title": "Don Toliver - VOGUE (w/ Tame Impala, FKA twigs)",
-      "Days": "19",
-      "Pk": "23",
-      "(x?)": "",
-      "Streams": "5,707",
-      "Streams+": "-301",
-      "7Day": "42,096",
-      "7Day+": "-518",
-      "Total": "131,194",
-      "track_id": "0KZi2EIPlUGzm75Mcp9MGo",
-      "artist_ids": [
-        "4Gso3d4CscCijv0lmajZWs",
-        "5INjqkS1o8h1imAzPqGZBb",
-        "6nB0iY1cjSY1KyhYyuIIKH"
-      ]
-    },
-    {
-      "Pos": "132",
-      "P+": "+41",
-      "Artist and Title": "Perry Como - It's Beginning to Look a Lot Like Christmas (w/ The Fontane Sisters, Mitchell Ayres & His Orchestra)",
-      "Days": "234",
-      "Pk": "13",
-      "(x?)": "",
-      "Streams": "5,690",
-      "Streams+": "+654",
-      "7Day": "21,557",
-      "7Day+": "+5,690",
-      "Total": "906,645",
-      "track_id": "2pXpURmn6zC5ZYDMms6fwa",
-      "artist_ids": [
-        "5v8jlSmAQfrkTjAlpUfWtu",
-        "1Ml4OuStDoympbREURAM15",
-        "0HS96tPggl2nwiz3gNWWI5"
-      ]
-    },
-    {
-      "Pos": "133",
-      "P+": "+25",
-      "Artist and Title": "Arctic Monkeys - Do I Wanna Know?",
-      "Days": "337",
-      "Pk": "99",
-      "(x?)": "",
-      "Streams": "5,671",
-      "Streams+": "+530",
-      "7Day": "14,900",
-      "7Day+": "+5,671",
-      "Total": "712,856",
-      "track_id": "5FVd6KXrgO9B3JPmC8OPst",
-      "artist_ids": [
-        "7Ln80lUS6He07XvHI8qqHH"
-      ]
-    },
-    {
-      "Pos": "134",
-      "P+": "=",
-      "Artist and Title": "Saul - Niekde V Oblakoch",
-      "Days": "2155",
-      "Pk": "1",
-      "(x?)": "(x5)",
-      "Streams": "5,662",
-      "Streams+": "+218",
-      "7Day": "36,614",
-      "7Day+": "-121",
-      "Total": "7,802,162",
-      "track_id": "6OVlADVquXLhHH7x79AjR1",
-      "artist_ids": [
-        "6xg3PSVEwviVyfnx3mtsPL"
-      ]
-    },
-    {
-      "Pos": "135",
-      "P+": "-17",
-      "Artist and Title": "P!nk - Just Give Me a Reason (w/ Nate Ruess)",
-      "Days": "99",
-      "Pk": "25",
-      "(x?)": "",
-      "Streams": "5,662",
-      "Streams+": "-92",
-      "7Day": "39,057",
-      "7Day+": "+285",
-      "Total": "571,733",
-      "track_id": "1mKXFLRA179hdOWQBwUk9e",
-      "artist_ids": [
-        "1KCSPY1glIKqW2TotWuXOR",
-        "1qUjOF5fzrpoNycD36b2jZ"
-      ]
-    },
-    {
-      "Pos": "136",
-      "P+": "+32",
-      "Artist and Title": "Viktor Sheen - Syndrom",
-      "Days": "619",
-      "Pk": "2",
-      "(x?)": "(x12)",
-      "Streams": "5,657",
-      "Streams+": "+587",
-      "7Day": "38,927",
-      "7Day+": "+37",
-      "Total": "4,574,844",
-      "track_id": "6gj6FXx7jZXOOdLX4aNaSK",
-      "artist_ids": [
-        "4cG43cUBRJWWDsRh4SW48i"
-      ]
-    },
-    {
-      "Pos": "137",
-      "P+": "+57",
-      "Artist and Title": "Freya Skye - 2000 Miles - Spotify Singles Holiday",
-      "Days": "2",
-      "Pk": "137",
-      "(x?)": "",
-      "Streams": "5,652",
-      "Streams+": "+912",
-      "7Day": "10,392",
-      "7Day+": "+5,652",
-      "Total": "10,392",
-      "track_id": "1HftwnsmpwF97Q3hnbyYWg",
-      "artist_ids": [
-        "2puBSdvuiPd5L4ENw6mxsn"
-      ]
-    },
-    {
-      "Pos": "138",
-      "P+": "-6",
-      "Artist and Title": "sombr - back to friends",
-      "Days": "651",
-      "Pk": "3",
-      "(x?)": "(x1)",
-      "Streams": "5,626",
-      "Streams+": "+140",
-      "7Day": "37,564",
-      "7Day+": "-619",
-      "Total": "5,374,386",
-      "track_id": "7qjZnBKE73H4Oxkopwulqe",
-      "artist_ids": [
-        "4G9NDjRyZFDlJKMRL8hx3S"
-      ]
-    },
-    {
-      "Pos": "139",
-      "P+": "RE",
-      "Artist and Title": "Tublatanka - Podme bratia do Betlehema",
-      "Days": "39",
-      "Pk": "32",
-      "(x?)": "",
-      "Streams": "5,616",
-      "Streams+": "",
-      "7Day": "16,506",
-      "7Day+": "+5,616",
-      "Total": "229,033",
-      "track_id": "33rWjlS98fiXLIqHu0EKQU",
-      "artist_ids": [
-        "0C3z9wx7oGwZ6SuJhrvBKM"
-      ]
-    },
-    {
-      "Pos": "140",
-      "P+": "+19",
-      "Artist and Title": "Gwen Stefani - You Make It Feel Like Christmas (w/ Blake Shelton)",
-      "Days": "69",
-      "Pk": "70",
-      "(x?)": "",
-      "Streams": "5,613",
-      "Streams+": "+474",
-      "7Day": "20,932",
-      "7Day+": "+5,613",
-      "Total": "267,001",
-      "track_id": "2OQ6a4CfUeYskpTTgyawyJ",
-      "artist_ids": [
-        "4yiQZ8tQPux8cPriYMWUFP",
-        "1UTPBmNbXNTittyMJrNkvw"
-      ]
-    },
-    {
-      "Pos": "141",
-      "P+": "+25",
-      "Artist and Title": "Sara Rikas - v mojich snoch",
-      "Days": "149",
-      "Pk": "4",
-      "(x?)": "",
-      "Streams": "5,602",
-      "Streams+": "+519",
-      "7Day": "37,858",
-      "7Day+": "-1,146",
-      "Total": "1,239,000",
-      "track_id": "6ZgEybJNA0vk2FjJIIv3c2",
-      "artist_ids": [
-        "4TwaN115hEDGfkAtJG0USo"
-      ]
-    },
-    {
-      "Pos": "142",
-      "P+": "-15",
-      "Artist and Title": "RICO - G Party",
-      "Days": "220",
-      "Pk": "1",
-      "(x?)": "(x1)",
-      "Streams": "5,600",
-      "Streams+": "+23",
-      "7Day": "38,173",
-      "7Day+": "+217",
-      "Total": "1,525,311",
-      "track_id": "1mxbzkQiU9lmF3hC7nYOv1",
-      "artist_ids": [
-        "4Vmja4orT3sZ2F3x3DanBZ"
-      ]
-    },
-    {
-      "Pos": "143",
-      "P+": "+20",
-      "Artist and Title": "Saul - Pre Dni",
-      "Days": "693",
-      "Pk": "3",
-      "(x?)": "(x2)",
-      "Streams": "5,549",
-      "Streams+": "+437",
-      "7Day": "35,927",
-      "7Day+": "-701",
-      "Total": "3,699,404",
-      "track_id": "4vUqYLKsvAxlrvd9TEmtbw",
-      "artist_ids": [
-        "6xg3PSVEwviVyfnx3mtsPL"
-      ]
-    },
-    {
-      "Pos": "144",
-      "P+": "+5",
-      "Artist and Title": "Separ - Pinokio (w/ Dano Kapitán)",
-      "Days": "1258",
-      "Pk": "11",
-      "(x?)": "",
-      "Streams": "5,543",
-      "Streams+": "+260",
-      "7Day": "35,796",
-      "7Day+": "+780",
-      "Total": "6,272,473",
-      "track_id": "0kN7F9Hc6sjJ5WPuuyJJNi",
-      "artist_ids": [
-        "3LujD0iQ9jRbSCMA39CGfO",
-        "4eWCc0DOwhdz3GHxlSnYE1"
-      ]
-    },
-    {
-      "Pos": "145",
-      "P+": "-32",
-      "Artist and Title": "P T K - ONLY WAY OUT IS THROUGH THE SHITS 2",
-      "Days": "273",
-      "Pk": "18",
-      "(x?)": "",
-      "Streams": "5,535",
-      "Streams+": "-466",
-      "7Day": "38,848",
-      "7Day+": "-937",
-      "Total": "1,447,838",
-      "track_id": "5tSBZk5XGiK9vMI4KeiQJh",
-      "artist_ids": [
-        "5iYtjtFv6SvHX95ny4fVEz"
-      ]
-    },
-    {
-      "Pos": "146",
-      "P+": "+50",
-      "Artist and Title": "Brenda Lee - Rockin' Around the Christmas Tree - Rerecorded Version",
-      "Days": "26",
-      "Pk": "66",
-      "(x?)": "",
-      "Streams": "5,520",
-      "Streams+": "+790",
-      "7Day": "20,849",
-      "7Day+": "+5,520",
-      "Total": "137,231",
-      "track_id": "09OojFvtrM9YRzRjnXqJjA",
-      "artist_ids": [
-        "4cPHsZM98sKzmV26wlwD2W"
-      ]
-    },
-    {
-      "Pos": "147",
-      "P+": "+15",
-      "Artist and Title": "P T K - VÍŠ JAK BOLÍ ŘÍKAT RIP",
-      "Days": "308",
-      "Pk": "26",
-      "(x?)": "",
-      "Streams": "5,505",
-      "Streams+": "+392",
-      "7Day": "34,660",
-      "7Day+": "+211",
-      "Total": "1,372,541",
-      "track_id": "5jIAUi4NrvDDqA9Ma32Ej2",
-      "artist_ids": [
-        "5iYtjtFv6SvHX95ny4fVEz"
-      ]
-    },
-    {
-      "Pos": "148",
-      "P+": "+5",
-      "Artist and Title": "Rihanna - S&M",
-      "Days": "1056",
-      "Pk": "31",
-      "(x?)": "",
-      "Streams": "5,491",
-      "Streams+": "+264",
-      "7Day": "36,281",
-      "7Day+": "+487",
-      "Total": "4,772,116",
-      "track_id": "7ySUcLPVX7KudhnmNcgY2D",
-      "artist_ids": [
-        "5pKCCKE2ajJHZ9KAiaK11H"
-      ]
-    },
-    {
-      "Pos": "149",
-      "P+": "-3",
-      "Artist and Title": "Nerieš - Viac (w/ Separ)",
-      "Days": "2472",
-      "Pk": "1",
-      "(x?)": "(x15)",
-      "Streams": "5,482",
-      "Streams+": "+158",
-      "7Day": "37,425",
-      "7Day+": "+1,045",
-      "Total": "11,108,969",
-      "track_id": "2zCkru42FlOYnguzb9Z4aT",
-      "artist_ids": [
-        "4qla74GaFZkhFIUQvGZAEN",
-        "3LujD0iQ9jRbSCMA39CGfO"
-      ]
-    },
-    {
-      "Pos": "150",
-      "P+": "-12",
-      "Artist and Title": "Calin - Ať je klid (w/ Ewa Farna)",
-      "Days": "36",
-      "Pk": "34",
-      "(x?)": "",
-      "Streams": "5,472",
-      "Streams+": "+73",
-      "7Day": "38,709",
-      "7Day+": "-452",
-      "Total": "192,635",
-      "track_id": "43iLUibjKqDJBq4rCGF49n",
-      "artist_ids": [
-        "5lEkQtWa3UKlI1hj7sktcd",
-        "6xajh3A5qhxsNffhhBNntC"
-      ]
-    },
-    {
-      "Pos": "151",
-      "P+": "+5",
-      "Artist and Title": "Shawn Mendes - Treat You Better",
-      "Days": "452",
-      "Pk": "2",
-      "(x?)": "(x6)",
-      "Streams": "5,449",
-      "Streams+": "+266",
-      "7Day": "36,011",
-      "7Day+": "+1,044",
-      "Total": "1,559,563",
-      "track_id": "3QGsuHI8jO1Rx4JWLUh9jd",
-      "artist_ids": [
-        "7n2wHs1TKAczGzO7Dd2rGr"
-      ]
-    },
-    {
-      "Pos": "152",
-      "P+": "+32",
-      "Artist and Title": "Danior - vitaj u nas (w/ Tunisino, Pokracuj)",
-      "Days": "47",
-      "Pk": "87",
-      "(x?)": "",
-      "Streams": "5,424",
-      "Streams+": "+553",
-      "7Day": "24,270",
-      "7Day+": "+1,054",
-      "Total": "198,026",
-      "track_id": "0L90WI1SoWfPGsf7xjdvH8",
-      "artist_ids": [
-        "24h0R60ekkrC3dDH3J7R5H",
-        "4esVZA9CifXSS49Yzy5FUO",
-        "1wNW271PIczkdyom6UOX3B"
-      ]
-    },
-    {
-      "Pos": "153",
-      "P+": "-14",
-      "Artist and Title": "Sima - SEBA MILOVAŤ VIAC",
-      "Days": "39",
-      "Pk": "7",
-      "(x?)": "",
-      "Streams": "5,414",
-      "Streams+": "+27",
-      "7Day": "37,274",
-      "7Day+": "-348",
-      "Total": "308,845",
-      "track_id": "3S0ugmEiHXZypJXkFNdGZN",
-      "artist_ids": [
-        "7gQ6tkspAoOOoDaCuVcSwH"
-      ]
-    },
-    {
-      "Pos": "154",
-      "P+": "+1",
-      "Artist and Title": "Justin Bieber - Beauty And A Beat (w/ Nicki Minaj)",
-      "Days": "256",
-      "Pk": "1",
-      "(x?)": "(x39)",
-      "Streams": "5,406",
-      "Streams+": "+214",
-      "7Day": "36,117",
-      "7Day+": "+537",
-      "Total": "2,734,856",
-      "track_id": "6QFCMUUq1T2Vf5sFUXcuQ7",
-      "artist_ids": [
-        "1uNFoZAHBGtllmzznpCI3s",
-        "0hCNtLu0JehylgoiP8L4Gh"
-      ]
-    },
-    {
-      "Pos": "155",
-      "P+": "-20",
-      "Artist and Title": "P T K - Nádech",
-      "Days": "47",
-      "Pk": "2",
-      "(x?)": "(x1)",
-      "Streams": "5,390",
-      "Streams+": "-36",
-      "7Day": "29,764",
-      "7Day+": "+453",
-      "Total": "419,148",
-      "track_id": "2Vsci1GxM2V4YlTZoeqS5J",
-      "artist_ids": [
-        "5iYtjtFv6SvHX95ny4fVEz"
-      ]
-    },
-    {
-      "Pos": "156",
-      "P+": "+18",
-      "Artist and Title": "BUKA - Strach",
-      "Days": "281",
-      "Pk": "1",
-      "(x?)": "(x7)",
-      "Streams": "5,380",
-      "Streams+": "+368",
-      "7Day": "34,197",
-      "7Day+": "-37",
-      "Total": "2,019,798",
-      "track_id": "5JShUXhGOwqhqwJVGjqVWk",
-      "artist_ids": [
-        "5hXMMzNyqGj17MtUASdtnI"
-      ]
-    },
-    {
-      "Pos": "157",
-      "P+": "-17",
-      "Artist and Title": "SIENNA SPIRO - The End Of The World",
-      "Days": "3",
-      "Pk": "140",
-      "(x?)": "",
-      "Streams": "5,368",
-      "Streams+": "-18",
-      "7Day": "15,207",
-      "7Day+": "+5,368",
-      "Total": "15,207",
-      "track_id": "5TD9DWILo3k2FG7GmxyXML",
-      "artist_ids": [
-        "02gSuSAWEdWa5UOvqzjX6v"
-      ]
-    },
-    {
-      "Pos": "158",
-      "P+": "-36",
-      "Artist and Title": "Viktor Sheen - Cígo a káva (w/ Saul)",
-      "Days": "670",
-      "Pk": "1",
-      "(x?)": "(x15)",
-      "Streams": "5,365",
-      "Streams+": "-288",
-      "7Day": "38,344",
-      "7Day+": "-934",
-      "Total": "5,000,004",
-      "track_id": "2UD4l3evthKlDOM6HSrc9N",
-      "artist_ids": [
-        "4cG43cUBRJWWDsRh4SW48i",
-        "6xg3PSVEwviVyfnx3mtsPL"
-      ]
-    },
-    {
-      "Pos": "159",
-      "P+": "+34",
-      "Artist and Title": "Bleachers - Merry Christmas, Please Don't Call",
-      "Days": "5",
-      "Pk": "147",
-      "(x?)": "",
-      "Streams": "5,353",
-      "Streams+": "+606",
-      "7Day": "19,781",
-      "7Day+": "+5,353",
-      "Total": "24,976",
-      "track_id": "0UOG0zUn7t8m8QcxfzR7AH",
-      "artist_ids": [
-        "2eam0iDomRHGBypaDQLwWI"
-      ]
-    },
-    {
-      "Pos": "160",
-      "P+": "-31",
-      "Artist and Title": "Viktor Sheen - Virtuální drogy (w/ Calin)",
-      "Days": "828",
-      "Pk": "5",
-      "(x?)": "",
-      "Streams": "5,345",
-      "Streams+": "-219",
-      "7Day": "38,560",
-      "7Day+": "-1,303",
-      "Total": "2,636,434",
-      "track_id": "7E8LK4R9gAkSG4CD1kqvsX",
-      "artist_ids": [
-        "4cG43cUBRJWWDsRh4SW48i",
-        "5lEkQtWa3UKlI1hj7sktcd"
-      ]
-    },
-    {
-      "Pos": "161",
-      "P+": "-30",
-      "Artist and Title": "Calin - Dívej (w/ Viktor Sheen)",
-      "Days": "1013",
-      "Pk": "1",
-      "(x?)": "(x1)",
-      "Streams": "5,340",
-      "Streams+": "-182",
-      "7Day": "37,278",
-      "7Day+": "-384",
-      "Total": "5,618,494",
-      "track_id": "0Pl0foFNy1vuVgx1NHVjSE",
-      "artist_ids": [
-        "5lEkQtWa3UKlI1hj7sktcd",
-        "4cG43cUBRJWWDsRh4SW48i"
-      ]
-    },
-    {
-      "Pos": "162",
-      "P+": "RE",
-      "Artist and Title": "Darina Rolincová - Vtedy sú Vianoce",
-      "Days": "28",
-      "Pk": "39",
-      "(x?)": "",
-      "Streams": "5,338",
-      "Streams+": "",
-      "7Day": "15,697",
-      "7Day+": "+5,338",
-      "Total": "169,897",
-      "track_id": "2eRYzjxSpJD8cYb3Pcf2Rf",
-      "artist_ids": [
-        "2vPsYuWFFe7mm37Qfypnk7"
-      ]
-    },
-    {
-      "Pos": "163",
-      "P+": "+4",
-      "Artist and Title": "RICO - NARCOS (w/ Yzomandias)",
-      "Days": "927",
-      "Pk": "1",
-      "(x?)": "(x1)",
-      "Streams": "5,327",
-      "Streams+": "+253",
-      "7Day": "30,955",
-      "7Day+": "+872",
-      "Total": "6,990,478",
-      "track_id": "5HVr2Ay42xJgB2VZ7CUJQJ",
-      "artist_ids": [
-        "4Vmja4orT3sZ2F3x3DanBZ",
-        "721o1Z0J6jQupyzLt9RnEk"
-      ]
-    },
-    {
-      "Pos": "164",
-      "P+": "RE",
-      "Artist and Title": "Karel Gott - Kdepak, Ty Ptáčku, Hnízdo Máš?",
-      "Days": "71",
-      "Pk": "20",
-      "(x?)": "",
-      "Streams": "5,250",
-      "Streams+": "",
-      "7Day": "14,765",
-      "7Day+": "+5,250",
-      "Total": "441,564",
-      "track_id": "3zKimXqpNYHep3ma88JWmM",
-      "artist_ids": [
-        "4zaslnpNr10iUFJGx0XqpM"
-      ]
-    },
-    {
-      "Pos": "165",
-      "P+": "=",
-      "Artist and Title": "Dollar Prync - Režim nerušit (w/ RICO)",
-      "Days": "911",
-      "Pk": "7",
-      "(x?)": "",
-      "Streams": "5,240",
-      "Streams+": "+150",
-      "7Day": "35,871",
-      "7Day+": "+5,240",
-      "Total": "4,587,408",
-      "track_id": "6AZaXcXWfcFgJRgl4bsgvD",
-      "artist_ids": [
-        "3qoxj1cR3W3crV51Wg38Ux",
-        "4Vmja4orT3sZ2F3x3DanBZ"
-      ]
-    },
-    {
-      "Pos": "166",
-      "P+": "+23",
-      "Artist and Title": "Raphael - BlockSuperstars (w/ Simon Red)",
-      "Days": "479",
-      "Pk": "30",
-      "(x?)": "",
-      "Streams": "5,238",
-      "Streams+": "+387",
-      "7Day": "18,859",
-      "7Day+": "+711",
-      "Total": "2,509,036",
-      "track_id": "0PL98bBO5gSxfyMEotVAvz",
-      "artist_ids": [
-        "3RryZO1NCx4BNG6TWyieTe",
-        "4vKczP7WtLjPn606eMaxhn"
-      ]
-    },
-    {
-      "Pos": "167",
+      "Pos": "182",
       "P+": "-46",
       "Artist and Title": "Yzomandias - KSN (w/ P T K)",
-      "Days": "521",
+      "Days": "523",
       "Pk": "3",
       "(x?)": "(x1)",
-      "Streams": "5,223",
-      "Streams+": "-442",
-      "7Day": "37,386",
-      "7Day+": "-121",
-      "Total": "3,003,078",
+      "Streams": "4,641",
+      "Streams+": "-1,649",
+      "7Day": "37,545",
+      "7Day+": "-783",
+      "Total": "3,014,009",
       "track_id": "6nA0cdwzqjonuNLAUTix1B",
       "artist_ids": [
         "721o1Z0J6jQupyzLt9RnEk",
@@ -2951,575 +3184,316 @@
       ]
     },
     {
-      "Pos": "168",
-      "P+": "-4",
-      "Artist and Title": "Pil C - Inverzia (w/ Viktor Sheen)",
-      "Days": "1319",
-      "Pk": "1",
-      "(x?)": "(x2)",
-      "Streams": "5,214",
-      "Streams+": "+113",
-      "7Day": "33,525",
-      "7Day+": "+846",
-      "Total": "7,008,826",
-      "track_id": "0fP30PpvCS3AB4hBN91GPY",
-      "artist_ids": [
-        "2U1l35agymGrBDFeMIxVLG",
-        "4cG43cUBRJWWDsRh4SW48i"
-      ]
-    },
-    {
-      "Pos": "169",
-      "P+": "RE",
-      "Artist and Title": "P T K - PTK OG",
-      "Days": "21",
-      "Pk": "137",
-      "(x?)": "",
-      "Streams": "5,210",
-      "Streams+": "",
-      "7Day": "14,031",
-      "7Day+": "+5,210",
-      "Total": "75,518",
-      "track_id": "5CX0tpbSjsxiIiQHGxnwpx",
-      "artist_ids": [
-        "5iYtjtFv6SvHX95ny4fVEz"
-      ]
-    },
-    {
-      "Pos": "170",
-      "P+": "+18",
-      "Artist and Title": "Katy Perry - The One That Got Away",
-      "Days": "241",
-      "Pk": "23",
-      "(x?)": "",
-      "Streams": "5,203",
-      "Streams+": "+352",
-      "7Day": "34,279",
-      "7Day+": "-63",
-      "Total": "1,455,837",
-      "track_id": "2009X8GyWTqyxIdzAEYW6N",
-      "artist_ids": [
-        "6jJ0s89eD6GaHleKKya26X"
-      ]
-    },
-    {
-      "Pos": "171",
-      "P+": "-10",
-      "Artist and Title": "The Neighbourhood - Sweater Weather",
-      "Days": "2268",
-      "Pk": "14",
-      "(x?)": "",
-      "Streams": "5,200",
-      "Streams+": "+79",
-      "7Day": "34,612",
-      "7Day+": "-201",
-      "Total": "9,889,347",
-      "track_id": "2QjOHCTQ1Jl3zawyYOpxh6",
-      "artist_ids": [
-        "77SW9BnxLY8rJ0RciFqkHh"
-      ]
-    },
-    {
-      "Pos": "172",
-      "P+": "-22",
-      "Artist and Title": "sombr - My Body Isn't Ready",
-      "Days": "125",
-      "Pk": "63",
-      "(x?)": "",
-      "Streams": "5,199",
-      "Streams+": "-79",
-      "7Day": "35,560",
-      "7Day+": "+283",
-      "Total": "569,935",
-      "track_id": "79RJg6MqIJlBuedcMqB9F0",
-      "artist_ids": [
-        "4G9NDjRyZFDlJKMRL8hx3S"
-      ]
-    },
-    {
-      "Pos": "173",
-      "P+": "RE",
-      "Artist and Title": "Mariah Carey - Christmas (Baby Please Come Home)",
-      "Days": "138",
-      "Pk": "22",
-      "(x?)": "",
-      "Streams": "5,192",
-      "Streams+": "",
-      "7Day": "14,411",
-      "7Day+": "+5,192",
-      "Total": "485,566",
-      "track_id": "3PIDciSFdrQxSQSihim3hN",
-      "artist_ids": [
-        "4iHNK0tOyZPYnBU7nGAgpQ"
-      ]
-    },
-    {
-      "Pos": "174",
-      "P+": "-27",
-      "Artist and Title": "Calin - Suave",
-      "Days": "535",
-      "Pk": "2",
-      "(x?)": "(x1)",
-      "Streams": "5,159",
-      "Streams+": "-158",
-      "7Day": "38,682",
-      "7Day+": "-1,000",
-      "Total": "4,366,517",
-      "track_id": "5E1tL0zofGATKf1cthCxwf",
-      "artist_ids": [
-        "5lEkQtWa3UKlI1hj7sktcd"
-      ]
-    },
-    {
-      "Pos": "175",
-      "P+": "RE",
-      "Artist and Title": "P T K - V Hlavě (w/ Yzomandias, Viktor Sheen)",
-      "Days": "504",
-      "Pk": "4",
-      "(x?)": "",
-      "Streams": "5,147",
-      "Streams+": "",
-      "7Day": "19,710",
-      "7Day+": "+678",
-      "Total": "2,334,432",
-      "track_id": "5MdR2U7mgeQjCedqj5kC2o",
-      "artist_ids": [
-        "5iYtjtFv6SvHX95ny4fVEz",
-        "721o1Z0J6jQupyzLt9RnEk",
-        "4cG43cUBRJWWDsRh4SW48i"
-      ]
-    },
-    {
-      "Pos": "176",
-      "P+": "+3",
-      "Artist and Title": "RICO - SI JE*LA",
-      "Days": "462",
-      "Pk": "1",
-      "(x?)": "(x31)",
-      "Streams": "5,137",
-      "Streams+": "+179",
-      "7Day": "34,990",
-      "7Day+": "-87",
-      "Total": "3,911,426",
-      "track_id": "6C78RyuYtDZULWcWcwzbKx",
-      "artist_ids": [
-        "4Vmja4orT3sZ2F3x3DanBZ"
-      ]
-    },
-    {
-      "Pos": "177",
-      "P+": "-5",
-      "Artist and Title": "Nerieš - Ruka Na Volante",
-      "Days": "2312",
-      "Pk": "2",
-      "(x?)": "(x9)",
-      "Streams": "5,110",
-      "Streams+": "+48",
-      "7Day": "35,223",
-      "7Day+": "+38",
-      "Total": "8,810,020",
-      "track_id": "32X1PwQVeATkp4soNcu5BW",
-      "artist_ids": [
-        "4qla74GaFZkhFIUQvGZAEN"
-      ]
-    },
-    {
-      "Pos": "178",
-      "P+": "RE",
-      "Artist and Title": "Jonas Brothers - Like It's Christmas",
-      "Days": "79",
-      "Pk": "57",
-      "(x?)": "",
-      "Streams": "5,067",
-      "Streams+": "",
-      "7Day": "14,385",
-      "7Day+": "+5,067",
-      "Total": "282,332",
-      "track_id": "1OjmlSFuzYflWjSMTCyTJv",
-      "artist_ids": [
-        "7gOdHgIoIKoe4i9Tta6qdD"
-      ]
-    },
-    {
-      "Pos": "179",
-      "P+": "+7",
-      "Artist and Title": "The Killers - Mr. Brightside",
-      "Days": "230",
-      "Pk": "85",
-      "(x?)": "",
-      "Streams": "5,065",
-      "Streams+": "+209",
-      "7Day": "33,396",
-      "7Day+": "+645",
-      "Total": "974,894",
-      "track_id": "003vvx7Niy0yvhvHt4a68B",
-      "artist_ids": [
-        "0C0XlULifJtAgn6ZNCW2eu"
-      ]
-    },
-    {
-      "Pos": "180",
-      "P+": "RE",
-      "Artist and Title": "Sia - Santa's Coming for Us",
-      "Days": "200",
-      "Pk": "33",
-      "(x?)": "",
-      "Streams": "5,058",
-      "Streams+": "",
-      "7Day": "14,344",
-      "7Day+": "+5,058",
-      "Total": "762,365",
-      "track_id": "1N1ZpYUJc9fwrqk53FGgWv",
-      "artist_ids": [
-        "5WUlDfRSoLAfcVSX1WnrxN"
-      ]
-    },
-    {
-      "Pos": "181",
-      "P+": "RE",
-      "Artist and Title": "Sabrina Carpenter - A Nonsense Christmas",
-      "Days": "23",
-      "Pk": "66",
-      "(x?)": "",
-      "Streams": "5,057",
-      "Streams+": "",
-      "7Day": "15,099",
-      "7Day+": "+5,057",
-      "Total": "126,902",
-      "track_id": "7yogx3TwxGwSxO2QITsT2q",
-      "artist_ids": [
-        "74KM79TiuVKeVCqs8QtB0B"
-      ]
-    },
-    {
-      "Pos": "182",
-      "P+": "+5",
-      "Artist and Title": "Rytmus - Čo (w/ Miky Mora)",
-      "Days": "159",
-      "Pk": "50",
-      "(x?)": "",
-      "Streams": "5,042",
-      "Streams+": "+187",
-      "7Day": "34,293",
-      "7Day+": "+5,042",
-      "Total": "655,703",
-      "track_id": "4noT1dguJHRFE5lhPXVN4r",
-      "artist_ids": [
-        "1gRr6moof50L1b7XsbClvI",
-        "6NHldvqN80TKnXsIBCJbyN"
-      ]
-    },
-    {
       "Pos": "183",
-      "P+": "-32",
-      "Artist and Title": "Pil C - nikto ako my (w/ Luca Brassi10x, Separ)",
-      "Days": "564",
-      "Pk": "3",
-      "(x?)": "(x2)",
-      "Streams": "5,040",
-      "Streams+": "-222",
-      "7Day": "29,474",
-      "7Day+": "+172",
-      "Total": "4,384,664",
-      "track_id": "2M9vtafpahKq5FxGAFwAzy",
+      "P+": "RE",
+      "Artist and Title": "Sám Sebou - Na Vianoce (w/ Barbora Piešová)",
+      "Days": "3",
+      "Pk": "141",
+      "(x?)": "",
+      "Streams": "4,572",
+      "Streams+": "",
+      "7Day": "4,572",
+      "7Day+": "+4,572",
+      "Total": "16,601",
+      "track_id": "2kbU8XyCaiGZNXFdzCxvW3",
       "artist_ids": [
-        "2U1l35agymGrBDFeMIxVLG",
-        "33ngpBQcfq53FgLhpBDt8i",
-        "3LujD0iQ9jRbSCMA39CGfO"
+        "0kgzsELkTqlBM4FAnOwra5",
+        "3DoE735qK35SCZrRIYlmgv"
       ]
     },
     {
       "Pos": "184",
-      "P+": "-9",
-      "Artist and Title": "Luca Brassi10x - KING IS BACK",
-      "Days": "42",
-      "Pk": "3",
-      "(x?)": "(x1)",
-      "Streams": "5,035",
-      "Streams+": "+51",
-      "7Day": "25,642",
-      "7Day+": "+64",
-      "Total": "308,270",
-      "track_id": "7k6U4jChRFyCTjZuAm6v9L",
+      "P+": "-75",
+      "Artist and Title": "Marcus G - Vylízaný (w/ Chris Gladič)",
+      "Days": "192",
+      "Pk": "22",
+      "(x?)": "",
+      "Streams": "4,555",
+      "Streams+": "-2,485",
+      "7Day": "51,352",
+      "7Day+": "-3,441",
+      "Total": "992,603",
+      "track_id": "7DWLLv5Y9S38T7f0NsePfC",
       "artist_ids": [
-        "33ngpBQcfq53FgLhpBDt8i"
+        "23rQLztEeierpFCziSZPxW",
+        "1YzlIylRxZuiMfeSnWslXt"
       ]
     },
     {
       "Pos": "185",
-      "P+": "-40",
-      "Artist and Title": "Saul - Včera Mi Zhorel Dom",
-      "Days": "1221",
-      "Pk": "5",
+      "P+": "RE",
+      "Artist and Title": "Nightwork - Vánoční Čas",
+      "Days": "2",
+      "Pk": "100",
       "(x?)": "",
-      "Streams": "5,016",
-      "Streams+": "-320",
-      "7Day": "29,965",
-      "7Day+": "+5,016",
-      "Total": "3,719,753",
-      "track_id": "0SIE2x9fMlZMUaMtYbMD7g",
+      "Streams": "4,536",
+      "Streams+": "",
+      "7Day": "4,536",
+      "7Day+": "+4,536",
+      "Total": "9,882",
+      "track_id": "4a8qHfmtlaaUiHGq0W1bJ6",
       "artist_ids": [
-        "6xg3PSVEwviVyfnx3mtsPL"
+        "4QOlg79sNqg3V9W5YLR1Ol"
       ]
     },
     {
       "Pos": "186",
-      "P+": "-10",
-      "Artist and Title": "No Doubt - Don't Speak",
-      "Days": "9",
-      "Pk": "172",
+      "P+": "NEW",
+      "Artist and Title": "Olivia Dean - The Christmas Song",
+      "Days": "1",
+      "Pk": "186",
       "(x?)": "",
-      "Streams": "5,015",
-      "Streams+": "+38",
-      "7Day": "24,174",
-      "7Day+": "+836",
-      "Total": "39,984",
-      "track_id": "6urCAbunOQI4bLhmGpX7iS",
+      "Streams": "4,520",
+      "Streams+": "",
+      "7Day": "4,520",
+      "7Day+": "+4,520",
+      "Total": "4,520",
+      "track_id": "4WRb5qAPnvMbUIrnjLaggC",
       "artist_ids": [
-        "0cQbJU1aAzvbEmTuljWLlF"
+        "00x1fYSGhdqScXBRpSj3DW"
       ]
     },
     {
       "Pos": "187",
-      "P+": "RE",
-      "Artist and Title": "Bruce Springsteen - Santa Claus Is Comin' to Town - Live at C.W. Post College, Greenvale, NY - December 1975",
-      "Days": "87",
-      "Pk": "10",
+      "P+": "-56",
+      "Artist and Title": "Icegergert - Не виновен (w/ A-THIS 52)",
+      "Days": "18",
+      "Pk": "91",
       "(x?)": "",
-      "Streams": "5,007",
-      "Streams+": "",
-      "7Day": "22,041",
-      "7Day+": "+5,007",
-      "Total": "261,810",
-      "track_id": "6s2wpWPFPAgKg2LXxi1Oee",
+      "Streams": "4,509",
+      "Streams+": "-2,019",
+      "7Day": "41,360",
+      "7Day+": "-1,622",
+      "Total": "96,185",
+      "track_id": "2WeDu0QB8FlNel61v1VnoG",
       "artist_ids": [
-        "3eqjTLE0HfPfh78zjh6TqT"
+        "4z3TiM4dsnvWDRcnqf3l0r",
+        "0UHqSfz7HUzhSAi1aq1euQ"
       ]
     },
     {
       "Pos": "188",
-      "P+": "-19",
-      "Artist and Title": "Luca Brassi10x - NEZACHRÁNIA NÁS (w/ Raphael, Zayo)",
-      "Days": "45",
-      "Pk": "6",
+      "P+": "-88",
+      "Artist and Title": "Viktor Sheen - Rozdělený světy",
+      "Days": "1480",
+      "Pk": "4",
       "(x?)": "",
-      "Streams": "5,005",
-      "Streams+": "-64",
-      "7Day": "25,767",
-      "7Day+": "-229",
-      "Total": "325,671",
-      "track_id": "2WxEaN6jKuQGbJ32Cf3726",
+      "Streams": "4,492",
+      "Streams+": "-2,861",
+      "7Day": "45,381",
+      "7Day+": "-2,472",
+      "Total": "5,485,584",
+      "track_id": "65sTVVVMDnczku5Gt2PTmt",
       "artist_ids": [
-        "33ngpBQcfq53FgLhpBDt8i",
-        "3RryZO1NCx4BNG6TWyieTe",
-        "0lf8LVkrjg9GudchoppC5q"
+        "4cG43cUBRJWWDsRh4SW48i"
       ]
     },
     {
       "Pos": "189",
       "P+": "RE",
-      "Artist and Title": "KOJO - Festina (w/ Doktor)",
-      "Days": "2",
-      "Pk": "140",
+      "Artist and Title": "Cifrovaná muzika - Keď nám jasná hviezda",
+      "Days": "7",
+      "Pk": "114",
       "(x?)": "",
-      "Streams": "4,999",
+      "Streams": "4,472",
       "Streams+": "",
-      "7Day": "4,999",
-      "7Day+": "+4,999",
-      "Total": "9,628",
-      "track_id": "4mydFZm48tQ6qXfDTksoB2",
+      "7Day": "4,472",
+      "7Day+": "+4,472",
+      "Total": "35,169",
+      "track_id": "0cI8Fj3kYwb98XWGilyvph",
       "artist_ids": [
-        "0edxmbwC1I57fIyRCuz2FY",
-        "5QR7CB4D1tsS0xTSlEVwoP"
+        "4nyOfAyu3zZzbqLoFoVaKW"
       ]
     },
     {
       "Pos": "190",
-      "P+": "+7",
-      "Artist and Title": "Olivia Rodrigo - the cure",
-      "Days": "213",
-      "Pk": "4",
-      "(x?)": "",
-      "Streams": "4,990",
-      "Streams+": "+276",
-      "7Day": "33,402",
-      "7Day+": "+476",
-      "Total": "1,032,811",
-      "track_id": "55pBIZO1cqoldeqpp5WR7H",
+      "P+": "-78",
+      "Artist and Title": "Separ - Bbejbb (w/ Peter Pann)",
+      "Days": "1026",
+      "Pk": "1",
+      "(x?)": "(x23)",
+      "Streams": "4,424",
+      "Streams+": "-2,563",
+      "7Day": "43,788",
+      "7Day+": "-2,028",
+      "Total": "10,545,446",
+      "track_id": "3BQqSkF8Raj9lEzJdscmmu",
       "artist_ids": [
-        "1McMsnEElThX1knmY4oliG"
+        "3LujD0iQ9jRbSCMA39CGfO",
+        "5RWzjEjUW2NWpSm00Ieo5X"
       ]
     },
     {
       "Pos": "191",
-      "P+": "-20",
-      "Artist and Title": "Yzomandias - dřív bylo líp (w/ Viktor Sheen)",
-      "Days": "187",
-      "Pk": "8",
+      "P+": "NEW",
+      "Artist and Title": "Mirka Kiselova - Rolničky, rolničky (w/ Rudolf Pepucha)",
+      "Days": "1",
+      "Pk": "191",
       "(x?)": "",
-      "Streams": "4,985",
-      "Streams+": "-77",
-      "7Day": "24,866",
-      "7Day+": "+402",
-      "Total": "1,146,165",
-      "track_id": "35qdYRxaMDIvgnKxjwY14c",
+      "Streams": "4,395",
+      "Streams+": "",
+      "7Day": "4,395",
+      "7Day+": "+4,395",
+      "Total": "4,395",
+      "track_id": "5WIWyZEswADblNwYvbV4Re",
       "artist_ids": [
-        "721o1Z0J6jQupyzLt9RnEk",
-        "4cG43cUBRJWWDsRh4SW48i"
+        "3TOyEfHUPb2drrvymm96I3",
+        "0r3SdpXJTKJZFPgMF6KUhd"
       ]
     },
     {
       "Pos": "192",
-      "P+": "+7",
-      "Artist and Title": "Katy Perry - Legendary Lovers",
-      "Days": "239",
-      "Pk": "50",
+      "P+": "-85",
+      "Artist and Title": "Sara Rikas - Iné Plemená (w/ Viktor Sheen)",
+      "Days": "743",
+      "Pk": "6",
       "(x?)": "",
-      "Streams": "4,979",
-      "Streams+": "+286",
-      "7Day": "27,367",
-      "7Day+": "+599",
-      "Total": "1,184,942",
-      "track_id": "0pOZYYEJawmTAPtkzYKSa2",
+      "Streams": "4,386",
+      "Streams+": "-2,673",
+      "7Day": "43,738",
+      "7Day+": "-1,942",
+      "Total": "6,887,204",
+      "track_id": "6WfjL1LncrRrm79gaZoi9v",
       "artist_ids": [
-        "6jJ0s89eD6GaHleKKya26X"
-      ]
-    },
-    {
-      "Pos": "193",
-      "P+": "-1",
-      "Artist and Title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album) (w/ Grand Theft Auto VI)",
-      "Days": "29",
-      "Pk": "30",
-      "(x?)": "",
-      "Streams": "4,958",
-      "Streams+": "+193",
-      "7Day": "34,998",
-      "7Day+": "-604",
-      "Total": "190,863",
-      "track_id": "30YpKShBDGUAGfUx2BfVIb",
-      "artist_ids": [
-        "0Y5tJX1MQlPlqiwlOH1tJY",
-        "15o7qdDTBzs6xWRUYUtZc1"
-      ]
-    },
-    {
-      "Pos": "194",
-      "P+": "RE",
-      "Artist and Title": "Jana Kirschner - Modra",
-      "Days": "162",
-      "Pk": "22",
-      "(x?)": "",
-      "Streams": "4,951",
-      "Streams+": "",
-      "7Day": "23,496",
-      "7Day+": "+4,951",
-      "Total": "900,626",
-      "track_id": "6WfhZNzOioBmDUq4xb5kvz",
-      "artist_ids": [
-        "3sakSn9xHMLlqQxOnQ57fB"
-      ]
-    },
-    {
-      "Pos": "195",
-      "P+": "-17",
-      "Artist and Title": "Viktor Sheen - Stíny",
-      "Days": "1281",
-      "Pk": "2",
-      "(x?)": "(x3)",
-      "Streams": "4,945",
-      "Streams+": "-27",
-      "7Day": "29,406",
-      "7Day+": "+4,945",
-      "Total": "5,562,012",
-      "track_id": "0J3SIAOndpL1MS2Vq2RMQ9",
-      "artist_ids": [
+        "4TwaN115hEDGfkAtJG0USo",
         "4cG43cUBRJWWDsRh4SW48i"
       ]
     },
     {
-      "Pos": "196",
-      "P+": "-68",
-      "Artist and Title": "Calin - Mitsubishi",
-      "Days": "74",
-      "Pk": "70",
+      "Pos": "193",
+      "P+": "NEW",
+      "Artist and Title": "Luis Fonsi - Let It Snow",
+      "Days": "1",
+      "Pk": "193",
       "(x?)": "",
-      "Streams": "4,943",
-      "Streams+": "-624",
-      "7Day": "32,254",
-      "7Day+": "+387",
-      "Total": "316,867",
-      "track_id": "4SLR4Wd8ulq91VKTYw6JIR",
+      "Streams": "4,362",
+      "Streams+": "",
+      "7Day": "4,362",
+      "7Day+": "+4,362",
+      "Total": "4,362",
+      "track_id": "3593cARJYenM8A7qPczBSe",
       "artist_ids": [
-        "5lEkQtWa3UKlI1hj7sktcd"
+        "4V8Sr092TqfHkfAA5fXXqG"
+      ]
+    },
+    {
+      "Pos": "194",
+      "P+": "-88",
+      "Artist and Title": "Sara Rikas - Ups and downs",
+      "Days": "610",
+      "Pk": "2",
+      "(x?)": "(x1)",
+      "Streams": "4,350",
+      "Streams+": "-2,733",
+      "7Day": "42,164",
+      "7Day+": "-1,268",
+      "Total": "6,564,081",
+      "track_id": "2n9P4AL6xPVnoE1deBxHat",
+      "artist_ids": [
+        "4TwaN115hEDGfkAtJG0USo"
+      ]
+    },
+    {
+      "Pos": "195",
+      "P+": "RE",
+      "Artist and Title": "Darlene Love - All Alone on Christmas",
+      "Days": "4",
+      "Pk": "105",
+      "(x?)": "",
+      "Streams": "4,318",
+      "Streams+": "",
+      "7Day": "4,318",
+      "7Day+": "+4,318",
+      "Total": "18,698",
+      "track_id": "7kwAGjaoIvIEfL2poi9A1U",
+      "artist_ids": [
+        "391oLRVmoTkumiN79HkTWu"
+      ]
+    },
+    {
+      "Pos": "196",
+      "P+": "-50",
+      "Artist and Title": "Arctic Monkeys - Do I Wanna Know?",
+      "Days": "339",
+      "Pk": "99",
+      "(x?)": "",
+      "Streams": "4,315",
+      "Streams+": "-1,783",
+      "7Day": "25,313",
+      "7Day+": "+4,315",
+      "Total": "723,269",
+      "track_id": "5FVd6KXrgO9B3JPmC8OPst",
+      "artist_ids": [
+        "7Ln80lUS6He07XvHI8qqHH"
       ]
     },
     {
       "Pos": "197",
-      "P+": "RE",
-      "Artist and Title": "Frank Sinatra - Jingle Bells - Remastered 1999",
-      "Days": "110",
-      "Pk": "46",
-      "(x?)": "",
-      "Streams": "4,935",
-      "Streams+": "",
-      "7Day": "13,984",
-      "7Day+": "+4,935",
-      "Total": "424,469",
-      "track_id": "4HEOgBHRCExyYVeTyrXsnL",
+      "P+": "-76",
+      "Artist and Title": "Raphael - 23",
+      "Days": "323",
+      "Pk": "1",
+      "(x?)": "(x31)",
+      "Streams": "4,315",
+      "Streams+": "-2,460",
+      "7Day": "45,084",
+      "7Day+": "-2,630",
+      "Total": "3,501,688",
+      "track_id": "4mgUD7Yz4YJRb4cr2NnKpu",
       "artist_ids": [
-        "1Mxqyy3pSjf8kZZL4QVxS0"
+        "3RryZO1NCx4BNG6TWyieTe"
       ]
     },
     {
       "Pos": "198",
       "P+": "RE",
-      "Artist and Title": "Elvis Presley - Blue Christmas",
-      "Days": "151",
-      "Pk": "9",
+      "Artist and Title": "Miro Jaros - Nech uz nasnezi (Perinbaba)",
+      "Days": "11",
+      "Pk": "47",
       "(x?)": "",
-      "Streams": "4,934",
+      "Streams": "4,306",
       "Streams+": "",
-      "7Day": "14,068",
-      "7Day+": "+4,934",
-      "Total": "452,103",
-      "track_id": "3QiAAp20rPC3dcAtKtMaqQ",
+      "7Day": "4,306",
+      "7Day+": "+4,306",
+      "Total": "66,891",
+      "track_id": "0xT6EKFomOifTWFTBPr8zj",
       "artist_ids": [
-        "43ZHCT0cAZBISjO8DG9PnE"
+        "3aVv8IZcgWybOL6NbkCy3z"
       ]
     },
     {
       "Pos": "199",
-      "P+": "RE",
-      "Artist and Title": "Tame Impala - Loser",
-      "Days": "138",
-      "Pk": "11",
-      "(x?)": "",
-      "Streams": "4,932",
-      "Streams+": "",
-      "7Day": "18,722",
-      "7Day+": "+365",
-      "Total": "883,934",
-      "track_id": "7bxaFZ1O3cHkgLKMsdC3xR",
+      "P+": "-66",
+      "Artist and Title": "Luca Brassi10x - SEBAVEDOMÁ (w/ Nina Janova)",
+      "Days": "49",
+      "Pk": "2",
+      "(x?)": "(x2)",
+      "Streams": "4,295",
+      "Streams+": "-2,197",
+      "7Day": "43,271",
+      "7Day+": "-2,409",
+      "Total": "478,083",
+      "track_id": "0mbzf3yIaUkgKufHYOsWZm",
       "artist_ids": [
-        "5INjqkS1o8h1imAzPqGZBb"
+        "33ngpBQcfq53FgLhpBDt8i",
+        "69Uk6KRul4PsaZkC0MNvvN"
       ]
     },
     {
       "Pos": "200",
-      "P+": "-20",
-      "Artist and Title": "Viktor Sheen - Dopamin",
-      "Days": "547",
-      "Pk": "1",
-      "(x?)": "(x18)",
-      "Streams": "4,916",
-      "Streams+": "-30",
-      "7Day": "30,298",
-      "7Day+": "-222",
-      "Total": "3,262,430",
-      "track_id": "6AMZm12a1B2kpgN7qOA7Cy",
+      "P+": "RE",
+      "Artist and Title": "Cifrovaná muzika - Dnešný deň sa radujme / Narodil sa Kristus Pán",
+      "Days": "7",
+      "Pk": "130",
+      "(x?)": "",
+      "Streams": "4,292",
+      "Streams+": "",
+      "7Day": "4,292",
+      "7Day+": "+4,292",
+      "Total": "30,038",
+      "track_id": "7mTIVMtTvhQ2kgNyDTN9OY",
       "artist_ids": [
-        "4cG43cUBRJWWDsRh4SW48i"
+        "4nyOfAyu3zZzbqLoFoVaKW"
       ]
     }
   ]

@@ -4,99 +4,133 @@
   "chart": [
     {
       "Pos": "1",
-      "P+": "+5",
+      "P+": "=",
       "Artist": "Michael Bublé",
-      "Points": "3182",
-      "Apple M": "1592",
-      "Spotify": "881",
-      "iTunes": "328",
+      "Points": "4044",
+      "Apple M": "1872",
+      "Spotify": "1576",
+      "iTunes": "233",
       "YouTube": "1",
-      "Shazam": "21",
-      "Deezer": "358",
-      "Top Country": "Germany",
-      "#": "116",
+      "Shazam": "25",
+      "Deezer": "337",
+      "Top Country": "Australia",
+      "#": "127",
       "artist_ids": [
         "michaelbuble"
       ]
     },
     {
       "Pos": "2",
-      "P+": "+3",
+      "P+": "=",
       "Artist": "Mariah Carey",
-      "Points": "3065",
-      "Apple M": "1176",
-      "Spotify": "821",
-      "iTunes": "488",
+      "Points": "3804",
+      "Apple M": "1503",
+      "Spotify": "1294",
+      "iTunes": "429",
       "YouTube": "173",
-      "Shazam": "70",
-      "Deezer": "338",
+      "Shazam": "79",
+      "Deezer": "326",
       "Top Country": "United States",
-      "#": "141",
+      "#": "147",
       "artist_ids": [
         "mariahcarey"
       ]
     },
     {
       "Pos": "3",
-      "P+": "-2",
-      "Artist": "Anuel AA",
-      "Points": "3056",
-      "Apple M": "1092",
-      "Spotify": "1571",
-      "iTunes": "11",
-      "YouTube": "271",
-      "Shazam": "77",
-      "Deezer": "34",
-      "Top Country": "Chile",
-      "#": "30",
-      "artist_ids": [
-        "anuelaa"
-      ]
-    },
-    {
-      "Pos": "4",
-      "P+": "-2",
-      "Artist": "Bad Bunny",
-      "Points": "2698",
-      "Apple M": "1415",
-      "Spotify": "1129",
-      "iTunes": "34",
-      "YouTube": "54",
-      "Shazam": "11",
-      "Deezer": "54",
-      "Top Country": "Chile",
-      "#": "79",
-      "artist_ids": [
-        "badbunny"
-      ]
-    },
-    {
-      "Pos": "5",
-      "P+": "-2",
+      "P+": "+2",
       "Artist": "Ariana Grande",
-      "Points": "2636",
-      "Apple M": "1757",
-      "Spotify": "605",
-      "iTunes": "164",
+      "Points": "2789",
+      "Apple M": "1742",
+      "Spotify": "748",
+      "iTunes": "180",
       "YouTube": "20",
-      "Shazam": "66",
-      "Deezer": "25",
+      "Shazam": "71",
+      "Deezer": "29",
       "Top Country": "Indonesia",
-      "#": "136",
+      "#": "141",
       "artist_ids": [
         "arianagrande"
       ]
     },
     {
+      "Pos": "4",
+      "P+": "-1",
+      "Artist": "Anuel AA",
+      "Points": "2491",
+      "Apple M": "798",
+      "Spotify": "1324",
+      "iTunes": "17",
+      "YouTube": "271",
+      "Shazam": "69",
+      "Deezer": "12",
+      "Top Country": "Chile",
+      "#": "29",
+      "artist_ids": [
+        "anuelaa"
+      ]
+    },
+    {
+      "Pos": "5",
+      "P+": "-1",
+      "Artist": "Bad Bunny",
+      "Points": "2298",
+      "Apple M": "1169",
+      "Spotify": "994",
+      "iTunes": "40",
+      "YouTube": "54",
+      "Shazam": "11",
+      "Deezer": "31",
+      "Top Country": "Chile",
+      "#": "72",
+      "artist_ids": [
+        "badbunny"
+      ]
+    },
+    {
       "Pos": "6",
-      "P+": "+2",
+      "P+": "+6",
+      "Artist": "Kelly Clarkson",
+      "Points": "2254",
+      "Apple M": "1070",
+      "Spotify": "896",
+      "iTunes": "115",
+      "YouTube": "14",
+      "Shazam": "53",
+      "Deezer": "106",
+      "Top Country": "United States",
+      "#": "113",
+      "artist_ids": [
+        "kellyclarkson"
+      ]
+    },
+    {
+      "Pos": "7",
+      "P+": "+1",
+      "Artist": "Olivia Rodrigo",
+      "Points": "2124",
+      "Apple M": "986",
+      "Spotify": "737",
+      "iTunes": "113",
+      "YouTube": "101",
+      "Shazam": "36",
+      "Deezer": "151",
+      "Top Country": "Indonesia",
+      "#": "132",
+      "artist_ids": [
+        "oliviarodrigo"
+      ]
+    },
+    {
+      "Pos": "8",
+      "P+": "-2",
       "Artist": "Fuerza Regida",
-      "Points": "2383",
-      "Apple M": "914",
-      "Spotify": "1112",
-      "iTunes": "66",
+      "Points": "2104",
+      "Apple M": "813",
+      "Spotify": "952",
+      "iTunes": "49",
       "YouTube": "183",
-      "Shazam": "51",
+      "Shazam": "50",
       "Deezer": "57",
       "Top Country": "Mexico",
       "#": "24",
@@ -105,305 +139,407 @@
       ]
     },
     {
-      "Pos": "7",
-      "P+": "-3",
-      "Artist": "Drake",
-      "Points": "2366",
-      "Apple M": "1885",
-      "Spotify": "365",
-      "iTunes": "79",
-      "YouTube": "26",
-      "Shazam": "4",
-      "Deezer": "6",
-      "Top Country": "United States",
-      "#": "155",
-      "artist_ids": [
-        "drake"
-      ]
-    },
-    {
-      "Pos": "8",
-      "P+": "-1",
-      "Artist": "Olivia Rodrigo",
-      "Points": "2355",
-      "Apple M": "1065",
-      "Spotify": "884",
-      "iTunes": "132",
-      "YouTube": "101",
-      "Shazam": "36",
-      "Deezer": "138",
-      "Top Country": "Indonesia",
-      "#": "130",
-      "artist_ids": [
-        "oliviarodrigo"
-      ]
-    },
-    {
       "Pos": "9",
-      "P+": "=",
-      "Artist": "KAROL G",
-      "Points": "1828",
-      "Apple M": "615",
-      "Spotify": "636",
-      "iTunes": "71",
-      "YouTube": "315",
-      "Shazam": "126",
-      "Deezer": "65",
-      "Top Country": "Colombia",
-      "#": "114",
-      "artist_ids": [
-        "karolg"
-      ]
-    },
-    {
-      "Pos": "10",
-      "P+": "=",
-      "Artist": "The Weeknd",
-      "Points": "1782",
-      "Apple M": "975",
-      "Spotify": "437",
-      "iTunes": "108",
-      "YouTube": "189",
-      "Shazam": "56",
-      "Deezer": "17",
-      "Top Country": "Indonesia",
-      "#": "149",
-      "artist_ids": [
-        "theweeknd"
-      ]
-    },
-    {
-      "Pos": "11",
       "P+": "+2",
       "Artist": "Sia",
-      "Points": "1742",
-      "Apple M": "568",
-      "Spotify": "559",
-      "iTunes": "249",
+      "Points": "2010",
+      "Apple M": "647",
+      "Spotify": "745",
+      "iTunes": "246",
       "YouTube": "69",
-      "Shazam": "106",
-      "Deezer": "191",
+      "Shazam": "119",
+      "Deezer": "183",
       "Top Country": "Germany",
-      "#": "127",
+      "#": "130",
       "artist_ids": [
         "sia"
       ]
     },
     {
-      "Pos": "12",
-      "P+": "+4",
-      "Artist": "Kelly Clarkson",
-      "Points": "1736",
-      "Apple M": "835",
-      "Spotify": "596",
-      "iTunes": "115",
-      "YouTube": "14",
-      "Shazam": "46",
-      "Deezer": "131",
-      "Top Country": "United States",
-      "#": "88",
-      "artist_ids": [
-        "kellyclarkson"
-      ]
-    },
-    {
-      "Pos": "13",
-      "P+": "+2",
+      "Pos": "10",
+      "P+": "+3",
       "Artist": "Wham!",
-      "Points": "1657",
-      "Apple M": "524",
-      "Spotify": "528",
-      "iTunes": "366",
+      "Points": "2002",
+      "Apple M": "642",
+      "Spotify": "764",
+      "iTunes": "343",
       "YouTube": "147",
-      "Shazam": "89",
-      "Deezer": "4",
-      "Top Country": "Germany",
-      "#": "108",
+      "Shazam": "101",
+      "Deezer": "5",
+      "Top Country": "Italy",
+      "#": "116",
       "artist_ids": [
         "wham"
       ]
     },
     {
-      "Pos": "14",
-      "P+": "-3",
-      "Artist": "BTS",
-      "Points": "1572",
-      "Apple M": "522",
-      "Spotify": "644",
-      "iTunes": "324",
-      "YouTube": "0",
-      "Shazam": "38",
-      "Deezer": "44",
-      "Top Country": "Singapore",
-      "#": "110",
+      "Pos": "11",
+      "P+": "-4",
+      "Artist": "Drake",
+      "Points": "1985",
+      "Apple M": "1593",
+      "Spotify": "267",
+      "iTunes": "87",
+      "YouTube": "26",
+      "Shazam": "4",
+      "Deezer": "8",
+      "Top Country": "United States",
+      "#": "152",
       "artist_ids": [
-        "bts"
+        "drake"
       ]
     },
     {
-      "Pos": "15",
-      "P+": "+4",
+      "Pos": "12",
+      "P+": "+11",
+      "Artist": "Frank Sinatra",
+      "Points": "1754",
+      "Apple M": "695",
+      "Spotify": "806",
+      "iTunes": "76",
+      "YouTube": "0",
+      "Shazam": "0",
+      "Deezer": "178",
+      "Top Country": "Canada",
+      "#": "91",
+      "artist_ids": [
+        "franksinatra"
+      ]
+    },
+    {
+      "Pos": "13",
+      "P+": "+2",
       "Artist": "Justin Bieber",
-      "Points": "1494",
-      "Apple M": "707",
-      "Spotify": "587",
-      "iTunes": "114",
+      "Points": "1693",
+      "Apple M": "777",
+      "Spotify": "675",
+      "iTunes": "111",
       "YouTube": "36",
-      "Shazam": "37",
-      "Deezer": "13",
+      "Shazam": "43",
+      "Deezer": "51",
       "Top Country": "Indonesia",
-      "#": "141",
+      "#": "143",
       "artist_ids": [
         "justinbieber"
       ]
     },
     {
+      "Pos": "14",
+      "P+": "-5",
+      "Artist": "KAROL G",
+      "Points": "1606",
+      "Apple M": "521",
+      "Spotify": "517",
+      "iTunes": "84",
+      "YouTube": "315",
+      "Shazam": "123",
+      "Deezer": "44",
+      "Top Country": "Spain",
+      "#": "108",
+      "artist_ids": [
+        "karolg"
+      ]
+    },
+    {
+      "Pos": "15",
+      "P+": "-5",
+      "Artist": "The Weeknd",
+      "Points": "1509",
+      "Apple M": "815",
+      "Spotify": "345",
+      "iTunes": "92",
+      "YouTube": "189",
+      "Shazam": "54",
+      "Deezer": "14",
+      "Top Country": "Indonesia",
+      "#": "146",
+      "artist_ids": [
+        "theweeknd"
+      ]
+    },
+    {
       "Pos": "16",
-      "P+": "-4",
+      "P+": "+11",
+      "Artist": "Dean Martin",
+      "Points": "1398",
+      "Apple M": "588",
+      "Spotify": "738",
+      "iTunes": "28",
+      "YouTube": "0",
+      "Shazam": "1",
+      "Deezer": "43",
+      "Top Country": "Germany",
+      "#": "89",
+      "artist_ids": [
+        "deanmartin"
+      ]
+    },
+    {
+      "Pos": "17",
+      "P+": "-1",
       "Artist": "Taylor Swift",
-      "Points": "1420",
-      "Apple M": "855",
-      "Spotify": "301",
-      "iTunes": "197",
+      "Points": "1366",
+      "Apple M": "775",
+      "Spotify": "293",
+      "iTunes": "220",
       "YouTube": "11",
-      "Shazam": "39",
-      "Deezer": "17",
-      "Top Country": "Philippines",
+      "Shazam": "38",
+      "Deezer": "29",
+      "Top Country": "Australia",
       "#": "127",
       "artist_ids": [
         "taylorswift"
       ]
     },
     {
-      "Pos": "17",
-      "P+": "-3",
-      "Artist": "SIENNA SPIRO",
-      "Points": "1382",
-      "Apple M": "445",
-      "Spotify": "476",
-      "iTunes": "182",
-      "YouTube": "48",
-      "Shazam": "218",
-      "Deezer": "12",
-      "Top Country": "Indonesia",
-      "#": "125",
-      "artist_ids": [
-        "siennaspiro"
-      ]
-    },
-    {
       "Pos": "18",
-      "P+": "+2",
-      "Artist": "Omar Courtz",
-      "Points": "1332",
-      "Apple M": "498",
-      "Spotify": "724",
-      "iTunes": "12",
-      "YouTube": "85",
+      "P+": "+11",
+      "Artist": "Andy Williams",
+      "Points": "1351",
+      "Apple M": "620",
+      "Spotify": "666",
+      "iTunes": "57",
+      "YouTube": "0",
       "Shazam": "8",
-      "Deezer": "5",
-      "Top Country": "Argentina",
-      "#": "24",
+      "Deezer": "0",
+      "Top Country": "Canada",
+      "#": "90",
       "artist_ids": [
-        "omarcourtz"
+        "andywilliams"
       ]
     },
     {
       "Pos": "19",
-      "P+": "-2",
-      "Artist": "Don Toliver",
-      "Points": "1274",
-      "Apple M": "854",
-      "Spotify": "384",
-      "iTunes": "15",
-      "YouTube": "0",
-      "Shazam": "19",
-      "Deezer": "2",
-      "Top Country": "United States",
-      "#": "150",
-      "artist_ids": [
-        "dontoliver"
-      ]
-    },
-    {
-      "Pos": "20",
-      "P+": "-2",
-      "Artist": "Tame Impala",
-      "Points": "1239",
-      "Apple M": "367",
-      "Spotify": "271",
-      "iTunes": "258",
-      "YouTube": "135",
-      "Shazam": "172",
-      "Deezer": "35",
-      "Top Country": "France",
-      "#": "110",
-      "artist_ids": [
-        "tameimpala"
-      ]
-    },
-    {
-      "Pos": "21",
-      "P+": "+1",
-      "Artist": "Olivia Dean",
-      "Points": "1232",
-      "Apple M": "611",
-      "Spotify": "432",
-      "iTunes": "110",
-      "YouTube": "6",
-      "Shazam": "20",
-      "Deezer": "52",
-      "Top Country": "Australia",
-      "#": "142",
-      "artist_ids": [
-        "oliviadean"
-      ]
-    },
-    {
-      "Pos": "22",
-      "P+": "+2",
+      "P+": "+3",
       "Artist": "Ed Sheeran",
-      "Points": "1218",
-      "Apple M": "366",
-      "Spotify": "463",
-      "iTunes": "255",
+      "Points": "1348",
+      "Apple M": "394",
+      "Spotify": "593",
+      "iTunes": "226",
       "YouTube": "36",
-      "Shazam": "55",
-      "Deezer": "44",
-      "Top Country": "Germany",
+      "Shazam": "59",
+      "Deezer": "41",
+      "Top Country": "Australia",
       "#": "130",
       "artist_ids": [
         "edsheeran"
       ]
     },
     {
-      "Pos": "23",
-      "P+": "+7",
-      "Artist": "Frank Sinatra",
-      "Points": "1208",
-      "Apple M": "575",
-      "Spotify": "380",
-      "iTunes": "104",
-      "YouTube": "0",
-      "Shazam": "0",
-      "Deezer": "149",
-      "Top Country": "Canada",
-      "#": "80",
+      "Pos": "20",
+      "P+": "+8",
+      "Artist": "Brenda Lee",
+      "Points": "1295",
+      "Apple M": "439",
+      "Spotify": "758",
+      "iTunes": "74",
+      "YouTube": "20",
+      "Shazam": "2",
+      "Deezer": "2",
+      "Top Country": "United States",
+      "#": "94",
       "artist_ids": [
-        "franksinatra"
+        "brendalee"
+      ]
+    },
+    {
+      "Pos": "21",
+      "P+": "-7",
+      "Artist": "BTS",
+      "Points": "1238",
+      "Apple M": "422",
+      "Spotify": "516",
+      "iTunes": "221",
+      "YouTube": "0",
+      "Shazam": "35",
+      "Deezer": "44",
+      "Top Country": "Singapore",
+      "#": "106",
+      "artist_ids": [
+        "bts"
+      ]
+    },
+    {
+      "Pos": "22",
+      "P+": "+10",
+      "Artist": "Elton John",
+      "Points": "1144",
+      "Apple M": "519",
+      "Spotify": "402",
+      "iTunes": "154",
+      "YouTube": "3",
+      "Shazam": "63",
+      "Deezer": "2",
+      "Top Country": "Australia",
+      "#": "83",
+      "artist_ids": [
+        "eltonjohn"
+      ]
+    },
+    {
+      "Pos": "23",
+      "P+": "+12",
+      "Artist": "José Feliciano",
+      "Points": "1133",
+      "Apple M": "374",
+      "Spotify": "569",
+      "iTunes": "158",
+      "YouTube": "0",
+      "Shazam": "33",
+      "Deezer": "0",
+      "Top Country": "Netherlands",
+      "#": "78",
+      "artist_ids": [
+        "josefeliciano"
       ]
     },
     {
       "Pos": "24",
-      "P+": "-3",
+      "P+": "-7",
+      "Artist": "SIENNA SPIRO",
+      "Points": "1132",
+      "Apple M": "365",
+      "Spotify": "316",
+      "iTunes": "182",
+      "YouTube": "48",
+      "Shazam": "211",
+      "Deezer": "10",
+      "Top Country": "Indonesia",
+      "#": "118",
+      "artist_ids": [
+        "siennaspiro"
+      ]
+    },
+    {
+      "Pos": "25",
+      "P+": "+8",
+      "Artist": "Bobby Helms",
+      "Points": "1131",
+      "Apple M": "500",
+      "Spotify": "481",
+      "iTunes": "112",
+      "YouTube": "17",
+      "Shazam": "21",
+      "Deezer": "0",
+      "Top Country": "United States",
+      "#": "121",
+      "artist_ids": [
+        "bobbyhelms"
+      ]
+    },
+    {
+      "Pos": "26",
+      "P+": "+10",
+      "Artist": "Bing Crosby",
+      "Points": "1130",
+      "Apple M": "562",
+      "Spotify": "428",
+      "iTunes": "59",
+      "YouTube": "0",
+      "Shazam": "5",
+      "Deezer": "75",
+      "Top Country": "Canada",
+      "#": "64",
+      "artist_ids": [
+        "bingcrosby"
+      ]
+    },
+    {
+      "Pos": "27",
+      "P+": "-6",
+      "Artist": "Olivia Dean",
+      "Points": "1063",
+      "Apple M": "531",
+      "Spotify": "309",
+      "iTunes": "124",
+      "YouTube": "6",
+      "Shazam": "19",
+      "Deezer": "73",
+      "Top Country": "New Zealand",
+      "#": "140",
+      "artist_ids": [
+        "oliviadean"
+      ]
+    },
+    {
+      "Pos": "28",
+      "P+": "-10",
+      "Artist": "Omar Courtz",
+      "Points": "1037",
+      "Apple M": "365",
+      "Spotify": "573",
+      "iTunes": "5",
+      "YouTube": "85",
+      "Shazam": "6",
+      "Deezer": "3",
+      "Top Country": "Argentina",
+      "#": "22",
+      "artist_ids": [
+        "omarcourtz"
+      ]
+    },
+    {
+      "Pos": "29",
+      "P+": "-9",
+      "Artist": "Tame Impala",
+      "Points": "1016",
+      "Apple M": "300",
+      "Spotify": "132",
+      "iTunes": "249",
+      "YouTube": "135",
+      "Shazam": "166",
+      "Deezer": "33",
+      "Top Country": "Turkey",
+      "#": "108",
+      "artist_ids": [
+        "tameimpala"
+      ]
+    },
+    {
+      "Pos": "30",
+      "P+": "-4",
+      "Artist": "MACAN",
+      "Points": "996",
+      "Apple M": "857",
+      "Spotify": "33",
+      "iTunes": "12",
+      "YouTube": "0",
+      "Shazam": "92",
+      "Deezer": "2",
+      "Top Country": "Russia",
+      "#": "40",
+      "artist_ids": [
+        "macan"
+      ]
+    },
+    {
+      "Pos": "31",
+      "P+": "-12",
+      "Artist": "Don Toliver",
+      "Points": "984",
+      "Apple M": "738",
+      "Spotify": "223",
+      "iTunes": "4",
+      "YouTube": "0",
+      "Shazam": "18",
+      "Deezer": "1",
+      "Top Country": "United States",
+      "#": "147",
+      "artist_ids": [
+        "dontoliver"
+      ]
+    },
+    {
+      "Pos": "32",
+      "P+": "-8",
       "Artist": "Justice",
-      "Points": "1165",
-      "Apple M": "442",
-      "Spotify": "186",
-      "iTunes": "284",
+      "Points": "973",
+      "Apple M": "361",
+      "Spotify": "87",
+      "iTunes": "269",
       "YouTube": "78",
-      "Shazam": "149",
-      "Deezer": "25",
+      "Shazam": "143",
+      "Deezer": "34",
       "Top Country": "France",
       "#": "113",
       "artist_ids": [
@@ -411,169 +547,67 @@
       ]
     },
     {
-      "Pos": "25",
-      "P+": "-2",
+      "Pos": "33",
+      "P+": "+6",
+      "Artist": "Darlene Love",
+      "Points": "961",
+      "Apple M": "234",
+      "Spotify": "522",
+      "iTunes": "35",
+      "YouTube": "0",
+      "Shazam": "29",
+      "Deezer": "141",
+      "Top Country": "Canada",
+      "#": "74",
+      "artist_ids": [
+        "darlenelove"
+      ]
+    },
+    {
+      "Pos": "34",
+      "P+": "-9",
       "Artist": "SZA",
-      "Points": "1099",
-      "Apple M": "458",
-      "Spotify": "238",
-      "iTunes": "235",
+      "Points": "951",
+      "Apple M": "389",
+      "Spotify": "174",
+      "iTunes": "220",
       "YouTube": "40",
-      "Shazam": "118",
-      "Deezer": "11",
+      "Shazam": "114",
+      "Deezer": "14",
       "Top Country": "United States",
-      "#": "140",
+      "#": "138",
       "artist_ids": [
         "sza"
       ]
     },
     {
-      "Pos": "26",
-      "P+": "-1",
-      "Artist": "MACAN",
-      "Points": "1071",
-      "Apple M": "942",
-      "Spotify": "15",
-      "iTunes": "18",
+      "Pos": "35",
+      "P+": "+23",
+      "Artist": "Pentatonix",
+      "Points": "933",
+      "Apple M": "369",
+      "Spotify": "480",
+      "iTunes": "49",
       "YouTube": "0",
-      "Shazam": "96",
-      "Deezer": "0",
-      "Top Country": "Russia",
-      "#": "41",
-      "artist_ids": [
-        "macan"
-      ]
-    },
-    {
-      "Pos": "27",
-      "P+": "+8",
-      "Artist": "Dean Martin",
-      "Points": "1003",
-      "Apple M": "491",
-      "Spotify": "407",
-      "iTunes": "63",
-      "YouTube": "0",
-      "Shazam": "1",
-      "Deezer": "42",
-      "Top Country": "United States",
-      "#": "69",
-      "artist_ids": [
-        "deanmartin"
-      ]
-    },
-    {
-      "Pos": "28",
-      "P+": "+3",
-      "Artist": "Brenda Lee",
-      "Points": "947",
-      "Apple M": "354",
-      "Spotify": "465",
-      "iTunes": "104",
-      "YouTube": "20",
-      "Shazam": "1",
-      "Deezer": "4",
-      "Top Country": "United States",
-      "#": "68",
-      "artist_ids": [
-        "brendalee"
-      ]
-    },
-    {
-      "Pos": "29",
-      "P+": "+12",
-      "Artist": "Andy Williams",
-      "Points": "938",
-      "Apple M": "472",
-      "Spotify": "404",
-      "iTunes": "54",
-      "YouTube": "0",
-      "Shazam": "7",
-      "Deezer": "1",
-      "Top Country": "United States",
-      "#": "74",
-      "artist_ids": [
-        "andywilliams"
-      ]
-    },
-    {
-      "Pos": "30",
-      "P+": "-3",
-      "Artist": "Tiakola",
-      "Points": "929",
-      "Apple M": "610",
-      "Spotify": "149",
-      "iTunes": "4",
-      "YouTube": "89",
-      "Shazam": "38",
-      "Deezer": "38",
-      "Top Country": "France",
-      "#": "33",
-      "artist_ids": [
-        "tiakola"
-      ]
-    },
-    {
-      "Pos": "31",
-      "P+": "-5",
-      "Artist": "ADÉLA",
-      "Points": "921",
-      "Apple M": "348",
-      "Spotify": "360",
-      "iTunes": "30",
-      "YouTube": "118",
-      "Shazam": "59",
-      "Deezer": "7",
-      "Top Country": "Australia",
-      "#": "108",
-      "artist_ids": [
-        "adela"
-      ]
-    },
-    {
-      "Pos": "32",
-      "P+": "+7",
-      "Artist": "Elton John",
-      "Points": "896",
-      "Apple M": "428",
-      "Spotify": "225",
-      "iTunes": "179",
-      "YouTube": "3",
-      "Shazam": "59",
-      "Deezer": "2",
+      "Shazam": "16",
+      "Deezer": "18",
       "Top Country": "Canada",
-      "#": "64",
+      "#": "78",
       "artist_ids": [
-        "eltonjohn"
+        "pentatonix"
       ]
     },
     {
-      "Pos": "33",
-      "P+": "+12",
-      "Artist": "Bobby Helms",
-      "Points": "882",
-      "Apple M": "389",
-      "Spotify": "295",
-      "iTunes": "157",
-      "YouTube": "17",
-      "Shazam": "18",
-      "Deezer": "5",
-      "Top Country": "United States",
-      "#": "92",
-      "artist_ids": [
-        "bobbyhelms"
-      ]
-    },
-    {
-      "Pos": "34",
-      "P+": "-6",
+      "Pos": "36",
+      "P+": "-2",
       "Artist": "BLOK3",
-      "Points": "866",
-      "Apple M": "274",
-      "Spotify": "202",
-      "iTunes": "39",
+      "Points": "861",
+      "Apple M": "267",
+      "Spotify": "191",
+      "iTunes": "50",
       "YouTube": "325",
-      "Shazam": "24",
-      "Deezer": "2",
+      "Shazam": "23",
+      "Deezer": "4",
       "Top Country": "Turkey",
       "#": "33",
       "artist_ids": [
@@ -581,764 +615,628 @@
       ]
     },
     {
-      "Pos": "35",
-      "P+": "+19",
-      "Artist": "José Feliciano",
-      "Points": "844",
-      "Apple M": "279",
-      "Spotify": "351",
-      "iTunes": "185",
-      "YouTube": "0",
-      "Shazam": "29",
-      "Deezer": "0",
-      "Top Country": "Netherlands",
-      "#": "62",
-      "artist_ids": [
-        "josefeliciano"
-      ]
-    },
-    {
-      "Pos": "36",
-      "P+": "+31",
-      "Artist": "Bing Crosby",
-      "Points": "772",
-      "Apple M": "440",
-      "Spotify": "162",
-      "iTunes": "101",
-      "YouTube": "0",
-      "Shazam": "6",
-      "Deezer": "63",
-      "Top Country": "Canada",
-      "#": "51",
-      "artist_ids": [
-        "bingcrosby"
-      ]
-    },
-    {
       "Pos": "37",
-      "P+": "+9",
-      "Artist": "Katy Perry",
-      "Points": "753",
-      "Apple M": "188",
-      "Spotify": "436",
-      "iTunes": "41",
-      "YouTube": "68",
-      "Shazam": "12",
-      "Deezer": "8",
-      "Top Country": "Indonesia",
-      "#": "108",
+      "P+": "-7",
+      "Artist": "Tiakola",
+      "Points": "833",
+      "Apple M": "568",
+      "Spotify": "101",
+      "iTunes": "6",
+      "YouTube": "89",
+      "Shazam": "36",
+      "Deezer": "33",
+      "Top Country": "France",
+      "#": "32",
       "artist_ids": [
-        "katyperry"
+        "tiakola"
       ]
     },
     {
       "Pos": "38",
-      "P+": "-6",
-      "Artist": "Ninho",
-      "Points": "735",
-      "Apple M": "481",
-      "Spotify": "178",
-      "iTunes": "3",
-      "YouTube": "66",
-      "Shazam": "3",
-      "Deezer": "5",
-      "Top Country": "France",
-      "#": "20",
+      "P+": "+17",
+      "Artist": "Shakin' Stevens",
+      "Points": "753",
+      "Apple M": "134",
+      "Spotify": "378",
+      "iTunes": "59",
+      "YouTube": "18",
+      "Shazam": "34",
+      "Deezer": "129",
+      "Top Country": "Germany",
+      "#": "67",
       "artist_ids": [
-        "ninho"
+        "shakinstevens"
       ]
     },
     {
       "Pos": "39",
-      "P+": "+22",
-      "Artist": "Darlene Love",
-      "Points": "730",
-      "Apple M": "184",
-      "Spotify": "328",
-      "iTunes": "38",
-      "YouTube": "0",
-      "Shazam": "23",
-      "Deezer": "156",
-      "Top Country": "Canada",
-      "#": "65",
+      "P+": "-8",
+      "Artist": "ADÉLA",
+      "Points": "731",
+      "Apple M": "293",
+      "Spotify": "212",
+      "iTunes": "34",
+      "YouTube": "118",
+      "Shazam": "54",
+      "Deezer": "20",
+      "Top Country": "United States",
+      "#": "108",
       "artist_ids": [
-        "darlenelove"
+        "adela"
       ]
     },
     {
       "Pos": "40",
-      "P+": "-11",
-      "Artist": "Tate McRae",
-      "Points": "724",
-      "Apple M": "267",
-      "Spotify": "276",
-      "iTunes": "25",
-      "YouTube": "92",
-      "Shazam": "47",
-      "Deezer": "17",
-      "Top Country": "Australia",
-      "#": "100",
-      "artist_ids": [
-        "tatemcrae"
-      ]
-    },
-    {
-      "Pos": "41",
-      "P+": "+8",
+      "P+": "+1",
       "Artist": "Asake",
-      "Points": "719",
-      "Apple M": "618",
-      "Spotify": "64",
-      "iTunes": "7",
+      "Points": "724",
+      "Apple M": "620",
+      "Spotify": "68",
+      "iTunes": "9",
       "YouTube": "17",
       "Shazam": "5",
-      "Deezer": "9",
+      "Deezer": "6",
       "Top Country": "Nigeria",
-      "#": "44",
+      "#": "43",
       "artist_ids": [
         "asake"
       ]
     },
     {
+      "Pos": "41",
+      "P+": "-4",
+      "Artist": "Katy Perry",
+      "Points": "708",
+      "Apple M": "227",
+      "Spotify": "370",
+      "iTunes": "28",
+      "YouTube": "68",
+      "Shazam": "13",
+      "Deezer": "1",
+      "Top Country": "Indonesia",
+      "#": "107",
+      "artist_ids": [
+        "katyperry"
+      ]
+    },
+    {
       "Pos": "42",
-      "P+": "-8",
-      "Artist": "Dua Lipa",
-      "Points": "718",
-      "Apple M": "153",
-      "Spotify": "367",
-      "iTunes": "59",
-      "YouTube": "95",
-      "Shazam": "35",
+      "P+": "+22",
+      "Artist": "Paul McCartney",
+      "Points": "705",
+      "Apple M": "213",
+      "Spotify": "293",
+      "iTunes": "27",
+      "YouTube": "0",
+      "Shazam": "20",
+      "Deezer": "153",
+      "Top Country": "Netherlands",
+      "#": "77",
+      "artist_ids": [
+        "paulmccartney"
+      ]
+    },
+    {
+      "Pos": "43",
+      "P+": "+9",
+      "Artist": "Malie Donn",
+      "Points": "687",
+      "Apple M": "596",
+      "Spotify": "0",
+      "iTunes": "8",
+      "YouTube": "76",
+      "Shazam": "1",
+      "Deezer": "7",
+      "Top Country": "Guyana",
+      "#": "22",
+      "artist_ids": [
+        "maliedonn"
+      ]
+    },
+    {
+      "Pos": "44",
+      "P+": "+34",
+      "Artist": "Elvis Presley",
+      "Points": "673",
+      "Apple M": "260",
+      "Spotify": "364",
+      "iTunes": "39",
+      "YouTube": "0",
+      "Shazam": "0",
+      "Deezer": "9",
+      "Top Country": "Canada",
+      "#": "68",
+      "artist_ids": [
+        "elvispresley"
+      ]
+    },
+    {
+      "Pos": "45",
+      "P+": "-7",
+      "Artist": "Ninho",
+      "Points": "660",
+      "Apple M": "459",
+      "Spotify": "118",
+      "iTunes": "4",
+      "YouTube": "66",
+      "Shazam": "4",
       "Deezer": "8",
+      "Top Country": "France",
+      "#": "19",
+      "artist_ids": [
+        "ninho"
+      ]
+    },
+    {
+      "Pos": "46",
+      "P+": "+19",
+      "Artist": "Sabrina Carpenter",
+      "Points": "658",
+      "Apple M": "295",
+      "Spotify": "214",
+      "iTunes": "22",
+      "YouTube": "0",
+      "Shazam": "11",
+      "Deezer": "115",
+      "Top Country": "Philippines",
+      "#": "98",
+      "artist_ids": [
+        "sabrinacarpenter"
+      ]
+    },
+    {
+      "Pos": "47",
+      "P+": "+36",
+      "Artist": "The Ronettes",
+      "Points": "653",
+      "Apple M": "294",
+      "Spotify": "324",
+      "iTunes": "30",
+      "YouTube": "0",
+      "Shazam": "5",
+      "Deezer": "0",
+      "Top Country": "United States",
+      "#": "86",
+      "artist_ids": [
+        "theronettes"
+      ]
+    },
+    {
+      "Pos": "48",
+      "P+": "+13",
+      "Artist": "John Lennon",
+      "Points": "637",
+      "Apple M": "181",
+      "Spotify": "254",
+      "iTunes": "82",
+      "YouTube": "0",
+      "Shazam": "25",
+      "Deezer": "95",
+      "Top Country": "Netherlands",
+      "#": "71",
+      "artist_ids": [
+        "johnlennon"
+      ]
+    },
+    {
+      "Pos": "49",
+      "P+": "+4",
+      "Artist": "back number",
+      "Points": "633",
+      "Apple M": "182",
+      "Spotify": "350",
+      "iTunes": "27",
+      "YouTube": "68",
+      "Shazam": "5",
+      "Deezer": "0",
+      "Top Country": "Japan",
+      "#": "4",
+      "artist_ids": [
+        "backnumber"
+      ]
+    },
+    {
+      "Pos": "50",
+      "P+": "+42",
+      "Artist": "Vince Guaraldi Trio",
+      "Points": "630",
+      "Apple M": "313",
+      "Spotify": "212",
+      "iTunes": "35",
+      "YouTube": "0",
+      "Shazam": "0",
+      "Deezer": "69",
+      "Top Country": "United States",
+      "#": "65",
+      "artist_ids": [
+        "vinceguaralditrio"
+      ]
+    },
+    {
+      "Pos": "51",
+      "P+": "-5",
+      "Artist": "Mauvais Djo",
+      "Points": "628",
+      "Apple M": "304",
+      "Spotify": "126",
+      "iTunes": "24",
+      "YouTube": "132",
+      "Shazam": "25",
+      "Deezer": "17",
+      "Top Country": "France",
+      "#": "28",
+      "artist_ids": [
+        "mauvaisdjo"
+      ]
+    },
+    {
+      "Pos": "52",
+      "P+": "-2",
+      "Artist": "Shakira",
+      "Points": "626",
+      "Apple M": "39",
+      "Spotify": "29",
+      "iTunes": "76",
+      "YouTube": "464",
+      "Shazam": "7",
+      "Deezer": "12",
+      "Top Country": "Spain",
+      "#": "86",
+      "artist_ids": [
+        "shakira"
+      ]
+    },
+    {
+      "Pos": "53",
+      "P+": "+37",
+      "Artist": "Stevie Wonder",
+      "Points": "618",
+      "Apple M": "395",
+      "Spotify": "116",
+      "iTunes": "27",
+      "YouTube": "0",
+      "Shazam": "2",
+      "Deezer": "79",
+      "Top Country": "United States",
+      "#": "78",
+      "artist_ids": [
+        "steviewonder"
+      ]
+    },
+    {
+      "Pos": "54",
+      "P+": "+8",
+      "Artist": "Chris Rea",
+      "Points": "612",
+      "Apple M": "116",
+      "Spotify": "284",
+      "iTunes": "113",
+      "YouTube": "0",
+      "Shazam": "38",
+      "Deezer": "60",
+      "Top Country": "Germany",
+      "#": "58",
+      "artist_ids": [
+        "chrisrea"
+      ]
+    },
+    {
+      "Pos": "55",
+      "P+": "+22",
+      "Artist": "The Pogues",
+      "Points": "605",
+      "Apple M": "129",
+      "Spotify": "220",
+      "iTunes": "140",
+      "YouTube": "17",
+      "Shazam": "49",
+      "Deezer": "51",
+      "Top Country": "Ireland",
+      "#": "57",
+      "artist_ids": [
+        "thepogues"
+      ]
+    },
+    {
+      "Pos": "56",
+      "P+": "-9",
+      "Artist": "Bruno Mars",
+      "Points": "604",
+      "Apple M": "187",
+      "Spotify": "260",
+      "iTunes": "127",
+      "YouTube": "9",
+      "Shazam": "19",
+      "Deezer": "2",
+      "Top Country": "Indonesia",
+      "#": "112",
+      "artist_ids": [
+        "brunomars"
+      ]
+    },
+    {
+      "Pos": "57",
+      "P+": "-15",
+      "Artist": "Dua Lipa",
+      "Points": "601",
+      "Apple M": "116",
+      "Spotify": "308",
+      "iTunes": "46",
+      "YouTube": "95",
+      "Shazam": "33",
+      "Deezer": "2",
       "Top Country": "Australia",
-      "#": "105",
+      "#": "98",
       "artist_ids": [
         "dualipa"
       ]
     },
     {
-      "Pos": "43",
-      "P+": "-5",
-      "Artist": "Feid",
-      "Points": "710",
-      "Apple M": "488",
-      "Spotify": "141",
-      "iTunes": "5",
-      "YouTube": "59",
-      "Shazam": "16",
-      "Deezer": "1",
-      "Top Country": "Colombia",
-      "#": "23",
+      "Pos": "58",
+      "P+": "+1",
+      "Artist": "Michael Jackson",
+      "Points": "595",
+      "Apple M": "172",
+      "Spotify": "182",
+      "iTunes": "152",
+      "YouTube": "57",
+      "Shazam": "4",
+      "Deezer": "29",
+      "Top Country": "Australia",
+      "#": "115",
       "artist_ids": [
-        "feid"
+        "michaeljackson"
       ]
     },
     {
-      "Pos": "44",
-      "P+": "+4",
+      "Pos": "59",
+      "P+": "-14",
       "Artist": "Rauw Alejandro",
-      "Points": "706",
-      "Apple M": "418",
-      "Spotify": "204",
+      "Points": "592",
+      "Apple M": "306",
+      "Spotify": "203",
       "iTunes": "5",
       "YouTube": "63",
-      "Shazam": "10",
-      "Deezer": "5",
-      "Top Country": "Mexico",
+      "Shazam": "12",
+      "Deezer": "3",
+      "Top Country": "Peru",
       "#": "24",
       "artist_ids": [
         "rauwalejandro"
       ]
     },
     {
-      "Pos": "45",
-      "P+": "-12",
-      "Artist": "Ashe",
-      "Points": "706",
-      "Apple M": "128",
-      "Spotify": "308",
-      "iTunes": "75",
-      "YouTube": "108",
-      "Shazam": "59",
-      "Deezer": "29",
-      "Top Country": "Philippines",
-      "#": "88",
-      "artist_ids": [
-        "ashe"
-      ]
-    },
-    {
-      "Pos": "46",
-      "P+": "-6",
-      "Artist": "Bruno Mars",
-      "Points": "693",
-      "Apple M": "192",
-      "Spotify": "365",
-      "iTunes": "104",
-      "YouTube": "9",
-      "Shazam": "19",
-      "Deezer": "4",
-      "Top Country": "Indonesia",
-      "#": "113",
-      "artist_ids": [
-        "brunomars"
-      ]
-    },
-    {
-      "Pos": "47",
-      "P+": "-4",
-      "Artist": "Mauvais Djo",
-      "Points": "691",
-      "Apple M": "319",
-      "Spotify": "191",
-      "iTunes": "8",
-      "YouTube": "132",
-      "Shazam": "25",
-      "Deezer": "17",
-      "Top Country": "France",
-      "#": "25",
-      "artist_ids": [
-        "mauvaisdjo"
-      ]
-    },
-    {
-      "Pos": "48",
-      "P+": "-12",
-      "Artist": "King Gizzard",
-      "Points": "682",
-      "Apple M": "208",
-      "Spotify": "91",
-      "iTunes": "231",
-      "YouTube": "27",
-      "Shazam": "115",
-      "Deezer": "11",
-      "Top Country": "France",
-      "#": "101",
-      "artist_ids": [
-        "kinggizzard"
-      ]
-    },
-    {
-      "Pos": "49",
-      "P+": "-12",
-      "Artist": "The Lizard Wizard",
-      "Points": "682",
-      "Apple M": "208",
-      "Spotify": "91",
-      "iTunes": "231",
-      "YouTube": "27",
-      "Shazam": "115",
-      "Deezer": "11",
-      "Top Country": "France",
-      "#": "101",
-      "artist_ids": [
-        "thelizardwizard"
-      ]
-    },
-    {
-      "Pos": "50",
+      "Pos": "60",
       "P+": "-3",
-      "Artist": "Shakira",
-      "Points": "677",
-      "Apple M": "64",
-      "Spotify": "61",
-      "iTunes": "72",
-      "YouTube": "464",
-      "Shazam": "7",
-      "Deezer": "9",
-      "Top Country": "Spain",
-      "#": "91",
-      "artist_ids": [
-        "shakira"
-      ]
-    },
-    {
-      "Pos": "51",
-      "P+": "+2",
-      "Artist": "Grand Theft Auto VI",
-      "Points": "673",
-      "Apple M": "0",
-      "Spotify": "673",
-      "iTunes": "0",
-      "YouTube": "0",
-      "Shazam": "0",
-      "Deezer": "0",
-      "Top Country": "Germany",
-      "#": "70",
-      "artist_ids": [
-        "grandtheftautovi"
-      ]
-    },
-    {
-      "Pos": "52",
-      "P+": "=",
-      "Artist": "Malie Donn",
-      "Points": "670",
-      "Apple M": "580",
-      "Spotify": "0",
-      "iTunes": "8",
-      "YouTube": "76",
-      "Shazam": "0",
-      "Deezer": "6",
-      "Top Country": "Jamaica",
-      "#": "20",
-      "artist_ids": [
-        "maliedonn"
-      ]
-    },
-    {
-      "Pos": "53",
-      "P+": "+3",
-      "Artist": "back number",
-      "Points": "648",
-      "Apple M": "180",
-      "Spotify": "370",
-      "iTunes": "24",
-      "YouTube": "68",
-      "Shazam": "5",
-      "Deezer": "1",
-      "Top Country": "Japan",
-      "#": "3",
-      "artist_ids": [
-        "backnumber"
-      ]
-    },
-    {
-      "Pos": "54",
-      "P+": "-10",
-      "Artist": "HUGEL",
-      "Points": "640",
-      "Apple M": "114",
-      "Spotify": "131",
-      "iTunes": "135",
-      "YouTube": "106",
-      "Shazam": "129",
-      "Deezer": "24",
-      "Top Country": "France",
-      "#": "88",
-      "artist_ids": [
-        "hugel"
-      ]
-    },
-    {
-      "Pos": "55",
-      "P+": "+14",
-      "Artist": "Shakin' Stevens",
-      "Points": "637",
-      "Apple M": "133",
-      "Spotify": "252",
-      "iTunes": "63",
-      "YouTube": "18",
-      "Shazam": "31",
-      "Deezer": "141",
-      "Top Country": "Germany",
-      "#": "71",
-      "artist_ids": [
-        "shakinstevens"
-      ]
-    },
-    {
-      "Pos": "56",
-      "P+": "+1",
       "Artist": "Lady Gaga",
-      "Points": "637",
-      "Apple M": "120",
-      "Spotify": "274",
-      "iTunes": "86",
+      "Points": "583",
+      "Apple M": "100",
+      "Spotify": "235",
+      "iTunes": "96",
       "YouTube": "140",
-      "Shazam": "9",
-      "Deezer": "9",
-      "Top Country": "Brazil",
-      "#": "108",
+      "Shazam": "10",
+      "Deezer": "1",
+      "Top Country": "Australia",
+      "#": "102",
       "artist_ids": [
         "ladygaga"
       ]
     },
     {
-      "Pos": "57",
+      "Pos": "61",
+      "P+": "-13",
+      "Artist": "King Gizzard",
+      "Points": "582",
+      "Apple M": "174",
+      "Spotify": "42",
+      "iTunes": "214",
+      "YouTube": "27",
+      "Shazam": "111",
+      "Deezer": "14",
+      "Top Country": "France",
+      "#": "100",
+      "artist_ids": [
+        "kinggizzard"
+      ]
+    },
+    {
+      "Pos": "62",
+      "P+": "-13",
+      "Artist": "The Lizard Wizard",
+      "Points": "582",
+      "Apple M": "174",
+      "Spotify": "42",
+      "iTunes": "214",
+      "YouTube": "27",
+      "Shazam": "111",
+      "Deezer": "14",
+      "Top Country": "France",
+      "#": "100",
+      "artist_ids": [
+        "thelizardwizard"
+      ]
+    },
+    {
+      "Pos": "63",
+      "P+": "+92",
+      "Artist": "Luis Miguel",
+      "Points": "576",
+      "Apple M": "246",
+      "Spotify": "150",
+      "iTunes": "36",
+      "YouTube": "0",
+      "Shazam": "0",
+      "Deezer": "143",
+      "Top Country": "Mexico",
+      "#": "19",
+      "artist_ids": [
+        "luismiguel"
+      ]
+    },
+    {
+      "Pos": "64",
+      "P+": "-20",
+      "Artist": "Ashe",
+      "Points": "575",
+      "Apple M": "106",
+      "Spotify": "181",
+      "iTunes": "98",
+      "YouTube": "108",
+      "Shazam": "56",
+      "Deezer": "26",
+      "Top Country": "Philippines",
+      "#": "84",
+      "artist_ids": [
+        "ashe"
+      ]
+    },
+    {
+      "Pos": "65",
+      "P+": "+23",
+      "Artist": "Nat \"King\" Cole",
+      "Points": "570",
+      "Apple M": "525",
+      "Spotify": "0",
+      "iTunes": "40",
+      "YouTube": "0",
+      "Shazam": "5",
+      "Deezer": "0",
+      "Top Country": "United States",
+      "#": "76",
+      "artist_ids": [
+        "natkingcole"
+      ]
+    },
+    {
+      "Pos": "66",
+      "P+": "-26",
+      "Artist": "Tate McRae",
+      "Points": "569",
+      "Apple M": "224",
+      "Spotify": "149",
+      "iTunes": "45",
+      "YouTube": "92",
+      "Shazam": "42",
+      "Deezer": "18",
+      "Top Country": "Australia",
+      "#": "94",
+      "artist_ids": [
+        "tatemcrae"
+      ]
+    },
+    {
+      "Pos": "67",
+      "P+": "-13",
+      "Artist": "HUGEL",
+      "Points": "557",
+      "Apple M": "91",
+      "Spotify": "65",
+      "iTunes": "143",
+      "YouTube": "106",
+      "Shazam": "126",
+      "Deezer": "26",
+      "Top Country": "France",
+      "#": "85",
+      "artist_ids": [
+        "hugel"
+      ]
+    },
+    {
+      "Pos": "68",
+      "P+": "+41",
+      "Artist": "Boney M.",
+      "Points": "549",
+      "Apple M": "319",
+      "Spotify": "67",
+      "iTunes": "60",
+      "YouTube": "0",
+      "Shazam": "17",
+      "Deezer": "86",
+      "Top Country": "South Africa",
+      "#": "82",
+      "artist_ids": [
+        "boneym"
+      ]
+    },
+    {
+      "Pos": "69",
+      "P+": "+44",
+      "Artist": "Nat King Cole",
+      "Points": "547",
+      "Apple M": "0",
+      "Spotify": "478",
+      "iTunes": "0",
+      "YouTube": "0",
+      "Shazam": "0",
+      "Deezer": "69",
+      "Top Country": "United States",
+      "#": "62",
+      "artist_ids": [
+        "natkingcole_"
+      ]
+    },
+    {
+      "Pos": "70",
+      "P+": "+29",
+      "Artist": "John Williams",
+      "Points": "528",
+      "Apple M": "154",
+      "Spotify": "245",
+      "iTunes": "114",
+      "YouTube": "0",
+      "Shazam": "16",
+      "Deezer": "0",
+      "Top Country": "United States",
+      "#": "63",
+      "artist_ids": [
+        "johnwilliams"
+      ]
+    },
+    {
+      "Pos": "71",
       "P+": "-15",
       "Artist": "Rihanna",
-      "Points": "637",
-      "Apple M": "193",
-      "Spotify": "339",
-      "iTunes": "65",
+      "Points": "519",
+      "Apple M": "139",
+      "Spotify": "252",
+      "iTunes": "88",
       "YouTube": "20",
-      "Shazam": "15",
-      "Deezer": "5",
-      "Top Country": "Germany",
-      "#": "138",
+      "Shazam": "18",
+      "Deezer": "3",
+      "Top Country": "Netherlands",
+      "#": "126",
       "artist_ids": [
         "rihanna"
       ]
     },
     {
-      "Pos": "58",
-      "P+": "+22",
-      "Artist": "Pentatonix",
-      "Points": "627",
-      "Apple M": "282",
-      "Spotify": "246",
-      "iTunes": "69",
-      "YouTube": "0",
-      "Shazam": "11",
-      "Deezer": "19",
-      "Top Country": "Canada",
-      "#": "67",
-      "artist_ids": [
-        "pentatonix"
-      ]
-    },
-    {
-      "Pos": "59",
+      "Pos": "72",
       "P+": "-9",
-      "Artist": "Michael Jackson",
-      "Points": "624",
-      "Apple M": "181",
-      "Spotify": "230",
-      "iTunes": "135",
-      "YouTube": "57",
-      "Shazam": "3",
-      "Deezer": "19",
-      "Top Country": "Australia",
-      "#": "117",
-      "artist_ids": [
-        "michaeljackson"
-      ]
-    },
-    {
-      "Pos": "60",
-      "P+": "+2",
-      "Artist": "Romeo Santos",
-      "Points": "593",
-      "Apple M": "149",
-      "Spotify": "322",
-      "iTunes": "19",
-      "YouTube": "95",
-      "Shazam": "8",
-      "Deezer": "1",
-      "Top Country": "Chile",
-      "#": "30",
-      "artist_ids": [
-        "romeosantos"
-      ]
-    },
-    {
-      "Pos": "61",
-      "P+": "+17",
-      "Artist": "Chris Rea",
-      "Points": "578",
-      "Apple M": "114",
-      "Spotify": "212",
-      "iTunes": "154",
-      "YouTube": "0",
-      "Shazam": "36",
-      "Deezer": "63",
-      "Top Country": "Germany",
-      "#": "55",
-      "artist_ids": [
-        "chrisrea"
-      ]
-    },
-    {
-      "Pos": "62",
-      "P+": "+29",
-      "Artist": "John Lennon",
-      "Points": "574",
-      "Apple M": "155",
-      "Spotify": "177",
-      "iTunes": "107",
-      "YouTube": "0",
-      "Shazam": "23",
-      "Deezer": "111",
-      "Top Country": "Germany",
-      "#": "67",
-      "artist_ids": [
-        "johnlennon"
-      ]
-    },
-    {
-      "Pos": "63",
-      "P+": "-12",
       "Artist": "Lana Del Rey",
-      "Points": "568",
-      "Apple M": "283",
-      "Spotify": "182",
-      "iTunes": "54",
+      "Points": "515",
+      "Apple M": "250",
+      "Spotify": "148",
+      "iTunes": "65",
       "YouTube": "27",
-      "Shazam": "17",
-      "Deezer": "5",
-      "Top Country": "Germany",
-      "#": "116",
+      "Shazam": "16",
+      "Deezer": "7",
+      "Top Country": "Ireland",
+      "#": "109",
       "artist_ids": [
         "lanadelrey"
       ]
     },
     {
-      "Pos": "64",
-      "P+": "+25",
-      "Artist": "Paul McCartney",
-      "Points": "562",
-      "Apple M": "175",
-      "Spotify": "174",
-      "iTunes": "39",
-      "YouTube": "0",
-      "Shazam": "16",
-      "Deezer": "158",
-      "Top Country": "Netherlands",
-      "#": "73",
-      "artist_ids": [
-        "paulmccartney"
-      ]
-    },
-    {
-      "Pos": "65",
-      "P+": "+14",
-      "Artist": "Sabrina Carpenter",
-      "Points": "557",
-      "Apple M": "281",
-      "Spotify": "126",
-      "iTunes": "21",
-      "YouTube": "0",
-      "Shazam": "8",
-      "Deezer": "121",
-      "Top Country": "Australia",
-      "#": "96",
-      "artist_ids": [
-        "sabrinacarpenter"
-      ]
-    },
-    {
-      "Pos": "66",
-      "P+": "-1",
-      "Artist": "Judeline",
-      "Points": "553",
-      "Apple M": "236",
-      "Spotify": "131",
-      "iTunes": "53",
-      "YouTube": "11",
-      "Shazam": "122",
-      "Deezer": "1",
-      "Top Country": "Spain",
-      "#": "111",
-      "artist_ids": [
-        "judeline"
-      ]
-    },
-    {
-      "Pos": "67",
-      "P+": "-8",
-      "Artist": "Ella Langley",
-      "Points": "551",
-      "Apple M": "98",
-      "Spotify": "198",
-      "iTunes": "128",
-      "YouTube": "77",
-      "Shazam": "27",
-      "Deezer": "22",
-      "Top Country": "United States",
-      "#": "54",
-      "artist_ids": [
-        "ellalangley"
-      ]
-    },
-    {
-      "Pos": "68",
-      "P+": "-13",
-      "Artist": "LINKIN PARK",
-      "Points": "549",
-      "Apple M": "184",
-      "Spotify": "257",
-      "iTunes": "61",
-      "YouTube": "36",
-      "Shazam": "3",
-      "Deezer": "8",
-      "Top Country": "Germany",
-      "#": "90",
-      "artist_ids": [
-        "linkinpark"
-      ]
-    },
-    {
-      "Pos": "69",
-      "P+": "-3",
-      "Artist": "rusowsky",
-      "Points": "547",
-      "Apple M": "234",
-      "Spotify": "143",
-      "iTunes": "48",
-      "YouTube": "1",
-      "Shazam": "120",
-      "Deezer": "0",
-      "Top Country": "Spain",
-      "#": "111",
-      "artist_ids": [
-        "rusowsky"
-      ]
-    },
-    {
-      "Pos": "70",
-      "P+": "-6",
-      "Artist": "Quevedo",
-      "Points": "540",
-      "Apple M": "155",
-      "Spotify": "315",
-      "iTunes": "7",
-      "YouTube": "40",
-      "Shazam": "14",
-      "Deezer": "9",
-      "Top Country": "Spain",
-      "#": "20",
-      "artist_ids": [
-        "quevedo"
-      ]
-    },
-    {
-      "Pos": "71",
-      "P+": "-11",
-      "Artist": "Jamie Miller",
-      "Points": "536",
-      "Apple M": "79",
-      "Spotify": "146",
-      "iTunes": "159",
-      "YouTube": "72",
-      "Shazam": "76",
-      "Deezer": "4",
-      "Top Country": "United Kingdom",
-      "#": "64",
-      "artist_ids": [
-        "jamiemiller"
-      ]
-    },
-    {
-      "Pos": "72",
-      "P+": "-14",
-      "Artist": "Harry Styles",
-      "Points": "535",
-      "Apple M": "225",
-      "Spotify": "180",
-      "iTunes": "60",
-      "YouTube": "10",
-      "Shazam": "53",
-      "Deezer": "7",
-      "Top Country": "Australia",
-      "#": "95",
-      "artist_ids": [
-        "harrystyles"
-      ]
-    },
-    {
       "Pos": "73",
-      "P+": "-2",
-      "Artist": "Myke Towers",
-      "Points": "530",
-      "Apple M": "207",
-      "Spotify": "227",
-      "iTunes": "1",
-      "YouTube": "72",
-      "Shazam": "20",
-      "Deezer": "3",
-      "Top Country": "Spain",
-      "#": "20",
-      "artist_ids": [
-        "myketowers"
-      ]
-    },
-    {
-      "Pos": "74",
-      "P+": "=",
-      "Artist": "Neton Vega",
-      "Points": "526",
-      "Apple M": "167",
-      "Spotify": "252",
-      "iTunes": "17",
-      "YouTube": "58",
-      "Shazam": "20",
-      "Deezer": "12",
-      "Top Country": "Mexico",
-      "#": "17",
-      "artist_ids": [
-        "netonvega"
-      ]
-    },
-    {
-      "Pos": "75",
-      "P+": "-12",
-      "Artist": "sombr",
-      "Points": "523",
-      "Apple M": "54",
-      "Spotify": "373",
-      "iTunes": "40",
-      "YouTube": "17",
-      "Shazam": "36",
-      "Deezer": "3",
-      "Top Country": "Australia",
-      "#": "69",
-      "artist_ids": [
-        "sombr"
-      ]
-    },
-    {
-      "Pos": "76",
-      "P+": "-6",
-      "Artist": "Miyagi",
-      "Points": "520",
-      "Apple M": "367",
-      "Spotify": "62",
-      "iTunes": "29",
-      "YouTube": "43",
-      "Shazam": "19",
-      "Deezer": "1",
-      "Top Country": "Russia",
-      "#": "41",
-      "artist_ids": [
-        "miyagi"
-      ]
-    },
-    {
-      "Pos": "77",
-      "P+": "+11",
-      "Artist": "The Pogues",
-      "Points": "510",
-      "Apple M": "118",
-      "Spotify": "144",
-      "iTunes": "132",
-      "YouTube": "17",
-      "Shazam": "46",
-      "Deezer": "53",
-      "Top Country": "United Kingdom",
-      "#": "50",
-      "artist_ids": [
-        "thepogues"
-      ]
-    },
-    {
-      "Pos": "78",
-      "P+": "+32",
-      "Artist": "Elvis Presley",
-      "Points": "499",
-      "Apple M": "230",
-      "Spotify": "195",
-      "iTunes": "68",
-      "YouTube": "0",
-      "Shazam": "1",
-      "Deezer": "5",
-      "Top Country": "Canada",
-      "#": "56",
-      "artist_ids": [
-        "elvispresley"
-      ]
-    },
-    {
-      "Pos": "79",
-      "P+": "-6",
+      "P+": "+6",
       "Artist": "Masicka",
-      "Points": "494",
-      "Apple M": "467",
+      "Points": "502",
+      "Apple M": "465",
       "Spotify": "0",
-      "iTunes": "8",
+      "iTunes": "12",
       "YouTube": "15",
       "Shazam": "1",
-      "Deezer": "3",
+      "Deezer": "8",
       "Top Country": "Jamaica",
       "#": "28",
       "artist_ids": [
@@ -1346,100 +1244,202 @@
       ]
     },
     {
-      "Pos": "80",
-      "P+": "-3",
-      "Artist": "Alleh",
-      "Points": "488",
-      "Apple M": "235",
-      "Spotify": "220",
-      "iTunes": "1",
-      "YouTube": "0",
-      "Shazam": "13",
-      "Deezer": "19",
-      "Top Country": "Venezuela",
-      "#": "24",
+      "Pos": "74",
+      "P+": "-8",
+      "Artist": "Judeline",
+      "Points": "501",
+      "Apple M": "207",
+      "Spotify": "99",
+      "iTunes": "64",
+      "YouTube": "11",
+      "Shazam": "118",
+      "Deezer": "1",
+      "Top Country": "Spain",
+      "#": "104",
       "artist_ids": [
-        "alleh"
+        "judeline"
+      ]
+    },
+    {
+      "Pos": "75",
+      "P+": "-15",
+      "Artist": "Romeo Santos",
+      "Points": "492",
+      "Apple M": "127",
+      "Spotify": "248",
+      "iTunes": "14",
+      "YouTube": "95",
+      "Shazam": "6",
+      "Deezer": "2",
+      "Top Country": "Dominican Republic",
+      "#": "27",
+      "artist_ids": [
+        "romeosantos"
+      ]
+    },
+    {
+      "Pos": "76",
+      "P+": "-7",
+      "Artist": "rusowsky",
+      "Points": "490",
+      "Apple M": "204",
+      "Spotify": "106",
+      "iTunes": "62",
+      "YouTube": "1",
+      "Shazam": "116",
+      "Deezer": "0",
+      "Top Country": "Spain",
+      "#": "104",
+      "artist_ids": [
+        "rusowsky"
+      ]
+    },
+    {
+      "Pos": "77",
+      "P+": "+14",
+      "Artist": "Band Aid",
+      "Points": "481",
+      "Apple M": "140",
+      "Spotify": "167",
+      "iTunes": "65",
+      "YouTube": "8",
+      "Shazam": "31",
+      "Deezer": "69",
+      "Top Country": "Germany",
+      "#": "66",
+      "artist_ids": [
+        "bandaid"
+      ]
+    },
+    {
+      "Pos": "78",
+      "P+": "-27",
+      "Artist": "Grand Theft Auto VI",
+      "Points": "472",
+      "Apple M": "0",
+      "Spotify": "472",
+      "iTunes": "0",
+      "YouTube": "0",
+      "Shazam": "0",
+      "Deezer": "0",
+      "Top Country": "Mexico",
+      "#": "68",
+      "artist_ids": [
+        "grandtheftautovi"
+      ]
+    },
+    {
+      "Pos": "79",
+      "P+": "+18",
+      "Artist": "Coldplay",
+      "Points": "471",
+      "Apple M": "95",
+      "Spotify": "120",
+      "iTunes": "141",
+      "YouTube": "0",
+      "Shazam": "25",
+      "Deezer": "90",
+      "Top Country": "Netherlands",
+      "#": "115",
+      "artist_ids": [
+        "coldplay"
+      ]
+    },
+    {
+      "Pos": "80",
+      "P+": "-4",
+      "Artist": "Neton Vega",
+      "Points": "468",
+      "Apple M": "154",
+      "Spotify": "216",
+      "iTunes": "14",
+      "YouTube": "58",
+      "Shazam": "19",
+      "Deezer": "7",
+      "Top Country": "Mexico",
+      "#": "16",
+      "artist_ids": [
+        "netonvega"
       ]
     },
     {
       "Pos": "81",
-      "P+": "-9",
-      "Artist": "Imael Angel",
-      "Points": "484",
-      "Apple M": "70",
-      "Spotify": "24",
-      "iTunes": "184",
-      "YouTube": "33",
-      "Shazam": "172",
-      "Deezer": "1",
-      "Top Country": "Italy",
-      "#": "84",
+      "P+": "-6",
+      "Artist": "Miyagi",
+      "Points": "463",
+      "Apple M": "338",
+      "Spotify": "45",
+      "iTunes": "19",
+      "YouTube": "43",
+      "Shazam": "19",
+      "Deezer": "0",
+      "Top Country": "Russia",
+      "#": "36",
       "artist_ids": [
-        "imaelangel"
+        "miyagi"
       ]
     },
     {
       "Pos": "82",
-      "P+": "-7",
-      "Artist": "Arctic Monkeys",
-      "Points": "484",
-      "Apple M": "148",
-      "Spotify": "313",
-      "iTunes": "11",
-      "YouTube": "0",
-      "Shazam": "9",
-      "Deezer": "3",
-      "Top Country": "Kazakhstan",
-      "#": "92",
+      "P+": "+26",
+      "Artist": "Eagles",
+      "Points": "460",
+      "Apple M": "179",
+      "Spotify": "167",
+      "iTunes": "23",
+      "YouTube": "45",
+      "Shazam": "13",
+      "Deezer": "33",
+      "Top Country": "United States",
+      "#": "70",
       "artist_ids": [
-        "arcticmonkeys"
+        "eagles"
       ]
     },
     {
       "Pos": "83",
-      "P+": "+16",
-      "Artist": "The Ronettes",
-      "Points": "472",
-      "Apple M": "235",
-      "Spotify": "202",
-      "iTunes": "30",
-      "YouTube": "0",
-      "Shazam": "5",
-      "Deezer": "0",
+      "P+": "-16",
+      "Artist": "Ella Langley",
+      "Points": "459",
+      "Apple M": "88",
+      "Spotify": "123",
+      "iTunes": "128",
+      "YouTube": "77",
+      "Shazam": "26",
+      "Deezer": "16",
       "Top Country": "United States",
-      "#": "62",
+      "#": "51",
       "artist_ids": [
-        "theronettes"
+        "ellalangley"
       ]
     },
     {
       "Pos": "84",
-      "P+": "-16",
-      "Artist": "Noah Kahan",
-      "Points": "470",
-      "Apple M": "166",
-      "Spotify": "282",
-      "iTunes": "16",
-      "YouTube": "1",
-      "Shazam": "5",
-      "Deezer": "0",
-      "Top Country": "Canada",
-      "#": "48",
+      "P+": "-13",
+      "Artist": "Jamie Miller",
+      "Points": "457",
+      "Apple M": "64",
+      "Spotify": "67",
+      "iTunes": "178",
+      "YouTube": "72",
+      "Shazam": "74",
+      "Deezer": "3",
+      "Top Country": "United Kingdom",
+      "#": "64",
       "artist_ids": [
-        "noahkahan"
+        "jamiemiller"
       ]
     },
     {
       "Pos": "85",
-      "P+": "-1",
+      "P+": "=",
       "Artist": "Sai Abhyankkar",
-      "Points": "465",
-      "Apple M": "160",
-      "Spotify": "195",
-      "iTunes": "40",
+      "Points": "453",
+      "Apple M": "148",
+      "Spotify": "203",
+      "iTunes": "32",
       "YouTube": "50",
-      "Shazam": "20",
+      "Shazam": "19",
       "Deezer": "0",
       "Top Country": "India",
       "#": "10",
@@ -1449,114 +1449,46 @@
     },
     {
       "Pos": "86",
-      "P+": "-10",
-      "Artist": "Sfera Ebbasta",
-      "Points": "460",
-      "Apple M": "151",
-      "Spotify": "275",
-      "iTunes": "4",
-      "YouTube": "27",
-      "Shazam": "3",
-      "Deezer": "0",
-      "Top Country": "Italy",
-      "#": "4",
+      "P+": "-4",
+      "Artist": "Imael Angel",
+      "Points": "452",
+      "Apple M": "59",
+      "Spotify": "6",
+      "iTunes": "183",
+      "YouTube": "33",
+      "Shazam": "171",
+      "Deezer": "1",
+      "Top Country": "France",
+      "#": "84",
       "artist_ids": [
-        "sferaebbasta"
+        "imaelangel"
       ]
     },
     {
       "Pos": "87",
-      "P+": "-2",
-      "Artist": "Grupo Frontera",
-      "Points": "460",
-      "Apple M": "91",
-      "Spotify": "209",
-      "iTunes": "18",
-      "YouTube": "126",
-      "Shazam": "8",
-      "Deezer": "7",
-      "Top Country": "Mexico",
-      "#": "23",
+      "P+": "+43",
+      "Artist": "Perry Como",
+      "Points": "450",
+      "Apple M": "195",
+      "Spotify": "252",
+      "iTunes": "2",
+      "YouTube": "0",
+      "Shazam": "0",
+      "Deezer": "0",
+      "Top Country": "United States",
+      "#": "50",
       "artist_ids": [
-        "grupofrontera"
+        "perrycomo"
       ]
     },
     {
       "Pos": "88",
-      "P+": "-7",
-      "Artist": "Icegergert",
-      "Points": "457",
-      "Apple M": "251",
-      "Spotify": "64",
-      "iTunes": "9",
-      "YouTube": "0",
-      "Shazam": "127",
-      "Deezer": "6",
-      "Top Country": "Russia",
-      "#": "74",
-      "artist_ids": [
-        "icegergert"
-      ]
-    },
-    {
-      "Pos": "89",
-      "P+": "+37",
-      "Artist": "Nat \"King\" Cole",
-      "Points": "456",
-      "Apple M": "409",
-      "Spotify": "0",
-      "iTunes": "43",
-      "YouTube": "0",
-      "Shazam": "4",
-      "Deezer": "0",
-      "Top Country": "United States",
-      "#": "64",
-      "artist_ids": [
-        "natkingcole"
-      ]
-    },
-    {
-      "Pos": "90",
-      "P+": "+23",
-      "Artist": "Band Aid",
-      "Points": "453",
-      "Apple M": "127",
-      "Spotify": "133",
-      "iTunes": "86",
-      "YouTube": "8",
-      "Shazam": "28",
-      "Deezer": "71",
-      "Top Country": "Germany",
-      "#": "58",
-      "artist_ids": [
-        "bandaid"
-      ]
-    },
-    {
-      "Pos": "91",
-      "P+": "+49",
-      "Artist": "Stevie Wonder",
-      "Points": "452",
-      "Apple M": "315",
-      "Spotify": "37",
-      "iTunes": "30",
-      "YouTube": "0",
-      "Shazam": "1",
-      "Deezer": "70",
-      "Top Country": "United States",
-      "#": "66",
-      "artist_ids": [
-        "steviewonder"
-      ]
-    },
-    {
-      "Pos": "92",
-      "P+": "-6",
+      "P+": "+5",
       "Artist": "Mrs. GREEN APPLE",
-      "Points": "446",
-      "Apple M": "132",
-      "Spotify": "233",
-      "iTunes": "23",
+      "Points": "442",
+      "Apple M": "144",
+      "Spotify": "211",
+      "iTunes": "30",
       "YouTube": "57",
       "Shazam": "1",
       "Deezer": "0",
@@ -1567,113 +1499,181 @@
       ]
     },
     {
-      "Pos": "93",
-      "P+": "+50",
-      "Artist": "Vince Guaraldi Trio",
-      "Points": "444",
-      "Apple M": "249",
-      "Spotify": "106",
-      "iTunes": "29",
-      "YouTube": "0",
-      "Shazam": "0",
-      "Deezer": "60",
-      "Top Country": "United States",
-      "#": "53",
+      "Pos": "89",
+      "P+": "-46",
+      "Artist": "Feid",
+      "Points": "442",
+      "Apple M": "273",
+      "Spotify": "91",
+      "iTunes": "6",
+      "YouTube": "59",
+      "Shazam": "11",
+      "Deezer": "2",
+      "Top Country": "Colombia",
+      "#": "22",
       "artist_ids": [
-        "vinceguaralditrio"
+        "feid"
+      ]
+    },
+    {
+      "Pos": "90",
+      "P+": "-22",
+      "Artist": "LINKIN PARK",
+      "Points": "442",
+      "Apple M": "144",
+      "Spotify": "186",
+      "iTunes": "61",
+      "YouTube": "36",
+      "Shazam": "3",
+      "Deezer": "13",
+      "Top Country": "Germany",
+      "#": "80",
+      "artist_ids": [
+        "linkinpark"
+      ]
+    },
+    {
+      "Pos": "91",
+      "P+": "-21",
+      "Artist": "Quevedo",
+      "Points": "436",
+      "Apple M": "136",
+      "Spotify": "234",
+      "iTunes": "7",
+      "YouTube": "40",
+      "Shazam": "14",
+      "Deezer": "5",
+      "Top Country": "Spain",
+      "#": "20",
+      "artist_ids": [
+        "quevedo"
+      ]
+    },
+    {
+      "Pos": "92",
+      "P+": "+19",
+      "Artist": "Jackson 5",
+      "Points": "432",
+      "Apple M": "287",
+      "Spotify": "0",
+      "iTunes": "14",
+      "YouTube": "0",
+      "Shazam": "5",
+      "Deezer": "126",
+      "Top Country": "United Kingdom",
+      "#": "86",
+      "artist_ids": [
+        "jackson5"
+      ]
+    },
+    {
+      "Pos": "93",
+      "P+": "-6",
+      "Artist": "Grupo Frontera",
+      "Points": "427",
+      "Apple M": "84",
+      "Spotify": "189",
+      "iTunes": "13",
+      "YouTube": "126",
+      "Shazam": "8",
+      "Deezer": "5",
+      "Top Country": "Mexico",
+      "#": "22",
+      "artist_ids": [
+        "grupofrontera"
       ]
     },
     {
       "Pos": "94",
-      "P+": "-2",
-      "Artist": "Kabza De Small",
-      "Points": "443",
-      "Apple M": "373",
-      "Spotify": "29",
-      "iTunes": "24",
-      "YouTube": "1",
-      "Shazam": "13",
-      "Deezer": "3",
-      "Top Country": "South Africa",
-      "#": "18",
+      "P+": "+79",
+      "Artist": "Gwen Stefani",
+      "Points": "426",
+      "Apple M": "152",
+      "Spotify": "211",
+      "iTunes": "11",
+      "YouTube": "0",
+      "Shazam": "12",
+      "Deezer": "40",
+      "Top Country": "Germany",
+      "#": "54",
       "artist_ids": [
-        "kabzadesmall"
+        "gwenstefani"
       ]
     },
     {
       "Pos": "95",
-      "P+": "-8",
-      "Artist": "Peso Pluma",
-      "Points": "439",
-      "Apple M": "251",
-      "Spotify": "145",
-      "iTunes": "14",
-      "YouTube": "20",
-      "Shazam": "6",
-      "Deezer": "4",
-      "Top Country": "Mexico",
-      "#": "21",
+      "P+": "-22",
+      "Artist": "Myke Towers",
+      "Points": "424",
+      "Apple M": "137",
+      "Spotify": "187",
+      "iTunes": "10",
+      "YouTube": "72",
+      "Shazam": "18",
+      "Deezer": "1",
+      "Top Country": "Spain",
+      "#": "19",
       "artist_ids": [
-        "pesopluma"
+        "myketowers"
       ]
     },
     {
       "Pos": "96",
-      "P+": "-6",
-      "Artist": "Ozuna",
-      "Points": "429",
-      "Apple M": "192",
-      "Spotify": "182",
-      "iTunes": "8",
-      "YouTube": "34",
-      "Shazam": "12",
-      "Deezer": "2",
-      "Top Country": "Argentina",
-      "#": "31",
+      "P+": "+85",
+      "Artist": "Gene Autry",
+      "Points": "424",
+      "Apple M": "251",
+      "Spotify": "170",
+      "iTunes": "2",
+      "YouTube": "0",
+      "Shazam": "0",
+      "Deezer": "0",
+      "Top Country": "United States",
+      "#": "59",
       "artist_ids": [
-        "ozuna"
+        "geneautry"
       ]
     },
     {
       "Pos": "97",
-      "P+": "+8",
-      "Artist": "Coldplay",
-      "Points": "422",
-      "Apple M": "85",
-      "Spotify": "77",
-      "iTunes": "146",
+      "P+": "-8",
+      "Artist": "Icegergert",
+      "Points": "421",
+      "Apple M": "235",
+      "Spotify": "40",
+      "iTunes": "8",
       "YouTube": "0",
-      "Shazam": "23",
-      "Deezer": "91",
-      "Top Country": "Netherlands",
-      "#": "117",
+      "Shazam": "130",
+      "Deezer": "7",
+      "Top Country": "Russia",
+      "#": "77",
       "artist_ids": [
-        "coldplay"
+        "icegergert"
       ]
     },
     {
       "Pos": "98",
-      "P+": "+65",
-      "Artist": "John Williams",
-      "Points": "415",
-      "Apple M": "136",
-      "Spotify": "142",
-      "iTunes": "127",
-      "YouTube": "0",
-      "Shazam": "10",
-      "Deezer": "0",
-      "Top Country": "United States",
-      "#": "58",
+      "P+": "+3",
+      "Artist": "ILLIT",
+      "Points": "421",
+      "Apple M": "116",
+      "Spotify": "70",
+      "iTunes": "46",
+      "YouTube": "174",
+      "Shazam": "11",
+      "Deezer": "4",
+      "Top Country": "Japan",
+      "#": "52",
       "artist_ids": [
-        "johnwilliams"
+        "illit"
       ]
     },
     {
       "Pos": "99",
-      "P+": "-2",
+      "P+": "+1",
       "Artist": "周杰伦",
-      "Points": "412",
-      "Apple M": "412",
+      "Points": "420",
+      "Apple M": "420",
       "Spotify": "0",
       "iTunes": "0",
       "YouTube": "0",
@@ -1687,216 +1687,267 @@
     },
     {
       "Pos": "100",
-      "P+": "-7",
-      "Artist": "ILLIT",
-      "Points": "412",
-      "Apple M": "113",
-      "Spotify": "74",
-      "iTunes": "38",
-      "YouTube": "174",
-      "Shazam": "11",
+      "P+": "-6",
+      "Artist": "Kabza De Small",
+      "Points": "420",
+      "Apple M": "333",
+      "Spotify": "27",
+      "iTunes": "45",
+      "YouTube": "1",
+      "Shazam": "13",
       "Deezer": "0",
-      "Top Country": "Japan",
-      "#": "44",
+      "Top Country": "South Africa",
+      "#": "17",
       "artist_ids": [
-        "illit"
+        "kabzadesmall"
       ]
     },
     {
       "Pos": "101",
-      "P+": "-5",
-      "Artist": "Alex Warren",
-      "Points": "411",
-      "Apple M": "48",
-      "Spotify": "227",
-      "iTunes": "68",
-      "YouTube": "56",
-      "Shazam": "10",
-      "Deezer": "2",
-      "Top Country": "Australia",
-      "#": "70",
+      "P+": "-20",
+      "Artist": "Arctic Monkeys",
+      "Points": "416",
+      "Apple M": "128",
+      "Spotify": "252",
+      "iTunes": "22",
+      "YouTube": "0",
+      "Shazam": "11",
+      "Deezer": "4",
+      "Top Country": "Kazakhstan",
+      "#": "92",
       "artist_ids": [
-        "alexwarren"
+        "arcticmonkeys"
       ]
     },
     {
       "Pos": "102",
-      "P+": "-20",
+      "P+": "+50",
+      "Artist": "John Legend",
+      "Points": "414",
+      "Apple M": "238",
+      "Spotify": "108",
+      "iTunes": "17",
+      "YouTube": "0",
+      "Shazam": "0",
+      "Deezer": "51",
+      "Top Country": "Netherlands",
+      "#": "85",
+      "artist_ids": [
+        "johnlegend"
+      ]
+    },
+    {
+      "Pos": "103",
+      "P+": "+98",
+      "Artist": "Ella Fitzgerald",
+      "Points": "408",
+      "Apple M": "183",
+      "Spotify": "171",
+      "iTunes": "14",
+      "YouTube": "0",
+      "Shazam": "0",
+      "Deezer": "41",
+      "Top Country": "United States",
+      "#": "49",
+      "artist_ids": [
+        "ellafitzgerald"
+      ]
+    },
+    {
+      "Pos": "104",
+      "P+": "-32",
+      "Artist": "Harry Styles",
+      "Points": "406",
+      "Apple M": "188",
+      "Spotify": "76",
+      "iTunes": "76",
+      "YouTube": "10",
+      "Shazam": "52",
+      "Deezer": "4",
+      "Top Country": "Australia",
+      "#": "89",
+      "artist_ids": [
+        "harrystyles"
+      ]
+    },
+    {
+      "Pos": "105",
+      "P+": "+30",
+      "Artist": "Queen",
+      "Points": "402",
+      "Apple M": "51",
+      "Spotify": "181",
+      "iTunes": "102",
+      "YouTube": "32",
+      "Shazam": "14",
+      "Deezer": "21",
+      "Top Country": "Germany",
+      "#": "80",
+      "artist_ids": [
+        "queen"
+      ]
+    },
+    {
+      "Pos": "106",
+      "P+": "+16",
+      "Artist": "Céline Dion",
+      "Points": "394",
+      "Apple M": "162",
+      "Spotify": "135",
+      "iTunes": "52",
+      "YouTube": "0",
+      "Shazam": "2",
+      "Deezer": "42",
+      "Top Country": "France",
+      "#": "92",
+      "artist_ids": [
+        "celinedion"
+      ]
+    },
+    {
+      "Pos": "107",
+      "P+": "+39",
+      "Artist": "Burl Ives",
+      "Points": "391",
+      "Apple M": "144",
+      "Spotify": "171",
+      "iTunes": "12",
+      "YouTube": "0",
+      "Shazam": "2",
+      "Deezer": "63",
+      "Top Country": "United States",
+      "#": "58",
+      "artist_ids": [
+        "burlives"
+      ]
+    },
+    {
+      "Pos": "108",
+      "P+": "+177",
+      "Artist": "Laufey",
+      "Points": "391",
+      "Apple M": "54",
+      "Spotify": "308",
+      "iTunes": "5",
+      "YouTube": "0",
+      "Shazam": "0",
+      "Deezer": "24",
+      "Top Country": "Canada",
+      "#": "56",
+      "artist_ids": [
+        "laufey"
+      ]
+    },
+    {
+      "Pos": "109",
+      "P+": "+75",
+      "Artist": "Donny Hathaway",
+      "Points": "386",
+      "Apple M": "154",
+      "Spotify": "146",
+      "iTunes": "8",
+      "YouTube": "0",
+      "Shazam": "4",
+      "Deezer": "75",
+      "Top Country": "United States",
+      "#": "71",
+      "artist_ids": [
+        "donnyhathaway"
+      ]
+    },
+    {
+      "Pos": "110",
+      "P+": "-15",
+      "Artist": "Peso Pluma",
+      "Points": "384",
+      "Apple M": "210",
+      "Spotify": "134",
+      "iTunes": "13",
+      "YouTube": "20",
+      "Shazam": "6",
+      "Deezer": "1",
+      "Top Country": "Mexico",
+      "#": "21",
+      "artist_ids": [
+        "pesopluma"
+      ]
+    },
+    {
+      "Pos": "111",
+      "P+": "-31",
+      "Artist": "Alleh",
+      "Points": "383",
+      "Apple M": "192",
+      "Spotify": "165",
+      "iTunes": "1",
+      "YouTube": "0",
+      "Shazam": "13",
+      "Deezer": "12",
+      "Top Country": "Venezuela",
+      "#": "23",
+      "artist_ids": [
+        "alleh"
+      ]
+    },
+    {
+      "Pos": "112",
+      "P+": "-14",
       "Artist": "Billie Eilish",
-      "Points": "409",
-      "Apple M": "263",
-      "Spotify": "122",
-      "iTunes": "15",
+      "Points": "377",
+      "Apple M": "231",
+      "Spotify": "101",
+      "iTunes": "31",
       "YouTube": "4",
       "Shazam": "1",
-      "Deezer": "4",
+      "Deezer": "9",
       "Top Country": "Indonesia",
-      "#": "118",
+      "#": "113",
       "artist_ids": [
         "billieeilish"
       ]
     },
     {
-      "Pos": "103",
-      "P+": "-5",
-      "Artist": "Blessd",
-      "Points": "405",
-      "Apple M": "140",
-      "Spotify": "159",
-      "iTunes": "1",
-      "YouTube": "97",
-      "Shazam": "6",
-      "Deezer": "2",
-      "Top Country": "Colombia",
-      "#": "19",
-      "artist_ids": [
-        "blessd"
-      ]
-    },
-    {
-      "Pos": "104",
-      "P+": "-9",
-      "Artist": "Burna Boy",
-      "Points": "395",
-      "Apple M": "245",
-      "Spotify": "54",
-      "iTunes": "64",
-      "YouTube": "12",
-      "Shazam": "17",
-      "Deezer": "3",
-      "Top Country": "Nigeria",
-      "#": "88",
-      "artist_ids": [
-        "burnaboy"
-      ]
-    },
-    {
-      "Pos": "105",
-      "P+": "-11",
-      "Artist": "Lucho RK",
-      "Points": "393",
-      "Apple M": "131",
-      "Spotify": "180",
-      "iTunes": "9",
-      "YouTube": "63",
-      "Shazam": "9",
-      "Deezer": "2",
-      "Top Country": "Spain",
-      "#": "19",
-      "artist_ids": [
-        "luchork"
-      ]
-    },
-    {
-      "Pos": "106",
-      "P+": "=",
-      "Artist": "Don Omar",
-      "Points": "392",
-      "Apple M": "43",
-      "Spotify": "194",
-      "iTunes": "6",
-      "YouTube": "143",
-      "Shazam": "3",
-      "Deezer": "2",
-      "Top Country": "Chile",
-      "#": "31",
-      "artist_ids": [
-        "donomar"
-      ]
-    },
-    {
-      "Pos": "107",
-      "P+": "+18",
-      "Artist": "Eagles",
-      "Points": "386",
-      "Apple M": "156",
-      "Spotify": "108",
-      "iTunes": "43",
-      "YouTube": "45",
-      "Shazam": "12",
-      "Deezer": "21",
-      "Top Country": "New Zealand",
-      "#": "59",
-      "artist_ids": [
-        "eagles"
-      ]
-    },
-    {
-      "Pos": "108",
-      "P+": "-25",
-      "Artist": "Bouss",
-      "Points": "386",
-      "Apple M": "221",
-      "Spotify": "139",
-      "iTunes": "2",
-      "YouTube": "16",
-      "Shazam": "6",
-      "Deezer": "3",
-      "Top Country": "France",
-      "#": "20",
-      "artist_ids": [
-        "bouss"
-      ]
-    },
-    {
-      "Pos": "109",
-      "P+": "+109",
-      "Artist": "Boney M.",
-      "Points": "383",
-      "Apple M": "175",
-      "Spotify": "20",
-      "iTunes": "98",
-      "YouTube": "0",
-      "Shazam": "13",
-      "Deezer": "77",
-      "Top Country": "South Africa",
-      "#": "72",
-      "artist_ids": [
-        "boneym"
-      ]
-    },
-    {
-      "Pos": "110",
-      "P+": "-9",
-      "Artist": "Pritam",
-      "Points": "383",
-      "Apple M": "159",
-      "Spotify": "215",
-      "iTunes": "9",
-      "YouTube": "0",
-      "Shazam": "0",
+      "Pos": "113",
+      "P+": "+13",
+      "Artist": "Anirudh Ravichander",
+      "Points": "376",
+      "Apple M": "178",
+      "Spotify": "112",
+      "iTunes": "50",
+      "YouTube": "30",
+      "Shazam": "5",
       "Deezer": "0",
       "Top Country": "India",
-      "#": "12",
+      "#": "20",
       "artist_ids": [
-        "pritam"
+        "anirudhravichander"
       ]
     },
     {
-      "Pos": "111",
-      "P+": "+80",
-      "Artist": "Jackson 5",
-      "Points": "376",
-      "Apple M": "231",
-      "Spotify": "0",
-      "iTunes": "25",
-      "YouTube": "0",
+      "Pos": "114",
+      "P+": "-28",
+      "Artist": "Sfera Ebbasta",
+      "Points": "372",
+      "Apple M": "132",
+      "Spotify": "198",
+      "iTunes": "11",
+      "YouTube": "27",
       "Shazam": "4",
-      "Deezer": "116",
-      "Top Country": "United Kingdom",
-      "#": "76",
+      "Deezer": "0",
+      "Top Country": "Italy",
+      "#": "4",
       "artist_ids": [
-        "jackson5"
+        "sferaebbasta"
       ]
     },
     {
-      "Pos": "112",
-      "P+": "-10",
+      "Pos": "115",
+      "P+": "-3",
       "Artist": "陳奕迅",
-      "Points": "376",
-      "Apple M": "372",
+      "Points": "370",
+      "Apple M": "370",
       "Spotify": "0",
-      "iTunes": "4",
+      "iTunes": "0",
       "YouTube": "0",
       "Shazam": "0",
       "Deezer": "0",
@@ -1907,64 +1958,455 @@
       ]
     },
     {
-      "Pos": "113",
-      "P+": "+54",
-      "Artist": "Nat King Cole",
-      "Points": "375",
-      "Apple M": "0",
-      "Spotify": "301",
-      "iTunes": "0",
+      "Pos": "116",
+      "P+": "+18",
+      "Artist": "Yoko Ono",
+      "Points": "368",
+      "Apple M": "141",
+      "Spotify": "126",
+      "iTunes": "76",
+      "YouTube": "0",
+      "Shazam": "25",
+      "Deezer": "0",
+      "Top Country": "Italy",
+      "#": "53",
+      "artist_ids": [
+        "yokoono"
+      ]
+    },
+    {
+      "Pos": "117",
+      "P+": "-13",
+      "Artist": "Burna Boy",
+      "Points": "365",
+      "Apple M": "236",
+      "Spotify": "42",
+      "iTunes": "61",
+      "YouTube": "12",
+      "Shazam": "14",
+      "Deezer": "1",
+      "Top Country": "Nigeria",
+      "#": "78",
+      "artist_ids": [
+        "burnaboy"
+      ]
+    },
+    {
+      "Pos": "118",
+      "P+": "-12",
+      "Artist": "Don Omar",
+      "Points": "365",
+      "Apple M": "32",
+      "Spotify": "180",
+      "iTunes": "5",
+      "YouTube": "143",
+      "Shazam": "3",
+      "Deezer": "2",
+      "Top Country": "Chile",
+      "#": "33",
+      "artist_ids": [
+        "donomar"
+      ]
+    },
+    {
+      "Pos": "119",
+      "P+": "-23",
+      "Artist": "Ozuna",
+      "Points": "357",
+      "Apple M": "131",
+      "Spotify": "161",
+      "iTunes": "12",
+      "YouTube": "34",
+      "Shazam": "12",
+      "Deezer": "6",
+      "Top Country": "Argentina",
+      "#": "29",
+      "artist_ids": [
+        "ozuna"
+      ]
+    },
+    {
+      "Pos": "120",
+      "P+": "+4",
+      "Artist": "DJ Maphorisa",
+      "Points": "356",
+      "Apple M": "249",
+      "Spotify": "17",
+      "iTunes": "32",
+      "YouTube": "16",
+      "Shazam": "42",
+      "Deezer": "1",
+      "Top Country": "South Africa",
+      "#": "28",
+      "artist_ids": [
+        "djmaphorisa"
+      ]
+    },
+    {
+      "Pos": "121",
+      "P+": "-1",
+      "Artist": "DG e Batidão Stronda",
+      "Points": "356",
+      "Apple M": "86",
+      "Spotify": "179",
+      "iTunes": "19",
+      "YouTube": "0",
+      "Shazam": "56",
+      "Deezer": "17",
+      "Top Country": "Brazil",
+      "#": "24",
+      "artist_ids": [
+        "dgebatidaostronda"
+      ]
+    },
+    {
+      "Pos": "122",
+      "P+": "+34",
+      "Artist": "HUNTR/X",
+      "Points": "353",
+      "Apple M": "163",
+      "Spotify": "1",
+      "iTunes": "72",
+      "YouTube": "113",
+      "Shazam": "3",
+      "Deezer": "1",
+      "Top Country": "United States",
+      "#": "68",
+      "artist_ids": [
+        "huntrx"
+      ]
+    },
+    {
+      "Pos": "123",
+      "P+": "-13",
+      "Artist": "Pritam",
+      "Points": "352",
+      "Apple M": "154",
+      "Spotify": "189",
+      "iTunes": "8",
       "YouTube": "0",
       "Shazam": "0",
-      "Deezer": "74",
-      "Top Country": "United States",
-      "#": "57",
+      "Deezer": "0",
+      "Top Country": "India",
+      "#": "15",
       "artist_ids": [
-        "natkingcole_"
+        "pritam"
       ]
     },
     {
-      "Pos": "114",
-      "P+": "-10",
-      "Artist": "Kanye West",
-      "Points": "373",
-      "Apple M": "198",
-      "Spotify": "123",
-      "iTunes": "43",
+      "Pos": "124",
+      "P+": "-50",
+      "Artist": "sombr",
+      "Points": "351",
+      "Apple M": "36",
+      "Spotify": "192",
+      "iTunes": "69",
+      "YouTube": "17",
+      "Shazam": "33",
+      "Deezer": "4",
+      "Top Country": "New Zealand",
+      "#": "64",
+      "artist_ids": [
+        "sombr"
+      ]
+    },
+    {
+      "Pos": "125",
+      "P+": "+3",
+      "Artist": "Arijit Singh",
+      "Points": "350",
+      "Apple M": "159",
+      "Spotify": "149",
+      "iTunes": "32",
+      "YouTube": "3",
+      "Shazam": "7",
+      "Deezer": "0",
+      "Top Country": "India",
+      "#": "18",
+      "artist_ids": [
+        "arijitsingh"
+      ]
+    },
+    {
+      "Pos": "126",
+      "P+": "+61",
+      "Artist": "Jonas Brothers",
+      "Points": "349",
+      "Apple M": "181",
+      "Spotify": "113",
+      "iTunes": "11",
       "YouTube": "0",
-      "Shazam": "1",
-      "Deezer": "7",
+      "Shazam": "4",
+      "Deezer": "39",
       "Top Country": "United States",
-      "#": "111",
+      "#": "76",
       "artist_ids": [
-        "kanyewest"
+        "jonasbrothers"
       ]
     },
     {
-      "Pos": "115",
-      "P+": "-6",
+      "Pos": "127",
+      "P+": "+77",
+      "Artist": "Chuck Berry",
+      "Points": "348",
+      "Apple M": "142",
+      "Spotify": "172",
+      "iTunes": "23",
+      "YouTube": "0",
+      "Shazam": "11",
+      "Deezer": "0",
+      "Top Country": "United States",
+      "#": "51",
+      "artist_ids": [
+        "chuckberry"
+      ]
+    },
+    {
+      "Pos": "128",
+      "P+": "-9",
+      "Artist": "Aventura",
+      "Points": "342",
+      "Apple M": "45",
+      "Spotify": "102",
+      "iTunes": "4",
+      "YouTube": "191",
+      "Shazam": "0",
+      "Deezer": "0",
+      "Top Country": "Dominican Republic",
+      "#": "22",
+      "artist_ids": [
+        "aventura"
+      ]
+    },
+    {
+      "Pos": "129",
+      "P+": "-8",
+      "Artist": "BESTie",
+      "Points": "342",
+      "Apple M": "155",
+      "Spotify": "54",
+      "iTunes": "57",
+      "YouTube": "39",
+      "Shazam": "35",
+      "Deezer": "3",
+      "Top Country": "Taiwan",
+      "#": "34",
+      "artist_ids": [
+        "bestie"
+      ]
+    },
+    {
+      "Pos": "130",
+      "P+": "+49",
+      "Artist": "Leona Lewis",
+      "Points": "340",
+      "Apple M": "131",
+      "Spotify": "86",
+      "iTunes": "13",
+      "YouTube": "0",
+      "Shazam": "13",
+      "Deezer": "97",
+      "Top Country": "United Kingdom",
+      "#": "56",
+      "artist_ids": [
+        "leonalewis"
+      ]
+    },
+    {
+      "Pos": "131",
+      "P+": "+5",
+      "Artist": "Karan Aujla",
+      "Points": "339",
+      "Apple M": "220",
+      "Spotify": "77",
+      "iTunes": "6",
+      "YouTube": "34",
+      "Shazam": "3",
+      "Deezer": "0",
+      "Top Country": "India",
+      "#": "12",
+      "artist_ids": [
+        "karanaujla"
+      ]
+    },
+    {
+      "Pos": "132",
+      "P+": "-3",
+      "Artist": "Davido",
+      "Points": "337",
+      "Apple M": "256",
+      "Spotify": "28",
+      "iTunes": "15",
+      "YouTube": "21",
+      "Shazam": "11",
+      "Deezer": "6",
+      "Top Country": "Nigeria",
+      "#": "33",
+      "artist_ids": [
+        "davido"
+      ]
+    },
+    {
+      "Pos": "133",
+      "P+": "-49",
+      "Artist": "Noah Kahan",
+      "Points": "335",
+      "Apple M": "135",
+      "Spotify": "173",
+      "iTunes": "20",
+      "YouTube": "1",
+      "Shazam": "4",
+      "Deezer": "0",
+      "Top Country": "Canada",
+      "#": "41",
+      "artist_ids": [
+        "noahkahan"
+      ]
+    },
+    {
+      "Pos": "134",
+      "P+": "-29",
+      "Artist": "Lucho RK",
+      "Points": "334",
+      "Apple M": "120",
+      "Spotify": "133",
+      "iTunes": "8",
+      "YouTube": "63",
+      "Shazam": "9",
+      "Deezer": "1",
+      "Top Country": "Spain",
+      "#": "17",
+      "artist_ids": [
+        "luchork"
+      ]
+    },
+    {
+      "Pos": "135",
+      "P+": "-17",
+      "Artist": "Køddy G",
+      "Points": "333",
+      "Apple M": "10",
+      "Spotify": "84",
+      "iTunes": "3",
+      "YouTube": "226",
+      "Shazam": "9",
+      "Deezer": "1",
+      "Top Country": "Colombia",
+      "#": "19",
+      "artist_ids": [
+        "kddyg"
+      ]
+    },
+    {
+      "Pos": "136",
+      "P+": "+1",
+      "Artist": "M!LK",
+      "Points": "332",
+      "Apple M": "76",
+      "Spotify": "83",
+      "iTunes": "52",
+      "YouTube": "118",
+      "Shazam": "2",
+      "Deezer": "0",
+      "Top Country": "Japan",
+      "#": "1",
+      "artist_ids": [
+        "mlk"
+      ]
+    },
+    {
+      "Pos": "137",
+      "P+": "-20",
+      "Artist": "Seyi Vibez",
+      "Points": "331",
+      "Apple M": "218",
+      "Spotify": "76",
+      "iTunes": "1",
+      "YouTube": "16",
+      "Shazam": "18",
+      "Deezer": "2",
+      "Top Country": "Nigeria",
+      "#": "26",
+      "artist_ids": [
+        "seyivibez"
+      ]
+    },
+    {
+      "Pos": "138",
+      "P+": "-22",
       "Artist": "Victor Mendivil",
-      "Points": "372",
-      "Apple M": "153",
-      "Spotify": "170",
-      "iTunes": "16",
+      "Points": "325",
+      "Apple M": "132",
+      "Spotify": "154",
+      "iTunes": "9",
       "YouTube": "20",
-      "Shazam": "14",
+      "Shazam": "11",
       "Deezer": "0",
       "Top Country": "Mexico",
-      "#": "14",
+      "#": "11",
       "artist_ids": [
         "victormendivil"
       ]
     },
     {
-      "Pos": "116",
-      "P+": "-16",
+      "Pos": "139",
+      "P+": "+24",
+      "Artist": "Felipe e Rodrigo",
+      "Points": "325",
+      "Apple M": "36",
+      "Spotify": "203",
+      "iTunes": "5",
+      "YouTube": "69",
+      "Shazam": "2",
+      "Deezer": "10",
+      "Top Country": "Brazil",
+      "#": "6",
+      "artist_ids": [
+        "felipeerodrigo"
+      ]
+    },
+    {
+      "Pos": "140",
+      "P+": "-33",
+      "Artist": "Bouss",
+      "Points": "324",
+      "Apple M": "201",
+      "Spotify": "93",
+      "iTunes": "2",
+      "YouTube": "16",
+      "Shazam": "6",
+      "Deezer": "7",
+      "Top Country": "France",
+      "#": "23",
+      "artist_ids": [
+        "bouss"
+      ]
+    },
+    {
+      "Pos": "141",
+      "P+": "-18",
+      "Artist": "Adele",
+      "Points": "324",
+      "Apple M": "122",
+      "Spotify": "62",
+      "iTunes": "108",
+      "YouTube": "10",
+      "Shazam": "18",
+      "Deezer": "5",
+      "Top Country": "Indonesia",
+      "#": "130",
+      "artist_ids": [
+        "adele"
+      ]
+    },
+    {
+      "Pos": "142",
+      "P+": "-28",
       "Artist": "Geolier",
-      "Points": "372",
-      "Apple M": "84",
-      "Spotify": "150",
-      "iTunes": "6",
+      "Points": "324",
+      "Apple M": "69",
+      "Spotify": "111",
+      "iTunes": "12",
       "YouTube": "129",
       "Shazam": "3",
       "Deezer": "0",
@@ -1975,373 +2417,67 @@
       ]
     },
     {
-      "Pos": "117",
-      "P+": "-6",
-      "Artist": "Seyi Vibez",
-      "Points": "363",
-      "Apple M": "232",
-      "Spotify": "86",
-      "iTunes": "4",
-      "YouTube": "16",
-      "Shazam": "21",
-      "Deezer": "3",
-      "Top Country": "Nigeria",
-      "#": "27",
-      "artist_ids": [
-        "seyivibez"
-      ]
-    },
-    {
-      "Pos": "118",
-      "P+": "-15",
-      "Artist": "DG e Batidão Stronda",
-      "Points": "361",
-      "Apple M": "85",
-      "Spotify": "184",
-      "iTunes": "13",
-      "YouTube": "0",
-      "Shazam": "55",
-      "Deezer": "23",
-      "Top Country": "Brazil",
-      "#": "26",
-      "artist_ids": [
-        "dgebatidaostronda"
-      ]
-    },
-    {
-      "Pos": "119",
-      "P+": "-3",
-      "Artist": "Køddy G",
-      "Points": "359",
-      "Apple M": "14",
-      "Spotify": "103",
-      "iTunes": "5",
-      "YouTube": "226",
-      "Shazam": "10",
-      "Deezer": "0",
-      "Top Country": "Colombia",
-      "#": "19",
-      "artist_ids": [
-        "kddyg"
-      ]
-    },
-    {
-      "Pos": "120",
-      "P+": "=",
-      "Artist": "Aventura",
-      "Points": "358",
-      "Apple M": "41",
-      "Spotify": "114",
-      "iTunes": "10",
-      "YouTube": "191",
-      "Shazam": "0",
-      "Deezer": "1",
-      "Top Country": "Dominican Republic",
-      "#": "24",
-      "artist_ids": [
-        "aventura"
-      ]
-    },
-    {
-      "Pos": "121",
-      "P+": "-3",
-      "Artist": "BESTie",
-      "Points": "356",
-      "Apple M": "162",
-      "Spotify": "57",
-      "iTunes": "61",
-      "YouTube": "39",
-      "Shazam": "35",
-      "Deezer": "2",
-      "Top Country": "Taiwan",
-      "#": "34",
-      "artist_ids": [
-        "bestie"
-      ]
-    },
-    {
-      "Pos": "122",
-      "P+": "+108",
-      "Artist": "Céline Dion",
-      "Points": "354",
-      "Apple M": "138",
-      "Spotify": "60",
-      "iTunes": "112",
-      "YouTube": "0",
-      "Shazam": "2",
-      "Deezer": "43",
-      "Top Country": "France",
-      "#": "87",
-      "artist_ids": [
-        "celinedion"
-      ]
-    },
-    {
-      "Pos": "123",
-      "P+": "-15",
-      "Artist": "Adele",
-      "Points": "354",
-      "Apple M": "149",
-      "Spotify": "66",
-      "iTunes": "109",
-      "YouTube": "10",
-      "Shazam": "17",
-      "Deezer": "1",
-      "Top Country": "El Salvador",
-      "#": "132",
-      "artist_ids": [
-        "adele"
-      ]
-    },
-    {
-      "Pos": "124",
-      "P+": "-9",
-      "Artist": "Tito Double P",
-      "Points": "351",
-      "Apple M": "152",
-      "Spotify": "164",
-      "iTunes": "14",
-      "YouTube": "8",
-      "Shazam": "12",
-      "Deezer": "0",
-      "Top Country": "Mexico",
-      "#": "17",
-      "artist_ids": [
-        "titodoublep"
-      ]
-    },
-    {
-      "Pos": "125",
-      "P+": "+13",
-      "Artist": "DJ Maphorisa",
-      "Points": "351",
-      "Apple M": "246",
-      "Spotify": "14",
-      "iTunes": "35",
-      "YouTube": "16",
-      "Shazam": "39",
-      "Deezer": "0",
-      "Top Country": "South Africa",
-      "#": "28",
-      "artist_ids": [
-        "djmaphorisa"
-      ]
-    },
-    {
-      "Pos": "126",
-      "P+": "-9",
-      "Artist": "El Bogueto",
-      "Points": "350",
-      "Apple M": "34",
-      "Spotify": "217",
-      "iTunes": "0",
-      "YouTube": "86",
-      "Shazam": "5",
-      "Deezer": "8",
-      "Top Country": "Mexico",
-      "#": "20",
-      "artist_ids": [
-        "elbogueto"
-      ]
-    },
-    {
-      "Pos": "127",
-      "P+": "-13",
-      "Artist": "Arijit Singh",
-      "Points": "346",
-      "Apple M": "159",
-      "Spotify": "156",
-      "iTunes": "21",
-      "YouTube": "3",
-      "Shazam": "6",
-      "Deezer": "0",
-      "Top Country": "India",
-      "#": "16",
-      "artist_ids": [
-        "arijitsingh"
-      ]
-    },
-    {
-      "Pos": "128",
-      "P+": "-7",
-      "Artist": "Anirudh Ravichander",
-      "Points": "345",
-      "Apple M": "181",
-      "Spotify": "106",
-      "iTunes": "23",
-      "YouTube": "30",
-      "Shazam": "5",
-      "Deezer": "0",
-      "Top Country": "India",
-      "#": "22",
-      "artist_ids": [
-        "anirudhravichander"
-      ]
-    },
-    {
-      "Pos": "129",
-      "P+": "+20",
-      "Artist": "Davido",
-      "Points": "342",
-      "Apple M": "268",
-      "Spotify": "24",
-      "iTunes": "12",
-      "YouTube": "21",
-      "Shazam": "11",
-      "Deezer": "5",
-      "Top Country": "Nigeria",
-      "#": "34",
-      "artist_ids": [
-        "davido"
-      ]
-    },
-    {
-      "Pos": "130",
-      "P+": "+52",
-      "Artist": "Perry Como",
-      "Points": "341",
-      "Apple M": "157",
-      "Spotify": "179",
-      "iTunes": "4",
-      "YouTube": "0",
-      "Shazam": "0",
-      "Deezer": "0",
-      "Top Country": "United States",
-      "#": "39",
-      "artist_ids": [
-        "perrycomo"
-      ]
-    },
-    {
-      "Pos": "131",
-      "P+": "-7",
-      "Artist": "Junior H",
-      "Points": "341",
-      "Apple M": "144",
-      "Spotify": "153",
-      "iTunes": "0",
-      "YouTube": "40",
-      "Shazam": "1",
-      "Deezer": "3",
-      "Top Country": "Mexico",
-      "#": "18",
-      "artist_ids": [
-        "juniorh"
-      ]
-    },
-    {
-      "Pos": "132",
-      "P+": "-2",
+      "Pos": "143",
+      "P+": "-12",
       "Artist": "Himra",
-      "Points": "338",
-      "Apple M": "292",
+      "Points": "320",
+      "Apple M": "270",
       "Spotify": "0",
-      "iTunes": "0",
+      "iTunes": "2",
       "YouTube": "14",
-      "Shazam": "11",
-      "Deezer": "21",
+      "Shazam": "12",
+      "Deezer": "22",
       "Top Country": "Côte d'Ivoire",
-      "#": "9",
+      "#": "11",
       "artist_ids": [
         "himra"
       ]
     },
     {
-      "Pos": "133",
-      "P+": "-26",
-      "Artist": "Jala Brat",
-      "Points": "337",
-      "Apple M": "235",
-      "Spotify": "0",
-      "iTunes": "1",
-      "YouTube": "74",
-      "Shazam": "1",
-      "Deezer": "27",
-      "Top Country": "Serbia",
-      "#": "6",
-      "artist_ids": [
-        "jalabrat"
-      ]
-    },
-    {
-      "Pos": "134",
-      "P+": "+85",
-      "Artist": "Queen",
-      "Points": "334",
-      "Apple M": "50",
-      "Spotify": "89",
-      "iTunes": "131",
-      "YouTube": "32",
-      "Shazam": "12",
-      "Deezer": "19",
-      "Top Country": "Germany",
-      "#": "73",
-      "artist_ids": [
-        "queen"
-      ]
-    },
-    {
-      "Pos": "135",
-      "P+": "-12",
-      "Artist": "Karan Aujla",
-      "Points": "332",
-      "Apple M": "221",
-      "Spotify": "74",
-      "iTunes": "0",
-      "YouTube": "34",
-      "Shazam": "3",
-      "Deezer": "0",
-      "Top Country": "India",
-      "#": "13",
-      "artist_ids": [
-        "karanaujla"
-      ]
-    },
-    {
-      "Pos": "136",
-      "P+": "+59",
-      "Artist": "Yoko Ono",
-      "Points": "330",
-      "Apple M": "123",
-      "Spotify": "89",
-      "iTunes": "96",
+      "Pos": "144",
+      "P+": "+77",
+      "Artist": "The Beach Boys",
+      "Points": "317",
+      "Apple M": "132",
+      "Spotify": "116",
+      "iTunes": "11",
       "YouTube": "0",
-      "Shazam": "23",
-      "Deezer": "0",
-      "Top Country": "Italy",
-      "#": "41",
+      "Shazam": "0",
+      "Deezer": "57",
+      "Top Country": "United States",
+      "#": "51",
       "artist_ids": [
-        "yokoono"
+        "thebeachboys"
       ]
     },
     {
-      "Pos": "137",
-      "P+": "-5",
-      "Artist": "M!LK",
-      "Points": "325",
-      "Apple M": "67",
-      "Spotify": "97",
-      "iTunes": "40",
-      "YouTube": "118",
-      "Shazam": "3",
+      "Pos": "145",
+      "P+": "-18",
+      "Artist": "Tito Double P",
+      "Points": "317",
+      "Apple M": "131",
+      "Spotify": "158",
+      "iTunes": "10",
+      "YouTube": "8",
+      "Shazam": "10",
       "Deezer": "0",
-      "Top Country": "Japan",
-      "#": "1",
+      "Top Country": "Mexico",
+      "#": "16",
       "artist_ids": [
-        "mlk"
+        "titodoublep"
       ]
     },
     {
-      "Pos": "138",
-      "P+": "+4",
+      "Pos": "146",
+      "P+": "-8",
       "Artist": "TUL8TE",
-      "Points": "320",
-      "Apple M": "158",
-      "Spotify": "32",
-      "iTunes": "0",
+      "Points": "316",
+      "Apple M": "152",
+      "Spotify": "34",
+      "iTunes": "1",
       "YouTube": "123",
       "Shazam": "3",
-      "Deezer": "4",
+      "Deezer": "3",
       "Top Country": "Egypt",
       "#": "16",
       "artist_ids": [
@@ -2349,16 +2485,84 @@
       ]
     },
     {
-      "Pos": "139",
-      "P+": "-17",
-      "Artist": "MC Jvila",
-      "Points": "317",
-      "Apple M": "66",
-      "Spotify": "169",
-      "iTunes": "15",
-      "YouTube": "33",
-      "Shazam": "32",
+      "Pos": "147",
+      "P+": "-45",
+      "Artist": "Alex Warren",
+      "Points": "312",
+      "Apple M": "37",
+      "Spotify": "149",
+      "iTunes": "60",
+      "YouTube": "56",
+      "Shazam": "9",
+      "Deezer": "1",
+      "Top Country": "Australia",
+      "#": "54",
+      "artist_ids": [
+        "alexwarren"
+      ]
+    },
+    {
+      "Pos": "148",
+      "P+": "+2",
+      "Artist": "KATSEYE",
+      "Points": "311",
+      "Apple M": "5",
+      "Spotify": "1",
+      "iTunes": "39",
+      "YouTube": "252",
+      "Shazam": "11",
       "Deezer": "3",
+      "Top Country": "Spain",
+      "#": "56",
+      "artist_ids": [
+        "katseye"
+      ]
+    },
+    {
+      "Pos": "149",
+      "P+": "NEW",
+      "Artist": "Gazo",
+      "Points": "311",
+      "Apple M": "276",
+      "Spotify": "3",
+      "iTunes": "2",
+      "YouTube": "0",
+      "Shazam": "2",
+      "Deezer": "28",
+      "Top Country": "Senegal",
+      "#": "30",
+      "artist_ids": [
+        "gazo"
+      ]
+    },
+    {
+      "Pos": "150",
+      "P+": "-6",
+      "Artist": "Wizkid",
+      "Points": "310",
+      "Apple M": "260",
+      "Spotify": "25",
+      "iTunes": "10",
+      "YouTube": "5",
+      "Shazam": "7",
+      "Deezer": "4",
+      "Top Country": "Nigeria",
+      "#": "41",
+      "artist_ids": [
+        "wizkid"
+      ]
+    },
+    {
+      "Pos": "151",
+      "P+": "-11",
+      "Artist": "MC Jvila",
+      "Points": "308",
+      "Apple M": "69",
+      "Spotify": "157",
+      "iTunes": "18",
+      "YouTube": "33",
+      "Shazam": "30",
+      "Deezer": "1",
       "Top Country": "Brazil",
       "#": "9",
       "artist_ids": [
@@ -2366,436 +2570,249 @@
       ]
     },
     {
-      "Pos": "140",
-      "P+": "+1",
-      "Artist": "Natanael Cano",
-      "Points": "316",
-      "Apple M": "124",
-      "Spotify": "121",
-      "iTunes": "14",
-      "YouTube": "40",
-      "Shazam": "12",
-      "Deezer": "6",
-      "Top Country": "Mexico",
-      "#": "12",
-      "artist_ids": [
-        "natanaelcano"
-      ]
-    },
-    {
-      "Pos": "141",
-      "P+": "+3",
-      "Artist": "Daddy Yankee",
-      "Points": "315",
-      "Apple M": "48",
-      "Spotify": "118",
-      "iTunes": "13",
-      "YouTube": "114",
-      "Shazam": "18",
-      "Deezer": "4",
-      "Top Country": "Chile",
-      "#": "52",
-      "artist_ids": [
-        "daddyyankee"
-      ]
-    },
-    {
-      "Pos": "142",
-      "P+": "-6",
-      "Artist": "The Neighbourhood",
-      "Points": "314",
-      "Apple M": "93",
-      "Spotify": "214",
-      "iTunes": "5",
-      "YouTube": "0",
-      "Shazam": "1",
-      "Deezer": "1",
-      "Top Country": "Kazakhstan",
-      "#": "65",
-      "artist_ids": [
-        "theneighbourhood"
-      ]
-    },
-    {
-      "Pos": "143",
-      "P+": "+4",
-      "Artist": "Wizkid",
-      "Points": "312",
-      "Apple M": "256",
-      "Spotify": "31",
-      "iTunes": "10",
-      "YouTube": "5",
-      "Shazam": "6",
-      "Deezer": "3",
-      "Top Country": "Nigeria",
-      "#": "54",
-      "artist_ids": [
-        "wizkid"
-      ]
-    },
-    {
-      "Pos": "144",
-      "P+": "+101",
-      "Artist": "Burl Ives",
-      "Points": "312",
-      "Apple M": "120",
-      "Spotify": "75",
-      "iTunes": "16",
-      "YouTube": "0",
-      "Shazam": "2",
-      "Deezer": "100",
-      "Top Country": "United States",
-      "#": "44",
-      "artist_ids": [
-        "burlives"
-      ]
-    },
-    {
-      "Pos": "145",
-      "P+": "-26",
-      "Artist": "Shiva",
-      "Points": "311",
-      "Apple M": "96",
-      "Spotify": "188",
-      "iTunes": "4",
-      "YouTube": "20",
-      "Shazam": "2",
-      "Deezer": "0",
-      "Top Country": "Italy",
-      "#": "2",
-      "artist_ids": [
-        "shiva"
-      ]
-    },
-    {
-      "Pos": "146",
-      "P+": "-34",
-      "Artist": "Hans Zimmer",
-      "Points": "310",
-      "Apple M": "140",
-      "Spotify": "0",
-      "iTunes": "170",
-      "YouTube": "0",
-      "Shazam": "0",
-      "Deezer": "0",
-      "Top Country": "India",
-      "#": "86",
-      "artist_ids": [
-        "hanszimmer"
-      ]
-    },
-    {
-      "Pos": "147",
-      "P+": "-12",
-      "Artist": "Rawayana",
-      "Points": "309",
-      "Apple M": "145",
-      "Spotify": "127",
-      "iTunes": "2",
-      "YouTube": "0",
-      "Shazam": "12",
-      "Deezer": "24",
-      "Top Country": "Venezuela",
-      "#": "18",
-      "artist_ids": [
-        "rawayana"
-      ]
-    },
-    {
-      "Pos": "148",
-      "P+": "-19",
-      "Artist": "Jung Kook",
-      "Points": "309",
-      "Apple M": "97",
-      "Spotify": "127",
-      "iTunes": "77",
-      "YouTube": "0",
-      "Shazam": "8",
-      "Deezer": "0",
-      "Top Country": "Taiwan",
-      "#": "62",
-      "artist_ids": [
-        "jungkook"
-      ]
-    },
-    {
-      "Pos": "149",
-      "P+": "+2",
-      "Artist": "P!nk",
-      "Points": "304",
-      "Apple M": "11",
-      "Spotify": "141",
-      "iTunes": "24",
-      "YouTube": "91",
-      "Shazam": "35",
-      "Deezer": "2",
-      "Top Country": "Netherlands",
-      "#": "93",
-      "artist_ids": [
-        "pnk"
-      ]
-    },
-    {
-      "Pos": "150",
-      "P+": "+39",
-      "Artist": "Fally Ipupa",
-      "Points": "301",
-      "Apple M": "202",
-      "Spotify": "0",
-      "iTunes": "8",
-      "YouTube": "52",
-      "Shazam": "21",
-      "Deezer": "17",
-      "Top Country": "Cameroon",
-      "#": "23",
-      "artist_ids": [
-        "fallyipupa"
-      ]
-    },
-    {
-      "Pos": "151",
-      "P+": "+14",
-      "Artist": "KATSEYE",
-      "Points": "299",
-      "Apple M": "6",
-      "Spotify": "3",
-      "iTunes": "20",
-      "YouTube": "252",
-      "Shazam": "12",
-      "Deezer": "6",
-      "Top Country": "Spain",
-      "#": "52",
-      "artist_ids": [
-        "katseye"
-      ]
-    },
-    {
       "Pos": "152",
-      "P+": "+2",
-      "Artist": "周杰倫",
-      "Points": "298",
-      "Apple M": "298",
-      "Spotify": "0",
+      "P+": "-27",
+      "Artist": "El Bogueto",
+      "Points": "301",
+      "Apple M": "26",
+      "Spotify": "180",
       "iTunes": "0",
-      "YouTube": "0",
-      "Shazam": "0",
-      "Deezer": "0",
-      "Top Country": "Taiwan",
-      "#": "3",
+      "YouTube": "86",
+      "Shazam": "4",
+      "Deezer": "4",
+      "Top Country": "Mexico",
+      "#": "20",
       "artist_ids": [
-        "E591A8E69DB0E580AB"
+        "elbogueto"
       ]
     },
     {
       "Pos": "153",
-      "P+": "-25",
-      "Artist": "HUNTR/X",
-      "Points": "296",
-      "Apple M": "124",
-      "Spotify": "3",
-      "iTunes": "54",
-      "YouTube": "113",
-      "Shazam": "3",
-      "Deezer": "0",
-      "Top Country": "United States",
-      "#": "69",
-      "artist_ids": [
-        "huntrx"
-      ]
-    },
-    {
-      "Pos": "154",
-      "P+": "+119",
+      "P+": "+1",
       "Artist": "Verschiedene Interpret:innen",
-      "Points": "296",
-      "Apple M": "283",
+      "Points": "300",
+      "Apple M": "288",
       "Spotify": "0",
-      "iTunes": "13",
+      "iTunes": "12",
       "YouTube": "0",
       "Shazam": "0",
       "Deezer": "0",
       "Top Country": "Germany",
-      "#": "15",
+      "#": "17",
       "artist_ids": [
         "verschiedeneinterpretinnen"
       ]
     },
     {
-      "Pos": "155",
-      "P+": "+140",
-      "Artist": "John Legend",
-      "Points": "296",
-      "Apple M": "176",
-      "Spotify": "27",
-      "iTunes": "21",
+      "Pos": "154",
+      "P+": "-39",
+      "Artist": "Kanye West",
+      "Points": "298",
+      "Apple M": "177",
+      "Spotify": "87",
+      "iTunes": "25",
       "YouTube": "0",
-      "Shazam": "0",
-      "Deezer": "71",
+      "Shazam": "1",
+      "Deezer": "8",
       "Top Country": "United States",
-      "#": "79",
+      "#": "103",
       "artist_ids": [
-        "johnlegend"
+        "kanyewest"
+      ]
+    },
+    {
+      "Pos": "155",
+      "P+": "-22",
+      "Artist": "Jala Brat",
+      "Points": "298",
+      "Apple M": "198",
+      "Spotify": "0",
+      "iTunes": "1",
+      "YouTube": "74",
+      "Shazam": "1",
+      "Deezer": "25",
+      "Top Country": "Serbia",
+      "#": "7",
+      "artist_ids": [
+        "jalabrat"
       ]
     },
     {
       "Pos": "156",
-      "P+": "-23",
-      "Artist": "Frank Ocean",
-      "Points": "295",
-      "Apple M": "175",
-      "Spotify": "107",
-      "iTunes": "9",
+      "P+": "+78",
+      "Artist": "Britney Spears",
+      "Points": "297",
+      "Apple M": "108",
+      "Spotify": "134",
+      "iTunes": "25",
       "YouTube": "0",
-      "Shazam": "0",
-      "Deezer": "4",
-      "Top Country": "United States",
-      "#": "100",
+      "Shazam": "22",
+      "Deezer": "8",
+      "Top Country": "Germany",
+      "#": "62",
       "artist_ids": [
-        "frankocean"
+        "britneyspears"
       ]
     },
     {
       "Pos": "157",
-      "P+": "+2",
-      "Artist": "Felipe e Rodrigo",
-      "Points": "294",
-      "Apple M": "35",
-      "Spotify": "170",
-      "iTunes": "7",
-      "YouTube": "69",
-      "Shazam": "1",
-      "Deezer": "11",
-      "Top Country": "Brazil",
-      "#": "7",
+      "P+": "-54",
+      "Artist": "Blessd",
+      "Points": "296",
+      "Apple M": "74",
+      "Spotify": "114",
+      "iTunes": "5",
+      "YouTube": "97",
+      "Shazam": "6",
+      "Deezer": "1",
+      "Top Country": "Colombia",
+      "#": "18",
       "artist_ids": [
-        "felipeerodrigo"
+        "blessd"
       ]
     },
     {
       "Pos": "158",
-      "P+": "-2",
-      "Artist": "Ayra Starr",
-      "Points": "292",
-      "Apple M": "150",
-      "Spotify": "7",
-      "iTunes": "14",
-      "YouTube": "108",
-      "Shazam": "12",
+      "P+": "-15",
+      "Artist": "Natanael Cano",
+      "Points": "290",
+      "Apple M": "115",
+      "Spotify": "115",
+      "iTunes": "8",
+      "YouTube": "40",
+      "Shazam": "9",
+      "Deezer": "3",
+      "Top Country": "Mexico",
+      "#": "11",
+      "artist_ids": [
+        "natanaelcano"
+      ]
+    },
+    {
+      "Pos": "159",
+      "P+": "-8",
+      "Artist": "Fally Ipupa",
+      "Points": "289",
+      "Apple M": "191",
+      "Spotify": "0",
+      "iTunes": "6",
+      "YouTube": "52",
+      "Shazam": "23",
+      "Deezer": "17",
+      "Top Country": "Cameroon",
+      "#": "24",
+      "artist_ids": [
+        "fallyipupa"
+      ]
+    },
+    {
+      "Pos": "160",
+      "P+": "-7",
+      "Artist": "周杰倫",
+      "Points": "288",
+      "Apple M": "286",
+      "Spotify": "0",
+      "iTunes": "2",
+      "YouTube": "0",
+      "Shazam": "0",
+      "Deezer": "0",
+      "Top Country": "Taiwan",
+      "#": "5",
+      "artist_ids": [
+        "E591A8E69DB0E580AB"
+      ]
+    },
+    {
+      "Pos": "161",
+      "P+": "-29",
+      "Artist": "Junior H",
+      "Points": "288",
+      "Apple M": "125",
+      "Spotify": "121",
+      "iTunes": "0",
+      "YouTube": "40",
+      "Shazam": "1",
       "Deezer": "1",
+      "Top Country": "Mexico",
+      "#": "17",
+      "artist_ids": [
+        "juniorh"
+      ]
+    },
+    {
+      "Pos": "162",
+      "P+": "-1",
+      "Artist": "Ayra Starr",
+      "Points": "287",
+      "Apple M": "145",
+      "Spotify": "7",
+      "iTunes": "13",
+      "YouTube": "108",
+      "Shazam": "11",
+      "Deezer": "3",
       "Top Country": "Tanzania",
-      "#": "56",
+      "#": "54",
       "artist_ids": [
         "ayrastarr"
       ]
     },
     {
-      "Pos": "159",
-      "P+": "-25",
-      "Artist": "Aya Nakamura",
-      "Points": "292",
-      "Apple M": "115",
-      "Spotify": "140",
-      "iTunes": "2",
-      "YouTube": "26",
-      "Shazam": "4",
-      "Deezer": "5",
-      "Top Country": "France",
-      "#": "26",
-      "artist_ids": [
-        "ayanakamura"
-      ]
-    },
-    {
-      "Pos": "160",
-      "P+": "-21",
-      "Artist": "L2B",
-      "Points": "291",
-      "Apple M": "184",
-      "Spotify": "87",
-      "iTunes": "0",
-      "YouTube": "0",
-      "Shazam": "9",
-      "Deezer": "12",
-      "Top Country": "France",
-      "#": "21",
-      "artist_ids": [
-        "l2b"
-      ]
-    },
-    {
-      "Pos": "161",
-      "P+": "-30",
-      "Artist": "Werenoi",
-      "Points": "291",
-      "Apple M": "137",
-      "Spotify": "154",
-      "iTunes": "0",
-      "YouTube": "0",
-      "Shazam": "0",
-      "Deezer": "0",
-      "Top Country": "France",
-      "#": "17",
-      "artist_ids": [
-        "werenoi"
-      ]
-    },
-    {
-      "Pos": "162",
-      "P+": "-25",
-      "Artist": "SDM",
-      "Points": "291",
-      "Apple M": "198",
-      "Spotify": "75",
-      "iTunes": "6",
-      "YouTube": "4",
-      "Shazam": "5",
-      "Deezer": "2",
-      "Top Country": "France",
-      "#": "16",
-      "artist_ids": [
-        "sdm"
-      ]
-    },
-    {
       "Pos": "163",
-      "P+": "-15",
-      "Artist": "Faouzia",
-      "Points": "290",
-      "Apple M": "77",
-      "Spotify": "81",
-      "iTunes": "30",
-      "YouTube": "35",
-      "Shazam": "60",
-      "Deezer": "7",
-      "Top Country": "Netherlands",
-      "#": "92",
+      "P+": "NEW",
+      "Artist": "Zhou Shen",
+      "Points": "283",
+      "Apple M": "0",
+      "Spotify": "0",
+      "iTunes": "283",
+      "YouTube": "0",
+      "Shazam": "1",
+      "Deezer": "0",
+      "Top Country": "Singapore",
+      "#": "9",
       "artist_ids": [
-        "faouzia"
+        "zhoushen"
       ]
     },
     {
       "Pos": "164",
-      "P+": "+4",
-      "Artist": "Jay Wheeler",
-      "Points": "283",
-      "Apple M": "45",
-      "Spotify": "163",
-      "iTunes": "0",
-      "YouTube": "62",
-      "Shazam": "8",
-      "Deezer": "4",
-      "Top Country": "Spain",
-      "#": "18",
+      "P+": "+5",
+      "Artist": "Teddy Swims",
+      "Points": "282",
+      "Apple M": "22",
+      "Spotify": "77",
+      "iTunes": "26",
+      "YouTube": "118",
+      "Shazam": "25",
+      "Deezer": "14",
+      "Top Country": "United States",
+      "#": "49",
       "artist_ids": [
-        "jaywheeler"
+        "teddyswims"
       ]
     },
     {
       "Pos": "165",
-      "P+": "+23",
+      "P+": "+10",
+      "Artist": "Sachin-Jigar",
+      "Points": "277",
+      "Apple M": "134",
+      "Spotify": "47",
+      "iTunes": "28",
+      "YouTube": "62",
+      "Shazam": "6",
+      "Deezer": "0",
+      "Top Country": "India",
+      "#": "31",
+      "artist_ids": [
+        "sachinjigar"
+      ]
+    },
+    {
+      "Pos": "166",
+      "P+": "+5",
       "Artist": "Raim Laode",
-      "Points": "282",
-      "Apple M": "54",
+      "Points": "275",
+      "Apple M": "49",
       "Spotify": "170",
       "iTunes": "16",
       "YouTube": "38",
@@ -2808,84 +2825,203 @@
       ]
     },
     {
-      "Pos": "166",
-      "P+": "+10",
-      "Artist": "Yandel",
-      "Points": "282",
-      "Apple M": "76",
-      "Spotify": "172",
-      "iTunes": "5",
-      "YouTube": "23",
-      "Shazam": "3",
-      "Deezer": "2",
-      "Top Country": "Chile",
-      "#": "19",
-      "artist_ids": [
-        "yandel"
-      ]
-    },
-    {
       "Pos": "167",
-      "P+": "NEW",
-      "Artist": "Luis Miguel",
-      "Points": "281",
-      "Apple M": "132",
-      "Spotify": "41",
-      "iTunes": "50",
-      "YouTube": "0",
-      "Shazam": "0",
-      "Deezer": "59",
-      "Top Country": "Mexico",
-      "#": "16",
+      "P+": "+7",
+      "Artist": "Rema",
+      "Points": "266",
+      "Apple M": "186",
+      "Spotify": "25",
+      "iTunes": "9",
+      "YouTube": "24",
+      "Shazam": "16",
+      "Deezer": "5",
+      "Top Country": "Nigeria",
+      "#": "49",
       "artist_ids": [
-        "luismiguel"
+        "rema"
       ]
     },
     {
       "Pos": "168",
-      "P+": "-2",
+      "P+": "+31",
+      "Artist": "Kimo Sounds",
+      "Points": "264",
+      "Apple M": "17",
+      "Spotify": "0",
+      "iTunes": "142",
+      "YouTube": "47",
+      "Shazam": "58",
+      "Deezer": "0",
+      "Top Country": "Switzerland",
+      "#": "66",
+      "artist_ids": [
+        "kimosounds"
+      ]
+    },
+    {
+      "Pos": "169",
+      "P+": "NEW",
+      "Artist": "Rodolfo Aicardi",
+      "Points": "263",
+      "Apple M": "166",
+      "Spotify": "57",
+      "iTunes": "3",
+      "YouTube": "0",
+      "Shazam": "7",
+      "Deezer": "29",
+      "Top Country": "Colombia",
+      "#": "4",
+      "artist_ids": [
+        "rodolfoaicardi"
+      ]
+    },
+    {
+      "Pos": "170",
+      "P+": "-31",
+      "Artist": "Daddy Yankee",
+      "Points": "262",
+      "Apple M": "42",
+      "Spotify": "85",
+      "iTunes": "6",
+      "YouTube": "114",
+      "Shazam": "15",
+      "Deezer": "0",
+      "Top Country": "Chile",
+      "#": "48",
+      "artist_ids": [
+        "daddyyankee"
+      ]
+    },
+    {
+      "Pos": "171",
+      "P+": "+65",
+      "Artist": "Bruce Springsteen",
+      "Points": "262",
+      "Apple M": "93",
+      "Spotify": "129",
+      "iTunes": "26",
+      "YouTube": "0",
+      "Shazam": "5",
+      "Deezer": "10",
+      "Top Country": "United States",
+      "#": "48",
+      "artist_ids": [
+        "brucespringsteen"
+      ]
+    },
+    {
+      "Pos": "172",
+      "P+": "-15",
+      "Artist": "Frank Ocean",
+      "Points": "261",
+      "Apple M": "166",
+      "Spotify": "83",
+      "iTunes": "11",
+      "YouTube": "0",
+      "Shazam": "0",
+      "Deezer": "1",
+      "Top Country": "United States",
+      "#": "95",
+      "artist_ids": [
+        "frankocean"
+      ]
+    },
+    {
+      "Pos": "173",
+      "P+": "-28",
+      "Artist": "Hans Zimmer",
+      "Points": "260",
+      "Apple M": "102",
+      "Spotify": "0",
+      "iTunes": "155",
+      "YouTube": "0",
+      "Shazam": "1",
+      "Deezer": "2",
+      "Top Country": "India",
+      "#": "81",
+      "artist_ids": [
+        "hanszimmer"
+      ]
+    },
+    {
+      "Pos": "174",
+      "P+": "-15",
+      "Artist": "Werenoi",
+      "Points": "260",
+      "Apple M": "129",
+      "Spotify": "115",
+      "iTunes": "3",
+      "YouTube": "0",
+      "Shazam": "0",
+      "Deezer": "12",
+      "Top Country": "France",
+      "#": "17",
+      "artist_ids": [
+        "werenoi"
+      ]
+    },
+    {
+      "Pos": "175",
+      "P+": "-8",
       "Artist": "ALKALINE",
-      "Points": "281",
-      "Apple M": "264",
+      "Points": "259",
+      "Apple M": "242",
       "Spotify": "0",
       "iTunes": "10",
       "YouTube": "7",
       "Shazam": "0",
       "Deezer": "0",
       "Top Country": "Montserrat",
-      "#": "22",
+      "#": "20",
       "artist_ids": [
         "alkaline"
       ]
     },
     {
-      "Pos": "169",
-      "P+": "-14",
-      "Artist": "Teddy Swims",
-      "Points": "281",
-      "Apple M": "23",
-      "Spotify": "83",
-      "iTunes": "20",
-      "YouTube": "118",
-      "Shazam": "27",
-      "Deezer": "12",
-      "Top Country": "France",
-      "#": "47",
+      "Pos": "176",
+      "P+": "-11",
+      "Artist": "Jay Wheeler",
+      "Points": "258",
+      "Apple M": "34",
+      "Spotify": "154",
+      "iTunes": "0",
+      "YouTube": "62",
+      "Shazam": "8",
+      "Deezer": "1",
+      "Top Country": "Spain",
+      "#": "18",
       "artist_ids": [
-        "teddyswims"
+        "jaywheeler"
       ]
     },
     {
-      "Pos": "170",
-      "P+": "-20",
-      "Artist": "Calvin Harris",
-      "Points": "281",
-      "Apple M": "134",
-      "Spotify": "121",
-      "iTunes": "20",
+      "Pos": "177",
+      "P+": "-29",
+      "Artist": "Jung Kook",
+      "Points": "258",
+      "Apple M": "97",
+      "Spotify": "94",
+      "iTunes": "59",
       "YouTube": "0",
-      "Shazam": "2",
-      "Deezer": "3",
+      "Shazam": "7",
+      "Deezer": "0",
+      "Top Country": "Myanmar",
+      "#": "60",
+      "artist_ids": [
+        "jungkook"
+      ]
+    },
+    {
+      "Pos": "178",
+      "P+": "-10",
+      "Artist": "Calvin Harris",
+      "Points": "257",
+      "Apple M": "135",
+      "Spotify": "91",
+      "iTunes": "28",
+      "YouTube": "0",
+      "Shazam": "3",
+      "Deezer": "0",
       "Top Country": "Australia",
       "#": "90",
       "artist_ids": [
@@ -2893,472 +3029,13 @@
       ]
     },
     {
-      "Pos": "171",
-      "P+": "-19",
-      "Artist": "Travis Scott",
-      "Points": "280",
-      "Apple M": "163",
-      "Spotify": "37",
-      "iTunes": "35",
-      "YouTube": "12",
-      "Shazam": "33",
-      "Deezer": "0",
-      "Top Country": "Romania",
-      "#": "116",
-      "artist_ids": [
-        "travisscott"
-      ]
-    },
-    {
-      "Pos": "172",
-      "P+": "+5",
-      "Artist": "Wisin",
-      "Points": "279",
-      "Apple M": "55",
-      "Spotify": "182",
-      "iTunes": "6",
-      "YouTube": "28",
-      "Shazam": "6",
-      "Deezer": "2",
-      "Top Country": "Chile",
-      "#": "21",
-      "artist_ids": [
-        "wisin"
-      ]
-    },
-    {
-      "Pos": "173",
-      "P+": "-2",
-      "Artist": "Rema",
-      "Points": "276",
-      "Apple M": "199",
-      "Spotify": "23",
-      "iTunes": "13",
-      "YouTube": "24",
-      "Shazam": "16",
-      "Deezer": "2",
-      "Top Country": "Nigeria",
-      "#": "53",
-      "artist_ids": [
-        "rema"
-      ]
-    },
-    {
-      "Pos": "174",
-      "P+": "-29",
-      "Artist": "Ultra Naté",
-      "Points": "276",
-      "Apple M": "70",
-      "Spotify": "24",
-      "iTunes": "108",
-      "YouTube": "0",
-      "Shazam": "74",
-      "Deezer": "0",
-      "Top Country": "Australia",
-      "#": "70",
-      "artist_ids": [
-        "ultranate"
-      ]
-    },
-    {
-      "Pos": "175",
-      "P+": "+21",
-      "Artist": "Sachin-Jigar",
-      "Points": "276",
-      "Apple M": "132",
-      "Spotify": "53",
-      "iTunes": "22",
-      "YouTube": "62",
-      "Shazam": "6",
-      "Deezer": "0",
-      "Top Country": "India",
-      "#": "31",
-      "artist_ids": [
-        "sachinjigar"
-      ]
-    },
-    {
-      "Pos": "176",
-      "P+": "+33",
-      "Artist": "Gwen Stefani",
-      "Points": "276",
-      "Apple M": "122",
-      "Spotify": "97",
-      "iTunes": "21",
-      "YouTube": "0",
-      "Shazam": "10",
-      "Deezer": "25",
-      "Top Country": "United States",
-      "#": "47",
-      "artist_ids": [
-        "gwenstefani"
-      ]
-    },
-    {
-      "Pos": "177",
-      "P+": "-2",
-      "Artist": "LANY",
-      "Points": "274",
-      "Apple M": "94",
-      "Spotify": "148",
-      "iTunes": "17",
-      "YouTube": "12",
-      "Shazam": "4",
-      "Deezer": "0",
-      "Top Country": "Indonesia",
-      "#": "11",
-      "artist_ids": [
-        "lany"
-      ]
-    },
-    {
-      "Pos": "178",
-      "P+": "+14",
-      "Artist": "Thatohatsi",
-      "Points": "274",
-      "Apple M": "216",
-      "Spotify": "20",
-      "iTunes": "20",
-      "YouTube": "4",
-      "Shazam": "13",
-      "Deezer": "0",
-      "Top Country": "South Africa",
-      "#": "12",
-      "artist_ids": [
-        "thatohatsi"
-      ]
-    },
-    {
       "Pos": "179",
-      "P+": "+54",
-      "Artist": "Leona Lewis",
-      "Points": "271",
-      "Apple M": "114",
-      "Spotify": "33",
-      "iTunes": "15",
-      "YouTube": "0",
-      "Shazam": "12",
-      "Deezer": "97",
-      "Top Country": "United Kingdom",
-      "#": "56",
-      "artist_ids": [
-        "leonalewis"
-      ]
-    },
-    {
-      "Pos": "180",
-      "P+": "-34",
-      "Artist": "Álvaro Díaz",
-      "Points": "271",
-      "Apple M": "263",
-      "Spotify": "0",
-      "iTunes": "4",
-      "YouTube": "0",
-      "Shazam": "4",
-      "Deezer": "0",
-      "Top Country": "Colombia",
-      "#": "22",
-      "artist_ids": [
-        "alvarodiaz"
-      ]
-    },
-    {
-      "Pos": "181",
-      "P+": "-7",
-      "Artist": "Tainy",
-      "Points": "270",
-      "Apple M": "168",
-      "Spotify": "99",
-      "iTunes": "1",
-      "YouTube": "0",
-      "Shazam": "0",
-      "Deezer": "2",
-      "Top Country": "Mexico",
-      "#": "20",
-      "artist_ids": [
-        "tainy"
-      ]
-    },
-    {
-      "Pos": "182",
-      "P+": "-55",
-      "Artist": "RAYE",
-      "Points": "269",
-      "Apple M": "146",
-      "Spotify": "23",
-      "iTunes": "76",
-      "YouTube": "5",
-      "Shazam": "4",
-      "Deezer": "15",
-      "Top Country": "United Kingdom",
-      "#": "78",
-      "artist_ids": [
-        "raye"
-      ]
-    },
-    {
-      "Pos": "183",
-      "P+": "+66",
-      "Artist": "Gene Autry",
-      "Points": "268",
-      "Apple M": "206",
-      "Spotify": "61",
-      "iTunes": "2",
-      "YouTube": "0",
-      "Shazam": "0",
-      "Deezer": "0",
-      "Top Country": "United States",
-      "#": "42",
-      "artist_ids": [
-        "geneautry"
-      ]
-    },
-    {
-      "Pos": "184",
-      "P+": "+110",
-      "Artist": "Donny Hathaway",
-      "Points": "267",
-      "Apple M": "125",
-      "Spotify": "42",
-      "iTunes": "6",
-      "YouTube": "0",
-      "Shazam": "2",
-      "Deezer": "91",
-      "Top Country": "United States",
-      "#": "63",
-      "artist_ids": [
-        "donnyhathaway"
-      ]
-    },
-    {
-      "Pos": "185",
-      "P+": "-4",
-      "Artist": "A-THIS 52",
-      "Points": "266",
-      "Apple M": "107",
-      "Spotify": "25",
-      "iTunes": "7",
-      "YouTube": "0",
-      "Shazam": "126",
-      "Deezer": "0",
-      "Top Country": "Russia",
-      "#": "71",
-      "artist_ids": [
-        "athis52"
-      ]
-    },
-    {
-      "Pos": "186",
-      "P+": "-26",
-      "Artist": "Lil Baby",
-      "Points": "264",
-      "Apple M": "204",
-      "Spotify": "6",
-      "iTunes": "4",
-      "YouTube": "47",
-      "Shazam": "3",
-      "Deezer": "0",
-      "Top Country": "United States",
-      "#": "55",
-      "artist_ids": [
-        "lilbaby"
-      ]
-    },
-    {
-      "Pos": "187",
-      "P+": "-25",
-      "Artist": "Season 25",
-      "Points": "263",
-      "Apple M": "61",
-      "Spotify": "117",
-      "iTunes": "0",
-      "YouTube": "19",
-      "Shazam": "65",
-      "Deezer": "1",
-      "Top Country": "Romania",
-      "#": "75",
-      "artist_ids": [
-        "season25"
-      ]
-    },
-    {
-      "Pos": "188",
-      "P+": "-3",
-      "Artist": "Ovy On The Drums",
-      "Points": "261",
-      "Apple M": "89",
-      "Spotify": "125",
-      "iTunes": "0",
-      "YouTube": "31",
-      "Shazam": "17",
-      "Deezer": "0",
-      "Top Country": "Chile",
-      "#": "18",
-      "artist_ids": [
-        "ovyonthedrums"
-      ]
-    },
-    {
-      "Pos": "189",
-      "P+": "+38",
-      "Artist": "Jonas Brothers",
-      "Points": "261",
-      "Apple M": "146",
-      "Spotify": "63",
-      "iTunes": "12",
-      "YouTube": "0",
-      "Shazam": "3",
-      "Deezer": "36",
-      "Top Country": "United States",
-      "#": "60",
-      "artist_ids": [
-        "jonasbrothers"
-      ]
-    },
-    {
-      "Pos": "190",
-      "P+": "+18",
-      "Artist": "Prince Swanny",
-      "Points": "261",
-      "Apple M": "224",
-      "Spotify": "0",
-      "iTunes": "1",
-      "YouTube": "35",
-      "Shazam": "0",
-      "Deezer": "0",
-      "Top Country": "St. Lucia",
-      "#": "22",
-      "artist_ids": [
-        "princeswanny"
-      ]
-    },
-    {
-      "Pos": "191",
-      "P+": "-12",
-      "Artist": "De La Rose",
-      "Points": "260",
-      "Apple M": "108",
-      "Spotify": "136",
-      "iTunes": "0",
-      "YouTube": "0",
-      "Shazam": "16",
-      "Deezer": "0",
-      "Top Country": "Argentina",
-      "#": "19",
-      "artist_ids": [
-        "delarose"
-      ]
-    },
-    {
-      "Pos": "192",
-      "P+": "+6",
-      "Artist": "Oscar Maydon",
-      "Points": "259",
-      "Apple M": "57",
-      "Spotify": "110",
-      "iTunes": "7",
-      "YouTube": "82",
-      "Shazam": "3",
-      "Deezer": "0",
-      "Top Country": "Mexico",
-      "#": "17",
-      "artist_ids": [
-        "oscarmaydon"
-      ]
-    },
-    {
-      "Pos": "193",
-      "P+": "+1",
-      "Artist": "MC 張天賦",
-      "Points": "259",
-      "Apple M": "206",
-      "Spotify": "53",
-      "iTunes": "0",
-      "YouTube": "0",
-      "Shazam": "0",
-      "Deezer": "0",
-      "Top Country": "Hong Kong",
-      "#": "2",
-      "artist_ids": [
-        "mc"
-      ]
-    },
-    {
-      "Pos": "194",
-      "P+": "-8",
-      "Artist": "SQUASH",
-      "Points": "256",
-      "Apple M": "252",
-      "Spotify": "0",
-      "iTunes": "3",
-      "YouTube": "0",
-      "Shazam": "0",
-      "Deezer": "2",
-      "Top Country": "Antigua and Barbuda",
-      "#": "18",
-      "artist_ids": [
-        "squash"
-      ]
-    },
-    {
-      "Pos": "195",
-      "P+": "-38",
-      "Artist": "J. Cole",
-      "Points": "256",
-      "Apple M": "184",
-      "Spotify": "51",
-      "iTunes": "21",
-      "YouTube": "0",
-      "Shazam": "0",
-      "Deezer": "0",
-      "Top Country": "South Africa",
-      "#": "64",
-      "artist_ids": [
-        "jcole"
-      ]
-    },
-    {
-      "Pos": "196",
-      "P+": "+25",
-      "Artist": "Mariah the Scientist",
-      "Points": "255",
-      "Apple M": "243",
-      "Spotify": "2",
-      "iTunes": "4",
-      "YouTube": "6",
-      "Shazam": "0",
-      "Deezer": "0",
-      "Top Country": "Anguilla",
-      "#": "35",
-      "artist_ids": [
-        "mariahthescientist"
-      ]
-    },
-    {
-      "Pos": "197",
-      "P+": "+3",
-      "Artist": "manifest",
-      "Points": "254",
-      "Apple M": "77",
-      "Spotify": "84",
-      "iTunes": "25",
-      "YouTube": "68",
-      "Shazam": "0",
-      "Deezer": "0",
-      "Top Country": "Turkey",
-      "#": "6",
-      "artist_ids": [
-        "manifest"
-      ]
-    },
-    {
-      "Pos": "198",
-      "P+": "+4",
+      "P+": "+21",
       "Artist": "BLVCKHEART",
-      "Points": "253",
-      "Apple M": "158",
-      "Spotify": "38",
-      "iTunes": "20",
+      "Points": "256",
+      "Apple M": "154",
+      "Spotify": "40",
+      "iTunes": "25",
       "YouTube": "31",
       "Shazam": "6",
       "Deezer": "0",
@@ -3369,80 +3046,80 @@
       ]
     },
     {
-      "Pos": "199",
-      "P+": "-46",
-      "Artist": "Kimo Sounds",
-      "Points": "252",
-      "Apple M": "18",
-      "Spotify": "0",
-      "iTunes": "125",
-      "YouTube": "47",
-      "Shazam": "61",
-      "Deezer": "0",
-      "Top Country": "Russia",
-      "#": "68",
+      "Pos": "180",
+      "P+": "-3",
+      "Artist": "LANY",
+      "Points": "256",
+      "Apple M": "86",
+      "Spotify": "128",
+      "iTunes": "25",
+      "YouTube": "12",
+      "Shazam": "4",
+      "Deezer": "1",
+      "Top Country": "Indonesia",
+      "#": "13",
       "artist_ids": [
-        "kimosounds"
+        "lany"
       ]
     },
     {
-      "Pos": "200",
-      "P+": "-42",
-      "Artist": "Jul",
-      "Points": "251",
-      "Apple M": "137",
-      "Spotify": "82",
-      "iTunes": "4",
-      "YouTube": "24",
-      "Shazam": "3",
-      "Deezer": "2",
-      "Top Country": "France",
-      "#": "11",
-      "artist_ids": [
-        "jul"
-      ]
-    },
-    {
-      "Pos": "201",
+      "Pos": "181",
       "P+": "NEW",
-      "Artist": "Ella Fitzgerald",
-      "Points": "248",
-      "Apple M": "132",
-      "Spotify": "53",
-      "iTunes": "23",
+      "Artist": "Freeze Corleone",
+      "Points": "256",
+      "Apple M": "253",
+      "Spotify": "1",
+      "iTunes": "1",
       "YouTube": "0",
       "Shazam": "0",
-      "Deezer": "40",
-      "Top Country": "United States",
-      "#": "38",
+      "Deezer": "0",
+      "Top Country": "France",
+      "#": "24",
       "artist_ids": [
-        "ellafitzgerald"
+        "freezecorleone"
       ]
     },
     {
-      "Pos": "202",
-      "P+": "-",
-      "Artist": "Maluma",
-      "Points": "246",
-      "Apple M": "56",
-      "Spotify": "109",
-      "iTunes": "4",
-      "YouTube": "67",
-      "Shazam": "8",
-      "Deezer": "2",
-      "Top Country": "Peru",
-      "#": "22",
+      "Pos": "182",
+      "P+": "-18",
+      "Artist": "Faouzia",
+      "Points": "254",
+      "Apple M": "70",
+      "Spotify": "42",
+      "iTunes": "41",
+      "YouTube": "35",
+      "Shazam": "58",
+      "Deezer": "9",
+      "Top Country": "South Africa",
+      "#": "85",
       "artist_ids": [
-        "maluma"
+        "faouzia"
       ]
     },
     {
-      "Pos": "203",
-      "P+": "-",
+      "Pos": "183",
+      "P+": "+11",
+      "Artist": "SQUASH",
+      "Points": "254",
+      "Apple M": "245",
+      "Spotify": "0",
+      "iTunes": "8",
+      "YouTube": "0",
+      "Shazam": "0",
+      "Deezer": "1",
+      "Top Country": "Grenada",
+      "#": "18",
+      "artist_ids": [
+        "squash"
+      ]
+    },
+    {
+      "Pos": "184",
+      "P+": "+19",
       "Artist": "Cheema Y",
-      "Points": "246",
-      "Apple M": "197",
-      "Spotify": "41",
+      "Points": "253",
+      "Apple M": "200",
+      "Spotify": "44",
       "iTunes": "0",
       "YouTube": "8",
       "Shazam": "0",
@@ -3454,200 +3131,200 @@
       ]
     },
     {
-      "Pos": "204",
-      "P+": "+",
-      "Artist": "Chuck Berry",
-      "Points": "245",
-      "Apple M": "114",
-      "Spotify": "89",
-      "iTunes": "34",
+      "Pos": "185",
+      "P+": "=",
+      "Artist": "A-THIS 52",
+      "Points": "251",
+      "Apple M": "100",
+      "Spotify": "14",
+      "iTunes": "8",
       "YouTube": "0",
-      "Shazam": "9",
+      "Shazam": "129",
       "Deezer": "0",
-      "Top Country": "United States",
-      "#": "40",
+      "Top Country": "Russia",
+      "#": "71",
       "artist_ids": [
-        "chuckberry"
+        "athis52"
       ]
     },
     {
-      "Pos": "205",
-      "P+": "-",
+      "Pos": "186",
+      "P+": "+19",
       "Artist": "DJ Goja",
-      "Points": "245",
-      "Apple M": "8",
-      "Spotify": "12",
-      "iTunes": "11",
+      "Points": "250",
+      "Apple M": "9",
+      "Spotify": "4",
+      "iTunes": "25",
       "YouTube": "193",
-      "Shazam": "20",
+      "Shazam": "19",
       "Deezer": "0",
-      "Top Country": "Germany",
-      "#": "53",
+      "Top Country": "Denmark",
+      "#": "56",
       "artist_ids": [
         "djgoja"
       ]
     },
     {
-      "Pos": "206",
-      "P+": "-",
-      "Artist": "Beéle",
-      "Points": "244",
-      "Apple M": "85",
-      "Spotify": "129",
-      "iTunes": "0",
-      "YouTube": "29",
+      "Pos": "187",
+      "P+": "-46",
+      "Artist": "Shiva",
+      "Points": "249",
+      "Apple M": "84",
+      "Spotify": "130",
+      "iTunes": "13",
+      "YouTube": "20",
       "Shazam": "2",
       "Deezer": "0",
-      "Top Country": "Colombia",
-      "#": "20",
+      "Top Country": "Italy",
+      "#": "2",
       "artist_ids": [
-        "beele"
+        "shiva"
       ]
     },
     {
-      "Pos": "207",
-      "P+": "-",
-      "Artist": "Fontaines D.C.",
-      "Points": "244",
-      "Apple M": "146",
-      "Spotify": "28",
-      "iTunes": "41",
-      "YouTube": "0",
-      "Shazam": "29",
-      "Deezer": "1",
-      "Top Country": "Ireland",
-      "#": "46",
-      "artist_ids": [
-        "fontainesdc"
-      ]
-    },
-    {
-      "Pos": "208",
-      "P+": "-",
-      "Artist": "Slayyyter",
-      "Points": "244",
-      "Apple M": "143",
+      "Pos": "188",
+      "P+": "-41",
+      "Artist": "Rawayana",
+      "Points": "247",
+      "Apple M": "129",
       "Spotify": "77",
-      "iTunes": "12",
-      "YouTube": "1",
-      "Shazam": "7",
-      "Deezer": "4",
-      "Top Country": "Australia",
-      "#": "74",
+      "iTunes": "11",
+      "YouTube": "0",
+      "Shazam": "12",
+      "Deezer": "18",
+      "Top Country": "Venezuela",
+      "#": "18",
       "artist_ids": [
-        "slayyyter"
+        "rawayana"
       ]
     },
     {
-      "Pos": "209",
-      "P+": "-",
-      "Artist": "Kenshi Yonezu",
-      "Points": "243",
-      "Apple M": "46",
-      "Spotify": "110",
-      "iTunes": "54",
-      "YouTube": "31",
+      "Pos": "189",
+      "P+": "+87",
+      "Artist": "KPop Demon Hunters Cast",
+      "Points": "247",
+      "Apple M": "165",
+      "Spotify": "0",
+      "iTunes": "78",
+      "YouTube": "0",
       "Shazam": "3",
       "Deezer": "0",
-      "Top Country": "Japan",
-      "#": "5",
+      "Top Country": "Australia",
+      "#": "67",
       "artist_ids": [
-        "kenshiyonezu"
+        "kpopdemonhunterscast"
       ]
     },
     {
-      "Pos": "210",
-      "P+": "-",
+      "Pos": "190",
+      "P+": "-30",
+      "Artist": "Aya Nakamura",
+      "Points": "247",
+      "Apple M": "101",
+      "Spotify": "108",
+      "iTunes": "2",
+      "YouTube": "26",
+      "Shazam": "4",
+      "Deezer": "6",
+      "Top Country": "France",
+      "#": "26",
+      "artist_ids": [
+        "ayanakamura"
+      ]
+    },
+    {
+      "Pos": "191",
+      "P+": "NEW",
+      "Artist": "Meghan Trainor",
+      "Points": "246",
+      "Apple M": "81",
+      "Spotify": "114",
+      "iTunes": "12",
+      "YouTube": "0",
+      "Shazam": "1",
+      "Deezer": "38",
+      "Top Country": "Germany",
+      "#": "68",
+      "artist_ids": [
+        "meghantrainor"
+      ]
+    },
+    {
+      "Pos": "192",
+      "P+": "+5",
+      "Artist": "manifest",
+      "Points": "246",
+      "Apple M": "73",
+      "Spotify": "83",
+      "iTunes": "20",
+      "YouTube": "68",
+      "Shazam": "0",
+      "Deezer": "2",
+      "Top Country": "Turkey",
+      "#": "6",
+      "artist_ids": [
+        "manifest"
+      ]
+    },
+    {
+      "Pos": "193",
+      "P+": "+19",
       "Artist": "AC/DC",
-      "Points": "243",
-      "Apple M": "17",
-      "Spotify": "15",
-      "iTunes": "124",
+      "Points": "244",
+      "Apple M": "16",
+      "Spotify": "3",
+      "iTunes": "155",
       "YouTube": "3",
-      "Shazam": "71",
-      "Deezer": "12",
+      "Shazam": "63",
+      "Deezer": "5",
       "Top Country": "Brazil",
-      "#": "70",
+      "#": "73",
       "artist_ids": [
         "acdc"
       ]
     },
     {
-      "Pos": "211",
-      "P+": "-",
-      "Artist": "Fleetwood Mac",
+      "Pos": "194",
+      "P+": "-4",
+      "Artist": "Prince Swanny",
       "Points": "243",
-      "Apple M": "62",
-      "Spotify": "144",
-      "iTunes": "31",
-      "YouTube": "0",
-      "Shazam": "4",
-      "Deezer": "3",
-      "Top Country": "Australia",
-      "#": "46",
-      "artist_ids": [
-        "fleetwoodmac"
-      ]
-    },
-    {
-      "Pos": "212",
-      "P+": "-",
-      "Artist": "Aitana",
-      "Points": "243",
-      "Apple M": "52",
-      "Spotify": "118",
-      "iTunes": "21",
-      "YouTube": "31",
-      "Shazam": "10",
-      "Deezer": "12",
-      "Top Country": "Spain",
-      "#": "19",
-      "artist_ids": [
-        "aitana"
-      ]
-    },
-    {
-      "Pos": "213",
-      "P+": "-",
-      "Artist": "Motive",
-      "Points": "239",
-      "Apple M": "79",
-      "Spotify": "142",
-      "iTunes": "9",
-      "YouTube": "9",
+      "Apple M": "207",
+      "Spotify": "0",
+      "iTunes": "1",
+      "YouTube": "35",
       "Shazam": "0",
       "Deezer": "0",
-      "Top Country": "Turkey",
-      "#": "3",
+      "Top Country": "Anguilla",
+      "#": "21",
       "artist_ids": [
-        "motive"
+        "princeswanny"
       ]
     },
     {
-      "Pos": "214",
-      "P+": "-",
-      "Artist": "PUN",
-      "Points": "238",
-      "Apple M": "161",
-      "Spotify": "41",
-      "iTunes": "16",
-      "YouTube": "17",
-      "Shazam": "3",
-      "Deezer": "0",
-      "Top Country": "Thailand",
-      "#": "2",
+      "Pos": "195",
+      "P+": "-33",
+      "Artist": "L2B",
+      "Points": "242",
+      "Apple M": "159",
+      "Spotify": "60",
+      "iTunes": "1",
+      "YouTube": "0",
+      "Shazam": "9",
+      "Deezer": "14",
+      "Top Country": "France",
+      "#": "20",
       "artist_ids": [
-        "pun"
+        "l2b"
       ]
     },
     {
-      "Pos": "215",
-      "P+": "-",
+      "Pos": "196",
+      "P+": "+18",
       "Artist": "Gur Sidhu",
-      "Points": "237",
-      "Apple M": "208",
-      "Spotify": "22",
-      "iTunes": "2",
+      "Points": "241",
+      "Apple M": "212",
+      "Spotify": "23",
+      "iTunes": "0",
       "YouTube": "6",
       "Shazam": "0",
       "Deezer": "0",
@@ -3658,186 +3335,764 @@
       ]
     },
     {
-      "Pos": "216",
-      "P+": "-",
-      "Artist": "CODE KUNST",
-      "Points": "237",
-      "Apple M": "98",
-      "Spotify": "75",
-      "iTunes": "39",
-      "YouTube": "0",
-      "Shazam": "9",
-      "Deezer": "16",
-      "Top Country": "Taiwan",
-      "#": "48",
-      "artist_ids": [
-        "codekunst"
-      ]
-    },
-    {
-      "Pos": "217",
-      "P+": "-",
+      "Pos": "197",
+      "P+": "+20",
       "Artist": "Shashwat Sachdev",
-      "Points": "235",
-      "Apple M": "81",
-      "Spotify": "89",
-      "iTunes": "1",
+      "Points": "241",
+      "Apple M": "83",
+      "Spotify": "91",
+      "iTunes": "4",
       "YouTube": "62",
       "Shazam": "2",
       "Deezer": "0",
       "Top Country": "India",
-      "#": "11",
+      "#": "10",
       "artist_ids": [
         "shashwatsachdev"
       ]
     },
     {
-      "Pos": "218",
+      "Pos": "198",
+      "P+": "+10",
+      "Artist": "Kenshi Yonezu",
+      "Points": "240",
+      "Apple M": "49",
+      "Spotify": "101",
+      "iTunes": "56",
+      "YouTube": "31",
+      "Shazam": "3",
+      "Deezer": "0",
+      "Top Country": "Japan",
+      "#": "4",
+      "artist_ids": [
+        "kenshiyonezu"
+      ]
+    },
+    {
+      "Pos": "199",
+      "P+": "+16",
+      "Artist": "PUN",
+      "Points": "240",
+      "Apple M": "157",
+      "Spotify": "43",
+      "iTunes": "19",
+      "YouTube": "17",
+      "Shazam": "3",
+      "Deezer": "0",
+      "Top Country": "Thailand",
+      "#": "2",
+      "artist_ids": [
+        "pun"
+      ]
+    },
+    {
+      "Pos": "200",
+      "P+": "+43",
+      "Artist": "Kirsty MacColl",
+      "Points": "240",
+      "Apple M": "50",
+      "Spotify": "78",
+      "iTunes": "54",
+      "YouTube": "8",
+      "Shazam": "24",
+      "Deezer": "25",
+      "Top Country": "United Kingdom",
+      "#": "57",
+      "artist_ids": [
+        "kirstymaccoll"
+      ]
+    },
+    {
+      "Pos": "201",
       "P+": "-",
+      "Artist": "Ultra Naté",
+      "Points": "240",
+      "Apple M": "58",
+      "Spotify": "6",
+      "iTunes": "104",
+      "YouTube": "0",
+      "Shazam": "72",
+      "Deezer": "0",
+      "Top Country": "Australia",
+      "#": "70",
+      "artist_ids": [
+        "ultranate"
+      ]
+    },
+    {
+      "Pos": "202",
+      "P+": "-",
+      "Artist": "SDM",
+      "Points": "238",
+      "Apple M": "174",
+      "Spotify": "48",
+      "iTunes": "4",
+      "YouTube": "4",
+      "Shazam": "5",
+      "Deezer": "4",
+      "Top Country": "France",
+      "#": "18",
+      "artist_ids": [
+        "sdm"
+      ]
+    },
+    {
+      "Pos": "203",
+      "P+": "NEW",
+      "Artist": "Eartha Kitt",
+      "Points": "238",
+      "Apple M": "90",
+      "Spotify": "141",
+      "iTunes": "6",
+      "YouTube": "0",
+      "Shazam": "0",
+      "Deezer": "0",
+      "Top Country": "United States",
+      "#": "44",
+      "artist_ids": [
+        "earthakitt"
+      ]
+    },
+    {
+      "Pos": "204",
+      "P+": "-",
+      "Artist": "MC 張天賦",
+      "Points": "237",
+      "Apple M": "190",
+      "Spotify": "46",
+      "iTunes": "0",
+      "YouTube": "0",
+      "Shazam": "0",
+      "Deezer": "0",
+      "Top Country": "Hong Kong",
+      "#": "2",
+      "artist_ids": [
+        "mc"
+      ]
+    },
+    {
+      "Pos": "205",
+      "P+": "+",
       "Artist": "Ramy Sabry",
-      "Points": "234",
-      "Apple M": "70",
-      "Spotify": "61",
-      "iTunes": "1",
+      "Points": "235",
+      "Apple M": "71",
+      "Spotify": "56",
+      "iTunes": "3",
       "YouTube": "97",
       "Shazam": "5",
-      "Deezer": "0",
+      "Deezer": "2",
       "Top Country": "Egypt",
-      "#": "17",
+      "#": "16",
       "artist_ids": [
         "ramysabry"
       ]
     },
     {
-      "Pos": "219",
-      "P+": "-",
-      "Artist": "J Balvin",
-      "Points": "234",
-      "Apple M": "149",
-      "Spotify": "66",
-      "iTunes": "5",
-      "YouTube": "5",
-      "Shazam": "4",
-      "Deezer": "5",
-      "Top Country": "Colombia",
-      "#": "28",
+      "Pos": "206",
+      "P+": "+",
+      "Artist": "LISA",
+      "Points": "231",
+      "Apple M": "55",
+      "Spotify": "6",
+      "iTunes": "58",
+      "YouTube": "18",
+      "Shazam": "11",
+      "Deezer": "85",
+      "Top Country": "Thailand",
+      "#": "49",
       "artist_ids": [
-        "jbalvin"
+        "lisa"
+      ]
+    },
+    {
+      "Pos": "207",
+      "P+": "-",
+      "Artist": "Oscar Maydon",
+      "Points": "231",
+      "Apple M": "44",
+      "Spotify": "100",
+      "iTunes": "2",
+      "YouTube": "82",
+      "Shazam": "2",
+      "Deezer": "0",
+      "Top Country": "Mexico",
+      "#": "17",
+      "artist_ids": [
+        "oscarmaydon"
+      ]
+    },
+    {
+      "Pos": "208",
+      "P+": "-",
+      "Artist": "Lil Baby",
+      "Points": "231",
+      "Apple M": "174",
+      "Spotify": "3",
+      "iTunes": "4",
+      "YouTube": "47",
+      "Shazam": "3",
+      "Deezer": "0",
+      "Top Country": "United States",
+      "#": "50",
+      "artist_ids": [
+        "lilbaby"
+      ]
+    },
+    {
+      "Pos": "209",
+      "P+": "+",
+      "Artist": "Grupo Firme",
+      "Points": "228",
+      "Apple M": "28",
+      "Spotify": "85",
+      "iTunes": "12",
+      "YouTube": "88",
+      "Shazam": "13",
+      "Deezer": "2",
+      "Top Country": "Mexico",
+      "#": "13",
+      "artist_ids": [
+        "grupofirme"
+      ]
+    },
+    {
+      "Pos": "210",
+      "P+": "+",
+      "Artist": "Motive",
+      "Points": "226",
+      "Apple M": "69",
+      "Spotify": "135",
+      "iTunes": "14",
+      "YouTube": "9",
+      "Shazam": "0",
+      "Deezer": "0",
+      "Top Country": "Turkey",
+      "#": "2",
+      "artist_ids": [
+        "motive"
+      ]
+    },
+    {
+      "Pos": "211",
+      "P+": "-",
+      "Artist": "Thatohatsi",
+      "Points": "223",
+      "Apple M": "179",
+      "Spotify": "15",
+      "iTunes": "12",
+      "YouTube": "4",
+      "Shazam": "13",
+      "Deezer": "0",
+      "Top Country": "South Africa",
+      "#": "13",
+      "artist_ids": [
+        "thatohatsi"
+      ]
+    },
+    {
+      "Pos": "212",
+      "P+": "-",
+      "Artist": "Jul",
+      "Points": "221",
+      "Apple M": "127",
+      "Spotify": "61",
+      "iTunes": "3",
+      "YouTube": "24",
+      "Shazam": "3",
+      "Deezer": "5",
+      "Top Country": "France",
+      "#": "12",
+      "artist_ids": [
+        "jul"
+      ]
+    },
+    {
+      "Pos": "213",
+      "P+": "-",
+      "Artist": "RAYE",
+      "Points": "221",
+      "Apple M": "106",
+      "Spotify": "13",
+      "iTunes": "74",
+      "YouTube": "5",
+      "Shazam": "3",
+      "Deezer": "18",
+      "Top Country": "United Kingdom",
+      "#": "73",
+      "artist_ids": [
+        "raye"
+      ]
+    },
+    {
+      "Pos": "214",
+      "P+": "+",
+      "Artist": "Iguzin",
+      "Points": "218",
+      "Apple M": "61",
+      "Spotify": "103",
+      "iTunes": "12",
+      "YouTube": "0",
+      "Shazam": "42",
+      "Deezer": "0",
+      "Top Country": "Brazil",
+      "#": "24",
+      "artist_ids": [
+        "iguzin"
+      ]
+    },
+    {
+      "Pos": "215",
+      "P+": "-",
+      "Artist": "P!nk",
+      "Points": "218",
+      "Apple M": "7",
+      "Spotify": "62",
+      "iTunes": "22",
+      "YouTube": "91",
+      "Shazam": "33",
+      "Deezer": "3",
+      "Top Country": "United Kingdom",
+      "#": "90",
+      "artist_ids": [
+        "pnk"
+      ]
+    },
+    {
+      "Pos": "216",
+      "P+": "-",
+      "Artist": "Maluma",
+      "Points": "217",
+      "Apple M": "27",
+      "Spotify": "110",
+      "iTunes": "3",
+      "YouTube": "67",
+      "Shazam": "8",
+      "Deezer": "2",
+      "Top Country": "Peru",
+      "#": "21",
+      "artist_ids": [
+        "maluma"
+      ]
+    },
+    {
+      "Pos": "217",
+      "P+": "-",
+      "Artist": "The Neighbourhood",
+      "Points": "216",
+      "Apple M": "76",
+      "Spotify": "129",
+      "iTunes": "7",
+      "YouTube": "0",
+      "Shazam": "1",
+      "Deezer": "3",
+      "Top Country": "Kazakhstan",
+      "#": "59",
+      "artist_ids": [
+        "theneighbourhood"
+      ]
+    },
+    {
+      "Pos": "218",
+      "P+": "-",
+      "Artist": "Fontaines D.C.",
+      "Points": "216",
+      "Apple M": "116",
+      "Spotify": "20",
+      "iTunes": "53",
+      "YouTube": "0",
+      "Shazam": "25",
+      "Deezer": "1",
+      "Top Country": "Ireland",
+      "#": "47",
+      "artist_ids": [
+        "fontainesdc"
+      ]
+    },
+    {
+      "Pos": "219",
+      "P+": "+",
+      "Artist": "DLIMA7",
+      "Points": "214",
+      "Apple M": "61",
+      "Spotify": "99",
+      "iTunes": "12",
+      "YouTube": "0",
+      "Shazam": "42",
+      "Deezer": "0",
+      "Top Country": "Brazil",
+      "#": "24",
+      "artist_ids": [
+        "dlima7"
       ]
     },
     {
       "Pos": "220",
-      "P+": "-",
-      "Artist": "Dave",
-      "Points": "233",
-      "Apple M": "146",
-      "Spotify": "45",
-      "iTunes": "27",
-      "YouTube": "3",
-      "Shazam": "11",
-      "Deezer": "1",
-      "Top Country": "India",
-      "#": "104",
+      "P+": "+",
+      "Artist": "GIMS",
+      "Points": "214",
+      "Apple M": "110",
+      "Spotify": "49",
+      "iTunes": "16",
+      "YouTube": "33",
+      "Shazam": "2",
+      "Deezer": "5",
+      "Top Country": "France",
+      "#": "26",
       "artist_ids": [
-        "dave"
+        "gims"
       ]
     },
     {
       "Pos": "221",
       "P+": "-",
-      "Artist": "Gracie Abrams",
-      "Points": "231",
-      "Apple M": "137",
-      "Spotify": "81",
-      "iTunes": "8",
-      "YouTube": "1",
-      "Shazam": "2",
-      "Deezer": "2",
-      "Top Country": "Australia",
-      "#": "68",
+      "Artist": "Fleetwood Mac",
+      "Points": "213",
+      "Apple M": "80",
+      "Spotify": "93",
+      "iTunes": "27",
+      "YouTube": "0",
+      "Shazam": "4",
+      "Deezer": "10",
+      "Top Country": "New Zealand",
+      "#": "41",
       "artist_ids": [
-        "gracieabrams"
+        "fleetwoodmac"
       ]
     },
     {
       "Pos": "222",
-      "P+": "+",
-      "Artist": "The Beach Boys",
-      "Points": "231",
-      "Apple M": "111",
-      "Spotify": "50",
-      "iTunes": "11",
-      "YouTube": "0",
-      "Shazam": "1",
-      "Deezer": "59",
-      "Top Country": "United States",
-      "#": "43",
+      "P+": "-",
+      "Artist": "Travis Scott",
+      "Points": "212",
+      "Apple M": "126",
+      "Spotify": "16",
+      "iTunes": "25",
+      "YouTube": "12",
+      "Shazam": "33",
+      "Deezer": "1",
+      "Top Country": "Saudi Arabia",
+      "#": "109",
       "artist_ids": [
-        "thebeachboys"
+        "travisscott"
       ]
     },
     {
       "Pos": "223",
       "P+": "-",
-      "Artist": "Plutonio",
-      "Points": "231",
-      "Apple M": "0",
-      "Spotify": "119",
-      "iTunes": "0",
-      "YouTube": "111",
-      "Shazam": "0",
-      "Deezer": "1",
-      "Top Country": "Portugal",
-      "#": "3",
+      "Artist": "Wisin",
+      "Points": "212",
+      "Apple M": "33",
+      "Spotify": "140",
+      "iTunes": "4",
+      "YouTube": "28",
+      "Shazam": "5",
+      "Deezer": "2",
+      "Top Country": "Chile",
+      "#": "21",
       "artist_ids": [
-        "plutonio"
+        "wisin"
       ]
     },
     {
       "Pos": "224",
       "P+": "-",
-      "Artist": "Buba Corelli",
-      "Points": "228",
-      "Apple M": "221",
-      "Spotify": "0",
-      "iTunes": "1",
-      "YouTube": "3",
-      "Shazam": "1",
-      "Deezer": "3",
-      "Top Country": "Serbia",
-      "#": "4",
+      "Artist": "De La Rose",
+      "Points": "211",
+      "Apple M": "75",
+      "Spotify": "120",
+      "iTunes": "0",
+      "YouTube": "0",
+      "Shazam": "16",
+      "Deezer": "0",
+      "Top Country": "Argentina",
+      "#": "19",
       "artist_ids": [
-        "bubacorelli"
+        "delarose"
       ]
     },
     {
       "Pos": "225",
-      "P+": "-",
-      "Artist": "ROA",
-      "Points": "227",
-      "Apple M": "35",
-      "Spotify": "159",
-      "iTunes": "1",
-      "YouTube": "28",
-      "Shazam": "3",
-      "Deezer": "0",
-      "Top Country": "Chile",
-      "#": "17",
+      "P+": "NEW",
+      "Artist": "Helene Fischer",
+      "Points": "211",
+      "Apple M": "66",
+      "Spotify": "62",
+      "iTunes": "79",
+      "YouTube": "0",
+      "Shazam": "2",
+      "Deezer": "2",
+      "Top Country": "Germany",
+      "#": "8",
       "artist_ids": [
-        "roa"
+        "helenefischer"
       ]
     },
     {
       "Pos": "226",
-      "P+": "-",
-      "Artist": "Omar Camacho",
-      "Points": "226",
-      "Apple M": "73",
-      "Spotify": "134",
+      "P+": "+",
+      "Artist": "FOLA",
+      "Points": "211",
+      "Apple M": "139",
+      "Spotify": "47",
       "iTunes": "3",
-      "YouTube": "12",
+      "YouTube": "14",
+      "Shazam": "8",
+      "Deezer": "0",
+      "Top Country": "Nigeria",
+      "#": "24",
+      "artist_ids": [
+        "fola"
+      ]
+    },
+    {
+      "Pos": "227",
+      "P+": "+",
+      "Artist": "Tulus",
+      "Points": "211",
+      "Apple M": "62",
+      "Spotify": "96",
+      "iTunes": "17",
+      "YouTube": "33",
+      "Shazam": "2",
+      "Deezer": "1",
+      "Top Country": "Indonesia",
+      "#": "3",
+      "artist_ids": [
+        "tulus"
+      ]
+    },
+    {
+      "Pos": "228",
+      "P+": "+",
+      "Artist": "Bryan Adams",
+      "Points": "209",
+      "Apple M": "53",
+      "Spotify": "100",
+      "iTunes": "35",
+      "YouTube": "1",
+      "Shazam": "19",
+      "Deezer": "2",
+      "Top Country": "Germany",
+      "#": "54",
+      "artist_ids": [
+        "bryanadams"
+      ]
+    },
+    {
+      "Pos": "229",
+      "P+": "-",
+      "Artist": "Aitana",
+      "Points": "207",
+      "Apple M": "42",
+      "Spotify": "99",
+      "iTunes": "19",
+      "YouTube": "31",
+      "Shazam": "10",
+      "Deezer": "8",
+      "Top Country": "Spain",
+      "#": "17",
+      "artist_ids": [
+        "aitana"
+      ]
+    },
+    {
+      "Pos": "230",
+      "P+": "+",
+      "Artist": "Dalvin La Melodia",
+      "Points": "207",
+      "Apple M": "40",
+      "Spotify": "53",
+      "iTunes": "1",
+      "YouTube": "105",
+      "Shazam": "4",
+      "Deezer": "4",
+      "Top Country": "Dominican Republic",
+      "#": "11",
+      "artist_ids": [
+        "dalvinlamelodia"
+      ]
+    },
+    {
+      "Pos": "231",
+      "P+": "+",
+      "Artist": "A2O",
+      "Points": "207",
+      "Apple M": "73",
+      "Spotify": "23",
+      "iTunes": "25",
+      "YouTube": "82",
+      "Shazam": "4",
+      "Deezer": "0",
+      "Top Country": "South Korea",
+      "#": "25",
+      "artist_ids": [
+        "a2o"
+      ]
+    },
+    {
+      "Pos": "232",
+      "P+": "NEW",
+      "Artist": "Платина",
+      "Points": "205",
+      "Apple M": "205",
+      "Spotify": "1",
+      "iTunes": "0",
+      "YouTube": "0",
+      "Shazam": "0",
+      "Deezer": "0",
+      "Top Country": "Russia",
+      "#": "27",
+      "artist_ids": [
+        "D0BFD0BBD0B0D182D0B8D0BDD0B0"
+      ]
+    },
+    {
+      "Pos": "233",
+      "P+": "+",
+      "Artist": "V",
+      "Points": "205",
+      "Apple M": "6",
+      "Spotify": "15",
+      "iTunes": "69",
+      "YouTube": "0",
+      "Shazam": "3",
+      "Deezer": "113",
+      "Top Country": "Jordan",
+      "#": "30",
+      "artist_ids": [
+        "v"
+      ]
+    },
+    {
+      "Pos": "234",
+      "P+": "-",
+      "Artist": "Beéle",
+      "Points": "205",
+      "Apple M": "57",
+      "Spotify": "111",
+      "iTunes": "7",
+      "YouTube": "29",
+      "Shazam": "1",
+      "Deezer": "0",
+      "Top Country": "Colombia",
+      "#": "23",
+      "artist_ids": [
+        "beele"
+      ]
+    },
+    {
+      "Pos": "235",
+      "P+": "-",
+      "Artist": "Tainy",
+      "Points": "204",
+      "Apple M": "114",
+      "Spotify": "87",
+      "iTunes": "3",
+      "YouTube": "0",
+      "Shazam": "0",
+      "Deezer": "0",
+      "Top Country": "Mexico",
+      "#": "22",
+      "artist_ids": [
+        "tainy"
+      ]
+    },
+    {
+      "Pos": "236",
+      "P+": "-",
+      "Artist": "Chris Brown",
+      "Points": "204",
+      "Apple M": "151",
+      "Spotify": "7",
+      "iTunes": "29",
+      "YouTube": "11",
+      "Shazam": "3",
+      "Deezer": "1",
+      "Top Country": "Tanzania",
+      "#": "65",
+      "artist_ids": [
+        "chrisbrown"
+      ]
+    },
+    {
+      "Pos": "237",
+      "P+": "-",
+      "Artist": "Gracie Abrams",
+      "Points": "200",
+      "Apple M": "133",
+      "Spotify": "54",
+      "iTunes": "4",
+      "YouTube": "1",
+      "Shazam": "5",
+      "Deezer": "2",
+      "Top Country": "Australia",
+      "#": "67",
+      "artist_ids": [
+        "gracieabrams"
+      ]
+    },
+    {
+      "Pos": "238",
+      "P+": "-",
+      "Artist": "Ovy On the Drums",
+      "Points": "200",
+      "Apple M": "53",
+      "Spotify": "98",
+      "iTunes": "2",
+      "YouTube": "31",
+      "Shazam": "16",
+      "Deezer": "1",
+      "Top Country": "Chile",
+      "#": "19",
+      "artist_ids": [
+        "ovyonthedrums"
+      ]
+    },
+    {
+      "Pos": "239",
+      "P+": "-",
+      "Artist": "Eminem",
+      "Points": "200",
+      "Apple M": "44",
+      "Spotify": "23",
+      "iTunes": "40",
+      "YouTube": "88",
       "Shazam": "3",
       "Deezer": "2",
+      "Top Country": "United States",
+      "#": "89",
+      "artist_ids": [
+        "eminem"
+      ]
+    },
+    {
+      "Pos": "240",
+      "P+": "+",
+      "Artist": "Henrique & Juliano",
+      "Points": "199",
+      "Apple M": "41",
+      "Spotify": "121",
+      "iTunes": "1",
+      "YouTube": "34",
+      "Shazam": "0",
+      "Deezer": "3",
+      "Top Country": "Brazil",
+      "#": "2",
+      "artist_ids": [
+        "henriquejuliano"
+      ]
+    },
+    {
+      "Pos": "241",
+      "P+": "-",
+      "Artist": "Omar Camacho",
+      "Points": "198",
+      "Apple M": "61",
+      "Spotify": "112",
+      "iTunes": "10",
+      "YouTube": "12",
+      "Shazam": "3",
+      "Deezer": "0",
       "Top Country": "Mexico",
       "#": "6",
       "artist_ids": [
@@ -3845,12 +4100,148 @@
       ]
     },
     {
-      "Pos": "227",
+      "Pos": "242",
+      "P+": "-",
+      "Artist": "Yandel",
+      "Points": "197",
+      "Apple M": "35",
+      "Spotify": "131",
+      "iTunes": "4",
+      "YouTube": "23",
+      "Shazam": "3",
+      "Deezer": "1",
+      "Top Country": "Chile",
+      "#": "19",
+      "artist_ids": [
+        "yandel"
+      ]
+    },
+    {
+      "Pos": "243",
+      "P+": "+",
+      "Artist": "Ennio Morricone",
+      "Points": "195",
+      "Apple M": "0",
+      "Spotify": "0",
+      "iTunes": "194",
+      "YouTube": "0",
+      "Shazam": "0",
+      "Deezer": "0",
+      "Top Country": "Spain",
+      "#": "45",
+      "artist_ids": [
+        "enniomorricone"
+      ]
+    },
+    {
+      "Pos": "244",
+      "P+": "NEW",
+      "Artist": "Mykola Dmytrovych Leontovych",
+      "Points": "194",
+      "Apple M": "0",
+      "Spotify": "194",
+      "iTunes": "0",
+      "YouTube": "0",
+      "Shazam": "0",
+      "Deezer": "0",
+      "Top Country": "Poland",
+      "#": "38",
+      "artist_ids": [
+        "mykoladmytrovychleontovych"
+      ]
+    },
+    {
+      "Pos": "245",
+      "P+": "NEW",
+      "Artist": "George Michael",
+      "Points": "194",
+      "Apple M": "74",
+      "Spotify": "5",
+      "iTunes": "82",
+      "YouTube": "9",
+      "Shazam": "20",
+      "Deezer": "4",
+      "Top Country": "New Zealand",
+      "#": "74",
+      "artist_ids": [
+        "georgemichael"
+      ]
+    },
+    {
+      "Pos": "246",
+      "P+": "+",
+      "Artist": "Panda",
+      "Points": "194",
+      "Apple M": "58",
+      "Spotify": "90",
+      "iTunes": "1",
+      "YouTube": "34",
+      "Shazam": "5",
+      "Deezer": "4",
+      "Top Country": "Brazil",
+      "#": "4",
+      "artist_ids": [
+        "panda"
+      ]
+    },
+    {
+      "Pos": "247",
+      "P+": "NEW",
+      "Artist": "Kylie Minogue",
+      "Points": "193",
+      "Apple M": "91",
+      "Spotify": "62",
+      "iTunes": "20",
+      "YouTube": "0",
+      "Shazam": "4",
+      "Deezer": "17",
+      "Top Country": "Australia",
+      "#": "40",
+      "artist_ids": [
+        "kylieminogue"
+      ]
+    },
+    {
+      "Pos": "248",
+      "P+": "-",
+      "Artist": "Buba Corelli",
+      "Points": "193",
+      "Apple M": "185",
+      "Spotify": "0",
+      "iTunes": "1",
+      "YouTube": "3",
+      "Shazam": "1",
+      "Deezer": "3",
+      "Top Country": "Serbia",
+      "#": "5",
+      "artist_ids": [
+        "bubacorelli"
+      ]
+    },
+    {
+      "Pos": "249",
+      "P+": "NEW",
+      "Artist": "Whitney Houston",
+      "Points": "193",
+      "Apple M": "72",
+      "Spotify": "16",
+      "iTunes": "25",
+      "YouTube": "0",
+      "Shazam": "0",
+      "Deezer": "80",
+      "Top Country": "United States",
+      "#": "98",
+      "artist_ids": [
+        "whitneyhouston"
+      ]
+    },
+    {
+      "Pos": "250",
       "P+": "-",
       "Artist": "TOQUEL",
-      "Points": "225",
-      "Apple M": "87",
-      "Spotify": "135",
+      "Points": "192",
+      "Apple M": "68",
+      "Spotify": "122",
       "iTunes": "1",
       "YouTube": "0",
       "Shazam": "2",
@@ -3862,390 +4253,16 @@
       ]
     },
     {
-      "Pos": "228",
-      "P+": "-",
-      "Artist": "Future",
-      "Points": "224",
-      "Apple M": "177",
-      "Spotify": "3",
-      "iTunes": "17",
-      "YouTube": "25",
-      "Shazam": "2",
-      "Deezer": "2",
-      "Top Country": "United States",
-      "#": "71",
-      "artist_ids": [
-        "future"
-      ]
-    },
-    {
-      "Pos": "229",
-      "P+": "-",
-      "Artist": "Chris Brown",
-      "Points": "223",
-      "Apple M": "175",
-      "Spotify": "8",
-      "iTunes": "25",
-      "YouTube": "11",
-      "Shazam": "3",
-      "Deezer": "1",
-      "Top Country": "Tanzania",
-      "#": "69",
-      "artist_ids": [
-        "chrisbrown"
-      ]
-    },
-    {
-      "Pos": "230",
-      "P+": "+",
-      "Artist": "Justice, Grand Theft Auto VI",
-      "Points": "220",
-      "Apple M": "0",
-      "Spotify": "220",
-      "iTunes": "0",
-      "YouTube": "0",
-      "Shazam": "0",
-      "Deezer": "0",
-      "Top Country": "France",
-      "#": "37",
-      "artist_ids": [
-        "justicegrandtheftautovi"
-      ]
-    },
-    {
-      "Pos": "231",
-      "P+": "-",
-      "Artist": "Tems",
-      "Points": "220",
-      "Apple M": "129",
-      "Spotify": "26",
-      "iTunes": "31",
-      "YouTube": "14",
-      "Shazam": "18",
-      "Deezer": "3",
-      "Top Country": "United States",
-      "#": "107",
-      "artist_ids": [
-        "tems"
-      ]
-    },
-    {
-      "Pos": "232",
-      "P+": "+",
-      "Artist": "Milo j",
-      "Points": "219",
-      "Apple M": "60",
-      "Spotify": "150",
-      "iTunes": "3",
-      "YouTube": "0",
-      "Shazam": "3",
-      "Deezer": "2",
-      "Top Country": "Argentina",
-      "#": "18",
-      "artist_ids": [
-        "miloj"
-      ]
-    },
-    {
-      "Pos": "233",
-      "P+": "+",
-      "Artist": "Britney Spears",
-      "Points": "219",
-      "Apple M": "92",
-      "Spotify": "82",
-      "iTunes": "23",
-      "YouTube": "0",
-      "Shazam": "21",
-      "Deezer": "1",
-      "Top Country": "Germany",
-      "#": "56",
-      "artist_ids": [
-        "britneyspears"
-      ]
-    },
-    {
-      "Pos": "234",
-      "P+": "-",
-      "Artist": "Iguzin",
-      "Points": "218",
-      "Apple M": "61",
-      "Spotify": "107",
-      "iTunes": "7",
-      "YouTube": "0",
-      "Shazam": "43",
-      "Deezer": "1",
-      "Top Country": "Brazil",
-      "#": "26",
-      "artist_ids": [
-        "iguzin"
-      ]
-    },
-    {
-      "Pos": "235",
-      "P+": "-",
-      "Artist": "FOLA",
-      "Points": "218",
-      "Apple M": "140",
-      "Spotify": "49",
-      "iTunes": "5",
-      "YouTube": "14",
-      "Shazam": "8",
-      "Deezer": "2",
-      "Top Country": "Nigeria",
-      "#": "23",
-      "artist_ids": [
-        "fola"
-      ]
-    },
-    {
-      "Pos": "236",
-      "P+": "-",
-      "Artist": "Eminem",
-      "Points": "218",
-      "Apple M": "59",
-      "Spotify": "32",
-      "iTunes": "33",
-      "YouTube": "88",
-      "Shazam": "3",
-      "Deezer": "2",
-      "Top Country": "United States",
-      "#": "92",
-      "artist_ids": [
-        "eminem"
-      ]
-    },
-    {
-      "Pos": "237",
-      "P+": "+",
-      "Artist": "Bruce Springsteen",
-      "Points": "217",
-      "Apple M": "81",
-      "Spotify": "78",
-      "iTunes": "38",
-      "YouTube": "0",
-      "Shazam": "5",
-      "Deezer": "16",
-      "Top Country": "Canada",
-      "#": "38",
-      "artist_ids": [
-        "brucespringsteen"
-      ]
-    },
-    {
-      "Pos": "238",
-      "P+": "-",
-      "Artist": "Morgan Wallen",
-      "Points": "214",
-      "Apple M": "70",
-      "Spotify": "114",
-      "iTunes": "29",
-      "YouTube": "0",
-      "Shazam": "1",
-      "Deezer": "0",
-      "Top Country": "United States",
-      "#": "20",
-      "artist_ids": [
-        "morganwallen"
-      ]
-    },
-    {
-      "Pos": "239",
-      "P+": "-",
-      "Artist": "DLIMA7",
-      "Points": "213",
-      "Apple M": "61",
-      "Spotify": "103",
-      "iTunes": "7",
-      "YouTube": "0",
-      "Shazam": "43",
-      "Deezer": "0",
-      "Top Country": "Brazil",
-      "#": "26",
-      "artist_ids": [
-        "dlima7"
-      ]
-    },
-    {
-      "Pos": "240",
-      "P+": "+",
-      "Artist": "Grupo Firme",
-      "Points": "211",
-      "Apple M": "16",
-      "Spotify": "80",
-      "iTunes": "13",
-      "YouTube": "88",
-      "Shazam": "11",
-      "Deezer": "3",
-      "Top Country": "Mexico",
-      "#": "12",
-      "artist_ids": [
-        "grupofirme"
-      ]
-    },
-    {
-      "Pos": "241",
-      "P+": "-",
-      "Artist": "JHAYCO",
-      "Points": "211",
-      "Apple M": "164",
-      "Spotify": "43",
-      "iTunes": "1",
-      "YouTube": "0",
-      "Shazam": "2",
-      "Deezer": "1",
-      "Top Country": "Colombia",
-      "#": "24",
-      "artist_ids": [
-        "jhayco"
-      ]
-    },
-    {
-      "Pos": "242",
-      "P+": "+",
-      "Artist": "Xduppy",
-      "Points": "209",
-      "Apple M": "129",
-      "Spotify": "6",
-      "iTunes": "42",
-      "YouTube": "0",
-      "Shazam": "33",
-      "Deezer": "0",
-      "Top Country": "South Africa",
-      "#": "13",
-      "artist_ids": [
-        "xduppy"
-      ]
-    },
-    {
-      "Pos": "243",
-      "P+": "+",
-      "Artist": "Kirsty MacColl",
-      "Points": "208",
-      "Apple M": "45",
-      "Spotify": "57",
-      "iTunes": "47",
-      "YouTube": "8",
-      "Shazam": "23",
-      "Deezer": "26",
-      "Top Country": "United Kingdom",
-      "#": "50",
-      "artist_ids": [
-        "kirstymaccoll"
-      ]
-    },
-    {
-      "Pos": "244",
-      "P+": "+",
-      "Artist": "Shawn Mendes",
-      "Points": "206",
-      "Apple M": "31",
-      "Spotify": "149",
-      "iTunes": "11",
-      "YouTube": "11",
-      "Shazam": "1",
-      "Deezer": "3",
-      "Top Country": "Indonesia",
-      "#": "67",
-      "artist_ids": [
-        "shawnmendes"
-      ]
-    },
-    {
-      "Pos": "245",
-      "P+": "-",
-      "Artist": "Daniel Caesar",
-      "Points": "205",
-      "Apple M": "106",
-      "Spotify": "93",
-      "iTunes": "6",
-      "YouTube": "0",
-      "Shazam": "0",
-      "Deezer": "0",
-      "Top Country": "Philippines",
-      "#": "40",
-      "artist_ids": [
-        "danielcaesar"
-      ]
-    },
-    {
-      "Pos": "246",
-      "P+": "-",
-      "Artist": "A2O",
-      "Points": "204",
-      "Apple M": "82",
-      "Spotify": "29",
-      "iTunes": "7",
-      "YouTube": "82",
-      "Shazam": "5",
-      "Deezer": "0",
-      "Top Country": "South Korea",
-      "#": "22",
-      "artist_ids": [
-        "a2o"
-      ]
-    },
-    {
-      "Pos": "247",
-      "P+": "+",
-      "Artist": "Plan B",
-      "Points": "202",
-      "Apple M": "5",
-      "Spotify": "196",
-      "iTunes": "0",
-      "YouTube": "0",
-      "Shazam": "1",
-      "Deezer": "0",
-      "Top Country": "Argentina",
-      "#": "18",
-      "artist_ids": [
-        "planb"
-      ]
-    },
-    {
-      "Pos": "248",
-      "P+": "+",
-      "Artist": "Beyoncé",
-      "Points": "201",
-      "Apple M": "92",
-      "Spotify": "31",
-      "iTunes": "67",
-      "YouTube": "0",
-      "Shazam": "2",
-      "Deezer": "9",
-      "Top Country": "South Africa",
-      "#": "106",
-      "artist_ids": [
-        "beyonce"
-      ]
-    },
-    {
-      "Pos": "249",
-      "P+": "-",
-      "Artist": "Calin",
-      "Points": "201",
-      "Apple M": "47",
-      "Spotify": "112",
-      "iTunes": "0",
-      "YouTube": "39",
-      "Shazam": "3",
-      "Deezer": "0",
-      "Top Country": "Czech Republic",
-      "#": "2",
-      "artist_ids": [
-        "calin"
-      ]
-    },
-    {
-      "Pos": "250",
+      "Pos": "251",
       "P+": "+",
       "Artist": "Ferrugem",
-      "Points": "200",
-      "Apple M": "108",
-      "Spotify": "71",
+      "Points": "191",
+      "Apple M": "104",
+      "Spotify": "67",
       "iTunes": "8",
       "YouTube": "0",
       "Shazam": "2",
-      "Deezer": "11",
+      "Deezer": "8",
       "Top Country": "Brazil",
       "#": "7",
       "artist_ids": [
@@ -4253,302 +4270,285 @@
       ]
     },
     {
-      "Pos": "251",
-      "P+": "-",
-      "Artist": "STELLA LEFTY",
-      "Points": "200",
-      "Apple M": "8",
-      "Spotify": "69",
-      "iTunes": "49",
-      "YouTube": "38",
-      "Shazam": "21",
-      "Deezer": "16",
-      "Top Country": "Australia",
-      "#": "26",
-      "artist_ids": [
-        "stellalefty"
-      ]
-    },
-    {
       "Pos": "252",
-      "P+": "-",
-      "Artist": "The Goo Goo Dolls",
-      "Points": "199",
-      "Apple M": "11",
-      "Spotify": "97",
-      "iTunes": "14",
-      "YouTube": "59",
-      "Shazam": "14",
-      "Deezer": "4",
-      "Top Country": "Australia",
-      "#": "46",
+      "P+": "NEW",
+      "Artist": "Daryl Hall",
+      "Points": "190",
+      "Apple M": "60",
+      "Spotify": "118",
+      "iTunes": "7",
+      "YouTube": "0",
+      "Shazam": "4",
+      "Deezer": "1",
+      "Top Country": "Germany",
+      "#": "49",
       "artist_ids": [
-        "thegoogoodolls"
+        "darylhall"
       ]
     },
     {
       "Pos": "253",
-      "P+": "-",
-      "Artist": "Plutónio",
-      "Points": "199",
-      "Apple M": "192",
-      "Spotify": "0",
-      "iTunes": "2",
+      "P+": "NEW",
+      "Artist": "John Oates",
+      "Points": "190",
+      "Apple M": "60",
+      "Spotify": "118",
+      "iTunes": "7",
       "YouTube": "0",
-      "Shazam": "5",
-      "Deezer": "0",
-      "Top Country": "Portugal",
-      "#": "8",
+      "Shazam": "4",
+      "Deezer": "1",
+      "Top Country": "Germany",
+      "#": "49",
       "artist_ids": [
-        "plutonio_"
+        "johnoates"
       ]
     },
     {
       "Pos": "254",
-      "P+": "+",
-      "Artist": "Bryan Adams",
-      "Points": "199",
-      "Apple M": "53",
-      "Spotify": "88",
-      "iTunes": "34",
-      "YouTube": "1",
-      "Shazam": "18",
-      "Deezer": "5",
-      "Top Country": "Canada",
-      "#": "51",
+      "P+": "NEW",
+      "Artist": "U2",
+      "Points": "189",
+      "Apple M": "48",
+      "Spotify": "1",
+      "iTunes": "129",
+      "YouTube": "7",
+      "Shazam": "2",
+      "Deezer": "2",
+      "Top Country": "Ireland",
+      "#": "104",
       "artist_ids": [
-        "bryanadams"
+        "u2"
       ]
     },
     {
       "Pos": "255",
       "P+": "-",
-      "Artist": "The Killers",
-      "Points": "197",
-      "Apple M": "23",
-      "Spotify": "132",
-      "iTunes": "20",
-      "YouTube": "1",
-      "Shazam": "17",
-      "Deezer": "5",
-      "Top Country": "Germany",
-      "#": "44",
+      "Artist": "Xduppy",
+      "Points": "188",
+      "Apple M": "129",
+      "Spotify": "7",
+      "iTunes": "17",
+      "YouTube": "0",
+      "Shazam": "34",
+      "Deezer": "0",
+      "Top Country": "South Africa",
+      "#": "15",
       "artist_ids": [
-        "thekillers"
+        "xduppy"
       ]
     },
     {
       "Pos": "256",
-      "P+": "-",
-      "Artist": "Malcolm Todd",
-      "Points": "197",
-      "Apple M": "21",
-      "Spotify": "137",
-      "iTunes": "21",
-      "YouTube": "9",
-      "Shazam": "1",
-      "Deezer": "8",
-      "Top Country": "United States",
-      "#": "38",
+      "P+": "NEW",
+      "Artist": "Grupo Menos É Mais",
+      "Points": "187",
+      "Apple M": "94",
+      "Spotify": "81",
+      "iTunes": "0",
+      "YouTube": "0",
+      "Shazam": "0",
+      "Deezer": "12",
+      "Top Country": "Brazil",
+      "#": "5",
       "artist_ids": [
-        "malcolmtodd"
+        "grupomenosemais"
       ]
     },
     {
       "Pos": "257",
-      "P+": "-",
-      "Artist": "Sam Fender",
-      "Points": "196",
-      "Apple M": "29",
-      "Spotify": "90",
-      "iTunes": "28",
-      "YouTube": "40",
-      "Shazam": "9",
-      "Deezer": "1",
-      "Top Country": "United Kingdom",
-      "#": "21",
-      "artist_ids": [
-        "samfender"
-      ]
-    },
-    {
-      "Pos": "258",
-      "P+": "-",
-      "Artist": "Rey Quinto",
-      "Points": "196",
-      "Apple M": "73",
-      "Spotify": "99",
-      "iTunes": "11",
-      "YouTube": "0",
-      "Shazam": "6",
-      "Deezer": "7",
-      "Top Country": "Mexico",
-      "#": "12",
-      "artist_ids": [
-        "reyquinto"
-      ]
-    },
-    {
-      "Pos": "259",
-      "P+": "-",
-      "Artist": "GIMS",
-      "Points": "196",
-      "Apple M": "97",
-      "Spotify": "55",
-      "iTunes": "7",
-      "YouTube": "33",
-      "Shazam": "2",
-      "Deezer": "1",
-      "Top Country": "France",
-      "#": "22",
-      "artist_ids": [
-        "gims"
-      ]
-    },
-    {
-      "Pos": "260",
-      "P+": "-",
-      "Artist": "Tulus",
-      "Points": "195",
-      "Apple M": "61",
-      "Spotify": "94",
-      "iTunes": "4",
-      "YouTube": "33",
-      "Shazam": "2",
-      "Deezer": "1",
-      "Top Country": "Indonesia",
-      "#": "3",
-      "artist_ids": [
-        "tulus"
-      ]
-    },
-    {
-      "Pos": "261",
-      "P+": "+",
-      "Artist": "Calle 24",
-      "Points": "194",
-      "Apple M": "38",
-      "Spotify": "123",
-      "iTunes": "1",
-      "YouTube": "29",
-      "Shazam": "1",
-      "Deezer": "3",
-      "Top Country": "Mexico",
-      "#": "16",
-      "artist_ids": [
-        "calle24"
-      ]
-    },
-    {
-      "Pos": "262",
-      "P+": "-",
-      "Artist": "madk1d",
-      "Points": "194",
-      "Apple M": "70",
-      "Spotify": "98",
-      "iTunes": "12",
-      "YouTube": "11",
-      "Shazam": "3",
-      "Deezer": "0",
-      "Top Country": "Russia",
-      "#": "16",
-      "artist_ids": [
-        "madk1d"
-      ]
-    },
-    {
-      "Pos": "263",
-      "P+": "-",
-      "Artist": "LISA",
-      "Points": "193",
-      "Apple M": "45",
-      "Spotify": "7",
-      "iTunes": "53",
-      "YouTube": "18",
-      "Shazam": "10",
-      "Deezer": "60",
-      "Top Country": "Malaysia",
-      "#": "40",
-      "artist_ids": [
-        "lisa"
-      ]
-    },
-    {
-      "Pos": "264",
-      "P+": "-",
-      "Artist": "Rod Wave",
-      "Points": "193",
-      "Apple M": "170",
-      "Spotify": "0",
-      "iTunes": "4",
-      "YouTube": "18",
-      "Shazam": "0",
-      "Deezer": "0",
-      "Top Country": "The Bahamas",
-      "#": "29",
-      "artist_ids": [
-        "rodwave"
-      ]
-    },
-    {
-      "Pos": "265",
-      "P+": "-",
-      "Artist": "Ennio Morricone",
-      "Points": "193",
-      "Apple M": "1",
-      "Spotify": "0",
-      "iTunes": "192",
-      "YouTube": "0",
-      "Shazam": "0",
-      "Deezer": "0",
-      "Top Country": "Spain",
-      "#": "42",
-      "artist_ids": [
-        "enniomorricone"
-      ]
-    },
-    {
-      "Pos": "266",
       "P+": "+",
       "Artist": "BNXN",
-      "Points": "188",
-      "Apple M": "134",
-      "Spotify": "39",
-      "iTunes": "4",
+      "Points": "187",
+      "Apple M": "137",
+      "Spotify": "37",
+      "iTunes": "2",
       "YouTube": "0",
       "Shazam": "6",
       "Deezer": "5",
       "Top Country": "Nigeria",
-      "#": "16",
+      "#": "17",
       "artist_ids": [
         "bnxn"
       ]
     },
     {
-      "Pos": "267",
+      "Pos": "258",
       "P+": "+",
-      "Artist": "Panda",
-      "Points": "188",
-      "Apple M": "50",
-      "Spotify": "90",
-      "iTunes": "5",
-      "YouTube": "34",
-      "Shazam": "5",
-      "Deezer": "4",
-      "Top Country": "Brazil",
-      "#": "4",
+      "Artist": "Dlala Thukzin",
+      "Points": "187",
+      "Apple M": "145",
+      "Spotify": "13",
+      "iTunes": "21",
+      "YouTube": "4",
+      "Shazam": "4",
+      "Deezer": "0",
+      "Top Country": "South Africa",
+      "#": "15",
       "artist_ids": [
-        "panda"
+        "dlalathukzin"
+      ]
+    },
+    {
+      "Pos": "259",
+      "P+": "+",
+      "Artist": "Skillibeng",
+      "Points": "187",
+      "Apple M": "183",
+      "Spotify": "0",
+      "iTunes": "4",
+      "YouTube": "0",
+      "Shazam": "0",
+      "Deezer": "0",
+      "Top Country": "Montserrat",
+      "#": "27",
+      "artist_ids": [
+        "skillibeng"
+      ]
+    },
+    {
+      "Pos": "260",
+      "P+": "+",
+      "Artist": "Davi Motta",
+      "Points": "187",
+      "Apple M": "51",
+      "Spotify": "94",
+      "iTunes": "9",
+      "YouTube": "0",
+      "Shazam": "33",
+      "Deezer": "0",
+      "Top Country": "Brazil",
+      "#": "24",
+      "artist_ids": [
+        "davimotta"
+      ]
+    },
+    {
+      "Pos": "261",
+      "P+": "+",
+      "Artist": "Rod Wave",
+      "Points": "186",
+      "Apple M": "165",
+      "Spotify": "0",
+      "iTunes": "3",
+      "YouTube": "18",
+      "Shazam": "0",
+      "Deezer": "0",
+      "Top Country": "The Bahamas",
+      "#": "31",
+      "artist_ids": [
+        "rodwave"
+      ]
+    },
+    {
+      "Pos": "262",
+      "P+": "NEW",
+      "Artist": "The Jackson 5",
+      "Points": "186",
+      "Apple M": "0",
+      "Spotify": "186",
+      "iTunes": "0",
+      "YouTube": "0",
+      "Shazam": "0",
+      "Deezer": "0",
+      "Top Country": "United States",
+      "#": "27",
+      "artist_ids": [
+        "thejackson5"
+      ]
+    },
+    {
+      "Pos": "263",
+      "P+": "-",
+      "Artist": "Daniel Caesar",
+      "Points": "184",
+      "Apple M": "90",
+      "Spotify": "81",
+      "iTunes": "12",
+      "YouTube": "0",
+      "Shazam": "0",
+      "Deezer": "1",
+      "Top Country": "Philippines",
+      "#": "39",
+      "artist_ids": [
+        "danielcaesar"
+      ]
+    },
+    {
+      "Pos": "264",
+      "P+": "NEW",
+      "Artist": "Doris Day",
+      "Points": "184",
+      "Apple M": "176",
+      "Spotify": "0",
+      "iTunes": "1",
+      "YouTube": "0",
+      "Shazam": "0",
+      "Deezer": "7",
+      "Top Country": "Belgium",
+      "#": "51",
+      "artist_ids": [
+        "dorisday"
+      ]
+    },
+    {
+      "Pos": "265",
+      "P+": "-",
+      "Artist": "J. Cole",
+      "Points": "184",
+      "Apple M": "140",
+      "Spotify": "23",
+      "iTunes": "21",
+      "YouTube": "0",
+      "Shazam": "0",
+      "Deezer": "0",
+      "Top Country": "South Africa",
+      "#": "60",
+      "artist_ids": [
+        "jcole"
+      ]
+    },
+    {
+      "Pos": "266",
+      "P+": "-",
+      "Artist": "CODE KUNST",
+      "Points": "181",
+      "Apple M": "84",
+      "Spotify": "48",
+      "iTunes": "23",
+      "YouTube": "0",
+      "Shazam": "8",
+      "Deezer": "17",
+      "Top Country": "Taiwan",
+      "#": "42",
+      "artist_ids": [
+        "codekunst"
+      ]
+    },
+    {
+      "Pos": "267",
+      "P+": "-",
+      "Artist": "madk1d",
+      "Points": "181",
+      "Apple M": "70",
+      "Spotify": "91",
+      "iTunes": "6",
+      "YouTube": "11",
+      "Shazam": "3",
+      "Deezer": "0",
+      "Top Country": "Russia",
+      "#": "14",
+      "artist_ids": [
+        "madk1d"
       ]
     },
     {
       "Pos": "268",
-      "P+": "+",
+      "P+": "=",
       "Artist": "Skippa",
-      "Points": "187",
-      "Apple M": "173",
+      "Points": "180",
+      "Apple M": "165",
       "Spotify": "0",
-      "iTunes": "2",
+      "iTunes": "3",
       "YouTube": "12",
       "Shazam": "0",
       "Deezer": "0",
@@ -4560,425 +4560,425 @@
     },
     {
       "Pos": "269",
-      "P+": "+",
-      "Artist": "Kelvin Momo",
-      "Points": "187",
-      "Apple M": "167",
-      "Spotify": "10",
-      "iTunes": "10",
-      "YouTube": "0",
+      "P+": "-",
+      "Artist": "Mariah the Scientist",
+      "Points": "180",
+      "Apple M": "169",
+      "Spotify": "2",
+      "iTunes": "3",
+      "YouTube": "6",
       "Shazam": "0",
-      "Deezer": "0",
-      "Top Country": "South Africa",
-      "#": "8",
+      "Deezer": "1",
+      "Top Country": "The Bahamas",
+      "#": "36",
       "artist_ids": [
-        "kelvinmomo"
+        "mariahthescientist"
       ]
     },
     {
       "Pos": "270",
-      "P+": "+",
-      "Artist": "Valiant",
-      "Points": "186",
-      "Apple M": "150",
-      "Spotify": "0",
+      "P+": "-",
+      "Artist": "Milo j",
+      "Points": "180",
+      "Apple M": "44",
+      "Spotify": "131",
       "iTunes": "2",
-      "YouTube": "32",
-      "Shazam": "2",
-      "Deezer": "1",
-      "Top Country": "Belize",
-      "#": "22",
+      "YouTube": "0",
+      "Shazam": "3",
+      "Deezer": "0",
+      "Top Country": "Argentina",
+      "#": "18",
       "artist_ids": [
-        "valiant"
+        "miloj"
       ]
     },
     {
       "Pos": "271",
-      "P+": "-",
-      "Artist": "Davi Motta",
-      "Points": "186",
-      "Apple M": "49",
-      "Spotify": "98",
-      "iTunes": "6",
-      "YouTube": "0",
-      "Shazam": "32",
-      "Deezer": "0",
-      "Top Country": "Brazil",
-      "#": "26",
-      "artist_ids": [
-        "davimotta"
-      ]
-    },
-    {
-      "Pos": "272",
-      "P+": "-",
-      "Artist": "VILLIAN",
-      "Points": "186",
-      "Apple M": "62",
-      "Spotify": "58",
-      "iTunes": "5",
-      "YouTube": "57",
-      "Shazam": "3",
-      "Deezer": "0",
-      "Top Country": "Russia",
-      "#": "17",
-      "artist_ids": [
-        "villian"
-      ]
-    },
-    {
-      "Pos": "273",
       "P+": "+",
-      "Artist": "Ryan Castro",
-      "Points": "185",
-      "Apple M": "63",
-      "Spotify": "78",
-      "iTunes": "1",
-      "YouTube": "18",
-      "Shazam": "16",
-      "Deezer": "10",
-      "Top Country": "Colombia",
-      "#": "16",
-      "artist_ids": [
-        "ryancastro"
-      ]
-    },
-    {
-      "Pos": "274",
-      "P+": "NEW",
-      "Artist": "Skillibeng",
-      "Points": "185",
-      "Apple M": "180",
-      "Spotify": "0",
-      "iTunes": "4",
-      "YouTube": "0",
-      "Shazam": "0",
-      "Deezer": "0",
-      "Top Country": "Montserrat",
-      "#": "23",
-      "artist_ids": [
-        "skillibeng"
-      ]
-    },
-    {
-      "Pos": "275",
-      "P+": "-",
-      "Artist": "Danny Ocean",
-      "Points": "185",
-      "Apple M": "21",
-      "Spotify": "157",
-      "iTunes": "1",
-      "YouTube": "4",
-      "Shazam": "0",
-      "Deezer": "1",
-      "Top Country": "Venezuela",
-      "#": "21",
-      "artist_ids": [
-        "dannyocean"
-      ]
-    },
-    {
-      "Pos": "276",
-      "P+": "-",
-      "Artist": "JENNIE",
-      "Points": "184",
-      "Apple M": "98",
-      "Spotify": "31",
-      "iTunes": "10",
-      "YouTube": "32",
-      "Shazam": "4",
-      "Deezer": "9",
-      "Top Country": "Taiwan",
-      "#": "64",
-      "artist_ids": [
-        "jennie"
-      ]
-    },
-    {
-      "Pos": "277",
-      "P+": "-",
-      "Artist": "KPop Demon Hunters Cast",
-      "Points": "184",
-      "Apple M": "124",
-      "Spotify": "1",
-      "iTunes": "56",
-      "YouTube": "0",
-      "Shazam": "3",
-      "Deezer": "0",
-      "Top Country": "Taiwan",
-      "#": "68",
-      "artist_ids": [
-        "kpopdemonhunterscast"
-      ]
-    },
-    {
-      "Pos": "278",
-      "P+": "-",
-      "Artist": "Henrique & Juliano",
-      "Points": "182",
-      "Apple M": "34",
-      "Spotify": "109",
-      "iTunes": "2",
-      "YouTube": "34",
-      "Shazam": "0",
-      "Deezer": "3",
-      "Top Country": "Brazil",
-      "#": "2",
-      "artist_ids": [
-        "henriquejuliano"
-      ]
-    },
-    {
-      "Pos": "279",
-      "P+": "+",
-      "Artist": "Dalvin La Melodia",
-      "Points": "181",
-      "Apple M": "27",
-      "Spotify": "41",
-      "iTunes": "0",
-      "YouTube": "105",
-      "Shazam": "3",
-      "Deezer": "5",
-      "Top Country": "Dominican Republic",
-      "#": "12",
-      "artist_ids": [
-        "dalvinlamelodia"
-      ]
-    },
-    {
-      "Pos": "280",
-      "P+": "-",
-      "Artist": "Damso",
-      "Points": "179",
-      "Apple M": "119",
-      "Spotify": "54",
-      "iTunes": "0",
-      "YouTube": "5",
-      "Shazam": "1",
-      "Deezer": "0",
-      "Top Country": "France",
-      "#": "15",
-      "artist_ids": [
-        "damso"
-      ]
-    },
-    {
-      "Pos": "281",
-      "P+": "NEW",
-      "Artist": "Focalistic",
-      "Points": "179",
-      "Apple M": "79",
-      "Spotify": "9",
-      "iTunes": "29",
-      "YouTube": "35",
-      "Shazam": "27",
-      "Deezer": "0",
-      "Top Country": "South Africa",
-      "#": "17",
-      "artist_ids": [
-        "focalistic"
-      ]
-    },
-    {
-      "Pos": "282",
-      "P+": "-",
-      "Artist": "Popcaan",
-      "Points": "179",
-      "Apple M": "167",
-      "Spotify": "0",
-      "iTunes": "8",
-      "YouTube": "3",
-      "Shazam": "0",
-      "Deezer": "0",
-      "Top Country": "Guyana",
-      "#": "26",
-      "artist_ids": [
-        "popcaan"
-      ]
-    },
-    {
-      "Pos": "283",
-      "P+": "-",
-      "Artist": "TIF",
-      "Points": "178",
-      "Apple M": "140",
-      "Spotify": "11",
-      "iTunes": "0",
-      "YouTube": "0",
-      "Shazam": "3",
-      "Deezer": "24",
-      "Top Country": "Algeria",
-      "#": "12",
-      "artist_ids": [
-        "tif"
-      ]
-    },
-    {
-      "Pos": "284",
-      "P+": "-",
-      "Artist": "Temper City",
-      "Points": "176",
-      "Apple M": "18",
-      "Spotify": "96",
-      "iTunes": "21",
-      "YouTube": "0",
-      "Shazam": "40",
-      "Deezer": "2",
-      "Top Country": "Australia",
-      "#": "55",
-      "artist_ids": [
-        "tempercity"
-      ]
-    },
-    {
-      "Pos": "285",
-      "P+": "NEW",
-      "Artist": "V",
-      "Points": "176",
-      "Apple M": "2",
-      "Spotify": "17",
-      "iTunes": "64",
-      "YouTube": "0",
-      "Shazam": "3",
-      "Deezer": "89",
-      "Top Country": "Jordan",
-      "#": "27",
-      "artist_ids": [
-        "v"
-      ]
-    },
-    {
-      "Pos": "286",
-      "P+": "NEW",
-      "Artist": "Laufey",
-      "Points": "175",
-      "Apple M": "31",
-      "Spotify": "125",
-      "iTunes": "4",
-      "YouTube": "0",
-      "Shazam": "0",
-      "Deezer": "15",
-      "Top Country": "Canada",
-      "#": "40",
-      "artist_ids": [
-        "laufey"
-      ]
-    },
-    {
-      "Pos": "287",
-      "P+": "NEW",
-      "Artist": "Vybz Kartel",
-      "Points": "175",
-      "Apple M": "154",
-      "Spotify": "0",
-      "iTunes": "15",
-      "YouTube": "4",
-      "Shazam": "1",
-      "Deezer": "1",
-      "Top Country": "Antigua and Barbuda",
-      "#": "30",
-      "artist_ids": [
-        "vybzkartel"
-      ]
-    },
-    {
-      "Pos": "288",
-      "P+": "NEW",
-      "Artist": "amadeus",
-      "Points": "174",
-      "Apple M": "88",
-      "Spotify": "0",
-      "iTunes": "0",
-      "YouTube": "80",
-      "Shazam": "4",
-      "Deezer": "2",
-      "Top Country": "Senegal",
-      "#": "6",
-      "artist_ids": [
-        "amadeus"
-      ]
-    },
-    {
-      "Pos": "289",
-      "P+": "-",
-      "Artist": "Lagui",
-      "Points": "174",
-      "Apple M": "59",
-      "Spotify": "80",
-      "iTunes": "0",
-      "YouTube": "29",
-      "Shazam": "2",
-      "Deezer": "4",
-      "Top Country": "France",
-      "#": "9",
-      "artist_ids": [
-        "lagui"
-      ]
-    },
-    {
-      "Pos": "290",
-      "P+": "-",
       "Artist": "Cali Bee",
-      "Points": "174",
+      "Points": "178",
       "Apple M": "1",
       "Spotify": "0",
-      "iTunes": "75",
+      "iTunes": "78",
       "YouTube": "0",
-      "Shazam": "98",
+      "Shazam": "99",
       "Deezer": "0",
-      "Top Country": "Canada",
-      "#": "66",
+      "Top Country": "France",
+      "#": "64",
       "artist_ids": [
         "calibee"
       ]
     },
     {
-      "Pos": "291",
+      "Pos": "272",
       "P+": "-",
-      "Artist": "Dlala Thukzin",
-      "Points": "173",
-      "Apple M": "152",
-      "Spotify": "13",
+      "Artist": "Rey Quinto",
+      "Points": "178",
+      "Apple M": "70",
+      "Spotify": "89",
+      "iTunes": "10",
+      "YouTube": "0",
+      "Shazam": "6",
+      "Deezer": "2",
+      "Top Country": "Mexico",
+      "#": "11",
+      "artist_ids": [
+        "reyquinto"
+      ]
+    },
+    {
+      "Pos": "273",
+      "P+": "-",
+      "Artist": "Slayyyter",
+      "Points": "177",
+      "Apple M": "120",
+      "Spotify": "39",
+      "iTunes": "7",
+      "YouTube": "1",
+      "Shazam": "7",
+      "Deezer": "2",
+      "Top Country": "Brazil",
+      "#": "66",
+      "artist_ids": [
+        "slayyyter"
+      ]
+    },
+    {
+      "Pos": "274",
+      "P+": "-",
+      "Artist": "Morgan Wallen",
+      "Points": "176",
+      "Apple M": "59",
+      "Spotify": "87",
+      "iTunes": "31",
+      "YouTube": "0",
+      "Shazam": "0",
+      "Deezer": "0",
+      "Top Country": "United States",
+      "#": "20",
+      "artist_ids": [
+        "morganwallen"
+      ]
+    },
+    {
+      "Pos": "275",
+      "P+": "-",
+      "Artist": "Season 25",
+      "Points": "176",
+      "Apple M": "48",
+      "Spotify": "36",
       "iTunes": "0",
-      "YouTube": "4",
+      "YouTube": "19",
+      "Shazam": "68",
+      "Deezer": "4",
+      "Top Country": "Romania",
+      "#": "73",
+      "artist_ids": [
+        "season25"
+      ]
+    },
+    {
+      "Pos": "276",
+      "P+": "NEW",
+      "Artist": "His Orchestra",
+      "Points": "175",
+      "Apple M": "19",
+      "Spotify": "155",
+      "iTunes": "0",
+      "YouTube": "0",
+      "Shazam": "0",
+      "Deezer": "1",
+      "Top Country": "United States",
+      "#": "43",
+      "artist_ids": [
+        "hisorchestra"
+      ]
+    },
+    {
+      "Pos": "277",
+      "P+": "=",
+      "Artist": "JENNIE",
+      "Points": "175",
+      "Apple M": "89",
+      "Spotify": "25",
+      "iTunes": "17",
+      "YouTube": "32",
       "Shazam": "4",
+      "Deezer": "7",
+      "Top Country": "Taiwan",
+      "#": "56",
+      "artist_ids": [
+        "jennie"
+      ]
+    },
+    {
+      "Pos": "278",
+      "P+": "-",
+      "Artist": "Valiant",
+      "Points": "174",
+      "Apple M": "135",
+      "Spotify": "0",
+      "iTunes": "5",
+      "YouTube": "32",
+      "Shazam": "2",
+      "Deezer": "1",
+      "Top Country": "The Bahamas",
+      "#": "21",
+      "artist_ids": [
+        "valiant"
+      ]
+    },
+    {
+      "Pos": "279",
+      "P+": "-",
+      "Artist": "Future",
+      "Points": "174",
+      "Apple M": "134",
+      "Spotify": "2",
+      "iTunes": "11",
+      "YouTube": "25",
+      "Shazam": "2",
+      "Deezer": "1",
+      "Top Country": "United States",
+      "#": "62",
+      "artist_ids": [
+        "future"
+      ]
+    },
+    {
+      "Pos": "280",
+      "P+": "NEW",
+      "Artist": "Bleachers",
+      "Points": "172",
+      "Apple M": "28",
+      "Spotify": "123",
+      "iTunes": "8",
+      "YouTube": "0",
+      "Shazam": "8",
+      "Deezer": "6",
+      "Top Country": "Indonesia",
+      "#": "45",
+      "artist_ids": [
+        "bleachers"
+      ]
+    },
+    {
+      "Pos": "281",
+      "P+": "-",
+      "Artist": "Shawn Mendes",
+      "Points": "172",
+      "Apple M": "23",
+      "Spotify": "122",
+      "iTunes": "15",
+      "YouTube": "11",
+      "Shazam": "1",
+      "Deezer": "1",
+      "Top Country": "Indonesia",
+      "#": "64",
+      "artist_ids": [
+        "shawnmendes"
+      ]
+    },
+    {
+      "Pos": "282",
+      "P+": "-",
+      "Artist": "VILLIAN",
+      "Points": "172",
+      "Apple M": "61",
+      "Spotify": "51",
+      "iTunes": "0",
+      "YouTube": "57",
+      "Shazam": "3",
+      "Deezer": "1",
+      "Top Country": "Russia",
+      "#": "14",
+      "artist_ids": [
+        "villian"
+      ]
+    },
+    {
+      "Pos": "283",
+      "P+": "-",
+      "Artist": "Dave",
+      "Points": "172",
+      "Apple M": "124",
+      "Spotify": "16",
+      "iTunes": "14",
+      "YouTube": "3",
+      "Shazam": "11",
+      "Deezer": "4",
+      "Top Country": "India",
+      "#": "90",
+      "artist_ids": [
+        "dave"
+      ]
+    },
+    {
+      "Pos": "284",
+      "P+": "-",
+      "Artist": "Plan B",
+      "Points": "172",
+      "Apple M": "3",
+      "Spotify": "168",
+      "iTunes": "0",
+      "YouTube": "0",
+      "Shazam": "1",
+      "Deezer": "0",
+      "Top Country": "Chile",
+      "#": "18",
+      "artist_ids": [
+        "planb"
+      ]
+    },
+    {
+      "Pos": "285",
+      "P+": "-",
+      "Artist": "Tems",
+      "Points": "171",
+      "Apple M": "108",
+      "Spotify": "11",
+      "iTunes": "21",
+      "YouTube": "14",
+      "Shazam": "17",
+      "Deezer": "0",
+      "Top Country": "United States",
+      "#": "95",
+      "artist_ids": [
+        "tems"
+      ]
+    },
+    {
+      "Pos": "286",
+      "P+": "+",
+      "Artist": "BIGBANG",
+      "Points": "171",
+      "Apple M": "57",
+      "Spotify": "30",
+      "iTunes": "66",
+      "YouTube": "10",
+      "Shazam": "7",
+      "Deezer": "0",
+      "Top Country": "Hong Kong",
+      "#": "16",
+      "artist_ids": [
+        "bigbang"
+      ]
+    },
+    {
+      "Pos": "287",
+      "P+": "NEW",
+      "Artist": "Tony Bennett",
+      "Points": "171",
+      "Apple M": "118",
+      "Spotify": "34",
+      "iTunes": "1",
+      "YouTube": "0",
+      "Shazam": "0",
+      "Deezer": "17",
+      "Top Country": "Canada",
+      "#": "48",
+      "artist_ids": [
+        "tonybennett"
+      ]
+    },
+    {
+      "Pos": "288",
+      "P+": "NEW",
+      "Artist": "Zé Neto",
+      "Points": "169",
+      "Apple M": "48",
+      "Spotify": "89",
+      "iTunes": "0",
+      "YouTube": "30",
+      "Shazam": "0",
+      "Deezer": "2",
+      "Top Country": "Brazil",
+      "#": "1",
+      "artist_ids": [
+        "zeneto"
+      ]
+    },
+    {
+      "Pos": "289",
+      "P+": "NEW",
+      "Artist": "Cristiano",
+      "Points": "169",
+      "Apple M": "48",
+      "Spotify": "89",
+      "iTunes": "0",
+      "YouTube": "30",
+      "Shazam": "0",
+      "Deezer": "2",
+      "Top Country": "Brazil",
+      "#": "1",
+      "artist_ids": [
+        "cristiano"
+      ]
+    },
+    {
+      "Pos": "290",
+      "P+": "-",
+      "Artist": "Kelvin Momo",
+      "Points": "169",
+      "Apple M": "155",
+      "Spotify": "10",
+      "iTunes": "4",
+      "YouTube": "0",
+      "Shazam": "0",
       "Deezer": "0",
       "Top Country": "South Africa",
-      "#": "12",
+      "#": "9",
       "artist_ids": [
-        "dlalathukzin"
+        "kelvinmomo"
+      ]
+    },
+    {
+      "Pos": "291",
+      "P+": "+",
+      "Artist": "Ati242",
+      "Points": "169",
+      "Apple M": "51",
+      "Spotify": "59",
+      "iTunes": "30",
+      "YouTube": "26",
+      "Shazam": "3",
+      "Deezer": "0",
+      "Top Country": "Turkey",
+      "#": "8",
+      "artist_ids": [
+        "ati242"
       ]
     },
     {
       "Pos": "292",
-      "P+": "-",
-      "Artist": "Nirvana",
-      "Points": "173",
-      "Apple M": "46",
-      "Spotify": "86",
-      "iTunes": "36",
-      "YouTube": "0",
-      "Shazam": "1",
-      "Deezer": "3",
-      "Top Country": "Australia",
-      "#": "65",
+      "P+": "NEW",
+      "Artist": "OMAH LAY",
+      "Points": "169",
+      "Apple M": "132",
+      "Spotify": "16",
+      "iTunes": "4",
+      "YouTube": "10",
+      "Shazam": "4",
+      "Deezer": "2",
+      "Top Country": "Nigeria",
+      "#": "34",
       "artist_ids": [
-        "nirvana"
+        "omahlay"
       ]
     },
     {
       "Pos": "293",
-      "P+": "-",
+      "P+": "=",
       "Artist": "Young Stunna",
-      "Points": "172",
-      "Apple M": "129",
+      "Points": "167",
+      "Apple M": "123",
       "Spotify": "12",
-      "iTunes": "18",
+      "iTunes": "19",
       "YouTube": "0",
-      "Shazam": "14",
+      "Shazam": "13",
       "Deezer": "0",
       "Top Country": "South Africa",
-      "#": "12",
+      "#": "13",
       "artist_ids": [
         "youngstunna"
       ]
@@ -4986,116 +4986,116 @@
     {
       "Pos": "294",
       "P+": "NEW",
-      "Artist": "Navai",
-      "Points": "171",
-      "Apple M": "144",
-      "Spotify": "11",
-      "iTunes": "5",
+      "Artist": "Sam Smith",
+      "Points": "167",
+      "Apple M": "32",
+      "Spotify": "48",
+      "iTunes": "27",
       "YouTube": "0",
-      "Shazam": "11",
-      "Deezer": "0",
-      "Top Country": "Uzbekistan",
-      "#": "21",
+      "Shazam": "10",
+      "Deezer": "51",
+      "Top Country": "Australia",
+      "#": "103",
       "artist_ids": [
-        "navai"
+        "samsmith"
       ]
     },
     {
       "Pos": "295",
       "P+": "-",
-      "Artist": "TeddyBear",
-      "Points": "171",
-      "Apple M": "57",
-      "Spotify": "37",
-      "iTunes": "39",
-      "YouTube": "28",
-      "Shazam": "6",
-      "Deezer": "3",
-      "Top Country": "France",
-      "#": "5",
+      "Artist": "Ryan Castro",
+      "Points": "166",
+      "Apple M": "54",
+      "Spotify": "73",
+      "iTunes": "0",
+      "YouTube": "18",
+      "Shazam": "16",
+      "Deezer": "6",
+      "Top Country": "Colombia",
+      "#": "14",
       "artist_ids": [
-        "teddybear"
+        "ryancastro"
       ]
     },
     {
       "Pos": "296",
-      "P+": "+",
-      "Artist": "BIGBANG",
-      "Points": "171",
-      "Apple M": "66",
-      "Spotify": "39",
-      "iTunes": "48",
-      "YouTube": "10",
-      "Shazam": "8",
-      "Deezer": "0",
-      "Top Country": "Hong Kong",
-      "#": "17",
+      "P+": "-",
+      "Artist": "Plutonio",
+      "Points": "166",
+      "Apple M": "0",
+      "Spotify": "54",
+      "iTunes": "0",
+      "YouTube": "111",
+      "Shazam": "0",
+      "Deezer": "2",
+      "Top Country": "Portugal",
+      "#": "3",
       "artist_ids": [
-        "bigbang"
+        "plutonio"
       ]
     },
     {
       "Pos": "297",
       "P+": "-",
-      "Artist": "Beyond",
-      "Points": "170",
-      "Apple M": "86",
-      "Spotify": "74",
-      "iTunes": "8",
+      "Artist": "Beyoncé",
+      "Points": "166",
+      "Apple M": "64",
+      "Spotify": "15",
+      "iTunes": "79",
       "YouTube": "0",
-      "Shazam": "3",
-      "Deezer": "0",
-      "Top Country": "Greece",
-      "#": "14",
+      "Shazam": "2",
+      "Deezer": "6",
+      "Top Country": "Netherlands",
+      "#": "95",
       "artist_ids": [
-        "beyond"
+        "beyonce"
       ]
     },
     {
       "Pos": "298",
       "P+": "-",
-      "Artist": "Gunna",
-      "Points": "170",
-      "Apple M": "155",
-      "Spotify": "9",
-      "iTunes": "5",
-      "YouTube": "1",
-      "Shazam": "0",
-      "Deezer": "0",
-      "Top Country": "Nigeria",
-      "#": "54",
+      "Artist": "STELLA LEFTY",
+      "Points": "166",
+      "Apple M": "11",
+      "Spotify": "40",
+      "iTunes": "49",
+      "YouTube": "38",
+      "Shazam": "16",
+      "Deezer": "12",
+      "Top Country": "Australia",
+      "#": "26",
       "artist_ids": [
-        "gunna"
+        "stellalefty"
       ]
     },
     {
       "Pos": "299",
-      "P+": "NEW",
-      "Artist": "Ati242",
-      "Points": "169",
-      "Apple M": "55",
-      "Spotify": "62",
-      "iTunes": "24",
-      "YouTube": "26",
-      "Shazam": "3",
-      "Deezer": "0",
-      "Top Country": "Turkey",
-      "#": "9",
+      "P+": "-",
+      "Artist": "J Balvin",
+      "Points": "165",
+      "Apple M": "100",
+      "Spotify": "50",
+      "iTunes": "4",
+      "YouTube": "5",
+      "Shazam": "4",
+      "Deezer": "1",
+      "Top Country": "Peru",
+      "#": "27",
       "artist_ids": [
-        "ati242"
+        "jbalvin"
       ]
     },
     {
       "Pos": "300",
-      "P+": "NEW",
+      "P+": "-",
       "Artist": "Mabel Matiz",
-      "Points": "169",
-      "Apple M": "54",
-      "Spotify": "38",
-      "iTunes": "14",
+      "Points": "165",
+      "Apple M": "49",
+      "Spotify": "40",
+      "iTunes": "10",
       "YouTube": "62",
       "Shazam": "2",
-      "Deezer": "0",
+      "Deezer": "1",
       "Top Country": "Turkey",
       "#": "8",
       "artist_ids": [
