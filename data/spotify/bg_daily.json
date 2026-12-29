@@ -1,19 +1,36 @@
 {
   "source": "https://kworb.net/spotify/country/bg_daily.html",
-  "title": "Spotify Daily Chart - Bulgaria - 2026/12/26",
+  "title": "Spotify Daily Chart - Bulgaria - 2026/12/27",
   "chart": [
     {
       "Pos": "1",
-      "P+": "=",
+      "P+": "+1",
+      "Artist and Title": "Djordan - Цък Цък",
+      "Days": "2",
+      "Pk": "1",
+      "(x?)": "(x1)",
+      "Streams": "19,961",
+      "Streams+": "+4,530",
+      "7Day": "35,392",
+      "7Day+": "+19,961",
+      "Total": "35,392",
+      "track_id": "7AJR2fmjRjZeUOLTGaRZZL",
+      "artist_ids": [
+        "4vczAVLBVJzhMndKRCsQls"
+      ]
+    },
+    {
+      "Pos": "2",
+      "P+": "-1",
       "Artist and Title": "Ayshenur - Bonbonche (w/ Monkey)",
-      "Days": "74",
+      "Days": "75",
       "Pk": "1",
       "(x?)": "(x41)",
-      "Streams": "15,938",
-      "Streams+": "+1,641",
-      "7Day": "116,040",
-      "7Day+": "-296",
-      "Total": "1,120,802",
+      "Streams": "15,597",
+      "Streams+": "-341",
+      "7Day": "114,935",
+      "7Day+": "-1,105",
+      "Total": "1,136,399",
       "track_id": "1lhHWyCA45QNJO7HznfppW",
       "artist_ids": [
         "4LHZEpXA6Fd8r9tMoQsruq",
@@ -21,34 +38,17 @@
       ]
     },
     {
-      "Pos": "2",
-      "P+": "NEW",
-      "Artist and Title": "Djordan - Цък Цък",
-      "Days": "1",
-      "Pk": "2",
-      "(x?)": "(x1)",
-      "Streams": "15,431",
-      "Streams+": "",
-      "7Day": "15,431",
-      "7Day+": "+15,431",
-      "Total": "15,431",
-      "track_id": "7AJR2fmjRjZeUOLTGaRZZL",
-      "artist_ids": [
-        "4vczAVLBVJzhMndKRCsQls"
-      ]
-    },
-    {
       "Pos": "3",
       "P+": "=",
       "Artist and Title": "Mirela - Лакома",
-      "Days": "22",
+      "Days": "23",
       "Pk": "2",
       "(x?)": "(x1)",
-      "Streams": "14,293",
-      "Streams+": "+1,313",
-      "7Day": "97,632",
-      "7Day+": "+1,764",
-      "Total": "240,024",
+      "Streams": "14,004",
+      "Streams+": "-289",
+      "7Day": "100,361",
+      "7Day+": "+2,729",
+      "Total": "254,028",
       "track_id": "2eHH3TkwWDGVGjuYfj2dLV",
       "artist_ids": [
         "4aPsL8sPDTXIR11gYfAb0i"
@@ -56,34 +56,16 @@
     },
     {
       "Pos": "4",
-      "P+": "+3",
-      "Artist and Title": "Selina - Резил (w/ Gabriella)",
-      "Days": "24",
-      "Pk": "2",
-      "(x?)": "(x9)",
-      "Streams": "13,446",
-      "Streams+": "+2,835",
-      "7Day": "99,711",
-      "7Day+": "-1,107",
-      "Total": "343,838",
-      "track_id": "6EJKQu2Ipzv018MlHR3foG",
-      "artist_ids": [
-        "583wxBpo6S1maGz1bqYekZ",
-        "5KHGNMZtf5BjebLwFGqYxT"
-      ]
-    },
-    {
-      "Pos": "5",
-      "P+": "=",
+      "P+": "+1",
       "Artist and Title": "Diona - Voayor (w/ Silver)",
-      "Days": "87",
+      "Days": "88",
       "Pk": "1",
       "(x?)": "(x27)",
-      "Streams": "12,048",
-      "Streams+": "+668",
-      "7Day": "90,343",
-      "7Day+": "-2,397",
-      "Total": "1,332,607",
+      "Streams": "12,283",
+      "Streams+": "+235",
+      "7Day": "90,946",
+      "7Day+": "+603",
+      "Total": "1,344,890",
       "track_id": "3CMOPMTEuS7BKEPewguB5b",
       "artist_ids": [
         "5OyVwBuWRLl5npoif9l5sJ",
@@ -91,17 +73,35 @@
       ]
     },
     {
+      "Pos": "5",
+      "P+": "-1",
+      "Artist and Title": "Selina - Резил (w/ Gabriella)",
+      "Days": "25",
+      "Pk": "2",
+      "(x?)": "(x9)",
+      "Streams": "12,019",
+      "Streams+": "-1,427",
+      "7Day": "96,729",
+      "7Day+": "-2,982",
+      "Total": "355,857",
+      "track_id": "6EJKQu2Ipzv018MlHR3foG",
+      "artist_ids": [
+        "583wxBpo6S1maGz1bqYekZ",
+        "5KHGNMZtf5BjebLwFGqYxT"
+      ]
+    },
+    {
       "Pos": "6",
-      "P+": "+3",
+      "P+": "=",
       "Artist and Title": "VAYA - Koziruvash ili hvarchish",
-      "Days": "67",
+      "Days": "68",
       "Pk": "2",
       "(x?)": "(x14)",
-      "Streams": "11,245",
-      "Streams+": "+1,264",
-      "7Day": "78,075",
-      "7Day+": "-291",
-      "Total": "922,385",
+      "Streams": "11,310",
+      "Streams+": "+65",
+      "7Day": "79,526",
+      "7Day+": "+1,451",
+      "Total": "933,695",
       "track_id": "5saMtaNa9XdUQ8kDwaKf25",
       "artist_ids": [
         "4KYoUSnllfOfFWraainprN"
@@ -109,34 +109,33 @@
     },
     {
       "Pos": "7",
-      "P+": "+1",
-      "Artist and Title": "KSIOR - ЗВЪНЯ (w/ SISS)",
-      "Days": "27",
-      "Pk": "1",
-      "(x?)": "(x3)",
-      "Streams": "10,326",
-      "Streams+": "+268",
-      "7Day": "82,596",
-      "7Day+": "-3,185",
-      "Total": "411,284",
-      "track_id": "4dJ5DLJpct9VstxqVAkLcE",
+      "P+": "+2",
+      "Artist and Title": "Tedi Aleksandrova - AJ",
+      "Days": "137",
+      "Pk": "4",
+      "(x?)": "",
+      "Streams": "10,714",
+      "Streams+": "+1,144",
+      "7Day": "69,473",
+      "7Day+": "+2,238",
+      "Total": "837,752",
+      "track_id": "7ngzDY91OtjfMoixQrWJNa",
       "artist_ids": [
-        "2NuYz10D2u4pbBUb9zVCQ6",
-        "1URQKyDhNbxD42pNxdpctn"
+        "3CcA9m1Ivpp5XmLt8SxUpn"
       ]
     },
     {
       "Pos": "8",
-      "P+": "+6",
+      "P+": "=",
       "Artist and Title": "Djordan - Сама ще си говориш (Remake 2026)",
-      "Days": "69",
+      "Days": "70",
       "Pk": "4",
       "(x?)": "",
-      "Streams": "9,820",
-      "Streams+": "+1,084",
-      "7Day": "66,173",
-      "7Day+": "+638",
-      "Total": "705,768",
+      "Streams": "10,322",
+      "Streams+": "+502",
+      "7Day": "68,127",
+      "7Day+": "+1,954",
+      "Total": "716,090",
       "track_id": "2T18i6xJZudlyCEDyRVrjs",
       "artist_ids": [
         "4vczAVLBVJzhMndKRCsQls"
@@ -144,33 +143,34 @@
     },
     {
       "Pos": "9",
-      "P+": "+4",
-      "Artist and Title": "Tedi Aleksandrova - AJ",
-      "Days": "136",
-      "Pk": "4",
-      "(x?)": "",
-      "Streams": "9,570",
-      "Streams+": "+658",
-      "7Day": "67,235",
-      "7Day+": "+153",
-      "Total": "827,038",
-      "track_id": "7ngzDY91OtjfMoixQrWJNa",
+      "P+": "-2",
+      "Artist and Title": "KSIOR - ЗВЪНЯ (w/ SISS)",
+      "Days": "28",
+      "Pk": "1",
+      "(x?)": "(x3)",
+      "Streams": "10,022",
+      "Streams+": "-304",
+      "7Day": "80,082",
+      "7Day+": "-2,514",
+      "Total": "421,306",
+      "track_id": "4dJ5DLJpct9VstxqVAkLcE",
       "artist_ids": [
-        "3CcA9m1Ivpp5XmLt8SxUpn"
+        "2NuYz10D2u4pbBUb9zVCQ6",
+        "1URQKyDhNbxD42pNxdpctn"
       ]
     },
     {
       "Pos": "10",
-      "P+": "+6",
+      "P+": "=",
       "Artist and Title": "Emanuela - Изневяра",
-      "Days": "64",
+      "Days": "65",
       "Pk": "2",
       "(x?)": "(x1)",
-      "Streams": "8,869",
-      "Streams+": "+730",
-      "7Day": "66,160",
-      "7Day+": "-594",
-      "Total": "720,809",
+      "Streams": "9,239",
+      "Streams+": "+370",
+      "7Day": "66,804",
+      "7Day+": "+644",
+      "Total": "730,048",
       "track_id": "2l7755O6QVrXpkadsQcZic",
       "artist_ids": [
         "1lxHE7dVKOVaIjGOIu8svG"
@@ -178,104 +178,16 @@
     },
     {
       "Pos": "11",
-      "P+": "+4",
-      "Artist and Title": "Alisia - Марш (w/ Emanuela)",
-      "Days": "35",
-      "Pk": "2",
-      "(x?)": "(x1)",
-      "Streams": "8,519",
-      "Streams+": "+367",
-      "7Day": "69,438",
-      "7Day+": "-2,777",
-      "Total": "413,495",
-      "track_id": "3eD686UVqIeWtbg3TGGeZw",
-      "artist_ids": [
-        "5mNFpEfI0KApCz2Y88LYW6",
-        "1lxHE7dVKOVaIjGOIu8svG"
-      ]
-    },
-    {
-      "Pos": "12",
-      "P+": "+12",
-      "Artist and Title": "Bandata Na Ruba - BEGESTAN (w/ MOMO RECORDS)",
-      "Days": "62",
-      "Pk": "4",
-      "(x?)": "",
-      "Streams": "8,153",
-      "Streams+": "+1,036",
-      "7Day": "60,269",
-      "7Day+": "-426",
-      "Total": "658,266",
-      "track_id": "2gwshTWvh1EaBxT9e77CFy",
-      "artist_ids": [
-        "12fCNCkYtNfyBZ3zjFGri8",
-        "5f1C9EB4G4MrxxmWmZP5Wo"
-      ]
-    },
-    {
-      "Pos": "13",
-      "P+": "+12",
-      "Artist and Title": "Konstantin - БОМ-БОК (w/ Tedi Aleksandrova)",
-      "Days": "161",
-      "Pk": "1",
-      "(x?)": "(x1)",
-      "Streams": "7,811",
-      "Streams+": "+967",
-      "7Day": "51,617",
-      "7Day+": "+209",
-      "Total": "1,541,586",
-      "track_id": "5igEXmQo4UruzPSXTAb1rn",
-      "artist_ids": [
-        "4v8n02xVhZK4CmdUAuipHn",
-        "3CcA9m1Ivpp5XmLt8SxUpn"
-      ]
-    },
-    {
-      "Pos": "14",
-      "P+": "+13",
-      "Artist and Title": "Djordan - Скъсаняк",
-      "Days": "190",
-      "Pk": "2",
-      "(x?)": "(x18)",
-      "Streams": "7,800",
-      "Streams+": "+1,150",
-      "7Day": "44,930",
-      "7Day+": "+2,668",
-      "Total": "1,815,708",
-      "track_id": "75n8AlD4OLp8024wBSuqZq",
-      "artist_ids": [
-        "4vczAVLBVJzhMndKRCsQls"
-      ]
-    },
-    {
-      "Pos": "15",
-      "P+": "+11",
-      "Artist and Title": "Selina - Мацурана",
-      "Days": "56",
-      "Pk": "1",
-      "(x?)": "(x1)",
-      "Streams": "7,661",
-      "Streams+": "+950",
-      "7Day": "54,947",
-      "7Day+": "-1,703",
-      "Total": "564,272",
-      "track_id": "2oZfLKFHUP5sCJzaQwMQ4J",
-      "artist_ids": [
-        "583wxBpo6S1maGz1bqYekZ"
-      ]
-    },
-    {
-      "Pos": "16",
-      "P+": "+28",
+      "P+": "+5",
       "Artist and Title": "Diona - Психопат (w/ SIMONA, Mirela)",
-      "Days": "3",
-      "Pk": "16",
+      "Days": "4",
+      "Pk": "11",
       "(x?)": "",
-      "Streams": "7,601",
-      "Streams+": "+3,026",
-      "7Day": "16,814",
-      "7Day+": "+7,601",
-      "Total": "16,814",
+      "Streams": "8,939",
+      "Streams+": "+1,338",
+      "7Day": "25,753",
+      "7Day+": "+8,939",
+      "Total": "25,753",
       "track_id": "47Fx9QQwLd4hL7JqSdL7pk",
       "artist_ids": [
         "5OyVwBuWRLl5npoif9l5sJ",
@@ -284,17 +196,53 @@
       ]
     },
     {
-      "Pos": "17",
-      "P+": "+6",
+      "Pos": "12",
+      "P+": "-1",
+      "Artist and Title": "Alisia - Марш (w/ Emanuela)",
+      "Days": "36",
+      "Pk": "2",
+      "(x?)": "(x1)",
+      "Streams": "8,459",
+      "Streams+": "-60",
+      "7Day": "68,468",
+      "7Day+": "-970",
+      "Total": "421,954",
+      "track_id": "3eD686UVqIeWtbg3TGGeZw",
+      "artist_ids": [
+        "5mNFpEfI0KApCz2Y88LYW6",
+        "1lxHE7dVKOVaIjGOIu8svG"
+      ]
+    },
+    {
+      "Pos": "13",
+      "P+": "-1",
+      "Artist and Title": "Bandata Na Ruba - BEGESTAN (w/ MOMO RECORDS)",
+      "Days": "63",
+      "Pk": "4",
+      "(x?)": "",
+      "Streams": "8,107",
+      "Streams+": "-46",
+      "7Day": "59,809",
+      "7Day+": "-460",
+      "Total": "666,373",
+      "track_id": "2gwshTWvh1EaBxT9e77CFy",
+      "artist_ids": [
+        "12fCNCkYtNfyBZ3zjFGri8",
+        "5f1C9EB4G4MrxxmWmZP5Wo"
+      ]
+    },
+    {
+      "Pos": "14",
+      "P+": "+3",
       "Artist and Title": "KSIOR - OTKRADNI ME (w/ SISS)",
-      "Days": "60",
+      "Days": "61",
       "Pk": "1",
       "(x?)": "(x13)",
-      "Streams": "7,472",
-      "Streams+": "+311",
-      "7Day": "60,162",
-      "7Day+": "-2,803",
-      "Total": "798,461",
+      "Streams": "7,448",
+      "Streams+": "-24",
+      "7Day": "57,923",
+      "7Day+": "-2,239",
+      "Total": "805,909",
       "track_id": "1vrtoqVHlUny6TfnBY3Lna",
       "artist_ids": [
         "2NuYz10D2u4pbBUb9zVCQ6",
@@ -302,85 +250,69 @@
       ]
     },
     {
+      "Pos": "15",
+      "P+": "=",
+      "Artist and Title": "Selina - Мацурана",
+      "Days": "57",
+      "Pk": "1",
+      "(x?)": "(x1)",
+      "Streams": "7,220",
+      "Streams+": "-441",
+      "7Day": "54,361",
+      "7Day+": "-586",
+      "Total": "571,492",
+      "track_id": "2oZfLKFHUP5sCJzaQwMQ4J",
+      "artist_ids": [
+        "583wxBpo6S1maGz1bqYekZ"
+      ]
+    },
+    {
+      "Pos": "16",
+      "P+": "-3",
+      "Artist and Title": "Konstantin - БОМ-БОК (w/ Tedi Aleksandrova)",
+      "Days": "162",
+      "Pk": "1",
+      "(x?)": "(x1)",
+      "Streams": "7,125",
+      "Streams+": "-686",
+      "7Day": "51,809",
+      "7Day+": "+192",
+      "Total": "1,548,711",
+      "track_id": "5igEXmQo4UruzPSXTAb1rn",
+      "artist_ids": [
+        "4v8n02xVhZK4CmdUAuipHn",
+        "3CcA9m1Ivpp5XmLt8SxUpn"
+      ]
+    },
+    {
+      "Pos": "17",
+      "P+": "-3",
+      "Artist and Title": "Djordan - Скъсаняк",
+      "Days": "191",
+      "Pk": "2",
+      "(x?)": "(x18)",
+      "Streams": "7,033",
+      "Streams+": "-767",
+      "7Day": "47,415",
+      "7Day+": "+2,485",
+      "Total": "1,822,741",
+      "track_id": "75n8AlD4OLp8024wBSuqZq",
+      "artist_ids": [
+        "4vczAVLBVJzhMndKRCsQls"
+      ]
+    },
+    {
       "Pos": "18",
-      "P+": "+14",
-      "Artist and Title": "Lidia - Охрана",
-      "Days": "334",
-      "Pk": "1",
-      "(x?)": "(x17)",
-      "Streams": "7,441",
-      "Streams+": "+1,295",
-      "7Day": "47,165",
-      "7Day+": "+996",
-      "Total": "2,995,721",
-      "track_id": "6PkOUoY60U1LoXu231uz3D",
-      "artist_ids": [
-        "4FTXvsvz433gZR67rhxFfN"
-      ]
-    },
-    {
-      "Pos": "19",
-      "P+": "+10",
-      "Artist and Title": "KOCKATA - HAN SOLO",
-      "Days": "26",
-      "Pk": "8",
-      "(x?)": "",
-      "Streams": "7,025",
-      "Streams+": "+490",
-      "7Day": "55,512",
-      "7Day+": "-2,099",
-      "Total": "191,951",
-      "track_id": "2t6rvECx2KkntuGSTLK7SI",
-      "artist_ids": [
-        "7LQXzZQU1c3dH25T8mj0Z0"
-      ]
-    },
-    {
-      "Pos": "20",
-      "P+": "+13",
-      "Artist and Title": "Season 25 - Shotta's.",
-      "Days": "62",
-      "Pk": "17",
-      "(x?)": "",
-      "Streams": "6,921",
-      "Streams+": "+875",
-      "7Day": "45,220",
-      "7Day+": "+576",
-      "Total": "319,869",
-      "track_id": "1ApUYfDejOBvrTnar2Wyf3",
-      "artist_ids": [
-        "1WtceoonufhxRc6AnUSbat"
-      ]
-    },
-    {
-      "Pos": "21",
-      "P+": "+14",
-      "Artist and Title": "SIMONA - Прахосмукачка",
-      "Days": "211",
-      "Pk": "1",
-      "(x?)": "(x42)",
-      "Streams": "6,810",
-      "Streams+": "+1,068",
-      "7Day": "47,632",
-      "7Day+": "-872",
-      "Total": "2,578,835",
-      "track_id": "6c2PAUaxUBF4m4DUlR0Ls6",
-      "artist_ids": [
-        "6NtH0d4qlaU5FakRdrdNwq"
-      ]
-    },
-    {
-      "Pos": "22",
-      "P+": "+9",
+      "P+": "+4",
       "Artist and Title": "Icegergert - Не виновен (w/ A-THIS 52)",
-      "Days": "33",
+      "Days": "34",
       "Pk": "10",
       "(x?)": "",
-      "Streams": "6,793",
-      "Streams+": "+554",
-      "7Day": "53,122",
-      "7Day+": "-1,179",
-      "Total": "257,641",
+      "Streams": "6,930",
+      "Streams+": "+137",
+      "7Day": "52,196",
+      "7Day+": "-926",
+      "Total": "264,571",
       "track_id": "2WeDu0QB8FlNel61v1VnoG",
       "artist_ids": [
         "4z3TiM4dsnvWDRcnqf3l0r",
@@ -388,34 +320,172 @@
       ]
     },
     {
-      "Pos": "23",
-      "P+": "+11",
+      "Pos": "19",
+      "P+": "-1",
+      "Artist and Title": "Lidia - Охрана",
+      "Days": "335",
+      "Pk": "1",
+      "(x?)": "(x17)",
+      "Streams": "6,928",
+      "Streams+": "-513",
+      "7Day": "48,875",
+      "7Day+": "+1,710",
+      "Total": "3,002,649",
+      "track_id": "6PkOUoY60U1LoXu231uz3D",
+      "artist_ids": [
+        "4FTXvsvz433gZR67rhxFfN"
+      ]
+    },
+    {
+      "Pos": "20",
+      "P+": "-1",
+      "Artist and Title": "KOCKATA - HAN SOLO",
+      "Days": "27",
+      "Pk": "8",
+      "(x?)": "",
+      "Streams": "6,919",
+      "Streams+": "-106",
+      "7Day": "54,271",
+      "7Day+": "-1,241",
+      "Total": "198,870",
+      "track_id": "2t6rvECx2KkntuGSTLK7SI",
+      "artist_ids": [
+        "7LQXzZQU1c3dH25T8mj0Z0"
+      ]
+    },
+    {
+      "Pos": "21",
+      "P+": "-1",
+      "Artist and Title": "Season 25 - Shotta's.",
+      "Days": "63",
+      "Pk": "17",
+      "(x?)": "",
+      "Streams": "6,905",
+      "Streams+": "-16",
+      "7Day": "46,162",
+      "7Day+": "+942",
+      "Total": "326,774",
+      "track_id": "1ApUYfDejOBvrTnar2Wyf3",
+      "artist_ids": [
+        "1WtceoonufhxRc6AnUSbat"
+      ]
+    },
+    {
+      "Pos": "22",
+      "P+": "+1",
       "Artist and Title": "Stefcho Bend - Peperudka",
-      "Days": "6",
+      "Days": "7",
       "Pk": "22",
       "(x?)": "",
-      "Streams": "6,362",
-      "Streams+": "+322",
-      "7Day": "36,273",
-      "7Day+": "+6,362",
-      "Total": "36,273",
+      "Streams": "6,792",
+      "Streams+": "+430",
+      "7Day": "43,065",
+      "7Day+": "+6,792",
+      "Total": "43,065",
       "track_id": "6B2N7yH9ywX96N7nqeHG5D",
       "artist_ids": [
         "3eurqBUqxPJRHcaUCKZxrA"
       ]
     },
     {
+      "Pos": "23",
+      "P+": "-2",
+      "Artist and Title": "SIMONA - Прахосмукачка",
+      "Days": "212",
+      "Pk": "1",
+      "(x?)": "(x42)",
+      "Streams": "6,131",
+      "Streams+": "-679",
+      "7Day": "46,350",
+      "7Day+": "-1,282",
+      "Total": "2,584,966",
+      "track_id": "6c2PAUaxUBF4m4DUlR0Ls6",
+      "artist_ids": [
+        "6NtH0d4qlaU5FakRdrdNwq"
+      ]
+    },
+    {
       "Pos": "24",
-      "P+": "+30",
+      "P+": "+2",
+      "Artist and Title": "Galin - На пожар (w/ KSIOR)",
+      "Days": "134",
+      "Pk": "1",
+      "(x?)": "(x36)",
+      "Streams": "6,081",
+      "Streams+": "+266",
+      "7Day": "44,489",
+      "7Day+": "-1,227",
+      "Total": "1,733,927",
+      "track_id": "0kRWgpSYzfouXapQfum4jf",
+      "artist_ids": [
+        "5amPFw5XVlNzP7uSKBXtai",
+        "2NuYz10D2u4pbBUb9zVCQ6"
+      ]
+    },
+    {
+      "Pos": "25",
+      "P+": "+2",
+      "Artist and Title": "Galin - Крушката",
+      "Days": "52",
+      "Pk": "14",
+      "(x?)": "",
+      "Streams": "6,030",
+      "Streams+": "+369",
+      "7Day": "41,602",
+      "7Day+": "+879",
+      "Total": "270,830",
+      "track_id": "4BmmtBePvavoAWaWFnTjCf",
+      "artist_ids": [
+        "5amPFw5XVlNzP7uSKBXtai"
+      ]
+    },
+    {
+      "Pos": "26",
+      "P+": "+12",
+      "Artist and Title": "Djordan - Играчка (w/ Emanuela)",
+      "Days": "146",
+      "Pk": "3",
+      "(x?)": "(x1)",
+      "Streams": "5,789",
+      "Streams+": "+986",
+      "7Day": "40,306",
+      "7Day+": "-218",
+      "Total": "943,677",
+      "track_id": "3t3WvabJwAMzeZkn2bNc4r",
+      "artist_ids": [
+        "4vczAVLBVJzhMndKRCsQls",
+        "1lxHE7dVKOVaIjGOIu8svG"
+      ]
+    },
+    {
+      "Pos": "27",
+      "P+": "-2",
+      "Artist and Title": "Mirela - Тарикат",
+      "Days": "264",
+      "Pk": "1",
+      "(x?)": "(x26)",
+      "Streams": "5,587",
+      "Streams+": "-322",
+      "7Day": "34,049",
+      "7Day+": "+1,744",
+      "Total": "2,257,531",
+      "track_id": "2hSloAMRlwf37vFG8xeLM4",
+      "artist_ids": [
+        "4aPsL8sPDTXIR11gYfAb0i"
+      ]
+    },
+    {
+      "Pos": "28",
+      "P+": "-4",
       "Artist and Title": "Galin - Върколакът (w/ Dessita, Mirela)",
-      "Days": "165",
+      "Days": "166",
       "Pk": "1",
       "(x?)": "(x15)",
-      "Streams": "5,923",
-      "Streams+": "+1,716",
-      "7Day": "36,695",
-      "7Day+": "+622",
-      "Total": "1,825,512",
+      "Streams": "5,414",
+      "Streams+": "-509",
+      "7Day": "36,816",
+      "7Day+": "+121",
+      "Total": "1,830,926",
       "track_id": "3FsUOQOBUUigiAX4r8qNAD",
       "artist_ids": [
         "5amPFw5XVlNzP7uSKBXtai",
@@ -424,69 +494,34 @@
       ]
     },
     {
-      "Pos": "25",
-      "P+": "+18",
-      "Artist and Title": "Mirela - Тарикат",
-      "Days": "263",
-      "Pk": "1",
-      "(x?)": "(x26)",
-      "Streams": "5,909",
-      "Streams+": "+1,206",
-      "7Day": "32,305",
-      "7Day+": "+2,079",
-      "Total": "2,251,944",
-      "track_id": "2hSloAMRlwf37vFG8xeLM4",
-      "artist_ids": [
-        "4aPsL8sPDTXIR11gYfAb0i"
-      ]
-    },
-    {
-      "Pos": "26",
-      "P+": "+10",
-      "Artist and Title": "Galin - На пожар (w/ KSIOR)",
-      "Days": "133",
-      "Pk": "1",
-      "(x?)": "(x36)",
-      "Streams": "5,815",
-      "Streams+": "+309",
-      "7Day": "45,716",
-      "7Day+": "-1,014",
-      "Total": "1,727,846",
-      "track_id": "0kRWgpSYzfouXapQfum4jf",
-      "artist_ids": [
-        "5amPFw5XVlNzP7uSKBXtai",
-        "2NuYz10D2u4pbBUb9zVCQ6"
-      ]
-    },
-    {
-      "Pos": "27",
-      "P+": "+11",
-      "Artist and Title": "Galin - Крушката",
-      "Days": "51",
-      "Pk": "14",
+      "Pos": "29",
+      "P+": "+13",
+      "Artist and Title": "Emanuela - Трохари",
+      "Days": "184",
+      "Pk": "10",
       "(x?)": "",
-      "Streams": "5,661",
-      "Streams+": "+514",
-      "7Day": "40,723",
-      "7Day+": "+907",
-      "Total": "264,800",
-      "track_id": "4BmmtBePvavoAWaWFnTjCf",
+      "Streams": "5,375",
+      "Streams+": "+708",
+      "7Day": "36,007",
+      "7Day+": "+315",
+      "Total": "1,102,275",
+      "track_id": "1qYrzuJ2VG4VObo5OQNexY",
       "artist_ids": [
-        "5amPFw5XVlNzP7uSKBXtai"
+        "1lxHE7dVKOVaIjGOIu8svG"
       ]
     },
     {
-      "Pos": "28",
-      "P+": "+11",
+      "Pos": "30",
+      "P+": "-2",
       "Artist and Title": "KSIOR - BMW (w/ SISS)",
-      "Days": "163",
+      "Days": "164",
       "Pk": "1",
       "(x?)": "(x13)",
-      "Streams": "5,551",
-      "Streams+": "+533",
-      "7Day": "41,164",
-      "7Day+": "-286",
-      "Total": "1,659,691",
+      "Streams": "5,312",
+      "Streams+": "-239",
+      "7Day": "40,209",
+      "7Day+": "-955",
+      "Total": "1,665,003",
       "track_id": "117cR1Qm4uwOQQhp0uvD94",
       "artist_ids": [
         "2NuYz10D2u4pbBUb9zVCQ6",
@@ -494,103 +529,68 @@
       ]
     },
     {
-      "Pos": "29",
-      "P+": "+34",
-      "Artist and Title": "Emanuela - Danoto kopay (w/ Tedi Aleksandrova)",
-      "Days": "450",
-      "Pk": "1",
-      "(x?)": "(x33)",
-      "Streams": "5,483",
-      "Streams+": "+1,602",
-      "7Day": "33,286",
-      "7Day+": "+1,125",
-      "Total": "3,474,298",
-      "track_id": "3Z0bGsiJF9ErQF1iMHsa1G",
-      "artist_ids": [
-        "1lxHE7dVKOVaIjGOIu8svG",
-        "3CcA9m1Ivpp5XmLt8SxUpn"
-      ]
-    },
-    {
-      "Pos": "30",
-      "P+": "-28",
-      "Artist and Title": "Wham! - Last Christmas",
-      "Days": "315",
-      "Pk": "1",
-      "(x?)": "(x3)",
-      "Streams": "5,277",
-      "Streams+": "-8,523",
-      "7Day": "64,219",
-      "7Day+": "-1,365",
-      "Total": "1,220,909",
-      "track_id": "2FRnf9qhLbvw8fu4IBXx78",
-      "artist_ids": [
-        "5lpH0xAS4fVfLkACg9DAuM"
-      ]
-    },
-    {
       "Pos": "31",
-      "P+": "+10",
-      "Artist and Title": "Boni - Vreme e",
-      "Days": "99",
-      "Pk": "22",
-      "(x?)": "",
-      "Streams": "5,207",
-      "Streams+": "+368",
-      "7Day": "30,142",
-      "7Day+": "+2,527",
-      "Total": "377,874",
-      "track_id": "3JOJCNsWThMKEeWBXWDgxI",
-      "artist_ids": [
-        "5XJiplMBIs5bkRy3Spyrgl"
-      ]
-    },
-    {
-      "Pos": "32",
-      "P+": "+19",
-      "Artist and Title": "SIMONA - Катинара",
-      "Days": "563",
-      "Pk": "1",
-      "(x?)": "(x2)",
-      "Streams": "5,059",
-      "Streams+": "+675",
-      "7Day": "36,462",
-      "7Day+": "-256",
-      "Total": "4,589,962",
-      "track_id": "07semdYzIbyRJ28XhhPA7I",
-      "artist_ids": [
-        "6NtH0d4qlaU5FakRdrdNwq"
-      ]
-    },
-    {
-      "Pos": "33",
-      "P+": "+9",
+      "P+": "+2",
       "Artist and Title": "Dessita - Наказани",
-      "Days": "77",
+      "Days": "78",
       "Pk": "2",
       "(x?)": "(x3)",
-      "Streams": "5,052",
-      "Streams+": "+249",
-      "7Day": "37,148",
-      "7Day+": "+182",
-      "Total": "544,048",
+      "Streams": "5,186",
+      "Streams+": "+134",
+      "7Day": "37,517",
+      "7Day+": "+369",
+      "Total": "549,234",
       "track_id": "7qhdjdPIrXccnPjzfvSWtr",
       "artist_ids": [
         "1WOWylyMYTYIkDJmKLeSpQ"
       ]
     },
     {
+      "Pos": "32",
+      "P+": "+4",
+      "Artist and Title": "Medi - Зарязан",
+      "Days": "139",
+      "Pk": "30",
+      "(x?)": "",
+      "Streams": "5,062",
+      "Streams+": "+163",
+      "7Day": "33,400",
+      "7Day+": "+694",
+      "Total": "503,688",
+      "track_id": "3f9supfupV4i2WU5yjv41N",
+      "artist_ids": [
+        "6sEfX6ntbBxeWBLggUMyyq"
+      ]
+    },
+    {
+      "Pos": "33",
+      "P+": "-2",
+      "Artist and Title": "Boni - Vreme e",
+      "Days": "100",
+      "Pk": "22",
+      "(x?)": "",
+      "Streams": "4,937",
+      "Streams+": "-270",
+      "7Day": "32,418",
+      "7Day+": "+2,276",
+      "Total": "382,811",
+      "track_id": "3JOJCNsWThMKEeWBXWDgxI",
+      "artist_ids": [
+        "5XJiplMBIs5bkRy3Spyrgl"
+      ]
+    },
+    {
       "Pos": "34",
-      "P+": "+27",
+      "P+": "=",
       "Artist and Title": "Galin - Момче без сърце",
-      "Days": "461",
+      "Days": "462",
       "Pk": "10",
       "(x?)": "",
-      "Streams": "5,044",
-      "Streams+": "+1,115",
-      "7Day": "32,983",
-      "7Day+": "+394",
-      "Total": "1,668,355",
+      "Streams": "4,874",
+      "Streams+": "-170",
+      "7Day": "33,495",
+      "7Day+": "+512",
+      "Total": "1,673,229",
       "track_id": "751kslplg7iAx3bD98pZgs",
       "artist_ids": [
         "5amPFw5XVlNzP7uSKBXtai"
@@ -598,120 +598,50 @@
     },
     {
       "Pos": "35",
-      "P+": "+31",
-      "Artist and Title": "Djena - S men da varvish (w/ Galin)",
-      "Days": "1384",
-      "Pk": "10",
-      "(x?)": "",
-      "Streams": "5,022",
-      "Streams+": "+1,320",
-      "7Day": "35,440",
-      "7Day+": "-907",
-      "Total": "4,481,698",
-      "track_id": "1P0Fu36ZP4Hg6zPvtwpyKt",
+      "P+": "+8",
+      "Artist and Title": "Selina - Кеш, кеш",
+      "Days": "224",
+      "Pk": "1",
+      "(x?)": "(x5)",
+      "Streams": "4,846",
+      "Streams+": "+250",
+      "7Day": "35,046",
+      "7Day+": "-20",
+      "Total": "1,889,280",
+      "track_id": "2vuYIgU0KkIEAPGCPBPdh8",
       "artist_ids": [
-        "07aV940tBFh4TthmbcjR3g",
-        "5amPFw5XVlNzP7uSKBXtai"
+        "583wxBpo6S1maGz1bqYekZ"
       ]
     },
     {
       "Pos": "36",
-      "P+": "+13",
-      "Artist and Title": "Medi - Зарязан",
-      "Days": "138",
-      "Pk": "30",
-      "(x?)": "",
-      "Streams": "4,899",
-      "Streams+": "+455",
-      "7Day": "32,706",
-      "7Day+": "+124",
-      "Total": "498,626",
-      "track_id": "3f9supfupV4i2WU5yjv41N",
-      "artist_ids": [
-        "6sEfX6ntbBxeWBLggUMyyq"
-      ]
-    },
-    {
-      "Pos": "37",
       "P+": "+10",
-      "Artist and Title": "Tereza - Наказвам",
-      "Days": "260",
-      "Pk": "4",
+      "Artist and Title": "Emanuela - Bez chuvstva",
+      "Days": "928",
+      "Pk": "9",
       "(x?)": "",
-      "Streams": "4,876",
-      "Streams+": "+383",
-      "7Day": "38,166",
-      "7Day+": "-1,512",
-      "Total": "1,823,122",
-      "track_id": "5hVGgwsMo3Q67k2REgWKKD",
+      "Streams": "4,823",
+      "Streams+": "+289",
+      "7Day": "34,392",
+      "7Day+": "-574",
+      "Total": "2,959,537",
+      "track_id": "0S9PPTm8Dx3KsQ3wi2EseQ",
       "artist_ids": [
-        "2MkgDAmkpwckUwbjWuhh6x"
-      ]
-    },
-    {
-      "Pos": "38",
-      "P+": "+2",
-      "Artist and Title": "Djordan - Играчка (w/ Emanuela)",
-      "Days": "145",
-      "Pk": "3",
-      "(x?)": "(x1)",
-      "Streams": "4,803",
-      "Streams+": "-155",
-      "7Day": "40,524",
-      "7Day+": "-627",
-      "Total": "937,888",
-      "track_id": "3t3WvabJwAMzeZkn2bNc4r",
-      "artist_ids": [
-        "4vczAVLBVJzhMndKRCsQls",
         "1lxHE7dVKOVaIjGOIu8svG"
       ]
     },
     {
-      "Pos": "39",
-      "P+": "+38",
-      "Artist and Title": "Djena - Yako mi e",
-      "Days": "429",
-      "Pk": "25",
-      "(x?)": "",
-      "Streams": "4,794",
-      "Streams+": "+1,307",
-      "7Day": "27,838",
-      "7Day+": "+1,004",
-      "Total": "1,264,194",
-      "track_id": "55ly0w81L3r7MicGng6QiS",
-      "artist_ids": [
-        "07aV940tBFh4TthmbcjR3g"
-      ]
-    },
-    {
-      "Pos": "40",
-      "P+": "-36",
-      "Artist and Title": "Mariah Carey - All I Want for Christmas Is You",
-      "Days": "341",
-      "Pk": "1",
-      "(x?)": "(x11)",
-      "Streams": "4,769",
-      "Streams+": "-7,654",
-      "7Day": "59,069",
-      "7Day+": "-1,523",
-      "Total": "1,312,234",
-      "track_id": "0bYg9bo50gSsH3LtXe2SQn",
-      "artist_ids": [
-        "4iHNK0tOyZPYnBU7nGAgpQ"
-      ]
-    },
-    {
-      "Pos": "41",
-      "P+": "+15",
+      "Pos": "37",
+      "P+": "+4",
       "Artist and Title": "Brothers Stoyanovi - Chicho Coco 2 (w/ N.A.S.I, Thugy Montana)",
-      "Days": "80",
+      "Days": "81",
       "Pk": "20",
       "(x?)": "",
-      "Streams": "4,749",
-      "Streams+": "+576",
-      "7Day": "34,483",
-      "7Day+": "-1,052",
-      "Total": "306,876",
+      "Streams": "4,819",
+      "Streams+": "+70",
+      "7Day": "34,430",
+      "7Day+": "-53",
+      "Total": "311,695",
       "track_id": "3pgDdsEe0ZW3iQrqnKAmxN",
       "artist_ids": [
         "57oEipwevUHpWsvlxHdJ4H",
@@ -720,103 +650,171 @@
       ]
     },
     {
-      "Pos": "42",
-      "P+": "+15",
-      "Artist and Title": "Emanuela - Трохари",
-      "Days": "183",
+      "Pos": "38",
+      "P+": "-1",
+      "Artist and Title": "Tereza - Наказвам",
+      "Days": "261",
+      "Pk": "4",
+      "(x?)": "",
+      "Streams": "4,776",
+      "Streams+": "-100",
+      "7Day": "36,947",
+      "7Day+": "-1,219",
+      "Total": "1,827,898",
+      "track_id": "5hVGgwsMo3Q67k2REgWKKD",
+      "artist_ids": [
+        "2MkgDAmkpwckUwbjWuhh6x"
+      ]
+    },
+    {
+      "Pos": "39",
+      "P+": "=",
+      "Artist and Title": "Djena - Yako mi e",
+      "Days": "430",
+      "Pk": "25",
+      "(x?)": "",
+      "Streams": "4,712",
+      "Streams+": "-82",
+      "7Day": "29,055",
+      "7Day+": "+1,217",
+      "Total": "1,268,906",
+      "track_id": "55ly0w81L3r7MicGng6QiS",
+      "artist_ids": [
+        "07aV940tBFh4TthmbcjR3g"
+      ]
+    },
+    {
+      "Pos": "40",
+      "P+": "-5",
+      "Artist and Title": "Djena - S men da varvish (w/ Galin)",
+      "Days": "1385",
       "Pk": "10",
       "(x?)": "",
-      "Streams": "4,667",
-      "Streams+": "+638",
-      "7Day": "35,692",
-      "7Day+": "-665",
-      "Total": "1,096,900",
-      "track_id": "1qYrzuJ2VG4VObo5OQNexY",
+      "Streams": "4,695",
+      "Streams+": "-327",
+      "7Day": "34,539",
+      "7Day+": "-901",
+      "Total": "4,486,393",
+      "track_id": "1P0Fu36ZP4Hg6zPvtwpyKt",
       "artist_ids": [
-        "1lxHE7dVKOVaIjGOIu8svG"
+        "07aV940tBFh4TthmbcjR3g",
+        "5amPFw5XVlNzP7uSKBXtai"
+      ]
+    },
+    {
+      "Pos": "41",
+      "P+": "+8",
+      "Artist and Title": "dirty.secrets2k - HULIGANKA",
+      "Days": "6",
+      "Pk": "41",
+      "(x?)": "",
+      "Streams": "4,672",
+      "Streams+": "+455",
+      "7Day": "20,139",
+      "7Day+": "+4,672",
+      "Total": "22,682",
+      "track_id": "1y8sMgozTy9cCSUHo4NrqX",
+      "artist_ids": [
+        "1Fh0q8ZYdIrWeD1u9vvdYc"
+      ]
+    },
+    {
+      "Pos": "42",
+      "P+": "+8",
+      "Artist and Title": "Preslava - Инструкции за край",
+      "Days": "4",
+      "Pk": "42",
+      "(x?)": "",
+      "Streams": "4,467",
+      "Streams+": "+278",
+      "7Day": "16,210",
+      "7Day+": "+4,467",
+      "Total": "16,210",
+      "track_id": "0T3mw8i7XmUo5SZtX3DDPh",
+      "artist_ids": [
+        "2Dj0euYPa8eiI6Ee5VLBwg"
       ]
     },
     {
       "Pos": "43",
-      "P+": "+3",
-      "Artist and Title": "Selina - Кеш, кеш",
-      "Days": "223",
-      "Pk": "1",
-      "(x?)": "(x5)",
-      "Streams": "4,596",
-      "Streams+": "+92",
-      "7Day": "35,066",
-      "7Day+": "-973",
-      "Total": "1,884,434",
-      "track_id": "2vuYIgU0KkIEAPGCPBPdh8",
+      "P+": "+40",
+      "Artist and Title": "VANE$$A - Мръсотия",
+      "Days": "55",
+      "Pk": "40",
+      "(x?)": "",
+      "Streams": "4,431",
+      "Streams+": "+1,021",
+      "7Day": "29,219",
+      "7Day+": "+600",
+      "Total": "179,786",
+      "track_id": "1LPwT0veXCWx4h318sMysq",
       "artist_ids": [
-        "583wxBpo6S1maGz1bqYekZ"
+        "12a4KgFut39rBB8WjeN2oL"
       ]
     },
     {
       "Pos": "44",
-      "P+": "+11",
+      "P+": "+7",
+      "Artist and Title": "Arctic Monkeys - Do I Wanna Know?",
+      "Days": "1241",
+      "Pk": "3",
+      "(x?)": "(x1)",
+      "Streams": "4,396",
+      "Streams+": "+263",
+      "7Day": "29,402",
+      "7Day+": "+1,079",
+      "Total": "2,074,593",
+      "track_id": "5FVd6KXrgO9B3JPmC8OPst",
+      "artist_ids": [
+        "7Ln80lUS6He07XvHI8qqHH"
+      ]
+    },
+    {
+      "Pos": "45",
+      "P+": "-13",
+      "Artist and Title": "SIMONA - Катинара",
+      "Days": "564",
+      "Pk": "1",
+      "(x?)": "(x2)",
+      "Streams": "4,336",
+      "Streams+": "-723",
+      "7Day": "35,230",
+      "7Day+": "-1,232",
+      "Total": "4,594,298",
+      "track_id": "07semdYzIbyRJ28XhhPA7I",
+      "artist_ids": [
+        "6NtH0d4qlaU5FakRdrdNwq"
+      ]
+    },
+    {
+      "Pos": "46",
+      "P+": "-2",
       "Artist and Title": "Preslava - Моето слабо място",
-      "Days": "250",
+      "Days": "251",
       "Pk": "9",
       "(x?)": "",
-      "Streams": "4,572",
-      "Streams+": "+374",
-      "7Day": "37,658",
-      "7Day+": "-2,648",
-      "Total": "1,081,218",
+      "Streams": "4,320",
+      "Streams+": "-252",
+      "7Day": "35,893",
+      "7Day+": "-1,765",
+      "Total": "1,085,538",
       "track_id": "46YeHpvSWbG2pHRlMcC5Rp",
       "artist_ids": [
         "2Dj0euYPa8eiI6Ee5VLBwg"
       ]
     },
     {
-      "Pos": "45",
-      "P+": "+24",
-      "Artist and Title": "Djordan - Vsichko s teb (w/ Monika Valerieva)",
-      "Days": "101",
-      "Pk": "32",
-      "(x?)": "",
-      "Streams": "4,543",
-      "Streams+": "+865",
-      "7Day": "25,668",
-      "7Day+": "+654",
-      "Total": "264,180",
-      "track_id": "1MdKhH1ddozZ6h4rAUesKi",
-      "artist_ids": [
-        "4vczAVLBVJzhMndKRCsQls",
-        "0MZj5f4yDsu6aa5XdUhs4d"
-      ]
-    },
-    {
-      "Pos": "46",
-      "P+": "+2",
-      "Artist and Title": "Emanuela - Bez chuvstva",
-      "Days": "927",
-      "Pk": "9",
-      "(x?)": "",
-      "Streams": "4,534",
-      "Streams+": "+58",
-      "7Day": "34,966",
-      "7Day+": "-1,643",
-      "Total": "2,954,714",
-      "track_id": "0S9PPTm8Dx3KsQ3wi2EseQ",
-      "artist_ids": [
-        "1lxHE7dVKOVaIjGOIu8svG"
-      ]
-    },
-    {
       "Pos": "47",
-      "P+": "+72",
+      "P+": "=",
       "Artist and Title": "Jung Kook - Seven (w/ Latto)",
-      "Days": "600",
+      "Days": "601",
       "Pk": "1",
       "(x?)": "(x5)",
-      "Streams": "4,363",
-      "Streams+": "+1,481",
-      "7Day": "19,206",
-      "7Day+": "+1,587",
-      "Total": "2,097,853",
+      "Streams": "4,306",
+      "Streams+": "-57",
+      "7Day": "20,472",
+      "7Day+": "+1,266",
+      "Total": "2,102,159",
       "track_id": "2HRgqmZQC0MC7GeNuDIXHN",
       "artist_ids": [
         "6HaGTQPmzraVmaVxvz6EUc",
@@ -826,15 +824,32 @@
     {
       "Pos": "48",
       "P+": "+11",
+      "Artist and Title": "Kiara - Забранените игри",
+      "Days": "94",
+      "Pk": "1",
+      "(x?)": "(x4)",
+      "Streams": "4,263",
+      "Streams+": "+377",
+      "7Day": "30,719",
+      "7Day+": "-505",
+      "Total": "711,591",
+      "track_id": "23sidjYjCS6C2DNasaTBYv",
+      "artist_ids": [
+        "3J4l3yj3cNs6TifveDvk9Z"
+      ]
+    },
+    {
+      "Pos": "49",
+      "P+": "-1",
       "Artist and Title": "Bandata Na Ruba - OT STAROTO (w/ MOMO RECORDS, Garjoka, Dim4ou)",
-      "Days": "150",
+      "Days": "151",
       "Pk": "3",
       "(x?)": "(x2)",
-      "Streams": "4,347",
-      "Streams+": "+386",
-      "7Day": "34,438",
-      "7Day+": "-383",
-      "Total": "1,192,467",
+      "Streams": "4,244",
+      "Streams+": "-103",
+      "7Day": "34,192",
+      "7Day+": "-246",
+      "Total": "1,196,711",
       "track_id": "1uY6bR9vlVn1ZlAlK0FoEm",
       "artist_ids": [
         "12fCNCkYtNfyBZ3zjFGri8",
@@ -844,137 +859,140 @@
       ]
     },
     {
-      "Pos": "49",
-      "P+": "+35",
-      "Artist and Title": "dirty.secrets2k - HULIGANKA",
-      "Days": "5",
-      "Pk": "49",
+      "Pos": "50",
+      "P+": "+7",
+      "Artist and Title": "Djordan - Mutsuna",
+      "Days": "756",
+      "Pk": "19",
       "(x?)": "",
-      "Streams": "4,217",
-      "Streams+": "+836",
-      "7Day": "15,467",
-      "7Day+": "+4,217",
-      "Total": "18,010",
-      "track_id": "1y8sMgozTy9cCSUHo4NrqX",
+      "Streams": "4,169",
+      "Streams+": "+261",
+      "7Day": "24,915",
+      "7Day+": "+1,302",
+      "Total": "2,324,407",
+      "track_id": "4DE0aFgEQcMzKJ5jn7oY04",
       "artist_ids": [
-        "1Fh0q8ZYdIrWeD1u9vvdYc"
+        "4vczAVLBVJzhMndKRCsQls"
       ]
     },
     {
-      "Pos": "50",
-      "P+": "+14",
-      "Artist and Title": "Preslava - Инструкции за край",
-      "Days": "3",
-      "Pk": "50",
+      "Pos": "51",
+      "P+": "-22",
+      "Artist and Title": "Emanuela - Danoto kopay (w/ Tedi Aleksandrova)",
+      "Days": "451",
+      "Pk": "1",
+      "(x?)": "(x33)",
+      "Streams": "4,101",
+      "Streams+": "-1,382",
+      "7Day": "34,134",
+      "7Day+": "+848",
+      "Total": "3,478,399",
+      "track_id": "3Z0bGsiJF9ErQF1iMHsa1G",
+      "artist_ids": [
+        "1lxHE7dVKOVaIjGOIu8svG",
+        "3CcA9m1Ivpp5XmLt8SxUpn"
+      ]
+    },
+    {
+      "Pos": "52",
+      "P+": "+10",
+      "Artist and Title": "No Doubt - Don't Speak",
+      "Days": "48",
+      "Pk": "52",
       "(x?)": "",
-      "Streams": "4,189",
-      "Streams+": "+314",
-      "7Day": "11,743",
-      "7Day+": "+4,189",
-      "Total": "11,743",
-      "track_id": "0T3mw8i7XmUo5SZtX3DDPh",
+      "Streams": "4,041",
+      "Streams+": "+243",
+      "7Day": "26,815",
+      "7Day+": "+519",
+      "Total": "151,893",
+      "track_id": "6urCAbunOQI4bLhmGpX7iS",
+      "artist_ids": [
+        "0cQbJU1aAzvbEmTuljWLlF"
+      ]
+    },
+    {
+      "Pos": "53",
+      "P+": "+8",
+      "Artist and Title": "Lorena - Най-незабравимият човек (w/ Ilian Boyd)",
+      "Days": "16",
+      "Pk": "31",
+      "(x?)": "",
+      "Streams": "4,011",
+      "Streams+": "+164",
+      "7Day": "27,842",
+      "7Day+": "+423",
+      "Total": "68,155",
+      "track_id": "5rslZD6N75kMTafDHYSvso",
+      "artist_ids": [
+        "1GNGuprNrIvSiOAcUIQy2h",
+        "1LLZb3EzxafwHumGvgwy5u"
+      ]
+    },
+    {
+      "Pos": "54",
+      "P+": "+4",
+      "Artist and Title": "VANE$$A - Саталана (w/ Konstantin)",
+      "Days": "32",
+      "Pk": "17",
+      "(x?)": "",
+      "Streams": "4,007",
+      "Streams+": "+107",
+      "7Day": "33,583",
+      "7Day+": "-1,024",
+      "Total": "167,846",
+      "track_id": "4gYpj0besTcqmhtizTMQMD",
+      "artist_ids": [
+        "12a4KgFut39rBB8WjeN2oL",
+        "4v8n02xVhZK4CmdUAuipHn"
+      ]
+    },
+    {
+      "Pos": "55",
+      "P+": "+53",
+      "Artist and Title": "Preslava - Ne se iztrivash",
+      "Days": "920",
+      "Pk": "8",
+      "(x?)": "",
+      "Streams": "3,988",
+      "Streams+": "+992",
+      "7Day": "27,711",
+      "7Day+": "-50",
+      "Total": "2,966,956",
+      "track_id": "7eoO5bQx7uCb1MWxOxnK5h",
       "artist_ids": [
         "2Dj0euYPa8eiI6Ee5VLBwg"
       ]
     },
     {
-      "Pos": "51",
-      "P+": "+21",
-      "Artist and Title": "Arctic Monkeys - Do I Wanna Know?",
-      "Days": "1240",
-      "Pk": "3",
-      "(x?)": "(x1)",
-      "Streams": "4,133",
-      "Streams+": "+513",
-      "7Day": "28,323",
-      "7Day+": "+979",
-      "Total": "2,070,197",
-      "track_id": "5FVd6KXrgO9B3JPmC8OPst",
-      "artist_ids": [
-        "7Ln80lUS6He07XvHI8qqHH"
-      ]
-    },
-    {
-      "Pos": "52",
-      "P+": "-46",
-      "Artist and Title": "Bobby Helms - Jingle Bell Rock",
-      "Days": "269",
-      "Pk": "2",
-      "(x?)": "(x4)",
-      "Streams": "4,119",
-      "Streams+": "-7,180",
-      "7Day": "51,919",
-      "7Day+": "-1,362",
-      "Total": "941,145",
-      "track_id": "7vQbuQcyTflfCIOu3Uzzya",
-      "artist_ids": [
-        "38EmEgXkgK51MT2tPY0EoC"
-      ]
-    },
-    {
-      "Pos": "53",
-      "P+": "+49",
-      "Artist and Title": "Djena - Koya",
-      "Days": "252",
-      "Pk": "29",
-      "(x?)": "",
-      "Streams": "4,113",
-      "Streams+": "+1,049",
-      "7Day": "26,114",
-      "7Day+": "+197",
-      "Total": "871,663",
-      "track_id": "7AG1ltHqHdUl9BEaq6QniG",
-      "artist_ids": [
-        "07aV940tBFh4TthmbcjR3g"
-      ]
-    },
-    {
-      "Pos": "54",
-      "P+": "-43",
-      "Artist and Title": "Sia - Snowman",
-      "Days": "214",
-      "Pk": "6",
-      "(x?)": "",
-      "Streams": "4,071",
-      "Streams+": "-4,993",
-      "7Day": "48,320",
-      "7Day+": "-1,273",
-      "Total": "693,300",
-      "track_id": "7uoFMmxln0GPXQ0AcCBXRq",
-      "artist_ids": [
-        "5WUlDfRSoLAfcVSX1WnrxN"
-      ]
-    },
-    {
-      "Pos": "55",
-      "P+": "+13",
-      "Artist and Title": "Ivayla - Хотел (w/ Galin)",
-      "Days": "377",
-      "Pk": "2",
-      "(x?)": "(x2)",
-      "Streams": "4,031",
-      "Streams+": "+351",
-      "7Day": "23,777",
-      "7Day+": "+1,144",
-      "Total": "2,068,959",
-      "track_id": "0JLwDgYbf88hOMIf3S0kqv",
-      "artist_ids": [
-        "29Hsg37sCbjeeCdDA0HIgt",
-        "5amPFw5XVlNzP7uSKBXtai"
-      ]
-    },
-    {
       "Pos": "56",
-      "P+": "+22",
+      "P+": "-11",
+      "Artist and Title": "Djordan - Vsichko s teb (w/ Monika Valerieva)",
+      "Days": "102",
+      "Pk": "32",
+      "(x?)": "",
+      "Streams": "3,979",
+      "Streams+": "-564",
+      "7Day": "26,377",
+      "7Day+": "+709",
+      "Total": "268,159",
+      "track_id": "1MdKhH1ddozZ6h4rAUesKi",
+      "artist_ids": [
+        "4vczAVLBVJzhMndKRCsQls",
+        "0MZj5f4yDsu6aa5XdUhs4d"
+      ]
+    },
+    {
+      "Pos": "57",
+      "P+": "-1",
       "Artist and Title": "Tedi Aleksandrova - Ot Sofia do Bansko (w/ Game Over, Adnan Beats, Nasi)",
-      "Days": "78",
+      "Days": "79",
       "Pk": "23",
       "(x?)": "",
-      "Streams": "3,912",
-      "Streams+": "+434",
-      "7Day": "30,456",
-      "7Day+": "+165",
-      "Total": "232,511",
+      "Streams": "3,882",
+      "Streams+": "-30",
+      "7Day": "29,659",
+      "7Day+": "-797",
+      "Total": "236,393",
       "track_id": "3uz7b5hQOq9ENYlcWTj9bx",
       "artist_ids": [
         "3CcA9m1Ivpp5XmLt8SxUpn",
@@ -984,209 +1002,137 @@
       ]
     },
     {
-      "Pos": "57",
-      "P+": "+37",
-      "Artist and Title": "Djordan - Mutsuna",
-      "Days": "755",
-      "Pk": "19",
-      "(x?)": "",
-      "Streams": "3,908",
-      "Streams+": "+669",
-      "7Day": "23,613",
-      "7Day+": "+863",
-      "Total": "2,320,238",
-      "track_id": "4DE0aFgEQcMzKJ5jn7oY04",
-      "artist_ids": [
-        "4vczAVLBVJzhMndKRCsQls"
-      ]
-    },
-    {
       "Pos": "58",
-      "P+": "+2",
-      "Artist and Title": "VANE$$A - Саталана (w/ Konstantin)",
-      "Days": "31",
-      "Pk": "17",
-      "(x?)": "",
-      "Streams": "3,900",
-      "Streams+": "-48",
-      "7Day": "34,607",
-      "7Day+": "-1,743",
-      "Total": "163,839",
-      "track_id": "4gYpj0besTcqmhtizTMQMD",
-      "artist_ids": [
-        "12a4KgFut39rBB8WjeN2oL",
-        "4v8n02xVhZK4CmdUAuipHn"
-      ]
-    },
-    {
-      "Pos": "59",
-      "P+": "+28",
-      "Artist and Title": "Kiara - Забранените игри",
-      "Days": "93",
-      "Pk": "1",
-      "(x?)": "(x4)",
-      "Streams": "3,886",
-      "Streams+": "+547",
-      "7Day": "31,224",
-      "7Day+": "-1,405",
-      "Total": "707,328",
-      "track_id": "23sidjYjCS6C2DNasaTBYv",
-      "artist_ids": [
-        "3J4l3yj3cNs6TifveDvk9Z"
-      ]
-    },
-    {
-      "Pos": "60",
-      "P+": "+20",
-      "Artist and Title": "Emanuela - Skapoto se plashta",
-      "Days": "288",
-      "Pk": "11",
-      "(x?)": "",
-      "Streams": "3,863",
-      "Streams+": "+420",
-      "7Day": "26,818",
-      "7Day+": "-154",
-      "Total": "1,035,973",
-      "track_id": "5jumClRHFt7meCQ8vbKyDf",
-      "artist_ids": [
-        "1lxHE7dVKOVaIjGOIu8svG"
-      ]
-    },
-    {
-      "Pos": "61",
-      "P+": "+25",
-      "Artist and Title": "Lorena - Най-незабравимият човек (w/ Ilian Boyd)",
-      "Days": "15",
-      "Pk": "31",
-      "(x?)": "",
-      "Streams": "3,847",
-      "Streams+": "+478",
-      "7Day": "27,419",
-      "7Day+": "+182",
-      "Total": "64,144",
-      "track_id": "5rslZD6N75kMTafDHYSvso",
-      "artist_ids": [
-        "1GNGuprNrIvSiOAcUIQy2h",
-        "1LLZb3EzxafwHumGvgwy5u"
-      ]
-    },
-    {
-      "Pos": "62",
-      "P+": "+28",
-      "Artist and Title": "No Doubt - Don't Speak",
-      "Days": "47",
-      "Pk": "62",
-      "(x?)": "",
-      "Streams": "3,798",
-      "Streams+": "+480",
-      "7Day": "26,296",
-      "7Day+": "+341",
-      "Total": "147,852",
-      "track_id": "6urCAbunOQI4bLhmGpX7iS",
-      "artist_ids": [
-        "0cQbJU1aAzvbEmTuljWLlF"
-      ]
-    },
-    {
-      "Pos": "63",
-      "P+": "+7",
-      "Artist and Title": "Nasyo Chernia - Най-големите гъзари (w/ Fury, Bobo Armani, Beatris)",
-      "Days": "15",
-      "Pk": "36",
-      "(x?)": "",
-      "Streams": "3,795",
-      "Streams+": "+118",
-      "7Day": "32,183",
-      "7Day+": "+548",
-      "Total": "60,418",
-      "track_id": "6jqLoGfceM3FBJxDvIlEGH",
-      "artist_ids": [
-        "14hRjnPyJXRdg38ghjQA9H",
-        "5lFkqerQpBp3EKb9byy8CS",
-        "1qlcFQMEzCTkYb6TsvirQg",
-        "29MN0yjTnpXAU1M7NIETxK"
-      ]
-    },
-    {
-      "Pos": "64",
-      "P+": "+17",
-      "Artist and Title": "Djena - Huligan",
-      "Days": "198",
-      "Pk": "15",
-      "(x?)": "",
-      "Streams": "3,746",
-      "Streams+": "+331",
-      "7Day": "26,854",
-      "7Day+": "-375",
-      "Total": "727,524",
-      "track_id": "7DmFY1omu3EuBPYA31Rz3a",
-      "artist_ids": [
-        "07aV940tBFh4TthmbcjR3g"
-      ]
-    },
-    {
-      "Pos": "65",
-      "P+": "+17",
-      "Artist and Title": "Medi - Да си тук",
-      "Days": "1048",
-      "Pk": "1",
-      "(x?)": "(x3)",
-      "Streams": "3,672",
-      "Streams+": "+267",
-      "7Day": "25,961",
-      "7Day+": "-184",
-      "Total": "2,075,277",
-      "track_id": "4a0oV0MjoURyHnW1gz8qcg",
-      "artist_ids": [
-        "6sEfX6ntbBxeWBLggUMyyq"
-      ]
-    },
-    {
-      "Pos": "66",
-      "P+": "+56",
+      "P+": "+8",
       "Artist and Title": "Rayna - Zle te chuvam",
-      "Days": "191",
+      "Days": "192",
       "Pk": "6",
       "(x?)": "",
-      "Streams": "3,655",
-      "Streams+": "+830",
-      "7Day": "25,367",
-      "7Day+": "-232",
-      "Total": "551,951",
+      "Streams": "3,812",
+      "Streams+": "+157",
+      "7Day": "25,323",
+      "7Day+": "-44",
+      "Total": "555,763",
       "track_id": "3aw9qQEF3H8oBpaaonkEXd",
       "artist_ids": [
         "7dOcrtda9FBmyDlH94mmbx"
       ]
     },
     {
-      "Pos": "67",
-      "P+": "+16",
+      "Pos": "59",
+      "P+": "+19",
+      "Artist and Title": "Preslava - Кафе",
+      "Days": "44",
+      "Pk": "14",
+      "(x?)": "",
+      "Streams": "3,700",
+      "Streams+": "+250",
+      "7Day": "25,934",
+      "7Day+": "+258",
+      "Total": "223,295",
+      "track_id": "2lNHXijf6yi12AThmLDQ3c",
+      "artist_ids": [
+        "2Dj0euYPa8eiI6Ee5VLBwg"
+      ]
+    },
+    {
+      "Pos": "60",
+      "P+": "+7",
       "Artist and Title": "Lidia - Amore",
-      "Days": "154",
+      "Days": "155",
       "Pk": "1",
       "(x?)": "(x5)",
-      "Streams": "3,645",
-      "Streams+": "+244",
-      "7Day": "26,476",
-      "7Day+": "+99",
-      "Total": "1,347,078",
+      "Streams": "3,687",
+      "Streams+": "+42",
+      "7Day": "26,907",
+      "7Day+": "+431",
+      "Total": "1,350,765",
       "track_id": "52wihuqtqPo45YtCLt3RUc",
       "artist_ids": [
         "4FTXvsvz433gZR67rhxFfN"
       ]
     },
     {
-      "Pos": "68",
-      "P+": "+11",
+      "Pos": "61",
+      "P+": "+8",
+      "Artist and Title": "Tereza - Малката, Сладката (w/ Rumen Borilov)",
+      "Days": "279",
+      "Pk": "3",
+      "(x?)": "(x7)",
+      "Streams": "3,686",
+      "Streams+": "+75",
+      "7Day": "26,595",
+      "7Day+": "+187",
+      "Total": "1,673,044",
+      "track_id": "4uibxyiAMOhxVJ17bN9lNT",
+      "artist_ids": [
+        "2MkgDAmkpwckUwbjWuhh6x",
+        "0RU4GDjar4o0Jw6Iu9f4Yk"
+      ]
+    },
+    {
+      "Pos": "62",
+      "P+": "+3",
+      "Artist and Title": "Medi - Да си тук",
+      "Days": "1049",
+      "Pk": "1",
+      "(x?)": "(x3)",
+      "Streams": "3,680",
+      "Streams+": "+8",
+      "7Day": "26,172",
+      "7Day+": "+211",
+      "Total": "2,078,957",
+      "track_id": "4a0oV0MjoURyHnW1gz8qcg",
+      "artist_ids": [
+        "6sEfX6ntbBxeWBLggUMyyq"
+      ]
+    },
+    {
+      "Pos": "63",
+      "P+": "+1",
+      "Artist and Title": "Djena - Huligan",
+      "Days": "199",
+      "Pk": "15",
+      "(x?)": "",
+      "Streams": "3,663",
+      "Streams+": "-83",
+      "7Day": "26,681",
+      "7Day+": "-173",
+      "Total": "731,187",
+      "track_id": "7DmFY1omu3EuBPYA31Rz3a",
+      "artist_ids": [
+        "07aV940tBFh4TthmbcjR3g"
+      ]
+    },
+    {
+      "Pos": "64",
+      "P+": "-34",
+      "Artist and Title": "Wham! - Last Christmas",
+      "Days": "316",
+      "Pk": "1",
+      "(x?)": "(x3)",
+      "Streams": "3,607",
+      "Streams+": "-1,670",
+      "7Day": "61,849",
+      "7Day+": "-2,370",
+      "Total": "1,224,516",
+      "track_id": "2FRnf9qhLbvw8fu4IBXx78",
+      "artist_ids": [
+        "5lpH0xAS4fVfLkACg9DAuM"
+      ]
+    },
+    {
+      "Pos": "65",
+      "P+": "+3",
       "Artist and Title": "Justice - Flower In A Hurricane (w/ Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard)",
-      "Days": "43",
+      "Days": "44",
       "Pk": "12",
       "(x?)": "",
-      "Streams": "3,633",
-      "Streams+": "+175",
-      "7Day": "27,871",
-      "7Day+": "-747",
-      "Total": "223,790",
+      "Streams": "3,579",
+      "Streams+": "-54",
+      "7Day": "27,587",
+      "7Day+": "-284",
+      "Total": "227,369",
       "track_id": "4HCOHRCSQelz2GPX8iTamO",
       "artist_ids": [
         "1gR0gsQYfi6joyO1dlp76N",
@@ -1197,227 +1143,72 @@
       ]
     },
     {
-      "Pos": "69",
-      "P+": "-7",
-      "Artist and Title": "Tereza - Малката, Сладката (w/ Rumen Borilov)",
-      "Days": "278",
-      "Pk": "3",
-      "(x?)": "(x7)",
-      "Streams": "3,611",
-      "Streams+": "-285",
-      "7Day": "26,408",
-      "7Day+": "-51",
-      "Total": "1,669,358",
-      "track_id": "4uibxyiAMOhxVJ17bN9lNT",
-      "artist_ids": [
-        "2MkgDAmkpwckUwbjWuhh6x",
-        "0RU4GDjar4o0Jw6Iu9f4Yk"
-      ]
-    },
-    {
-      "Pos": "70",
-      "P+": "+31",
-      "Artist and Title": "Djena - Da te byah ranila",
-      "Days": "187",
-      "Pk": "55",
-      "(x?)": "",
-      "Streams": "3,590",
-      "Streams+": "+525",
-      "7Day": "11,670",
-      "7Day+": "+3,590",
-      "Total": "519,484",
-      "track_id": "3t9exDK1YIekmZqlSkr2NL",
-      "artist_ids": [
-        "07aV940tBFh4TthmbcjR3g"
-      ]
-    },
-    {
-      "Pos": "71",
-      "P+": "+36",
-      "Artist and Title": "Tedi Aleksandrova - Alo, alo (w/ Monkey)",
-      "Days": "183",
-      "Pk": "6",
-      "(x?)": "",
-      "Streams": "3,574",
-      "Streams+": "+580",
-      "7Day": "20,755",
-      "7Day+": "+919",
-      "Total": "347,617",
-      "track_id": "2XmIhhtxgfZqPISZXmFFK7",
-      "artist_ids": [
-        "3CcA9m1Ivpp5XmLt8SxUpn",
-        "3ulU1RBrSIiiKhxbeIuvpw"
-      ]
-    },
-    {
-      "Pos": "72",
-      "P+": "+60",
-      "Artist and Title": "Emanuela - Мили мой, ангел мой",
-      "Days": "96",
-      "Pk": "35",
-      "(x?)": "",
-      "Streams": "3,541",
-      "Streams+": "+906",
-      "7Day": "21,367",
-      "7Day+": "+3,541",
-      "Total": "314,976",
-      "track_id": "0ZcrHacfayOf5Q5TPRtveI",
-      "artist_ids": [
-        "1lxHE7dVKOVaIjGOIu8svG"
-      ]
-    },
-    {
-      "Pos": "73",
-      "P+": "+19",
-      "Artist and Title": "Bandata Na Ruba - JOHN CENA (w/ MOMO RECORDS, Tita)",
-      "Days": "206",
-      "Pk": "9",
-      "(x?)": "",
-      "Streams": "3,521",
-      "Streams+": "+227",
-      "7Day": "26,642",
-      "7Day+": "-604",
-      "Total": "1,067,875",
-      "track_id": "3XMcyRsCLVAWdIqKrSvS8Z",
-      "artist_ids": [
-        "12fCNCkYtNfyBZ3zjFGri8",
-        "5f1C9EB4G4MrxxmWmZP5Wo",
-        "5uOrQMWvhytvkjU7P3jgwV"
-      ]
-    },
-    {
-      "Pos": "74",
-      "P+": "+39",
-      "Artist and Title": "Kiara - Завърти Го",
-      "Days": "222",
-      "Pk": "8",
-      "(x?)": "",
-      "Streams": "3,521",
-      "Streams+": "+570",
-      "7Day": "22,103",
-      "7Day+": "+953",
-      "Total": "1,015,091",
-      "track_id": "0ab61cb0WJ0FUITu81Is4g",
-      "artist_ids": [
-        "3J4l3yj3cNs6TifveDvk9Z"
-      ]
-    },
-    {
-      "Pos": "75",
-      "P+": "-65",
-      "Artist and Title": "Brenda Lee - Rockin' Around The Christmas Tree",
-      "Days": "273",
-      "Pk": "1",
+      "Pos": "66",
+      "P+": "-11",
+      "Artist and Title": "Ivayla - Хотел (w/ Galin)",
+      "Days": "378",
+      "Pk": "2",
       "(x?)": "(x2)",
-      "Streams": "3,508",
-      "Streams+": "-6,330",
-      "7Day": "45,762",
-      "7Day+": "-1,228",
-      "Total": "970,072",
-      "track_id": "2EjXfH91m7f8HiJN1yQg97",
+      "Streams": "3,553",
+      "Streams+": "-478",
+      "7Day": "24,787",
+      "7Day+": "+1,010",
+      "Total": "2,072,512",
+      "track_id": "0JLwDgYbf88hOMIf3S0kqv",
       "artist_ids": [
-        "4cPHsZM98sKzmV26wlwD2W"
+        "29Hsg37sCbjeeCdDA0HIgt",
+        "5amPFw5XVlNzP7uSKBXtai"
       ]
     },
     {
-      "Pos": "76",
-      "P+": "+51",
-      "Artist and Title": "Alisia - Imame li vrazka",
-      "Days": "937",
-      "Pk": "14",
+      "Pos": "67",
+      "P+": "+21",
+      "Artist and Title": "Medi - Губя те бавно",
+      "Days": "8",
+      "Pk": "25",
       "(x?)": "",
-      "Streams": "3,501",
-      "Streams+": "+755",
-      "7Day": "30,161",
-      "7Day+": "-3,006",
-      "Total": "2,729,441",
-      "track_id": "3XNlp4fJs4W7jbeYDfD3aD",
+      "Streams": "3,549",
+      "Streams+": "+238",
+      "7Day": "26,784",
+      "7Day+": "-2,077",
+      "Total": "32,410",
+      "track_id": "6s0PycZ5IjaRJ9PffDP22T",
       "artist_ids": [
-        "5mNFpEfI0KApCz2Y88LYW6"
+        "6sEfX6ntbBxeWBLggUMyyq"
       ]
     },
     {
-      "Pos": "77",
-      "P+": "+18",
-      "Artist and Title": "KSIOR - BATUT (w/ SISS)",
-      "Days": "172",
-      "Pk": "1",
-      "(x?)": "(x3)",
-      "Streams": "3,471",
-      "Streams+": "+269",
-      "7Day": "24,644",
-      "7Day+": "-340",
-      "Total": "1,280,638",
-      "track_id": "0cGSVOwXOlDrPpjV2lJthP",
-      "artist_ids": [
-        "2NuYz10D2u4pbBUb9zVCQ6",
-        "1URQKyDhNbxD42pNxdpctn"
-      ]
-    },
-    {
-      "Pos": "78",
-      "P+": "+10",
-      "Artist and Title": "Preslava - Кафе",
-      "Days": "43",
-      "Pk": "14",
+      "Pos": "68",
+      "P+": "-5",
+      "Artist and Title": "Nasyo Chernia - Най-големите гъзари (w/ Fury, Bobo Armani, Beatris)",
+      "Days": "16",
+      "Pk": "36",
       "(x?)": "",
-      "Streams": "3,450",
-      "Streams+": "+121",
-      "7Day": "25,676",
-      "7Day+": "-391",
-      "Total": "219,595",
-      "track_id": "2lNHXijf6yi12AThmLDQ3c",
+      "Streams": "3,527",
+      "Streams+": "-268",
+      "7Day": "31,374",
+      "7Day+": "-809",
+      "Total": "63,945",
+      "track_id": "6jqLoGfceM3FBJxDvIlEGH",
       "artist_ids": [
-        "2Dj0euYPa8eiI6Ee5VLBwg"
+        "14hRjnPyJXRdg38ghjQA9H",
+        "5lFkqerQpBp3EKb9byy8CS",
+        "1qlcFQMEzCTkYb6TsvirQg",
+        "29MN0yjTnpXAU1M7NIETxK"
       ]
     },
     {
-      "Pos": "79",
-      "P+": "+29",
-      "Artist and Title": "Emanuela - Vinovna",
-      "Days": "423",
-      "Pk": "15",
-      "(x?)": "",
-      "Streams": "3,448",
-      "Streams+": "+456",
-      "7Day": "30,039",
-      "7Day+": "-1,293",
-      "Total": "1,423,930",
-      "track_id": "3rCr3GaLdvKdIaA3jJW50l",
-      "artist_ids": [
-        "1lxHE7dVKOVaIjGOIu8svG"
-      ]
-    },
-    {
-      "Pos": "80",
-      "P+": "+25",
-      "Artist and Title": "Fiki - Блокиран (w/ Azis)",
-      "Days": "108",
-      "Pk": "55",
-      "(x?)": "",
-      "Streams": "3,423",
-      "Streams+": "+413",
-      "7Day": "23,043",
-      "7Day+": "-243",
-      "Total": "306,732",
-      "track_id": "3E7RF4aNT2qxNAbqw6Dg5R",
-      "artist_ids": [
-        "7JLPN5CklYCRotAvFGw4Q1",
-        "1vAwQYTE1k5MBhNsvqphp1"
-      ]
-    },
-    {
-      "Pos": "81",
-      "P+": "+78",
+      "Pos": "69",
+      "P+": "+12",
       "Artist and Title": "Galin - Mezhdu nas (w/ Ani Hoang, Kristiana)",
-      "Days": "222",
+      "Days": "223",
       "Pk": "32",
       "(x?)": "",
-      "Streams": "3,423",
-      "Streams+": "+1,048",
-      "7Day": "27,887",
-      "7Day+": "-1,086",
-      "Total": "754,442",
+      "Streams": "3,518",
+      "Streams+": "+95",
+      "7Day": "26,899",
+      "7Day+": "-988",
+      "Total": "757,960",
       "track_id": "17heWk1oi0qx7sdPsQQSWC",
       "artist_ids": [
         "5amPFw5XVlNzP7uSKBXtai",
@@ -1426,85 +1217,17 @@
       ]
     },
     {
-      "Pos": "82",
-      "P+": "+34",
-      "Artist and Title": "Djordan - Marmalad",
-      "Days": "178",
-      "Pk": "36",
-      "(x?)": "",
-      "Streams": "3,421",
-      "Streams+": "+480",
-      "7Day": "12,956",
-      "7Day+": "+1,038",
-      "Total": "489,117",
-      "track_id": "2PMhh3VXRpolp59hEcjksv",
-      "artist_ids": [
-        "4vczAVLBVJzhMndKRCsQls"
-      ]
-    },
-    {
-      "Pos": "83",
-      "P+": "-25",
-      "Artist and Title": "VANE$$A - Мръсотия",
-      "Days": "54",
-      "Pk": "40",
-      "(x?)": "",
-      "Streams": "3,410",
-      "Streams+": "-588",
-      "7Day": "28,619",
-      "7Day+": "-466",
-      "Total": "175,355",
-      "track_id": "1LPwT0veXCWx4h318sMysq",
-      "artist_ids": [
-        "12a4KgFut39rBB8WjeN2oL"
-      ]
-    },
-    {
-      "Pos": "84",
-      "P+": "+37",
-      "Artist and Title": "MOMO RECORDS - Dobra",
-      "Days": "92",
-      "Pk": "12",
-      "(x?)": "",
-      "Streams": "3,405",
-      "Streams+": "+540",
-      "7Day": "24,341",
-      "7Day+": "+33",
-      "Total": "453,572",
-      "track_id": "1RalfDqd1uLsCPSuetbVIY",
-      "artist_ids": [
-        "5f1C9EB4G4MrxxmWmZP5Wo"
-      ]
-    },
-    {
-      "Pos": "85",
-      "P+": "-73",
-      "Artist and Title": "Ariana Grande - Santa Tell Me",
-      "Days": "245",
-      "Pk": "4",
-      "(x?)": "",
-      "Streams": "3,382",
-      "Streams+": "-5,597",
-      "7Day": "42,235",
-      "7Day+": "-978",
-      "Total": "768,812",
-      "track_id": "0lizgQ7Qw35od7CYaoMBZb",
-      "artist_ids": [
-        "66CXWjxzNUsdJxJ2JdwvnR"
-      ]
-    },
-    {
-      "Pos": "86",
-      "P+": "+28",
+      "Pos": "70",
+      "P+": "+16",
       "Artist and Title": "Ivayla - Температура (w/ Diona)",
-      "Days": "155",
+      "Days": "156",
       "Pk": "11",
       "(x?)": "",
-      "Streams": "3,378",
-      "Streams+": "+428",
-      "7Day": "25,157",
-      "7Day+": "-396",
-      "Total": "799,610",
+      "Streams": "3,443",
+      "Streams+": "+65",
+      "7Day": "24,872",
+      "7Day+": "-285",
+      "Total": "803,053",
       "track_id": "2YL0n6M28RzmcUadbBZevV",
       "artist_ids": [
         "29Hsg37sCbjeeCdDA0HIgt",
@@ -1512,295 +1235,121 @@
       ]
     },
     {
-      "Pos": "87",
-      "P+": "+43",
-      "Artist and Title": "Galin - Роклята ти пада (w/ Yanitsa)",
-      "Days": "327",
-      "Pk": "12",
-      "(x?)": "",
-      "Streams": "3,331",
-      "Streams+": "+670",
-      "7Day": "29,353",
-      "7Day+": "-2,876",
-      "Total": "1,207,027",
-      "track_id": "4SAkhbT3gRgT0vMhxQnwtT",
-      "artist_ids": [
-        "5amPFw5XVlNzP7uSKBXtai",
-        "3a4iT4FdFp6x0IqVTl47vR"
-      ]
-    },
-    {
-      "Pos": "88",
-      "P+": "-13",
-      "Artist and Title": "Medi - Губя те бавно",
-      "Days": "7",
-      "Pk": "25",
-      "(x?)": "",
-      "Streams": "3,311",
-      "Streams+": "-224",
-      "7Day": "28,861",
-      "7Day+": "+3,311",
-      "Total": "28,861",
-      "track_id": "6s0PycZ5IjaRJ9PffDP22T",
-      "artist_ids": [
-        "6sEfX6ntbBxeWBLggUMyyq"
-      ]
-    },
-    {
-      "Pos": "89",
+      "Pos": "71",
       "P+": "+11",
-      "Artist and Title": "Mirela - Целувка с Tequila (w/ Lidia)",
-      "Days": "528",
-      "Pk": "1",
-      "(x?)": "(x71)",
-      "Streams": "3,298",
-      "Streams+": "+225",
-      "7Day": "25,800",
-      "7Day+": "-162",
-      "Total": "4,512,095",
-      "track_id": "0DWuEaw17uIBKJVNd1ev5X",
-      "artist_ids": [
-        "4aPsL8sPDTXIR11gYfAb0i",
-        "4FTXvsvz433gZR67rhxFfN"
-      ]
-    },
-    {
-      "Pos": "90",
-      "P+": "+19",
-      "Artist and Title": "Djordan - КУ-КУ",
-      "Days": "370",
-      "Pk": "1",
-      "(x?)": "(x46)",
-      "Streams": "3,260",
-      "Streams+": "+283",
-      "7Day": "21,011",
-      "7Day+": "+514",
-      "Total": "2,628,763",
-      "track_id": "5DhNN329T0nLSSE1mkjGmW",
+      "Artist and Title": "Djordan - Marmalad",
+      "Days": "179",
+      "Pk": "36",
+      "(x?)": "",
+      "Streams": "3,440",
+      "Streams+": "+19",
+      "7Day": "16,396",
+      "7Day+": "+3,440",
+      "Total": "492,557",
+      "track_id": "2PMhh3VXRpolp59hEcjksv",
       "artist_ids": [
         "4vczAVLBVJzhMndKRCsQls"
       ]
     },
     {
-      "Pos": "91",
+      "Pos": "72",
       "P+": "+2",
-      "Artist and Title": "Medi - Надежда",
-      "Days": "731",
-      "Pk": "3",
-      "(x?)": "(x1)",
-      "Streams": "3,256",
-      "Streams+": "-20",
-      "7Day": "21,145",
-      "7Day+": "+682",
-      "Total": "2,205,085",
-      "track_id": "1N0LbbD7X8FBwTuHkHPjvE",
+      "Artist and Title": "Kiara - Завърти Го",
+      "Days": "223",
+      "Pk": "8",
+      "(x?)": "",
+      "Streams": "3,400",
+      "Streams+": "-121",
+      "7Day": "23,160",
+      "7Day+": "+1,057",
+      "Total": "1,018,491",
+      "track_id": "0ab61cb0WJ0FUITu81Is4g",
       "artist_ids": [
-        "6sEfX6ntbBxeWBLggUMyyq"
+        "3J4l3yj3cNs6TifveDvk9Z"
       ]
     },
     {
-      "Pos": "92",
+      "Pos": "73",
+      "P+": "+46",
+      "Artist and Title": "Mirela - Бам Бам Бам",
+      "Days": "369",
+      "Pk": "2",
+      "(x?)": "(x2)",
+      "Streams": "3,397",
+      "Streams+": "+529",
+      "7Day": "21,817",
+      "7Day+": "+523",
+      "Total": "1,892,502",
+      "track_id": "3cKFXnDX2AqTrLXGPIBI6j",
+      "artist_ids": [
+        "4aPsL8sPDTXIR11gYfAb0i"
+      ]
+    },
+    {
+      "Pos": "74",
       "P+": "+42",
-      "Artist and Title": "Medi - Ще ме търсиш",
-      "Days": "465",
-      "Pk": "5",
-      "(x?)": "",
-      "Streams": "3,254",
-      "Streams+": "+634",
-      "7Day": "19,931",
-      "7Day+": "+767",
-      "Total": "2,243,416",
-      "track_id": "4DxdsSAzo1IVE2PRg0WsG8",
-      "artist_ids": [
-        "6sEfX6ntbBxeWBLggUMyyq"
-      ]
-    },
-    {
-      "Pos": "93",
-      "P+": "+10",
-      "Artist and Title": "KSIOR - Papi",
-      "Days": "289",
-      "Pk": "3",
-      "(x?)": "(x1)",
-      "Streams": "3,216",
-      "Streams+": "+152",
-      "7Day": "24,561",
-      "7Day+": "-653",
-      "Total": "1,431,274",
-      "track_id": "0L3eK2QAxN0YCRJHfFrgrp",
-      "artist_ids": [
-        "2NuYz10D2u4pbBUb9zVCQ6"
-      ]
-    },
-    {
-      "Pos": "94",
-      "P+": "+41",
-      "Artist and Title": "Emanuela - 5, 6, 7, 8 (w/ Galin)",
-      "Days": "73",
-      "Pk": "53",
-      "(x?)": "",
-      "Streams": "3,207",
-      "Streams+": "+595",
-      "7Day": "20,551",
-      "7Day+": "+733",
-      "Total": "197,653",
-      "track_id": "778OPaGZEcSr0OQgPb7XSF",
-      "artist_ids": [
-        "1lxHE7dVKOVaIjGOIu8svG",
-        "5amPFw5XVlNzP7uSKBXtai"
-      ]
-    },
-    {
-      "Pos": "95",
-      "P+": "+1",
-      "Artist and Title": "Tedi Aleksandrova - Obicham te (w/ Emrah)",
-      "Days": "52",
-      "Pk": "76",
-      "(x?)": "",
-      "Streams": "3,162",
-      "Streams+": "+76",
-      "7Day": "11,563",
-      "7Day+": "+3,162",
-      "Total": "139,249",
-      "track_id": "3V3DvZEoxqMPyd9vrnV3kO",
-      "artist_ids": [
-        "3CcA9m1Ivpp5XmLt8SxUpn",
-        "4aL5skAlrmagFwCx6OXKPr"
-      ]
-    },
-    {
-      "Pos": "96",
-      "P+": "+48",
-      "Artist and Title": "Konstantin - Ne me zasluzhavash (w/ Emanuela)",
-      "Days": "269",
-      "Pk": "23",
-      "(x?)": "",
-      "Streams": "3,134",
-      "Streams+": "+604",
-      "7Day": "19,275",
-      "7Day+": "+294",
-      "Total": "944,200",
-      "track_id": "4apCbBmGlsVy3VM2EeN2t6",
-      "artist_ids": [
-        "4v8n02xVhZK4CmdUAuipHn",
-        "1lxHE7dVKOVaIjGOIu8svG"
-      ]
-    },
-    {
-      "Pos": "97",
-      "P+": "+49",
-      "Artist and Title": "Tate McRae - Housewife",
-      "Days": "72",
-      "Pk": "6",
-      "(x?)": "",
-      "Streams": "3,120",
-      "Streams+": "+608",
-      "7Day": "22,987",
-      "7Day+": "-323",
-      "Total": "363,894",
-      "track_id": "2sFepQNyl1WjpROruP8bJ0",
-      "artist_ids": [
-        "45dkTj5sMRSjrmBSBeiHym"
-      ]
-    },
-    {
-      "Pos": "98",
-      "P+": "+71",
-      "Artist and Title": "Preslava - Bez teb",
-      "Days": "499",
-      "Pk": "5",
-      "(x?)": "",
-      "Streams": "3,112",
-      "Streams+": "+805",
-      "7Day": "24,502",
-      "7Day+": "-1,150",
-      "Total": "2,434,805",
-      "track_id": "3zlH4fylzmEq4QX6zjn3Ny",
-      "artist_ids": [
-        "2Dj0euYPa8eiI6Ee5VLBwg"
-      ]
-    },
-    {
-      "Pos": "99",
-      "P+": "-81",
-      "Artist and Title": "Kelly Clarkson - Underneath the Tree",
-      "Days": "203",
-      "Pk": "7",
-      "(x?)": "",
-      "Streams": "3,110",
-      "Streams+": "-4,797",
-      "7Day": "37,867",
-      "7Day+": "-716",
-      "Total": "550,487",
-      "track_id": "3nAp4IvdMPPWEH9uuXFFV5",
-      "artist_ids": [
-        "3BmGtnKgCSGYIUhmivXKWX"
-      ]
-    },
-    {
-      "Pos": "100",
-      "P+": "+28",
-      "Artist and Title": "Medi - Времето лекува",
-      "Days": "198",
-      "Pk": "4",
-      "(x?)": "",
-      "Streams": "3,069",
-      "Streams+": "+342",
-      "7Day": "22,541",
-      "7Day+": "-92",
-      "Total": "890,849",
-      "track_id": "4kuW4hHAIl9tn8LuFQbAoz",
-      "artist_ids": [
-        "6sEfX6ntbBxeWBLggUMyyq"
-      ]
-    },
-    {
-      "Pos": "101",
-      "P+": "+54",
-      "Artist and Title": "Medi - Обичам те, ти мене - не",
-      "Days": "426",
+      "Artist and Title": "Malkata - Poludyavash (w/ DENIS TEOFIKOV)",
+      "Days": "238",
       "Pk": "20",
       "(x?)": "",
-      "Streams": "3,052",
-      "Streams+": "+616",
-      "7Day": "19,947",
-      "7Day+": "+365",
-      "Total": "1,128,794",
-      "track_id": "3Scey0Q45CW7JnPlex6SD0",
+      "Streams": "3,396",
+      "Streams+": "+510",
+      "7Day": "18,059",
+      "7Day+": "+1,070",
+      "Total": "768,098",
+      "track_id": "0L3m1FUTqFKEDQg0N2Io3d",
       "artist_ids": [
-        "6sEfX6ntbBxeWBLggUMyyq"
+        "7p9pN8IIyaKdPrpVUjJI9G",
+        "5QO5nSTzmwGYnTFsJb8Gq6"
       ]
     },
     {
-      "Pos": "102",
-      "P+": "+56",
-      "Artist and Title": "Tsvetelina Yaneva - Minutite (w/ Alexander Robov)",
-      "Days": "102",
-      "Pk": "16",
+      "Pos": "75",
+      "P+": "+2",
+      "Artist and Title": "KSIOR - BATUT (w/ SISS)",
+      "Days": "173",
+      "Pk": "1",
+      "(x?)": "(x3)",
+      "Streams": "3,364",
+      "Streams+": "-107",
+      "7Day": "24,242",
+      "7Day+": "-402",
+      "Total": "1,284,002",
+      "track_id": "0cGSVOwXOlDrPpjV2lJthP",
+      "artist_ids": [
+        "2NuYz10D2u4pbBUb9zVCQ6",
+        "1URQKyDhNbxD42pNxdpctn"
+      ]
+    },
+    {
+      "Pos": "76",
+      "P+": "-6",
+      "Artist and Title": "Djena - Da te byah ranila",
+      "Days": "188",
+      "Pk": "55",
       "(x?)": "",
-      "Streams": "3,052",
-      "Streams+": "+664",
-      "7Day": "15,734",
-      "7Day+": "+3,052",
-      "Total": "155,775",
-      "track_id": "5z8q2yz2tvKpue9zJj942c",
+      "Streams": "3,363",
+      "Streams+": "-227",
+      "7Day": "15,033",
+      "7Day+": "+3,363",
+      "Total": "522,847",
+      "track_id": "3t9exDK1YIekmZqlSkr2NL",
       "artist_ids": [
-        "4AZihrM3P96d5mA9kvsxxH",
-        "1SiaVf0L7jQ5L4aWm3QlA8"
+        "07aV940tBFh4TthmbcjR3g"
       ]
     },
     {
-      "Pos": "103",
-      "P+": "-4",
+      "Pos": "77",
+      "P+": "+26",
       "Artist and Title": "MiyaGi & Endspiel - I Got Love (w/ Rem Digga)",
-      "Days": "111",
+      "Days": "112",
       "Pk": "62",
       "(x?)": "",
-      "Streams": "3,041",
-      "Streams+": "-39",
-      "7Day": "24,636",
-      "7Day+": "-807",
-      "Total": "346,411",
+      "Streams": "3,358",
+      "Streams+": "+317",
+      "7Day": "24,426",
+      "7Day+": "-210",
+      "Total": "349,769",
       "track_id": "43wgyQXc2M9KmTDUqVzugM",
       "artist_ids": [
         "6L5bLEtpxwd0KOdOr3gtW4",
@@ -1808,69 +1357,519 @@
       ]
     },
     {
-      "Pos": "104",
+      "Pos": "78",
+      "P+": "-6",
+      "Artist and Title": "Emanuela - Мили мой, ангел мой",
+      "Days": "97",
+      "Pk": "35",
+      "(x?)": "",
+      "Streams": "3,350",
+      "Streams+": "-191",
+      "7Day": "21,818",
+      "7Day+": "+451",
+      "Total": "318,326",
+      "track_id": "0ZcrHacfayOf5Q5TPRtveI",
+      "artist_ids": [
+        "1lxHE7dVKOVaIjGOIu8svG"
+      ]
+    },
+    {
+      "Pos": "79",
+      "P+": "-8",
+      "Artist and Title": "Tedi Aleksandrova - Alo, alo (w/ Monkey)",
+      "Days": "184",
+      "Pk": "6",
+      "(x?)": "",
+      "Streams": "3,334",
+      "Streams+": "-240",
+      "7Day": "21,722",
+      "7Day+": "+967",
+      "Total": "350,951",
+      "track_id": "2XmIhhtxgfZqPISZXmFFK7",
+      "artist_ids": [
+        "3CcA9m1Ivpp5XmLt8SxUpn",
+        "3ulU1RBrSIiiKhxbeIuvpw"
+      ]
+    },
+    {
+      "Pos": "80",
+      "P+": "+60",
+      "Artist and Title": "Tedi Aleksandrova - Hasta La Vista Baby (w/ Silver)",
+      "Days": "255",
+      "Pk": "35",
+      "(x?)": "",
+      "Streams": "3,324",
+      "Streams+": "+710",
+      "7Day": "14,429",
+      "7Day+": "+3,324",
+      "Total": "811,527",
+      "track_id": "6vcgh8YJbjJc2xpxVonAUC",
+      "artist_ids": [
+        "3CcA9m1Ivpp5XmLt8SxUpn",
+        "4XrGMiPcnaZsT4GknLHDGS"
+      ]
+    },
+    {
+      "Pos": "81",
+      "P+": "+3",
+      "Artist and Title": "MOMO RECORDS - Dobra",
+      "Days": "93",
+      "Pk": "12",
+      "(x?)": "",
+      "Streams": "3,310",
+      "Streams+": "-95",
+      "7Day": "24,244",
+      "7Day+": "-97",
+      "Total": "456,882",
+      "track_id": "1RalfDqd1uLsCPSuetbVIY",
+      "artist_ids": [
+        "5f1C9EB4G4MrxxmWmZP5Wo"
+      ]
+    },
+    {
+      "Pos": "82",
+      "P+": "+5",
+      "Artist and Title": "Galin - Роклята ти пада (w/ Yanitsa)",
+      "Days": "328",
+      "Pk": "12",
+      "(x?)": "",
+      "Streams": "3,303",
+      "Streams+": "-28",
+      "7Day": "27,319",
+      "7Day+": "-2,034",
+      "Total": "1,210,330",
+      "track_id": "4SAkhbT3gRgT0vMhxQnwtT",
+      "artist_ids": [
+        "5amPFw5XVlNzP7uSKBXtai",
+        "3a4iT4FdFp6x0IqVTl47vR"
+      ]
+    },
+    {
+      "Pos": "83",
+      "P+": "+14",
+      "Artist and Title": "Tate McRae - Housewife",
+      "Days": "73",
+      "Pk": "6",
+      "(x?)": "",
+      "Streams": "3,301",
+      "Streams+": "+181",
+      "7Day": "22,992",
+      "7Day+": "+5",
+      "Total": "367,195",
+      "track_id": "2sFepQNyl1WjpROruP8bJ0",
+      "artist_ids": [
+        "45dkTj5sMRSjrmBSBeiHym"
+      ]
+    },
+    {
+      "Pos": "84",
+      "P+": "+37",
+      "Artist and Title": "Djulia - Iskam ot teb",
+      "Days": "231",
+      "Pk": "22",
+      "(x?)": "",
+      "Streams": "3,291",
+      "Streams+": "+445",
+      "7Day": "22,447",
+      "7Day+": "-383",
+      "Total": "857,502",
+      "track_id": "2duH4aHmawCOPCayHzlLae",
+      "artist_ids": [
+        "6KsiFFe8CENPP9DN3SRouY"
+      ]
+    },
+    {
+      "Pos": "85",
+      "P+": "-45",
+      "Artist and Title": "Mariah Carey - All I Want for Christmas Is You",
+      "Days": "342",
+      "Pk": "1",
+      "(x?)": "(x11)",
+      "Streams": "3,276",
+      "Streams+": "-1,493",
+      "7Day": "56,768",
+      "7Day+": "-2,301",
+      "Total": "1,315,510",
+      "track_id": "0bYg9bo50gSsH3LtXe2SQn",
+      "artist_ids": [
+        "4iHNK0tOyZPYnBU7nGAgpQ"
+      ]
+    },
+    {
+      "Pos": "86",
+      "P+": "+7",
+      "Artist and Title": "KSIOR - Papi",
+      "Days": "290",
+      "Pk": "3",
+      "(x?)": "(x1)",
+      "Streams": "3,265",
+      "Streams+": "+49",
+      "7Day": "24,155",
+      "7Day+": "-406",
+      "Total": "1,434,539",
+      "track_id": "0L3eK2QAxN0YCRJHfFrgrp",
+      "artist_ids": [
+        "2NuYz10D2u4pbBUb9zVCQ6"
+      ]
+    },
+    {
+      "Pos": "87",
+      "P+": "-8",
+      "Artist and Title": "Emanuela - Vinovna",
+      "Days": "424",
+      "Pk": "15",
+      "(x?)": "",
+      "Streams": "3,260",
+      "Streams+": "-188",
+      "7Day": "28,336",
+      "7Day+": "-1,703",
+      "Total": "1,427,190",
+      "track_id": "3rCr3GaLdvKdIaA3jJW50l",
+      "artist_ids": [
+        "1lxHE7dVKOVaIjGOIu8svG"
+      ]
+    },
+    {
+      "Pos": "88",
+      "P+": "+7",
+      "Artist and Title": "Tedi Aleksandrova - Obicham te (w/ Emrah)",
+      "Days": "53",
+      "Pk": "76",
+      "(x?)": "",
+      "Streams": "3,222",
+      "Streams+": "+60",
+      "7Day": "14,785",
+      "7Day+": "+3,222",
+      "Total": "142,471",
+      "track_id": "3V3DvZEoxqMPyd9vrnV3kO",
+      "artist_ids": [
+        "3CcA9m1Ivpp5XmLt8SxUpn",
+        "4aL5skAlrmagFwCx6OXKPr"
+      ]
+    },
+    {
+      "Pos": "89",
+      "P+": "+44",
+      "Artist and Title": "Djena - Spri da mi dosazhdash",
+      "Days": "136",
+      "Pk": "52",
+      "(x?)": "",
+      "Streams": "3,220",
+      "Streams+": "+519",
+      "7Day": "8,233",
+      "7Day+": "+3,220",
+      "Total": "378,582",
+      "track_id": "7w2a2IOeNYFBuN0L4NDC4J",
+      "artist_ids": [
+        "07aV940tBFh4TthmbcjR3g"
+      ]
+    },
+    {
+      "Pos": "90",
+      "P+": "+10",
+      "Artist and Title": "Medi - Времето лекува",
+      "Days": "199",
+      "Pk": "4",
+      "(x?)": "",
+      "Streams": "3,194",
+      "Streams+": "+125",
+      "7Day": "22,601",
+      "7Day+": "+60",
+      "Total": "894,043",
+      "track_id": "4kuW4hHAIl9tn8LuFQbAoz",
+      "artist_ids": [
+        "6sEfX6ntbBxeWBLggUMyyq"
+      ]
+    },
+    {
+      "Pos": "91",
+      "P+": "+36",
+      "Artist and Title": "Preslava - Na tebe ne otkazvam",
+      "Days": "368",
+      "Pk": "40",
+      "(x?)": "",
+      "Streams": "3,180",
+      "Streams+": "+381",
+      "7Day": "21,172",
+      "7Day+": "+328",
+      "Total": "1,055,970",
+      "track_id": "5qXynMZJAEsLz00X6BTq9q",
+      "artist_ids": [
+        "2Dj0euYPa8eiI6Ee5VLBwg"
+      ]
+    },
+    {
+      "Pos": "92",
+      "P+": "-38",
+      "Artist and Title": "Sia - Snowman",
+      "Days": "215",
+      "Pk": "6",
+      "(x?)": "",
+      "Streams": "3,168",
+      "Streams+": "-903",
+      "7Day": "46,450",
+      "7Day+": "-1,870",
+      "Total": "696,468",
+      "track_id": "7uoFMmxln0GPXQ0AcCBXRq",
+      "artist_ids": [
+        "5WUlDfRSoLAfcVSX1WnrxN"
+      ]
+    },
+    {
+      "Pos": "93",
+      "P+": "-20",
+      "Artist and Title": "Bandata Na Ruba - JOHN CENA (w/ MOMO RECORDS, Tita)",
+      "Days": "207",
+      "Pk": "9",
+      "(x?)": "",
+      "Streams": "3,165",
+      "Streams+": "-356",
+      "7Day": "26,359",
+      "7Day+": "-283",
+      "Total": "1,071,040",
+      "track_id": "3XMcyRsCLVAWdIqKrSvS8Z",
+      "artist_ids": [
+        "12fCNCkYtNfyBZ3zjFGri8",
+        "5f1C9EB4G4MrxxmWmZP5Wo",
+        "5uOrQMWvhytvkjU7P3jgwV"
+      ]
+    },
+    {
+      "Pos": "94",
+      "P+": "-3",
+      "Artist and Title": "Medi - Надежда",
+      "Days": "732",
+      "Pk": "3",
+      "(x?)": "(x1)",
+      "Streams": "3,158",
+      "Streams+": "-98",
+      "7Day": "21,980",
+      "7Day+": "+835",
+      "Total": "2,208,243",
+      "track_id": "1N0LbbD7X8FBwTuHkHPjvE",
+      "artist_ids": [
+        "6sEfX6ntbBxeWBLggUMyyq"
+      ]
+    },
+    {
+      "Pos": "95",
+      "P+": "-42",
+      "Artist and Title": "Djena - Koya",
+      "Days": "253",
+      "Pk": "29",
+      "(x?)": "",
+      "Streams": "3,148",
+      "Streams+": "-965",
+      "7Day": "25,827",
+      "7Day+": "-287",
+      "Total": "874,811",
+      "track_id": "7AG1ltHqHdUl9BEaq6QniG",
+      "artist_ids": [
+        "07aV940tBFh4TthmbcjR3g"
+      ]
+    },
+    {
+      "Pos": "96",
       "P+": "+8",
       "Artist and Title": "MALINA - Vij Kakvo",
-      "Days": "168",
+      "Days": "169",
       "Pk": "14",
       "(x?)": "",
-      "Streams": "3,031",
-      "Streams+": "+77",
-      "7Day": "31,118",
-      "7Day+": "-2,619",
-      "Total": "567,887",
+      "Streams": "3,133",
+      "Streams+": "+102",
+      "7Day": "28,703",
+      "7Day+": "-2,415",
+      "Total": "571,020",
       "track_id": "1BWqkdZhZbKsWg6qzFsqbp",
       "artist_ids": [
         "2WP3SX3VogIeqpZVCh8C1k"
       ]
     },
     {
-      "Pos": "105",
-      "P+": "+38",
-      "Artist and Title": "Preslava - Dyavolsko zhelanie",
-      "Days": "476",
+      "Pos": "97",
+      "P+": "-7",
+      "Artist and Title": "Djordan - КУ-КУ",
+      "Days": "371",
+      "Pk": "1",
+      "(x?)": "(x46)",
+      "Streams": "3,111",
+      "Streams+": "-149",
+      "7Day": "21,548",
+      "7Day+": "+537",
+      "Total": "2,631,874",
+      "track_id": "5DhNN329T0nLSSE1mkjGmW",
+      "artist_ids": [
+        "4vczAVLBVJzhMndKRCsQls"
+      ]
+    },
+    {
+      "Pos": "98",
+      "P+": "+48",
+      "Artist and Title": "Emanuela - Kasay",
+      "Days": "407",
+      "Pk": "1",
+      "(x?)": "(x27)",
+      "Streams": "3,043",
+      "Streams+": "+462",
+      "7Day": "21,354",
+      "7Day+": "-144",
+      "Total": "2,834,687",
+      "track_id": "7qGwlBQIbgpv8Mj54sgFIk",
+      "artist_ids": [
+        "1lxHE7dVKOVaIjGOIu8svG"
+      ]
+    },
+    {
+      "Pos": "99",
+      "P+": "+27",
+      "Artist and Title": "Selina - Вдига му бившата",
+      "Days": "404",
+      "Pk": "2",
+      "(x?)": "(x6)",
+      "Streams": "3,011",
+      "Streams+": "+210",
+      "7Day": "21,202",
+      "7Day+": "-440",
+      "Total": "2,558,124",
+      "track_id": "3iiSZNHW0SScG7pvi0fIUv",
+      "artist_ids": [
+        "583wxBpo6S1maGz1bqYekZ"
+      ]
+    },
+    {
+      "Pos": "100",
+      "P+": "-8",
+      "Artist and Title": "Medi - Ще ме търсиш",
+      "Days": "466",
+      "Pk": "5",
+      "(x?)": "",
+      "Streams": "2,991",
+      "Streams+": "-263",
+      "7Day": "20,351",
+      "7Day+": "+420",
+      "Total": "2,246,407",
+      "track_id": "4DxdsSAzo1IVE2PRg0WsG8",
+      "artist_ids": [
+        "6sEfX6ntbBxeWBLggUMyyq"
+      ]
+    },
+    {
+      "Pos": "101",
+      "P+": "+42",
+      "Artist and Title": "Konstantin - Ne si ti (w/ Alisia)",
+      "Days": "144",
+      "Pk": "37",
+      "(x?)": "",
+      "Streams": "2,977",
+      "Streams+": "+392",
+      "7Day": "21,276",
+      "7Day+": "+133",
+      "Total": "447,417",
+      "track_id": "4Wh08XgmKYgdfg43XCUoKC",
+      "artist_ids": [
+        "4v8n02xVhZK4CmdUAuipHn",
+        "5mNFpEfI0KApCz2Y88LYW6"
+      ]
+    },
+    {
+      "Pos": "102",
+      "P+": "-42",
+      "Artist and Title": "Emanuela - Skapoto se plashta",
+      "Days": "289",
+      "Pk": "11",
+      "(x?)": "",
+      "Streams": "2,976",
+      "Streams+": "-887",
+      "7Day": "26,466",
+      "7Day+": "-352",
+      "Total": "1,038,949",
+      "track_id": "5jumClRHFt7meCQ8vbKyDf",
+      "artist_ids": [
+        "1lxHE7dVKOVaIjGOIu8svG"
+      ]
+    },
+    {
+      "Pos": "103",
+      "P+": "+31",
+      "Artist and Title": "Medi - Дивана",
+      "Days": "574",
       "Pk": "22",
       "(x?)": "",
-      "Streams": "3,025",
-      "Streams+": "+491",
-      "7Day": "14,307",
-      "7Day+": "+212",
-      "Total": "1,141,408",
-      "track_id": "4ySXllOjxOgOTXUrsi51CG",
+      "Streams": "2,959",
+      "Streams+": "+261",
+      "7Day": "19,929",
+      "7Day+": "+229",
+      "Total": "1,032,112",
+      "track_id": "5KhisjtC9RpYuwpGs8eG60",
       "artist_ids": [
-        "2Dj0euYPa8eiI6Ee5VLBwg"
+        "6sEfX6ntbBxeWBLggUMyyq"
+      ]
+    },
+    {
+      "Pos": "104",
+      "P+": "-15",
+      "Artist and Title": "Mirela - Целувка с Tequila (w/ Lidia)",
+      "Days": "529",
+      "Pk": "1",
+      "(x?)": "(x71)",
+      "Streams": "2,946",
+      "Streams+": "-352",
+      "7Day": "25,092",
+      "7Day+": "-708",
+      "Total": "4,515,041",
+      "track_id": "0DWuEaw17uIBKJVNd1ev5X",
+      "artist_ids": [
+        "4aPsL8sPDTXIR11gYfAb0i",
+        "4FTXvsvz433gZR67rhxFfN"
+      ]
+    },
+    {
+      "Pos": "105",
+      "P+": "+77",
+      "Artist and Title": "Lidia - Грешници (w/ Konstantin)",
+      "Days": "1467",
+      "Pk": "5",
+      "(x?)": "",
+      "Streams": "2,939",
+      "Streams+": "+648",
+      "7Day": "19,658",
+      "7Day+": "+210",
+      "Total": "4,022,627",
+      "track_id": "6W2jsJG6MPPJ6xTWcNEeHr",
+      "artist_ids": [
+        "4FTXvsvz433gZR67rhxFfN",
+        "09dmaVobfJspAF2KEumlH8"
       ]
     },
     {
       "Pos": "106",
       "P+": "+19",
-      "Artist and Title": "Emanuela - Bad Boys (w/ Alisia)",
-      "Days": "224",
-      "Pk": "4",
+      "Artist and Title": "Krasyo - Злобари",
+      "Days": "246",
+      "Pk": "7",
       "(x?)": "",
-      "Streams": "3,024",
-      "Streams+": "+231",
-      "7Day": "24,619",
-      "7Day+": "-1,183",
-      "Total": "1,348,744",
-      "track_id": "5dbIBryEKXQzizXzb3MXnV",
+      "Streams": "2,935",
+      "Streams+": "+132",
+      "7Day": "21,307",
+      "7Day+": "-200",
+      "Total": "1,224,424",
+      "track_id": "7G2NBshHNMyHsKknSYcLCc",
       "artist_ids": [
-        "1lxHE7dVKOVaIjGOIu8svG",
-        "5mNFpEfI0KApCz2Y88LYW6"
+        "0MpqjrVgdUO07oY6JcgTeG"
       ]
     },
     {
       "Pos": "107",
-      "P+": "+22",
+      "P+": "=",
       "Artist and Title": "KSIOR - Bolnitsa (w/ Diona)",
-      "Days": "89",
+      "Days": "90",
       "Pk": "20",
       "(x?)": "",
-      "Streams": "3,019",
-      "Streams+": "+301",
-      "7Day": "24,443",
-      "7Day+": "-622",
-      "Total": "359,206",
+      "Streams": "2,912",
+      "Streams+": "-107",
+      "7Day": "23,484",
+      "7Day+": "-959",
+      "Total": "362,118",
       "track_id": "2FNPFo76QS9NXtMITSgMp3",
       "artist_ids": [
         "2NuYz10D2u4pbBUb9zVCQ6",
@@ -1879,119 +1878,137 @@
     },
     {
       "Pos": "108",
-      "P+": "+3",
-      "Artist and Title": "Preslava - Ne se iztrivash",
-      "Days": "919",
-      "Pk": "8",
+      "P+": "-7",
+      "Artist and Title": "Medi - Обичам те, ти мене - не",
+      "Days": "427",
+      "Pk": "20",
       "(x?)": "",
-      "Streams": "2,996",
-      "Streams+": "+37",
-      "7Day": "27,761",
-      "7Day+": "-1,838",
-      "Total": "2,962,968",
-      "track_id": "7eoO5bQx7uCb1MWxOxnK5h",
+      "Streams": "2,911",
+      "Streams+": "-141",
+      "7Day": "20,198",
+      "7Day+": "+251",
+      "Total": "1,131,705",
+      "track_id": "3Scey0Q45CW7JnPlex6SD0",
       "artist_ids": [
-        "2Dj0euYPa8eiI6Ee5VLBwg"
+        "6sEfX6ntbBxeWBLggUMyyq"
       ]
     },
     {
       "Pos": "109",
-      "P+": "RE",
-      "Artist and Title": "Djena - Huligani (w/ Djordan)",
-      "Days": "358",
-      "Pk": "4",
-      "(x?)": "",
-      "Streams": "2,959",
-      "Streams+": "",
-      "7Day": "2,959",
-      "7Day+": "+2,959",
-      "Total": "1,380,663",
-      "track_id": "7KhJMKLSxQWG98iMhCiYqX",
-      "artist_ids": [
-        "07aV940tBFh4TthmbcjR3g",
-        "4vczAVLBVJzhMndKRCsQls"
-      ]
-    },
-    {
-      "Pos": "110",
-      "P+": "+40",
+      "P+": "+1",
       "Artist and Title": "Medi - Питаш ли ме",
-      "Days": "213",
+      "Days": "214",
       "Pk": "29",
       "(x?)": "",
-      "Streams": "2,958",
-      "Streams+": "+493",
-      "7Day": "13,226",
-      "7Day+": "+360",
-      "Total": "665,423",
+      "Streams": "2,904",
+      "Streams+": "-54",
+      "7Day": "16,130",
+      "7Day+": "+2,904",
+      "Total": "668,327",
       "track_id": "4wDv6oZrRYK0xQgbnUVRfB",
       "artist_ids": [
         "6sEfX6ntbBxeWBLggUMyyq"
       ]
     },
     {
-      "Pos": "111",
-      "P+": "+62",
-      "Artist and Title": "Kali - Kopie",
-      "Days": "108",
-      "Pk": "50",
+      "Pos": "110",
+      "P+": "+22",
+      "Artist and Title": "HUGEL - Jamaican (Bam Bam) (w/ SOLTO (FR))",
+      "Days": "328",
+      "Pk": "5",
       "(x?)": "",
-      "Streams": "2,957",
-      "Streams+": "+665",
-      "7Day": "13,539",
-      "7Day+": "+454",
-      "Total": "295,926",
-      "track_id": "3qUD6so5gqot1JZM9XvkU9",
+      "Streams": "2,894",
+      "Streams+": "+189",
+      "7Day": "20,617",
+      "7Day+": "-67",
+      "Total": "1,917,559",
+      "track_id": "7e4zDInS6tA2jwzphvs2Ay",
       "artist_ids": [
-        "7AuKJFjFEMk4AfOZQyI8Ow"
+        "5PlfkPxwCpRRWQJBxCa0By",
+        "0F3tUZeb9dLNEpxCpzEBQt"
+      ]
+    },
+    {
+      "Pos": "111",
+      "P+": "RE",
+      "Artist and Title": "Preslava - Beden v sartseto",
+      "Days": "540",
+      "Pk": "2",
+      "(x?)": "(x5)",
+      "Streams": "2,873",
+      "Streams+": "",
+      "7Day": "8,863",
+      "7Day+": "+91",
+      "Total": "942,429",
+      "track_id": "5oE4QPgCrAs3itnmj2GmsM",
+      "artist_ids": [
+        "2Dj0euYPa8eiI6Ee5VLBwg"
       ]
     },
     {
       "Pos": "112",
-      "P+": "-93",
-      "Artist and Title": "Andy Williams - It's the Most Wonderful Time of the Year",
-      "Days": "212",
+      "P+": "-6",
+      "Artist and Title": "Emanuela - Bad Boys (w/ Alisia)",
+      "Days": "225",
       "Pk": "4",
       "(x?)": "",
-      "Streams": "2,934",
-      "Streams+": "-4,903",
-      "7Day": "36,504",
-      "7Day+": "-66",
-      "Total": "581,318",
-      "track_id": "1IcR6RlgvDczfvoWJSSY2A",
+      "Streams": "2,865",
+      "Streams+": "-159",
+      "7Day": "23,596",
+      "7Day+": "-1,023",
+      "Total": "1,351,609",
+      "track_id": "5dbIBryEKXQzizXzb3MXnV",
       "artist_ids": [
-        "4sj6D0zlMOl25nprDJBiU9"
+        "1lxHE7dVKOVaIjGOIu8svG",
+        "5mNFpEfI0KApCz2Y88LYW6"
       ]
     },
     {
       "Pos": "113",
-      "P+": "-96",
-      "Artist and Title": "Michael Bublé - Holly Jolly Christmas",
-      "Days": "201",
-      "Pk": "9",
+      "P+": "+10",
+      "Artist and Title": "Galin - Vse napred",
+      "Days": "200",
+      "Pk": "39",
       "(x?)": "",
-      "Streams": "2,909",
-      "Streams+": "-5,181",
-      "7Day": "38,539",
-      "7Day+": "-705",
-      "Total": "540,364",
-      "track_id": "6tjituizSxwSmBB5vtgHZE",
+      "Streams": "2,859",
+      "Streams+": "+32",
+      "7Day": "17,250",
+      "7Day+": "+426",
+      "Total": "583,465",
+      "track_id": "46wPr3FrjoBkBfIGK8R4lW",
       "artist_ids": [
-        "1GxkXlMwML1oSg5eLPiAz3"
+        "5amPFw5XVlNzP7uSKBXtai"
       ]
     },
     {
       "Pos": "114",
-      "P+": "-17",
+      "P+": "-16",
+      "Artist and Title": "Preslava - Bez teb",
+      "Days": "500",
+      "Pk": "5",
+      "(x?)": "",
+      "Streams": "2,823",
+      "Streams+": "-289",
+      "7Day": "22,439",
+      "7Day+": "-2,063",
+      "Total": "2,437,628",
+      "track_id": "3zlH4fylzmEq4QX6zjn3Ny",
+      "artist_ids": [
+        "2Dj0euYPa8eiI6Ee5VLBwg"
+      ]
+    },
+    {
+      "Pos": "115",
+      "P+": "-1",
       "Artist and Title": "DJ Damyan - Кючека на годината (w/ KSIOR, SISS)",
-      "Days": "9",
+      "Days": "10",
       "Pk": "50",
       "(x?)": "",
-      "Streams": "2,899",
-      "Streams+": "-185",
-      "7Day": "21,566",
-      "7Day+": "-573",
-      "Total": "30,011",
+      "Streams": "2,818",
+      "Streams+": "-81",
+      "7Day": "21,402",
+      "7Day+": "-164",
+      "Total": "32,829",
       "track_id": "4xvqBHkREfAGC47RMpJVn7",
       "artist_ids": [
         "39mjWoyHE5RMghSx70h7pI",
@@ -2000,429 +2017,242 @@
       ]
     },
     {
-      "Pos": "115",
-      "P+": "-95",
-      "Artist and Title": "Dean Martin - Let It Snow! Let It Snow! Let It Snow!",
-      "Days": "223",
-      "Pk": "5",
-      "(x?)": "",
-      "Streams": "2,889",
-      "Streams+": "-4,930",
-      "7Day": "37,558",
-      "7Day+": "-983",
-      "Total": "697,798",
-      "track_id": "2uFaJJtFpPDc5Pa95XzTvg",
-      "artist_ids": [
-        "49e4v89VmlDcFCMyDv9wQ9"
-      ]
-    },
-    {
       "Pos": "116",
-      "P+": "RE",
-      "Artist and Title": "Malkata - Poludyavash (w/ DENIS TEOFIKOV)",
-      "Days": "237",
-      "Pk": "20",
+      "P+": "-40",
+      "Artist and Title": "Alisia - Imame li vrazka",
+      "Days": "938",
+      "Pk": "14",
       "(x?)": "",
-      "Streams": "2,886",
-      "Streams+": "",
-      "7Day": "16,989",
-      "7Day+": "+51",
-      "Total": "764,702",
-      "track_id": "0L3m1FUTqFKEDQg0N2Io3d",
+      "Streams": "2,805",
+      "Streams+": "-696",
+      "7Day": "27,698",
+      "7Day+": "-2,463",
+      "Total": "2,732,246",
+      "track_id": "3XNlp4fJs4W7jbeYDfD3aD",
       "artist_ids": [
-        "7p9pN8IIyaKdPrpVUjJI9G",
-        "5QO5nSTzmwGYnTFsJb8Gq6"
+        "5mNFpEfI0KApCz2Y88LYW6"
       ]
     },
     {
       "Pos": "117",
-      "P+": "+14",
-      "Artist and Title": "Emanuela - Notarialno zaveren",
-      "Days": "1212",
+      "P+": "-65",
+      "Artist and Title": "Bobby Helms - Jingle Bell Rock",
+      "Days": "270",
+      "Pk": "2",
+      "(x?)": "(x4)",
+      "Streams": "2,772",
+      "Streams+": "-1,347",
+      "7Day": "49,948",
+      "7Day+": "-1,971",
+      "Total": "943,917",
+      "track_id": "7vQbuQcyTflfCIOu3Uzzya",
+      "artist_ids": [
+        "38EmEgXkgK51MT2tPY0EoC"
+      ]
+    },
+    {
+      "Pos": "118",
+      "P+": "+40",
+      "Artist and Title": "Gabriella - Габриела (w/ Medi)",
+      "Days": "385",
+      "Pk": "1",
+      "(x?)": "(x2)",
+      "Streams": "2,768",
+      "Streams+": "+283",
+      "7Day": "19,229",
+      "7Day+": "-188",
+      "Total": "2,212,828",
+      "track_id": "4MvuZxJn8hc6Wa5sEJXBae",
+      "artist_ids": [
+        "5KHGNMZtf5BjebLwFGqYxT",
+        "6sEfX6ntbBxeWBLggUMyyq"
+      ]
+    },
+    {
+      "Pos": "119",
+      "P+": "-25",
+      "Artist and Title": "Emanuela - 5, 6, 7, 8 (w/ Galin)",
+      "Days": "74",
+      "Pk": "53",
+      "(x?)": "",
+      "Streams": "2,761",
+      "Streams+": "-446",
+      "7Day": "21,007",
+      "7Day+": "+456",
+      "Total": "200,414",
+      "track_id": "778OPaGZEcSr0OQgPb7XSF",
+      "artist_ids": [
+        "1lxHE7dVKOVaIjGOIu8svG",
+        "5amPFw5XVlNzP7uSKBXtai"
+      ]
+    },
+    {
+      "Pos": "120",
+      "P+": "-9",
+      "Artist and Title": "Kali - Kopie",
+      "Days": "109",
+      "Pk": "50",
+      "(x?)": "",
+      "Streams": "2,758",
+      "Streams+": "-199",
+      "7Day": "13,938",
+      "7Day+": "+399",
+      "Total": "298,684",
+      "track_id": "3qUD6so5gqot1JZM9XvkU9",
+      "artist_ids": [
+        "7AuKJFjFEMk4AfOZQyI8Ow"
+      ]
+    },
+    {
+      "Pos": "121",
+      "P+": "+32",
+      "Artist and Title": "Yanitsa - Varnah ti go",
+      "Days": "232",
+      "Pk": "29",
+      "(x?)": "",
+      "Streams": "2,757",
+      "Streams+": "+252",
+      "7Day": "14,072",
+      "7Day+": "-410",
+      "Total": "726,288",
+      "track_id": "6zvwO7R26lGigFffAyFDRO",
+      "artist_ids": [
+        "3a4iT4FdFp6x0IqVTl47vR"
+      ]
+    },
+    {
+      "Pos": "122",
+      "P+": "+32",
+      "Artist and Title": "ADÉLA - Nicole Kidman",
+      "Days": "113",
+      "Pk": "18",
+      "(x?)": "",
+      "Streams": "2,752",
+      "Streams+": "+249",
+      "7Day": "16,633",
+      "7Day+": "-77",
+      "Total": "484,468",
+      "track_id": "70cHKK8bHAfJrOGVnfRG9J",
+      "artist_ids": [
+        "2qanRMyA5bNuTvz1dK45OP"
+      ]
+    },
+    {
+      "Pos": "123",
+      "P+": "+52",
+      "Artist and Title": "Medi - Мама не дава (w/ Dessita)",
+      "Days": "351",
+      "Pk": "20",
+      "(x?)": "",
+      "Streams": "2,744",
+      "Streams+": "+406",
+      "7Day": "10,632",
+      "7Day+": "+2,744",
+      "Total": "1,118,884",
+      "track_id": "2l0H1o8guCuGekEgyaE8Of",
+      "artist_ids": [
+        "6sEfX6ntbBxeWBLggUMyyq",
+        "1WOWylyMYTYIkDJmKLeSpQ"
+      ]
+    },
+    {
+      "Pos": "124",
+      "P+": "+65",
+      "Artist and Title": "Preslava - Rezhim Neprilichna",
+      "Days": "499",
+      "Pk": "11",
+      "(x?)": "",
+      "Streams": "2,744",
+      "Streams+": "+473",
+      "7Day": "13,826",
+      "7Day+": "+353",
+      "Total": "1,454,748",
+      "track_id": "1BDsCVdpvuR5qku8n8LUqG",
+      "artist_ids": [
+        "2Dj0euYPa8eiI6Ee5VLBwg"
+      ]
+    },
+    {
+      "Pos": "125",
+      "P+": "-23",
+      "Artist and Title": "Tsvetelina Yaneva - Minutite (w/ Alexander Robov)",
+      "Days": "103",
       "Pk": "16",
       "(x?)": "",
-      "Streams": "2,882",
-      "Streams+": "+226",
-      "7Day": "24,837",
-      "7Day+": "-855",
-      "Total": "3,779,647",
+      "Streams": "2,729",
+      "Streams+": "-323",
+      "7Day": "15,936",
+      "7Day+": "+202",
+      "Total": "158,504",
+      "track_id": "5z8q2yz2tvKpue9zJj942c",
+      "artist_ids": [
+        "4AZihrM3P96d5mA9kvsxxH",
+        "1SiaVf0L7jQ5L4aWm3QlA8"
+      ]
+    },
+    {
+      "Pos": "126",
+      "P+": "-9",
+      "Artist and Title": "Emanuela - Notarialno zaveren",
+      "Days": "1213",
+      "Pk": "16",
+      "(x?)": "",
+      "Streams": "2,728",
+      "Streams+": "-154",
+      "7Day": "23,387",
+      "7Day+": "-1,450",
+      "Total": "3,782,375",
       "track_id": "7tJCzGC2zIWUYm4gQ3oaqi",
       "artist_ids": [
         "1lxHE7dVKOVaIjGOIu8svG"
       ]
     },
     {
-      "Pos": "118",
-      "P+": "+52",
-      "Artist and Title": "Galin - Тази дискотека (w/ Azis)",
-      "Days": "508",
-      "Pk": "1",
-      "(x?)": "(x26)",
-      "Streams": "2,871",
-      "Streams+": "+570",
-      "7Day": "15,918",
-      "7Day+": "+2,871",
-      "Total": "3,420,244",
-      "track_id": "4ZMpVZ52QE7EMJ35F5ReN2",
-      "artist_ids": [
-        "5amPFw5XVlNzP7uSKBXtai",
-        "1vAwQYTE1k5MBhNsvqphp1"
-      ]
-    },
-    {
-      "Pos": "119",
-      "P+": "+20",
-      "Artist and Title": "Mirela - Бам Бам Бам",
-      "Days": "368",
-      "Pk": "2",
-      "(x?)": "(x2)",
-      "Streams": "2,868",
-      "Streams+": "+275",
-      "7Day": "21,294",
-      "7Day+": "-265",
-      "Total": "1,889,105",
-      "track_id": "3cKFXnDX2AqTrLXGPIBI6j",
-      "artist_ids": [
-        "4aPsL8sPDTXIR11gYfAb0i"
-      ]
-    },
-    {
-      "Pos": "120",
-      "P+": "+66",
+      "Pos": "127",
+      "P+": "-7",
       "Artist and Title": "Djulia - Chuzhda",
-      "Days": "224",
+      "Days": "225",
       "Pk": "35",
       "(x?)": "",
-      "Streams": "2,853",
-      "Streams+": "+620",
-      "7Day": "20,323",
-      "7Day+": "-843",
-      "Total": "615,852",
+      "Streams": "2,722",
+      "Streams+": "-131",
+      "7Day": "19,270",
+      "7Day+": "-1,053",
+      "Total": "618,574",
       "track_id": "3yltt4HoL2Jx1X3KtcjCpk",
       "artist_ids": [
         "6KsiFFe8CENPP9DN3SRouY"
       ]
     },
     {
-      "Pos": "121",
-      "P+": "+31",
-      "Artist and Title": "Djulia - Iskam ot teb",
-      "Days": "230",
-      "Pk": "22",
-      "(x?)": "",
-      "Streams": "2,846",
-      "Streams+": "+386",
-      "7Day": "22,830",
-      "7Day+": "-1,123",
-      "Total": "854,211",
-      "track_id": "2duH4aHmawCOPCayHzlLae",
-      "artist_ids": [
-        "6KsiFFe8CENPP9DN3SRouY"
-      ]
-    },
-    {
-      "Pos": "122",
-      "P+": "+72",
+      "Pos": "128",
+      "P+": "-6",
       "Artist and Title": "Emrah - 69",
-      "Days": "30",
+      "Days": "31",
       "Pk": "52",
       "(x?)": "",
-      "Streams": "2,839",
-      "Streams+": "+633",
-      "7Day": "10,588",
-      "7Day+": "+2,839",
-      "Total": "77,376",
+      "Streams": "2,710",
+      "Streams+": "-129",
+      "7Day": "13,298",
+      "7Day+": "+2,710",
+      "Total": "80,086",
       "track_id": "3pViE1M5xVZukXJQQMOQhQ",
       "artist_ids": [
         "4aL5skAlrmagFwCx6OXKPr"
       ]
     },
     {
-      "Pos": "123",
-      "P+": "+59",
-      "Artist and Title": "Galin - Vse napred",
-      "Days": "199",
-      "Pk": "39",
-      "(x?)": "",
-      "Streams": "2,827",
-      "Streams+": "+583",
-      "7Day": "16,824",
-      "7Day+": "-228",
-      "Total": "580,606",
-      "track_id": "46wPr3FrjoBkBfIGK8R4lW",
-      "artist_ids": [
-        "5amPFw5XVlNzP7uSKBXtai"
-      ]
-    },
-    {
-      "Pos": "124",
-      "P+": "+18",
-      "Artist and Title": "Medi - Рана",
-      "Days": "1602",
-      "Pk": "7",
-      "(x?)": "",
-      "Streams": "2,826",
-      "Streams+": "+269",
-      "7Day": "20,866",
-      "7Day+": "-162",
-      "Total": "3,354,835",
-      "track_id": "32vRPT2jNoRZRg22GxtY0l",
-      "artist_ids": [
-        "6sEfX6ntbBxeWBLggUMyyq"
-      ]
-    },
-    {
-      "Pos": "125",
-      "P+": "+15",
-      "Artist and Title": "Krasyo - Злобари",
-      "Days": "245",
-      "Pk": "7",
-      "(x?)": "",
-      "Streams": "2,803",
-      "Streams+": "+233",
-      "7Day": "21,507",
-      "7Day+": "-424",
-      "Total": "1,221,489",
-      "track_id": "7G2NBshHNMyHsKknSYcLCc",
-      "artist_ids": [
-        "0MpqjrVgdUO07oY6JcgTeG"
-      ]
-    },
-    {
-      "Pos": "126",
-      "P+": "+40",
-      "Artist and Title": "Selina - Вдига му бившата",
-      "Days": "403",
-      "Pk": "2",
-      "(x?)": "(x6)",
-      "Streams": "2,801",
-      "Streams+": "+485",
-      "7Day": "21,642",
-      "7Day+": "-758",
-      "Total": "2,555,113",
-      "track_id": "3iiSZNHW0SScG7pvi0fIUv",
-      "artist_ids": [
-        "583wxBpo6S1maGz1bqYekZ"
-      ]
-    },
-    {
-      "Pos": "127",
-      "P+": "+6",
-      "Artist and Title": "Preslava - Na tebe ne otkazvam",
-      "Days": "367",
-      "Pk": "40",
-      "(x?)": "",
-      "Streams": "2,799",
-      "Streams+": "+177",
-      "7Day": "20,844",
-      "7Day+": "-42",
-      "Total": "1,052,790",
-      "track_id": "5qXynMZJAEsLz00X6BTq9q",
-      "artist_ids": [
-        "2Dj0euYPa8eiI6Ee5VLBwg"
-      ]
-    },
-    {
-      "Pos": "128",
-      "P+": "-107",
-      "Artist and Title": "Michael Bublé - It's Beginning to Look a Lot like Christmas",
-      "Days": "234",
-      "Pk": "1",
-      "(x?)": "(x1)",
-      "Streams": "2,792",
-      "Streams+": "-4,575",
-      "7Day": "33,982",
-      "7Day+": "-518",
-      "Total": "671,993",
-      "track_id": "1rv46mRwDqMEhOBZ7vODg3",
-      "artist_ids": [
-        "1GxkXlMwML1oSg5eLPiAz3"
-      ]
-    },
-    {
       "Pos": "129",
-      "P+": "+50",
-      "Artist and Title": "Ani Hoang - Имам новина",
-      "Days": "29",
-      "Pk": "90",
-      "(x?)": "",
-      "Streams": "2,787",
-      "Streams+": "+519",
-      "7Day": "7,835",
-      "7Day+": "+2,787",
-      "Total": "75,890",
-      "track_id": "7LJGTQQ0ZKCyQGqzTnoZLv",
-      "artist_ids": [
-        "26d0A70Fzkh2jvHSRjQULz"
-      ]
-    },
-    {
-      "Pos": "130",
-      "P+": "+50",
-      "Artist and Title": "Preslava - Piyan",
-      "Days": "1447",
-      "Pk": "2",
-      "(x?)": "(x1)",
-      "Streams": "2,728",
-      "Streams+": "+480",
-      "7Day": "4,976",
-      "7Day+": "+2,728",
-      "Total": "2,079,803",
-      "track_id": "1iIIsJlKQW7E4eLw7x5XOI",
-      "artist_ids": [
-        "2Dj0euYPa8eiI6Ee5VLBwg"
-      ]
-    },
-    {
-      "Pos": "131",
-      "P+": "-8",
-      "Artist and Title": "SIMONA - Момиче от лед",
-      "Days": "788",
-      "Pk": "9",
-      "(x?)": "",
-      "Streams": "2,717",
-      "Streams+": "-94",
-      "7Day": "12,098",
-      "7Day+": "+2,717",
-      "Total": "1,693,757",
-      "track_id": "5JuM3RrFBnSDFUtivSNCbI",
-      "artist_ids": [
-        "6NtH0d4qlaU5FakRdrdNwq"
-      ]
-    },
-    {
-      "Pos": "132",
-      "P+": "+22",
-      "Artist and Title": "HUGEL - Jamaican (Bam Bam) (w/ SOLTO (FR))",
-      "Days": "327",
-      "Pk": "5",
-      "(x?)": "",
-      "Streams": "2,705",
-      "Streams+": "+252",
-      "7Day": "20,684",
-      "7Day+": "-495",
-      "Total": "1,914,665",
-      "track_id": "7e4zDInS6tA2jwzphvs2Ay",
-      "artist_ids": [
-        "5PlfkPxwCpRRWQJBxCa0By",
-        "0F3tUZeb9dLNEpxCpzEBQt"
-      ]
-    },
-    {
-      "Pos": "133",
-      "P+": "+34",
-      "Artist and Title": "Djena - Spri da mi dosazhdash",
-      "Days": "135",
-      "Pk": "52",
-      "(x?)": "",
-      "Streams": "2,701",
-      "Streams+": "+389",
-      "7Day": "5,013",
-      "7Day+": "+2,701",
-      "Total": "375,362",
-      "track_id": "7w2a2IOeNYFBuN0L4NDC4J",
-      "artist_ids": [
-        "07aV940tBFh4TthmbcjR3g"
-      ]
-    },
-    {
-      "Pos": "134",
-      "P+": "+2",
-      "Artist and Title": "Medi - Дивана",
-      "Days": "573",
-      "Pk": "22",
-      "(x?)": "",
-      "Streams": "2,698",
-      "Streams+": "+89",
-      "7Day": "19,700",
-      "7Day+": "+77",
-      "Total": "1,029,153",
-      "track_id": "5KhisjtC9RpYuwpGs8eG60",
-      "artist_ids": [
-        "6sEfX6ntbBxeWBLggUMyyq"
-      ]
-    },
-    {
-      "Pos": "135",
-      "P+": "-113",
-      "Artist and Title": "José Feliciano - Feliz Navidad",
-      "Days": "148",
-      "Pk": "9",
-      "(x?)": "",
-      "Streams": "2,688",
-      "Streams+": "-4,497",
-      "7Day": "33,618",
-      "7Day+": "-792",
-      "Total": "369,954",
-      "track_id": "3qCeq0rWK67SoBDgFd2sId",
-      "artist_ids": [
-        "7K78lVZ8XzkjfRSI7570FF"
-      ]
-    },
-    {
-      "Pos": "136",
-      "P+": "+41",
-      "Artist and Title": "Yanitsa - Vartelezhkata",
-      "Days": "215",
-      "Pk": "50",
-      "(x?)": "",
-      "Streams": "2,667",
-      "Streams+": "+390",
-      "7Day": "17,826",
-      "7Day+": "-621",
-      "Total": "536,694",
-      "track_id": "4HMiW3eARgvjdCqmhuMJ1V",
-      "artist_ids": [
-        "3a4iT4FdFp6x0IqVTl47vR"
-      ]
-    },
-    {
-      "Pos": "137",
-      "P+": "+28",
-      "Artist and Title": "The Neighbourhood - Reflections",
-      "Days": "133",
-      "Pk": "10",
-      "(x?)": "",
-      "Streams": "2,667",
-      "Streams+": "+347",
-      "7Day": "19,121",
-      "7Day+": "-85",
-      "Total": "326,385",
-      "track_id": "2xql0pid3EUwW38AsywxhV",
-      "artist_ids": [
-        "77SW9BnxLY8rJ0RciFqkHh"
-      ]
-    },
-    {
-      "Pos": "138",
-      "P+": "RE",
-      "Artist and Title": "Yanitsa - Speshno (w/ DJ Jivko Mix)",
-      "Days": "171",
-      "Pk": "57",
-      "(x?)": "",
-      "Streams": "2,664",
-      "Streams+": "",
-      "7Day": "11,352",
-      "7Day+": "+2,664",
-      "Total": "467,430",
-      "track_id": "19aFPzuyyEmSpfWJgdzsVp",
-      "artist_ids": [
-        "3a4iT4FdFp6x0IqVTl47vR",
-        "1vnyt0KWJs30ve4DCWY6ID"
-      ]
-    },
-    {
-      "Pos": "139",
-      "P+": "-13",
+      "P+": "+10",
       "Artist and Title": "Selina - Откачила (w/ Medi)",
-      "Days": "597",
+      "Days": "598",
       "Pk": "9",
       "(x?)": "",
-      "Streams": "2,654",
-      "Streams+": "-121",
-      "7Day": "19,225",
-      "7Day+": "-343",
-      "Total": "2,207,523",
+      "Streams": "2,692",
+      "Streams+": "+38",
+      "7Day": "19,509",
+      "7Day+": "+284",
+      "Total": "2,210,215",
       "track_id": "3fEpl8LU6WyIuE3C9P6pfI",
       "artist_ids": [
         "583wxBpo6S1maGz1bqYekZ",
@@ -2430,313 +2260,87 @@
       ]
     },
     {
-      "Pos": "140",
-      "P+": "+45",
-      "Artist and Title": "Tedi Aleksandrova - Hasta La Vista Baby (w/ Silver)",
-      "Days": "254",
-      "Pk": "35",
+      "Pos": "130",
+      "P+": "RE",
+      "Artist and Title": "MOMO RECORDS - Без теб (w/ Gyoky)",
+      "Days": "580",
+      "Pk": "16",
       "(x?)": "",
-      "Streams": "2,614",
-      "Streams+": "+378",
-      "7Day": "11,105",
-      "7Day+": "+2,614",
-      "Total": "808,203",
-      "track_id": "6vcgh8YJbjJc2xpxVonAUC",
+      "Streams": "2,668",
+      "Streams+": "",
+      "7Day": "17,881",
+      "7Day+": "-852",
+      "Total": "1,301,281",
+      "track_id": "4cLi9bZRMvDITlmKdo6D2l",
       "artist_ids": [
-        "3CcA9m1Ivpp5XmLt8SxUpn",
-        "4XrGMiPcnaZsT4GknLHDGS"
+        "5f1C9EB4G4MrxxmWmZP5Wo",
+        "4EZoIglbasg5y5mpZd6BDY"
       ]
     },
     {
-      "Pos": "141",
-      "P+": "+20",
-      "Artist and Title": "The Neighbourhood - Sweater Weather",
-      "Days": "2039",
+      "Pos": "131",
+      "P+": "+28",
+      "Artist and Title": "Gringod - NeNeNe",
+      "Days": "148",
+      "Pk": "28",
+      "(x?)": "",
+      "Streams": "2,651",
+      "Streams+": "+185",
+      "7Day": "17,504",
+      "7Day+": "-824",
+      "Total": "535,345",
+      "track_id": "6xB0FzhcDdFZBMIdKmoTu6",
+      "artist_ids": [
+        "48icBZywzELehMYCdthR3C"
+      ]
+    },
+    {
+      "Pos": "132",
+      "P+": "-36",
+      "Artist and Title": "Konstantin - Ne me zasluzhavash (w/ Emanuela)",
+      "Days": "270",
+      "Pk": "23",
+      "(x?)": "",
+      "Streams": "2,648",
+      "Streams+": "-486",
+      "7Day": "19,593",
+      "7Day+": "+318",
+      "Total": "946,848",
+      "track_id": "4apCbBmGlsVy3VM2EeN2t6",
+      "artist_ids": [
+        "4v8n02xVhZK4CmdUAuipHn",
+        "1lxHE7dVKOVaIjGOIu8svG"
+      ]
+    },
+    {
+      "Pos": "133",
+      "P+": "+4",
+      "Artist and Title": "The Neighbourhood - Reflections",
+      "Days": "134",
       "Pk": "10",
       "(x?)": "",
-      "Streams": "2,600",
-      "Streams+": "+250",
-      "7Day": "18,995",
-      "7Day+": "-18",
-      "Total": "4,639,981",
-      "track_id": "2QjOHCTQ1Jl3zawyYOpxh6",
+      "Streams": "2,644",
+      "Streams+": "-23",
+      "7Day": "18,841",
+      "7Day+": "-280",
+      "Total": "329,029",
+      "track_id": "2xql0pid3EUwW38AsywxhV",
       "artist_ids": [
         "77SW9BnxLY8rJ0RciFqkHh"
       ]
     },
     {
-      "Pos": "142",
-      "P+": "+21",
-      "Artist and Title": "Djordan - Mercedes",
-      "Days": "94",
-      "Pk": "28",
-      "(x?)": "",
-      "Streams": "2,595",
-      "Streams+": "+257",
-      "7Day": "16,300",
-      "7Day+": "+19",
-      "Total": "259,123",
-      "track_id": "1io7ZvdApB58FMUVhX26Z3",
-      "artist_ids": [
-        "4vczAVLBVJzhMndKRCsQls"
-      ]
-    },
-    {
-      "Pos": "143",
-      "P+": "+33",
-      "Artist and Title": "Konstantin - Ne si ti (w/ Alisia)",
-      "Days": "143",
-      "Pk": "37",
-      "(x?)": "",
-      "Streams": "2,585",
-      "Streams+": "+307",
-      "7Day": "21,143",
-      "7Day+": "-744",
-      "Total": "444,440",
-      "track_id": "4Wh08XgmKYgdfg43XCUoKC",
-      "artist_ids": [
-        "4v8n02xVhZK4CmdUAuipHn",
-        "5mNFpEfI0KApCz2Y88LYW6"
-      ]
-    },
-    {
-      "Pos": "144",
-      "P+": "-116",
-      "Artist and Title": "The Ronettes - Sleigh Ride",
-      "Days": "152",
-      "Pk": "11",
-      "(x?)": "",
-      "Streams": "2,584",
-      "Streams+": "-3,986",
-      "7Day": "30,612",
-      "7Day+": "-325",
-      "Total": "371,661",
-      "track_id": "7fUYUcWy853HS8YJn0b3Sr",
-      "artist_ids": [
-        "7CyeXFnOrfC1N6z4naIpgo"
-      ]
-    },
-    {
-      "Pos": "145",
-      "P+": "+3",
-      "Artist and Title": "Djulia - Na dyavola zhenata",
-      "Days": "137",
-      "Pk": "52",
-      "(x?)": "",
-      "Streams": "2,582",
-      "Streams+": "+80",
-      "7Day": "19,629",
-      "7Day+": "-17",
-      "Total": "384,087",
-      "track_id": "1EN9ViobxmlMPc5lofxkGO",
-      "artist_ids": [
-        "6KsiFFe8CENPP9DN3SRouY"
-      ]
-    },
-    {
-      "Pos": "146",
-      "P+": "-9",
-      "Artist and Title": "Emanuela - Kasay",
-      "Days": "406",
-      "Pk": "1",
-      "(x?)": "(x27)",
-      "Streams": "2,581",
-      "Streams+": "-17",
-      "7Day": "21,498",
-      "7Day+": "-1,279",
-      "Total": "2,831,644",
-      "track_id": "7qGwlBQIbgpv8Mj54sgFIk",
-      "artist_ids": [
-        "1lxHE7dVKOVaIjGOIu8svG"
-      ]
-    },
-    {
-      "Pos": "147",
-      "P+": "RE",
-      "Artist and Title": "MOMO RECORDS - SPIDERMAN (w/ Bandata Na Ruba, Kapo Verde)",
-      "Days": "138",
-      "Pk": "47",
-      "(x?)": "",
-      "Streams": "2,577",
-      "Streams+": "",
-      "7Day": "11,814",
-      "7Day+": "+2,577",
-      "Total": "419,538",
-      "track_id": "5rMcccz09zBOPrG0g36WgI",
-      "artist_ids": [
-        "5f1C9EB4G4MrxxmWmZP5Wo",
-        "12fCNCkYtNfyBZ3zjFGri8",
-        "0m41FRX6OXfMpFt21K0i2q"
-      ]
-    },
-    {
-      "Pos": "148",
-      "P+": "+36",
-      "Artist and Title": "N.A.S.I - 4 Курви (4 Курви)",
-      "Days": "115",
-      "Pk": "28",
-      "(x?)": "",
-      "Streams": "2,540",
-      "Streams+": "+302",
-      "7Day": "15,759",
-      "7Day+": "-207",
-      "Total": "381,571",
-      "track_id": "0jXQIHyGwY0MuuEoGALZsC",
-      "artist_ids": [
-        "60nMDENsokaNkQsaZtk8Va"
-      ]
-    },
-    {
-      "Pos": "149",
-      "P+": "+29",
-      "Artist and Title": "DJ Damyan - Балканска двойка (w/ Selina)",
-      "Days": "359",
-      "Pk": "1",
-      "(x?)": "(x40)",
-      "Streams": "2,533",
-      "Streams+": "+262",
-      "7Day": "4,804",
-      "7Day+": "+2,533",
-      "Total": "2,628,800",
-      "track_id": "3kRvCzH2fulMLpmGZ9vks0",
-      "artist_ids": [
-        "39mjWoyHE5RMghSx70h7pI",
-        "583wxBpo6S1maGz1bqYekZ"
-      ]
-    },
-    {
-      "Pos": "150",
-      "P+": "-3",
-      "Artist and Title": "Krissy - Дискотека (w/ Tedi Aleksandrova)",
-      "Days": "235",
-      "Pk": "16",
-      "(x?)": "",
-      "Streams": "2,527",
-      "Streams+": "+23",
-      "7Day": "20,451",
-      "7Day+": "-199",
-      "Total": "929,646",
-      "track_id": "7DLnkcz4EU04ghpTIQcEqL",
-      "artist_ids": [
-        "1tQw6OfMksrYe6ZipFVFzo",
-        "3CcA9m1Ivpp5XmLt8SxUpn"
-      ]
-    },
-    {
-      "Pos": "151",
-      "P+": "+48",
-      "Artist and Title": "Tame Impala - Loser",
-      "Days": "147",
-      "Pk": "21",
-      "(x?)": "",
-      "Streams": "2,521",
-      "Streams+": "+337",
-      "7Day": "19,884",
-      "7Day+": "-392",
-      "Total": "586,293",
-      "track_id": "7bxaFZ1O3cHkgLKMsdC3xR",
-      "artist_ids": [
-        "5INjqkS1o8h1imAzPqGZBb"
-      ]
-    },
-    {
-      "Pos": "152",
-      "P+": "+8",
-      "Artist and Title": "Yanitsa - Minutite broya (w/ Leo)",
-      "Days": "6",
-      "Pk": "152",
-      "(x?)": "",
-      "Streams": "2,507",
-      "Streams+": "+146",
-      "7Day": "7,404",
-      "7Day+": "+2,507",
-      "Total": "15,199",
-      "track_id": "58yHsVAtDI0ZgFUrXhVVEe",
-      "artist_ids": [
-        "3a4iT4FdFp6x0IqVTl47vR",
-        "555MlbFk9OaibQyoA4PHq8"
-      ]
-    },
-    {
-      "Pos": "153",
-      "P+": "RE",
-      "Artist and Title": "Yanitsa - Varnah ti go",
-      "Days": "231",
-      "Pk": "29",
-      "(x?)": "",
-      "Streams": "2,505",
-      "Streams+": "",
-      "7Day": "14,482",
-      "7Day+": "-249",
-      "Total": "723,531",
-      "track_id": "6zvwO7R26lGigFffAyFDRO",
-      "artist_ids": [
-        "3a4iT4FdFp6x0IqVTl47vR"
-      ]
-    },
-    {
-      "Pos": "154",
-      "P+": "RE",
-      "Artist and Title": "ADÉLA - Nicole Kidman",
-      "Days": "112",
-      "Pk": "18",
-      "(x?)": "",
-      "Streams": "2,503",
-      "Streams+": "",
-      "7Day": "16,710",
-      "7Day+": "-429",
-      "Total": "481,716",
-      "track_id": "70cHKK8bHAfJrOGVnfRG9J",
-      "artist_ids": [
-        "2qanRMyA5bNuTvz1dK45OP"
-      ]
-    },
-    {
-      "Pos": "155",
-      "P+": "RE",
-      "Artist and Title": "Dragan Kojić Keba - Pitas za men",
-      "Days": "47",
-      "Pk": "74",
-      "(x?)": "",
-      "Streams": "2,503",
-      "Streams+": "",
-      "7Day": "5,221",
-      "7Day+": "+2,503",
-      "Total": "123,995",
-      "track_id": "2tdM2GH2tIdeQ5c93eC4ZM",
-      "artist_ids": [
-        "1VBweZIUq8SNikHhrT4Ixp"
-      ]
-    },
-    {
-      "Pos": "156",
-      "P+": "RE",
-      "Artist and Title": "Yanitsa - Tvoeto Ferrari",
-      "Days": "109",
-      "Pk": "28",
-      "(x?)": "",
-      "Streams": "2,497",
-      "Streams+": "",
-      "7Day": "2,497",
-      "7Day+": "+2,497",
-      "Total": "190,961",
-      "track_id": "5L34SZ4lmoPZiEPQtP1TTf",
-      "artist_ids": [
-        "3a4iT4FdFp6x0IqVTl47vR"
-      ]
-    },
-    {
-      "Pos": "157",
-      "P+": "RE",
+      "Pos": "134",
+      "P+": "+23",
       "Artist and Title": "V:RGO - PORSCHE (w/ Emil TRF, MBT)",
-      "Days": "440",
+      "Days": "441",
       "Pk": "1",
       "(x?)": "(x12)",
-      "Streams": "2,490",
-      "Streams+": "",
-      "7Day": "13,980",
-      "7Day+": "-486",
-      "Total": "2,452,690",
+      "Streams": "2,638",
+      "Streams+": "+148",
+      "7Day": "14,068",
+      "7Day+": "+88",
+      "Total": "2,455,328",
       "track_id": "6rACBIj56htTfrd0VY1PTu",
       "artist_ids": [
         "556XyBuO17TCo0Bviw5nCW",
@@ -2745,87 +2349,204 @@
       ]
     },
     {
-      "Pos": "158",
-      "P+": "-9",
-      "Artist and Title": "Gabriella - Габриела (w/ Medi)",
-      "Days": "384",
-      "Pk": "1",
-      "(x?)": "(x2)",
-      "Streams": "2,485",
-      "Streams+": "+8",
-      "7Day": "19,417",
-      "7Day+": "-407",
-      "Total": "2,210,060",
-      "track_id": "4MvuZxJn8hc6Wa5sEJXBae",
+      "Pos": "135",
+      "P+": "RE",
+      "Artist and Title": "Galin - #MeGusta",
+      "Days": "88",
+      "Pk": "27",
+      "(x?)": "",
+      "Streams": "2,608",
+      "Streams+": "",
+      "7Day": "11,047",
+      "7Day+": "+124",
+      "Total": "240,721",
+      "track_id": "3m6oTpy4U4L8Zf0HIMpCQw",
       "artist_ids": [
-        "5KHGNMZtf5BjebLwFGqYxT",
+        "5amPFw5XVlNzP7uSKBXtai"
+      ]
+    },
+    {
+      "Pos": "136",
+      "P+": "=",
+      "Artist and Title": "Yanitsa - Vartelezhkata",
+      "Days": "216",
+      "Pk": "50",
+      "(x?)": "",
+      "Streams": "2,607",
+      "Streams+": "-60",
+      "7Day": "17,457",
+      "7Day+": "-369",
+      "Total": "539,301",
+      "track_id": "4HMiW3eARgvjdCqmhuMJ1V",
+      "artist_ids": [
+        "3a4iT4FdFp6x0IqVTl47vR"
+      ]
+    },
+    {
+      "Pos": "137",
+      "P+": "+34",
+      "Artist and Title": "Selina - Трафик",
+      "Days": "529",
+      "Pk": "2",
+      "(x?)": "(x20)",
+      "Streams": "2,588",
+      "Streams+": "+211",
+      "7Day": "16,917",
+      "7Day+": "-508",
+      "Total": "3,581,848",
+      "track_id": "1Upth6DB6AHg3tWFQ3gnpX",
+      "artist_ids": [
+        "583wxBpo6S1maGz1bqYekZ"
+      ]
+    },
+    {
+      "Pos": "138",
+      "P+": "-14",
+      "Artist and Title": "Medi - Рана",
+      "Days": "1603",
+      "Pk": "7",
+      "(x?)": "",
+      "Streams": "2,583",
+      "Streams+": "-243",
+      "7Day": "20,652",
+      "7Day+": "-214",
+      "Total": "3,357,418",
+      "track_id": "32vRPT2jNoRZRg22GxtY0l",
+      "artist_ids": [
         "6sEfX6ntbBxeWBLggUMyyq"
       ]
     },
     {
-      "Pos": "159",
-      "P+": "RE",
-      "Artist and Title": "Gringod - NeNeNe",
-      "Days": "147",
-      "Pk": "28",
+      "Pos": "139",
+      "P+": "+12",
+      "Artist and Title": "Tame Impala - Loser",
+      "Days": "148",
+      "Pk": "21",
       "(x?)": "",
-      "Streams": "2,466",
+      "Streams": "2,577",
+      "Streams+": "+56",
+      "7Day": "19,554",
+      "7Day+": "-330",
+      "Total": "588,870",
+      "track_id": "7bxaFZ1O3cHkgLKMsdC3xR",
+      "artist_ids": [
+        "5INjqkS1o8h1imAzPqGZBb"
+      ]
+    },
+    {
+      "Pos": "140",
+      "P+": "+1",
+      "Artist and Title": "The Neighbourhood - Sweater Weather",
+      "Days": "2040",
+      "Pk": "10",
+      "(x?)": "",
+      "Streams": "2,575",
+      "Streams+": "-25",
+      "7Day": "18,918",
+      "7Day+": "-77",
+      "Total": "4,642,556",
+      "track_id": "2QjOHCTQ1Jl3zawyYOpxh6",
+      "artist_ids": [
+        "77SW9BnxLY8rJ0RciFqkHh"
+      ]
+    },
+    {
+      "Pos": "141",
+      "P+": "-36",
+      "Artist and Title": "Preslava - Dyavolsko zhelanie",
+      "Days": "477",
+      "Pk": "22",
+      "(x?)": "",
+      "Streams": "2,570",
+      "Streams+": "-455",
+      "7Day": "14,003",
+      "7Day+": "-304",
+      "Total": "1,143,978",
+      "track_id": "4ySXllOjxOgOTXUrsi51CG",
+      "artist_ids": [
+        "2Dj0euYPa8eiI6Ee5VLBwg"
+      ]
+    },
+    {
+      "Pos": "142",
+      "P+": "-13",
+      "Artist and Title": "Ani Hoang - Имам новина",
+      "Days": "30",
+      "Pk": "90",
+      "(x?)": "",
+      "Streams": "2,558",
+      "Streams+": "-229",
+      "7Day": "10,393",
+      "7Day+": "+2,558",
+      "Total": "78,448",
+      "track_id": "7LJGTQQ0ZKCyQGqzTnoZLv",
+      "artist_ids": [
+        "26d0A70Fzkh2jvHSRjQULz"
+      ]
+    },
+    {
+      "Pos": "143",
+      "P+": "+31",
+      "Artist and Title": "Medi - Добро не ти желая",
+      "Days": "60",
+      "Pk": "11",
+      "(x?)": "",
+      "Streams": "2,545",
+      "Streams+": "+194",
+      "7Day": "12,586",
+      "7Day+": "+2,545",
+      "Total": "279,156",
+      "track_id": "0sDDJhectbYIl7OkvJ6es8",
+      "artist_ids": [
+        "6sEfX6ntbBxeWBLggUMyyq"
+      ]
+    },
+    {
+      "Pos": "144",
+      "P+": "RE",
+      "Artist and Title": "Desi Slava - И на всички като тебе",
+      "Days": "356",
+      "Pk": "20",
+      "(x?)": "",
+      "Streams": "2,540",
       "Streams+": "",
-      "7Day": "18,328",
-      "7Day+": "-1,188",
-      "Total": "532,694",
-      "track_id": "6xB0FzhcDdFZBMIdKmoTu6",
+      "7Day": "17,274",
+      "7Day+": "-99",
+      "Total": "1,088,826",
+      "track_id": "2ch2fanSZq6LCXdlPskq5C",
       "artist_ids": [
-        "48icBZywzELehMYCdthR3C"
+        "1FYHEsfPuSTAOV5oK1CNXG"
       ]
     },
     {
-      "Pos": "160",
-      "P+": "+37",
-      "Artist and Title": "Jennifer Lopez - On The Floor (w/ Pitbull)",
-      "Days": "156",
-      "Pk": "27",
+      "Pos": "145",
+      "P+": "=",
+      "Artist and Title": "Djulia - Na dyavola zhenata",
+      "Days": "138",
+      "Pk": "52",
       "(x?)": "",
-      "Streams": "2,464",
-      "Streams+": "+275",
-      "7Day": "9,874",
-      "7Day+": "+26",
-      "Total": "529,173",
-      "track_id": "3C0nOe05EIt1390bVABLyN",
+      "Streams": "2,536",
+      "Streams+": "-46",
+      "7Day": "19,510",
+      "7Day+": "-119",
+      "Total": "386,623",
+      "track_id": "1EN9ViobxmlMPc5lofxkGO",
       "artist_ids": [
-        "2DlGxzQSjYe5N6G9nkYghR",
-        "0TnOYISbd1XYRBk9myaseg"
+        "6KsiFFe8CENPP9DN3SRouY"
       ]
     },
     {
-      "Pos": "161",
-      "P+": "RE",
-      "Artist and Title": "Evanescence - Bring Me To Life",
-      "Days": "612",
-      "Pk": "65",
-      "(x?)": "",
-      "Streams": "2,452",
-      "Streams+": "",
-      "7Day": "14,727",
-      "7Day+": "-423",
-      "Total": "1,515,826",
-      "track_id": "0COqiPhxzoWICwFCS4eZcp",
-      "artist_ids": [
-        "5nGIFgo0shDenQYSE0Sn7c"
-      ]
-    },
-    {
-      "Pos": "162",
-      "P+": "RE",
+      "Pos": "146",
+      "P+": "+16",
       "Artist and Title": "Lorena - Яка е жена ти (w/ Alisia)",
-      "Days": "266",
+      "Days": "267",
       "Pk": "35",
       "(x?)": "",
-      "Streams": "2,444",
-      "Streams+": "",
-      "7Day": "14,231",
-      "7Day+": "-681",
-      "Total": "779,597",
+      "Streams": "2,534",
+      "Streams+": "+90",
+      "7Day": "14,074",
+      "7Day+": "-157",
+      "Total": "782,131",
       "track_id": "1h4oxFSSXlJhFwpho5Levr",
       "artist_ids": [
         "1GNGuprNrIvSiOAcUIQy2h",
@@ -2833,17 +2554,176 @@
       ]
     },
     {
-      "Pos": "163",
-      "P+": "RE",
+      "Pos": "147",
+      "P+": "+3",
+      "Artist and Title": "Krissy - Дискотека (w/ Tedi Aleksandrova)",
+      "Days": "236",
+      "Pk": "16",
+      "(x?)": "",
+      "Streams": "2,519",
+      "Streams+": "-8",
+      "7Day": "20,194",
+      "7Day+": "-257",
+      "Total": "932,165",
+      "track_id": "7DLnkcz4EU04ghpTIQcEqL",
+      "artist_ids": [
+        "1tQw6OfMksrYe6ZipFVFzo",
+        "3CcA9m1Ivpp5XmLt8SxUpn"
+      ]
+    },
+    {
+      "Pos": "148",
+      "P+": "+19",
+      "Artist and Title": "Emilia - Луд скандал (w/ DJ Damyan)",
+      "Days": "114",
+      "Pk": "42",
+      "(x?)": "",
+      "Streams": "2,516",
+      "Streams+": "+100",
+      "7Day": "12,664",
+      "7Day+": "+2,516",
+      "Total": "337,222",
+      "track_id": "0Ky1DTBlzc3rYCtCM8LDhH",
+      "artist_ids": [
+        "0j6Z5YMSqBePHbPKLQwrcU",
+        "39mjWoyHE5RMghSx70h7pI"
+      ]
+    },
+    {
+      "Pos": "149",
+      "P+": "-31",
+      "Artist and Title": "Galin - Тази дискотека (w/ Azis)",
+      "Days": "509",
+      "Pk": "1",
+      "(x?)": "(x26)",
+      "Streams": "2,513",
+      "Streams+": "-358",
+      "7Day": "16,098",
+      "7Day+": "+180",
+      "Total": "3,422,757",
+      "track_id": "4ZMpVZ52QE7EMJ35F5ReN2",
+      "artist_ids": [
+        "5amPFw5XVlNzP7uSKBXtai",
+        "1vAwQYTE1k5MBhNsvqphp1"
+      ]
+    },
+    {
+      "Pos": "150",
+      "P+": "+42",
+      "Artist and Title": "Lorena - Жена за лудницата",
+      "Days": "371",
+      "Pk": "29",
+      "(x?)": "",
+      "Streams": "2,512",
+      "Streams+": "+254",
+      "7Day": "12,672",
+      "7Day+": "-206",
+      "Total": "1,071,222",
+      "track_id": "5oSf546wo1pUnAvJ5xMRF8",
+      "artist_ids": [
+        "1GNGuprNrIvSiOAcUIQy2h"
+      ]
+    },
+    {
+      "Pos": "151",
+      "P+": "-21",
+      "Artist and Title": "Preslava - Piyan",
+      "Days": "1448",
+      "Pk": "2",
+      "(x?)": "(x1)",
+      "Streams": "2,491",
+      "Streams+": "-237",
+      "7Day": "7,467",
+      "7Day+": "+2,491",
+      "Total": "2,082,294",
+      "track_id": "1iIIsJlKQW7E4eLw7x5XOI",
+      "artist_ids": [
+        "2Dj0euYPa8eiI6Ee5VLBwg"
+      ]
+    },
+    {
+      "Pos": "152",
+      "P+": "-10",
+      "Artist and Title": "Djordan - Mercedes",
+      "Days": "95",
+      "Pk": "28",
+      "(x?)": "",
+      "Streams": "2,488",
+      "Streams+": "-107",
+      "7Day": "16,200",
+      "7Day+": "-100",
+      "Total": "261,611",
+      "track_id": "1io7ZvdApB58FMUVhX26Z3",
+      "artist_ids": [
+        "4vczAVLBVJzhMndKRCsQls"
+      ]
+    },
+    {
+      "Pos": "153",
+      "P+": "+15",
+      "Artist and Title": "JAŸ-Z - 03' Bonnie & Clyde (w/ Beyoncé)",
+      "Days": "32",
+      "Pk": "129",
+      "(x?)": "",
+      "Streams": "2,487",
+      "Streams+": "+90",
+      "7Day": "13,463",
+      "7Day+": "-30",
+      "Total": "83,803",
+      "track_id": "5ljCWsDlSyJ41kwqym2ORw",
+      "artist_ids": [
+        "3nFkdlSjzX9mRTtwJOzDYB",
+        "6vWDO969PvNqNYHIOW5v0m"
+      ]
+    },
+    {
+      "Pos": "154",
+      "P+": "+6",
+      "Artist and Title": "Jennifer Lopez - On The Floor (w/ Pitbull)",
+      "Days": "157",
+      "Pk": "27",
+      "(x?)": "",
+      "Streams": "2,486",
+      "Streams+": "+22",
+      "7Day": "10,013",
+      "7Day+": "+139",
+      "Total": "531,659",
+      "track_id": "3C0nOe05EIt1390bVABLyN",
+      "artist_ids": [
+        "2DlGxzQSjYe5N6G9nkYghR",
+        "0TnOYISbd1XYRBk9myaseg"
+      ]
+    },
+    {
+      "Pos": "155",
+      "P+": "+25",
+      "Artist and Title": "Emilia - California (w/ DJ Ceci Ludata Glava)",
+      "Days": "284",
+      "Pk": "55",
+      "(x?)": "",
+      "Streams": "2,479",
+      "Streams+": "+177",
+      "7Day": "10,165",
+      "7Day+": "+2,479",
+      "Total": "749,513",
+      "track_id": "0VUfw943xkhcvLRXruuzdP",
+      "artist_ids": [
+        "0j6Z5YMSqBePHbPKLQwrcU",
+        "74GzqKaHbbDCOEdJQuY6xo"
+      ]
+    },
+    {
+      "Pos": "156",
+      "P+": "+7",
       "Artist and Title": "HUGEL - Movin' To The Sun (w/ Imael Angel, Ultra Naté)",
-      "Days": "212",
+      "Days": "213",
       "Pk": "14",
       "(x?)": "",
-      "Streams": "2,437",
-      "Streams+": "",
-      "7Day": "17,873",
-      "7Day+": "-928",
-      "Total": "989,905",
+      "Streams": "2,477",
+      "Streams+": "+40",
+      "7Day": "17,432",
+      "7Day+": "-441",
+      "Total": "992,382",
       "track_id": "4vTsKN15Kqo3Geo9r7FhAN",
       "artist_ids": [
         "5PlfkPxwCpRRWQJBxCa0By",
@@ -2852,176 +2732,35 @@
       ]
     },
     {
-      "Pos": "164",
-      "P+": "RE",
-      "Artist and Title": "Tedi Aleksandrova - Darpay ya (w/ Emanuela)",
-      "Days": "487",
-      "Pk": "18",
+      "Pos": "157",
+      "P+": "-19",
+      "Artist and Title": "Yanitsa - Speshno (w/ DJ Jivko Mix)",
+      "Days": "172",
+      "Pk": "57",
       "(x?)": "",
-      "Streams": "2,427",
-      "Streams+": "",
-      "7Day": "7,356",
-      "7Day+": "-100",
-      "Total": "974,197",
-      "track_id": "6lazMmzPhIzAzWBtjVSeeh",
+      "Streams": "2,453",
+      "Streams+": "-211",
+      "7Day": "13,805",
+      "7Day+": "+2,453",
+      "Total": "469,883",
+      "track_id": "19aFPzuyyEmSpfWJgdzsVp",
       "artist_ids": [
-        "3CcA9m1Ivpp5XmLt8SxUpn",
-        "1lxHE7dVKOVaIjGOIu8svG"
+        "3a4iT4FdFp6x0IqVTl47vR",
+        "1vnyt0KWJs30ve4DCWY6ID"
       ]
     },
     {
-      "Pos": "165",
-      "P+": "RE",
-      "Artist and Title": "VANE$$A - Loro Piana (w/ D'Anna)",
-      "Days": "126",
-      "Pk": "32",
-      "(x?)": "",
-      "Streams": "2,422",
-      "Streams+": "",
-      "7Day": "2,422",
-      "7Day+": "+2,422",
-      "Total": "359,241",
-      "track_id": "2oKS0CqaDbIpAt8RUnBVfA",
-      "artist_ids": [
-        "12a4KgFut39rBB8WjeN2oL",
-        "3xCKy0iQMb8Pu8I2cXiRuk"
-      ]
-    },
-    {
-      "Pos": "166",
-      "P+": "RE",
-      "Artist and Title": "Ankara Echoes - Beni Al (Ta Ki Seni Görene Kadar) - Afro House Remix (w/ Kürşad Kahraman)",
-      "Days": "177",
-      "Pk": "6",
-      "(x?)": "",
-      "Streams": "2,418",
-      "Streams+": "",
-      "7Day": "15,700",
-      "7Day+": "-342",
-      "Total": "931,806",
-      "track_id": "4TpofYIjlzhztvF8kWwPXi",
-      "artist_ids": [
-        "18SuKvcITcf0mACwhitMeM",
-        "6KmaeBAxvfEYozb0DQSkGU"
-      ]
-    },
-    {
-      "Pos": "167",
-      "P+": "+7",
-      "Artist and Title": "Emilia - Луд скандал (w/ DJ Damyan)",
-      "Days": "113",
-      "Pk": "42",
-      "(x?)": "",
-      "Streams": "2,416",
-      "Streams+": "+135",
-      "7Day": "10,148",
-      "7Day+": "+2,416",
-      "Total": "334,706",
-      "track_id": "0Ky1DTBlzc3rYCtCM8LDhH",
-      "artist_ids": [
-        "0j6Z5YMSqBePHbPKLQwrcU",
-        "39mjWoyHE5RMghSx70h7pI"
-      ]
-    },
-    {
-      "Pos": "168",
-      "P+": "RE",
-      "Artist and Title": "JAŸ-Z - 03' Bonnie & Clyde (w/ Beyoncé)",
-      "Days": "31",
-      "Pk": "129",
-      "(x?)": "",
-      "Streams": "2,397",
-      "Streams+": "",
-      "7Day": "13,493",
-      "7Day+": "-371",
-      "Total": "81,316",
-      "track_id": "5ljCWsDlSyJ41kwqym2ORw",
-      "artist_ids": [
-        "3nFkdlSjzX9mRTtwJOzDYB",
-        "6vWDO969PvNqNYHIOW5v0m"
-      ]
-    },
-    {
-      "Pos": "169",
-      "P+": "RE",
-      "Artist and Title": "Fiki - Bum",
-      "Days": "449",
-      "Pk": "43",
-      "(x?)": "",
-      "Streams": "2,378",
-      "Streams+": "",
-      "7Day": "4,969",
-      "7Day+": "+2,378",
-      "Total": "1,166,360",
-      "track_id": "03DGNi1ZjjhKCdP2uP1T4k",
-      "artist_ids": [
-        "7JLPN5CklYCRotAvFGw4Q1"
-      ]
-    },
-    {
-      "Pos": "170",
-      "P+": "RE",
-      "Artist and Title": "Emilia - Единствено (w/ DENIS TEOFIKOV)",
-      "Days": "622",
-      "Pk": "1",
-      "(x?)": "(x6)",
-      "Streams": "2,377",
-      "Streams+": "",
-      "7Day": "2,377",
-      "7Day+": "+2,377",
-      "Total": "1,275,297",
-      "track_id": "1jmwXsqCLABS1RNUtcz7GC",
-      "artist_ids": [
-        "0j6Z5YMSqBePHbPKLQwrcU",
-        "5QO5nSTzmwGYnTFsJb8Gq6"
-      ]
-    },
-    {
-      "Pos": "171",
-      "P+": "=",
-      "Artist and Title": "Selina - Трафик",
-      "Days": "528",
-      "Pk": "2",
-      "(x?)": "(x20)",
-      "Streams": "2,377",
-      "Streams+": "+84",
-      "7Day": "17,425",
-      "7Day+": "-987",
-      "Total": "3,579,260",
-      "track_id": "1Upth6DB6AHg3tWFQ3gnpX",
-      "artist_ids": [
-        "583wxBpo6S1maGz1bqYekZ"
-      ]
-    },
-    {
-      "Pos": "172",
-      "P+": "RE",
-      "Artist and Title": "MALINA - Pri teb mi e sartseto",
-      "Days": "41",
-      "Pk": "77",
-      "(x?)": "",
-      "Streams": "2,373",
-      "Streams+": "",
-      "7Day": "2,373",
-      "7Day+": "+2,373",
-      "Total": "106,749",
-      "track_id": "1LRrTCrDkUU0ZY9pPxO2Rp",
-      "artist_ids": [
-        "2WP3SX3VogIeqpZVCh8C1k"
-      ]
-    },
-    {
-      "Pos": "173",
-      "P+": "RE",
+      "Pos": "158",
+      "P+": "+15",
       "Artist and Title": "The Weeknd - Starboy (w/ Daft Punk)",
-      "Days": "1874",
+      "Days": "1875",
       "Pk": "1",
       "(x?)": "(x100)",
-      "Streams": "2,366",
-      "Streams+": "",
-      "7Day": "13,282",
-      "7Day+": "-199",
-      "Total": "4,685,554",
+      "Streams": "2,445",
+      "Streams+": "+79",
+      "7Day": "13,203",
+      "7Day+": "-79",
+      "Total": "4,687,999",
       "track_id": "7MXVkk9YMctZqd1Srtv4MB",
       "artist_ids": [
         "1Xyo4u8uXC1ZmMpatF05PJ",
@@ -3029,138 +2768,328 @@
       ]
     },
     {
-      "Pos": "174",
-      "P+": "+18",
-      "Artist and Title": "Medi - Добро не ти желая",
-      "Days": "59",
-      "Pk": "11",
-      "(x?)": "",
-      "Streams": "2,351",
-      "Streams+": "+142",
-      "7Day": "10,041",
-      "7Day+": "+2,351",
-      "Total": "276,611",
-      "track_id": "0sDDJhectbYIl7OkvJ6es8",
+      "Pos": "159",
+      "P+": "-84",
+      "Artist and Title": "Brenda Lee - Rockin' Around The Christmas Tree",
+      "Days": "274",
+      "Pk": "1",
+      "(x?)": "(x2)",
+      "Streams": "2,432",
+      "Streams+": "-1,076",
+      "7Day": "44,074",
+      "7Day+": "-1,688",
+      "Total": "972,504",
+      "track_id": "2EjXfH91m7f8HiJN1yQg97",
       "artist_ids": [
-        "6sEfX6ntbBxeWBLggUMyyq"
+        "4cPHsZM98sKzmV26wlwD2W"
       ]
     },
     {
-      "Pos": "175",
+      "Pos": "160",
+      "P+": "+1",
+      "Artist and Title": "Evanescence - Bring Me To Life",
+      "Days": "613",
+      "Pk": "65",
+      "(x?)": "",
+      "Streams": "2,430",
+      "Streams+": "-22",
+      "7Day": "14,408",
+      "7Day+": "-319",
+      "Total": "1,518,256",
+      "track_id": "0COqiPhxzoWICwFCS4eZcp",
+      "artist_ids": [
+        "5nGIFgo0shDenQYSE0Sn7c"
+      ]
+    },
+    {
+      "Pos": "161",
       "P+": "RE",
-      "Artist and Title": "Medi - Мама не дава (w/ Dessita)",
-      "Days": "350",
-      "Pk": "20",
+      "Artist and Title": "Emilia - Специално за всяка",
+      "Days": "21",
+      "Pk": "87",
       "(x?)": "",
-      "Streams": "2,338",
+      "Streams": "2,421",
       "Streams+": "",
-      "7Day": "7,888",
-      "7Day+": "+2,338",
-      "Total": "1,116,140",
-      "track_id": "2l0H1o8guCuGekEgyaE8Of",
+      "7Day": "11,026",
+      "7Day+": "+2,421",
+      "Total": "59,824",
+      "track_id": "2l51apMQ6royCPl0XsH7Jt",
       "artist_ids": [
-        "6sEfX6ntbBxeWBLggUMyyq",
-        "1WOWylyMYTYIkDJmKLeSpQ"
+        "0j6Z5YMSqBePHbPKLQwrcU"
       ]
     },
     {
-      "Pos": "176",
-      "P+": "-8",
-      "Artist and Title": "Ceca - Trepni",
-      "Days": "22",
-      "Pk": "141",
+      "Pos": "162",
+      "P+": "-15",
+      "Artist and Title": "MOMO RECORDS - SPIDERMAN (w/ Bandata Na Ruba, Kapo Verde)",
+      "Days": "139",
+      "Pk": "47",
       "(x?)": "",
-      "Streams": "2,324",
-      "Streams+": "+16",
-      "7Day": "11,800",
-      "7Day+": "-228",
-      "Total": "54,274",
-      "track_id": "4IenNPVMeZpNA4MdtNxSI4",
+      "Streams": "2,415",
+      "Streams+": "-162",
+      "7Day": "14,229",
+      "7Day+": "+2,415",
+      "Total": "421,953",
+      "track_id": "5rMcccz09zBOPrG0g36WgI",
       "artist_ids": [
-        "3uV7fmwEFZqp3mp2gTDB5s"
+        "5f1C9EB4G4MrxxmWmZP5Wo",
+        "12fCNCkYtNfyBZ3zjFGri8",
+        "0m41FRX6OXfMpFt21K0i2q"
       ]
     },
     {
-      "Pos": "177",
-      "P+": "+16",
-      "Artist and Title": "Ivayla - Патрулка",
-      "Days": "7",
-      "Pk": "56",
-      "(x?)": "",
-      "Streams": "2,322",
-      "Streams+": "+115",
-      "7Day": "22,503",
-      "7Day+": "+2,322",
-      "Total": "22,503",
-      "track_id": "4wv7pguBgfhutBbwdBvH9a",
-      "artist_ids": [
-        "29Hsg37sCbjeeCdDA0HIgt"
-      ]
-    },
-    {
-      "Pos": "178",
+      "Pos": "163",
       "P+": "RE",
-      "Artist and Title": "Yanitsa - Hubavo go zapomni",
-      "Days": "16",
-      "Pk": "96",
-      "(x?)": "",
-      "Streams": "2,306",
+      "Artist and Title": "BTS - SWIM",
+      "Days": "274",
+      "Pk": "1",
+      "(x?)": "(x1)",
+      "Streams": "2,413",
       "Streams+": "",
-      "7Day": "10,936",
-      "7Day+": "+2,306",
-      "Total": "42,432",
-      "track_id": "1VLMOMWj4QqYLAmeW6DDrv",
+      "7Day": "5,016",
+      "7Day+": "+8",
+      "Total": "1,180,721",
+      "track_id": "68lbSrXDORS51pmyjZv712",
+      "artist_ids": [
+        "3Nrfpe0tUJi4K4DXYWgMUX"
+      ]
+    },
+    {
+      "Pos": "164",
+      "P+": "RE",
+      "Artist and Title": "Rihanna - Don't Stop The Music",
+      "Days": "503",
+      "Pk": "59",
+      "(x?)": "",
+      "Streams": "2,402",
+      "Streams+": "",
+      "7Day": "2,402",
+      "7Day+": "+33",
+      "Total": "1,308,193",
+      "track_id": "1Jo0Zg7XlrA6z0mFTZVdkn",
+      "artist_ids": [
+        "5pKCCKE2ajJHZ9KAiaK11H"
+      ]
+    },
+    {
+      "Pos": "165",
+      "P+": "+20",
+      "Artist and Title": "Djordan - Ne te boli",
+      "Days": "255",
+      "Pk": "42",
+      "(x?)": "",
+      "Streams": "2,399",
+      "Streams+": "+114",
+      "7Day": "4,684",
+      "7Day+": "+2,399",
+      "Total": "698,871",
+      "track_id": "6cAQRggud6djFvJNq2YKwO",
+      "artist_ids": [
+        "4vczAVLBVJzhMndKRCsQls"
+      ]
+    },
+    {
+      "Pos": "166",
+      "P+": "RE",
+      "Artist and Title": "Yanitsa - Nito minuta",
+      "Days": "65",
+      "Pk": "26",
+      "(x?)": "",
+      "Streams": "2,393",
+      "Streams+": "",
+      "7Day": "9,919",
+      "7Day+": "-1,487",
+      "Total": "201,650",
+      "track_id": "3Sp3iAOjnQygYlhAEsLcHY",
       "artist_ids": [
         "3a4iT4FdFp6x0IqVTl47vR"
       ]
     },
     {
-      "Pos": "179",
-      "P+": "-149",
-      "Artist and Title": "Nat King Cole - The Christmas Song (Merry Christmas To You) - Remastered 1999",
-      "Days": "9",
-      "Pk": "24",
-      "(x?)": "",
-      "Streams": "2,302",
-      "Streams+": "-4,172",
-      "7Day": "19,881",
-      "7Day+": "+2,302",
-      "Total": "33,275",
-      "track_id": "1fzIMn5fBCUIQuSYqc7VCw",
-      "artist_ids": [
-        "7v4imS0moSyGdXyLgVTIV7"
-      ]
-    },
-    {
-      "Pos": "180",
-      "P+": "RE",
-      "Artist and Title": "Emilia - California (w/ DJ Ceci Ludata Glava)",
-      "Days": "283",
+      "Pos": "167",
+      "P+": "-87",
+      "Artist and Title": "Fiki - Блокиран (w/ Azis)",
+      "Days": "109",
       "Pk": "55",
       "(x?)": "",
-      "Streams": "2,302",
-      "Streams+": "",
-      "7Day": "7,686",
-      "7Day+": "+2,302",
-      "Total": "747,034",
-      "track_id": "0VUfw943xkhcvLRXruuzdP",
+      "Streams": "2,384",
+      "Streams+": "-1,039",
+      "7Day": "21,371",
+      "7Day+": "-1,672",
+      "Total": "309,116",
+      "track_id": "3E7RF4aNT2qxNAbqw6Dg5R",
       "artist_ids": [
-        "0j6Z5YMSqBePHbPKLQwrcU",
-        "74GzqKaHbbDCOEdJQuY6xo"
+        "7JLPN5CklYCRotAvFGw4Q1",
+        "1vAwQYTE1k5MBhNsvqphp1"
       ]
     },
     {
-      "Pos": "181",
+      "Pos": "168",
+      "P+": "-13",
+      "Artist and Title": "Dragan Kojić Keba - Pitas za men",
+      "Days": "48",
+      "Pk": "74",
+      "(x?)": "",
+      "Streams": "2,378",
+      "Streams+": "-125",
+      "7Day": "7,599",
+      "7Day+": "+2,378",
+      "Total": "126,373",
+      "track_id": "2tdM2GH2tIdeQ5c93eC4ZM",
+      "artist_ids": [
+        "1VBweZIUq8SNikHhrT4Ixp"
+      ]
+    },
+    {
+      "Pos": "169",
+      "P+": "-17",
+      "Artist and Title": "Yanitsa - Minutite broya (w/ Leo)",
+      "Days": "7",
+      "Pk": "152",
+      "(x?)": "",
+      "Streams": "2,375",
+      "Streams+": "-132",
+      "7Day": "9,779",
+      "7Day+": "+2,375",
+      "Total": "17,574",
+      "track_id": "58yHsVAtDI0ZgFUrXhVVEe",
+      "artist_ids": [
+        "3a4iT4FdFp6x0IqVTl47vR",
+        "555MlbFk9OaibQyoA4PHq8"
+      ]
+    },
+    {
+      "Pos": "170",
+      "P+": "-85",
+      "Artist and Title": "Ariana Grande - Santa Tell Me",
+      "Days": "246",
+      "Pk": "4",
+      "(x?)": "",
+      "Streams": "2,372",
+      "Streams+": "-1,010",
+      "7Day": "40,599",
+      "7Day+": "-1,636",
+      "Total": "771,184",
+      "track_id": "0lizgQ7Qw35od7CYaoMBZb",
+      "artist_ids": [
+        "66CXWjxzNUsdJxJ2JdwvnR"
+      ]
+    },
+    {
+      "Pos": "171",
       "P+": "RE",
+      "Artist and Title": "Djordan - Sama Shte Si Govorish",
+      "Days": "153",
+      "Pk": "45",
+      "(x?)": "",
+      "Streams": "2,368",
+      "Streams+": "",
+      "7Day": "2,368",
+      "7Day+": "+2,368",
+      "Total": "390,823",
+      "track_id": "5Yrbfe2c5Pd0lh8uweidjW",
+      "artist_ids": [
+        "4vczAVLBVJzhMndKRCsQls"
+      ]
+    },
+    {
+      "Pos": "172",
+      "P+": "RE",
+      "Artist and Title": "Konstantin - Ot utre shte e drugo (w/ Desi Slava)",
+      "Days": "26",
+      "Pk": "84",
+      "(x?)": "",
+      "Streams": "2,363",
+      "Streams+": "",
+      "7Day": "2,363",
+      "7Day+": "-99",
+      "Total": "68,665",
+      "track_id": "59TwgVEBNrwVTttBlOhxzO",
+      "artist_ids": [
+        "4v8n02xVhZK4CmdUAuipHn",
+        "1FYHEsfPuSTAOV5oK1CNXG"
+      ]
+    },
+    {
+      "Pos": "173",
+      "P+": "-25",
+      "Artist and Title": "N.A.S.I - 4 Курви (4 Курви)",
+      "Days": "116",
+      "Pk": "28",
+      "(x?)": "",
+      "Streams": "2,333",
+      "Streams+": "-207",
+      "7Day": "15,702",
+      "7Day+": "-57",
+      "Total": "383,904",
+      "track_id": "0jXQIHyGwY0MuuEoGALZsC",
+      "artist_ids": [
+        "60nMDENsokaNkQsaZtk8Va"
+      ]
+    },
+    {
+      "Pos": "174",
+      "P+": "RE",
+      "Artist and Title": "Shawn Mendes - Treat You Better",
+      "Days": "317",
+      "Pk": "3",
+      "(x?)": "(x3)",
+      "Streams": "2,332",
+      "Streams+": "",
+      "7Day": "7,573",
+      "7Day+": "-222",
+      "Total": "673,274",
+      "track_id": "3QGsuHI8jO1Rx4JWLUh9jd",
+      "artist_ids": [
+        "7n2wHs1TKAczGzO7Dd2rGr"
+      ]
+    },
+    {
+      "Pos": "175",
+      "P+": "-44",
+      "Artist and Title": "SIMONA - Момиче от лед",
+      "Days": "789",
+      "Pk": "9",
+      "(x?)": "",
+      "Streams": "2,328",
+      "Streams+": "-389",
+      "7Day": "14,426",
+      "7Day+": "+2,328",
+      "Total": "1,696,085",
+      "track_id": "5JuM3RrFBnSDFUtivSNCbI",
+      "artist_ids": [
+        "6NtH0d4qlaU5FakRdrdNwq"
+      ]
+    },
+    {
+      "Pos": "176",
+      "P+": "+17",
+      "Artist and Title": "Krisko - Щото е маймуна",
+      "Days": "1121",
+      "Pk": "3",
+      "(x?)": "(x3)",
+      "Streams": "2,326",
+      "Streams+": "+71",
+      "7Day": "7,337",
+      "7Day+": "+2,326",
+      "Total": "3,210,366",
+      "track_id": "1o0qlusiY9LdkWtPxgybVs",
+      "artist_ids": [
+        "4oopAFtLdKXCoq2XoEjDZD"
+      ]
+    },
+    {
+      "Pos": "177",
+      "P+": "+4",
       "Artist and Title": "V:RGO - TVOQTA LUBOV (w/ Lidia)",
-      "Days": "402",
+      "Days": "403",
       "Pk": "2",
       "(x?)": "(x9)",
-      "Streams": "2,299",
-      "Streams+": "",
-      "7Day": "4,901",
-      "7Day+": "-173",
-      "Total": "1,842,878",
+      "Streams": "2,315",
+      "Streams+": "+16",
+      "7Day": "4,614",
+      "7Day+": "-287",
+      "Total": "1,845,193",
       "track_id": "5UEjI8H2w4yk9XsFMR06ws",
       "artist_ids": [
         "556XyBuO17TCo0Bviw5nCW",
@@ -3168,35 +3097,52 @@
       ]
     },
     {
-      "Pos": "182",
-      "P+": "-31",
-      "Artist and Title": "Lidia - Грешници (w/ Konstantin)",
-      "Days": "1466",
-      "Pk": "5",
+      "Pos": "178",
+      "P+": "-13",
+      "Artist and Title": "VANE$$A - Loro Piana (w/ D'Anna)",
+      "Days": "127",
+      "Pk": "32",
       "(x?)": "",
-      "Streams": "2,291",
-      "Streams+": "-169",
-      "7Day": "19,448",
-      "7Day+": "-435",
-      "Total": "4,019,688",
-      "track_id": "6W2jsJG6MPPJ6xTWcNEeHr",
+      "Streams": "2,314",
+      "Streams+": "-108",
+      "7Day": "4,736",
+      "7Day+": "+2,314",
+      "Total": "361,555",
+      "track_id": "2oKS0CqaDbIpAt8RUnBVfA",
       "artist_ids": [
-        "4FTXvsvz433gZR67rhxFfN",
-        "09dmaVobfJspAF2KEumlH8"
+        "12a4KgFut39rBB8WjeN2oL",
+        "3xCKy0iQMb8Pu8I2cXiRuk"
       ]
     },
     {
-      "Pos": "183",
-      "P+": "RE",
+      "Pos": "179",
+      "P+": "+9",
+      "Artist and Title": "Djulia - Tvoya byah",
+      "Days": "92",
+      "Pk": "62",
+      "(x?)": "",
+      "Streams": "2,310",
+      "Streams+": "+34",
+      "7Day": "7,789",
+      "7Day+": "+2,310",
+      "Total": "242,669",
+      "track_id": "576CTMPzJgxNQSjcowr8ZP",
+      "artist_ids": [
+        "6KsiFFe8CENPP9DN3SRouY"
+      ]
+    },
+    {
+      "Pos": "180",
+      "P+": "+3",
       "Artist and Title": "MBT - Trap Kingx (w/ Bandata Na Ruba)",
-      "Days": "2",
+      "Days": "3",
       "Pk": "141",
       "(x?)": "",
-      "Streams": "2,290",
-      "Streams+": "",
-      "7Day": "5,461",
-      "7Day+": "+2,290",
-      "Total": "5,461",
+      "Streams": "2,309",
+      "Streams+": "+19",
+      "7Day": "7,770",
+      "7Day+": "+2,309",
+      "Total": "7,770",
       "track_id": "6xL1wR1vPZJSONR7j6X4xn",
       "artist_ids": [
         "7iCQglTnIkivy8E3yP7WMd",
@@ -3204,189 +3150,86 @@
       ]
     },
     {
+      "Pos": "181",
+      "P+": "RE",
+      "Artist and Title": "Djena - Familiyata ti",
+      "Days": "119",
+      "Pk": "43",
+      "(x?)": "",
+      "Streams": "2,307",
+      "Streams+": "",
+      "7Day": "4,545",
+      "7Day+": "+2,307",
+      "Total": "346,190",
+      "track_id": "7kgx7JMwXBid8kxKHMruJU",
+      "artist_ids": [
+        "07aV940tBFh4TthmbcjR3g"
+      ]
+    },
+    {
+      "Pos": "182",
+      "P+": "RE",
+      "Artist and Title": "Ariana Grande - Into You",
+      "Days": "197",
+      "Pk": "4",
+      "(x?)": "",
+      "Streams": "2,306",
+      "Streams+": "",
+      "7Day": "2,306",
+      "7Day+": "+2,306",
+      "Total": "341,525",
+      "track_id": "7yHEDfrJNd0zWOfXwydNH0",
+      "artist_ids": [
+        "66CXWjxzNUsdJxJ2JdwvnR"
+      ]
+    },
+    {
+      "Pos": "183",
+      "P+": "RE",
+      "Artist and Title": "Emanuela - Doseshtay se sam",
+      "Days": "358",
+      "Pk": "25",
+      "(x?)": "",
+      "Streams": "2,299",
+      "Streams+": "",
+      "7Day": "5,475",
+      "7Day+": "-150",
+      "Total": "1,130,003",
+      "track_id": "0FpscyomAHJAkvHjYbpqwE",
+      "artist_ids": [
+        "1lxHE7dVKOVaIjGOIu8svG"
+      ]
+    },
+    {
       "Pos": "184",
       "P+": "RE",
-      "Artist and Title": "KSIOR - DJOBNO GADJE (w/ SISS)",
-      "Days": "96",
-      "Pk": "20",
+      "Artist and Title": "Galena - V tvoite ochi (w/ Desi Slava)",
+      "Days": "334",
+      "Pk": "45",
       "(x?)": "",
-      "Streams": "2,288",
+      "Streams": "2,290",
       "Streams+": "",
-      "7Day": "4,595",
-      "7Day+": "+2,288",
-      "Total": "365,134",
-      "track_id": "2l3YT1dyHLUrbwUCLYqky5",
+      "7Day": "2,290",
+      "7Day+": "+2,290",
+      "Total": "785,584",
+      "track_id": "1ZpAUnvIyJJKv8GhMKqHyh",
       "artist_ids": [
-        "2NuYz10D2u4pbBUb9zVCQ6",
-        "1URQKyDhNbxD42pNxdpctn"
+        "5M7RMcbgYy45XzC51HU355",
+        "1FYHEsfPuSTAOV5oK1CNXG"
       ]
     },
     {
       "Pos": "185",
-      "P+": "RE",
-      "Artist and Title": "Djordan - Ne te boli",
-      "Days": "254",
-      "Pk": "42",
-      "(x?)": "",
-      "Streams": "2,285",
-      "Streams+": "",
-      "7Day": "2,285",
-      "7Day+": "+2,285",
-      "Total": "696,472",
-      "track_id": "6cAQRggud6djFvJNq2YKwO",
-      "artist_ids": [
-        "4vczAVLBVJzhMndKRCsQls"
-      ]
-    },
-    {
-      "Pos": "186",
-      "P+": "RE",
-      "Artist and Title": "Kamelia - Името Ти (w/ Сашо Роман)",
-      "Days": "9",
-      "Pk": "152",
-      "(x?)": "",
-      "Streams": "2,284",
-      "Streams+": "",
-      "7Day": "2,284",
-      "7Day+": "+2,284",
-      "Total": "21,844",
-      "track_id": "6S4j3yZ4hbh3v7Q1AIWJcr",
-      "artist_ids": [
-        "7DAwGKKXG1x7t4ZWzGz7tr",
-        "3N0bmp8xUU0F7TeypkrMbj"
-      ]
-    },
-    {
-      "Pos": "187",
-      "P+": "RE",
-      "Artist and Title": "Krisko - #OET",
-      "Days": "1247",
-      "Pk": "8",
-      "(x?)": "",
-      "Streams": "2,277",
-      "Streams+": "",
-      "7Day": "13,789",
-      "7Day+": "-532",
-      "Total": "3,173,136",
-      "track_id": "442WPlDTRneEns7knaacHK",
-      "artist_ids": [
-        "4oopAFtLdKXCoq2XoEjDZD"
-      ]
-    },
-    {
-      "Pos": "188",
-      "P+": "RE",
-      "Artist and Title": "Djulia - Tvoya byah",
-      "Days": "91",
-      "Pk": "62",
-      "(x?)": "",
-      "Streams": "2,276",
-      "Streams+": "",
-      "7Day": "5,479",
-      "7Day+": "+2,276",
-      "Total": "240,359",
-      "track_id": "576CTMPzJgxNQSjcowr8ZP",
-      "artist_ids": [
-        "6KsiFFe8CENPP9DN3SRouY"
-      ]
-    },
-    {
-      "Pos": "189",
-      "P+": "RE",
-      "Artist and Title": "Preslava - Rezhim Neprilichna",
-      "Days": "498",
-      "Pk": "11",
-      "(x?)": "",
-      "Streams": "2,271",
-      "Streams+": "",
-      "7Day": "13,473",
-      "7Day+": "-602",
-      "Total": "1,452,004",
-      "track_id": "1BDsCVdpvuR5qku8n8LUqG",
-      "artist_ids": [
-        "2Dj0euYPa8eiI6Ee5VLBwg"
-      ]
-    },
-    {
-      "Pos": "190",
-      "P+": "RE",
-      "Artist and Title": "dirty.secrets2k - LEGENDA",
-      "Days": "144",
-      "Pk": "71",
-      "(x?)": "",
-      "Streams": "2,269",
-      "Streams+": "",
-      "7Day": "2,269",
-      "7Day+": "+2,269",
-      "Total": "385,612",
-      "track_id": "2hNXpw2o6SFVxES0YMHfJt",
-      "artist_ids": [
-        "1Fh0q8ZYdIrWeD1u9vvdYc"
-      ]
-    },
-    {
-      "Pos": "191",
-      "P+": "-1",
-      "Artist and Title": "Boni - Бита карта",
-      "Days": "2",
-      "Pk": "190",
-      "(x?)": "",
-      "Streams": "2,260",
-      "Streams+": "+46",
-      "7Day": "4,474",
-      "7Day+": "+2,260",
-      "Total": "4,474",
-      "track_id": "1n8yOvtbo4CPLAf4qyfZVV",
-      "artist_ids": [
-        "5XJiplMBIs5bkRy3Spyrgl"
-      ]
-    },
-    {
-      "Pos": "192",
-      "P+": "RE",
-      "Artist and Title": "Lorena - Жена за лудницата",
-      "Days": "370",
-      "Pk": "29",
-      "(x?)": "",
-      "Streams": "2,258",
-      "Streams+": "",
-      "7Day": "12,878",
-      "7Day+": "-1,169",
-      "Total": "1,068,710",
-      "track_id": "5oSf546wo1pUnAvJ5xMRF8",
-      "artist_ids": [
-        "1GNGuprNrIvSiOAcUIQy2h"
-      ]
-    },
-    {
-      "Pos": "193",
-      "P+": "RE",
-      "Artist and Title": "Krisko - Щото е маймуна",
-      "Days": "1120",
-      "Pk": "3",
-      "(x?)": "(x3)",
-      "Streams": "2,255",
-      "Streams+": "",
-      "7Day": "5,011",
-      "7Day+": "+2,255",
-      "Total": "3,208,040",
-      "track_id": "1o0qlusiY9LdkWtPxgybVs",
-      "artist_ids": [
-        "4oopAFtLdKXCoq2XoEjDZD"
-      ]
-    },
-    {
-      "Pos": "194",
-      "P+": "RE",
+      "P+": "+9",
       "Artist and Title": "Rizziatta - NSR (w/ V:RGO)",
-      "Days": "29",
+      "Days": "30",
       "Pk": "12",
       "(x?)": "",
-      "Streams": "2,252",
-      "Streams+": "",
-      "7Day": "18,055",
-      "7Day+": "-1,031",
-      "Total": "110,633",
+      "Streams": "2,287",
+      "Streams+": "+35",
+      "7Day": "17,235",
+      "7Day+": "-820",
+      "Total": "112,920",
       "track_id": "79phT9V80aSDHFMjovmZvt",
       "artist_ids": [
         "4GnyxayfC823P4cQ87aiud",
@@ -3394,110 +3237,265 @@
       ]
     },
     {
-      "Pos": "195",
-      "P+": "RE",
-      "Artist and Title": "Preslava - Piya za tebe (w/ Elena)",
-      "Days": "19",
-      "Pk": "58",
+      "Pos": "186",
+      "P+": "-20",
+      "Artist and Title": "Ankara Echoes - Beni Al (Ta Ki Seni Görene Kadar) - Afro House Remix (w/ Kürşad Kahraman)",
+      "Days": "178",
+      "Pk": "6",
       "(x?)": "",
-      "Streams": "2,249",
-      "Streams+": "",
-      "7Day": "2,249",
-      "7Day+": "+2,249",
-      "Total": "50,508",
-      "track_id": "4xR2bQrm2qmpf7HFssfEjM",
+      "Streams": "2,278",
+      "Streams+": "-140",
+      "7Day": "15,367",
+      "7Day+": "-333",
+      "Total": "934,084",
+      "track_id": "4TpofYIjlzhztvF8kWwPXi",
       "artist_ids": [
-        "2Dj0euYPa8eiI6Ee5VLBwg",
-        "23EpL7Cr8OsOgkBvsEgk3v"
+        "18SuKvcITcf0mACwhitMeM",
+        "6KmaeBAxvfEYozb0DQSkGU"
       ]
     },
     {
-      "Pos": "196",
-      "P+": "RE",
-      "Artist and Title": "MBT - Orient Express (w/ Krisko)",
-      "Days": "173",
-      "Pk": "1",
-      "(x?)": "(x3)",
-      "Streams": "2,235",
-      "Streams+": "",
-      "7Day": "13,345",
-      "7Day+": "-306",
-      "Total": "1,059,542",
-      "track_id": "5fyieCkRITuBt8EOs47W2f",
-      "artist_ids": [
-        "7iCQglTnIkivy8E3yP7WMd",
-        "4oopAFtLdKXCoq2XoEjDZD"
-      ]
-    },
-    {
-      "Pos": "197",
-      "P+": "-22",
-      "Artist and Title": "Emilia - Тръгвай си (w/ DENIS TEOFIKOV)",
-      "Days": "70",
-      "Pk": "109",
-      "(x?)": "",
-      "Streams": "2,231",
-      "Streams+": "-49",
-      "7Day": "10,296",
-      "7Day+": "+2,231",
-      "Total": "180,846",
-      "track_id": "4ZYQHvkJLQPBBwoVy8BjK1",
-      "artist_ids": [
-        "0j6Z5YMSqBePHbPKLQwrcU",
-        "5QO5nSTzmwGYnTFsJb8Gq6"
-      ]
-    },
-    {
-      "Pos": "198",
-      "P+": "-10",
-      "Artist and Title": "Tanja Savic - Zlatnik",
-      "Days": "3",
-      "Pk": "188",
-      "(x?)": "",
-      "Streams": "2,230",
-      "Streams+": "+1",
-      "7Day": "4,459",
-      "7Day+": "+2,230",
-      "Total": "6,820",
-      "track_id": "4wxyE1iiDEOshDEJDP32dP",
-      "artist_ids": [
-        "1umb8hi6WRwwGWGZIYoB9Q"
-      ]
-    },
-    {
-      "Pos": "199",
-      "P+": "-12",
+      "Pos": "187",
+      "P+": "+12",
       "Artist and Title": "Selina - Мазохистка",
-      "Days": "566",
+      "Days": "567",
       "Pk": "13",
       "(x?)": "",
-      "Streams": "2,224",
-      "Streams+": "-8",
-      "7Day": "16,542",
-      "7Day+": "-987",
-      "Total": "1,917,497",
+      "Streams": "2,274",
+      "Streams+": "+50",
+      "7Day": "15,671",
+      "7Day+": "-871",
+      "Total": "1,919,771",
       "track_id": "6hRJgAPy4kDgOkiyD5s8je",
       "artist_ids": [
         "583wxBpo6S1maGz1bqYekZ"
       ]
     },
     {
+      "Pos": "188",
+      "P+": "RE",
+      "Artist and Title": "Childish Gambino - Heartbeat",
+      "Days": "25",
+      "Pk": "139",
+      "(x?)": "",
+      "Streams": "2,274",
+      "Streams+": "",
+      "7Day": "4,979",
+      "7Day+": "+2,274",
+      "Total": "60,445",
+      "track_id": "5AGQSF0ytihJyt96K5vW9d",
+      "artist_ids": [
+        "73sIBHcqh3Z3NyqHKZ7FOL"
+      ]
+    },
+    {
+      "Pos": "189",
+      "P+": "RE",
+      "Artist and Title": "MOMO RECORDS - Сакове (w/ Bandata Na Ruba, Kapo Verde)",
+      "Days": "167",
+      "Pk": "32",
+      "(x?)": "",
+      "Streams": "2,270",
+      "Streams+": "",
+      "7Day": "8,019",
+      "7Day+": "+2,270",
+      "Total": "510,886",
+      "track_id": "1hDHWk74RPmGwgkWEHiFjU",
+      "artist_ids": [
+        "5f1C9EB4G4MrxxmWmZP5Wo",
+        "12fCNCkYtNfyBZ3zjFGri8",
+        "0m41FRX6OXfMpFt21K0i2q"
+      ]
+    },
+    {
+      "Pos": "190",
+      "P+": "RE",
+      "Artist and Title": "Desi Slava - Neka da e tayno (w/ Galin)",
+      "Days": "329",
+      "Pk": "25",
+      "(x?)": "",
+      "Streams": "2,269",
+      "Streams+": "",
+      "7Day": "8,510",
+      "7Day+": "-480",
+      "Total": "931,317",
+      "track_id": "5xtqsB0ziLWMldW3JLcTZe",
+      "artist_ids": [
+        "1FYHEsfPuSTAOV5oK1CNXG",
+        "5amPFw5XVlNzP7uSKBXtai"
+      ]
+    },
+    {
+      "Pos": "191",
+      "P+": "-1",
+      "Artist and Title": "dirty.secrets2k - LEGENDA",
+      "Days": "145",
+      "Pk": "71",
+      "(x?)": "",
+      "Streams": "2,255",
+      "Streams+": "-14",
+      "7Day": "4,524",
+      "7Day+": "+2,255",
+      "Total": "387,867",
+      "track_id": "2hNXpw2o6SFVxES0YMHfJt",
+      "artist_ids": [
+        "1Fh0q8ZYdIrWeD1u9vvdYc"
+      ]
+    },
+    {
+      "Pos": "192",
+      "P+": "RE",
+      "Artist and Title": "ADÉLA - Ain't In LA",
+      "Days": "151",
+      "Pk": "23",
+      "(x?)": "",
+      "Streams": "2,252",
+      "Streams+": "",
+      "7Day": "10,664",
+      "7Day+": "-410",
+      "Total": "464,363",
+      "track_id": "6U9VpmP3dEinuezxCJ2Zg9",
+      "artist_ids": [
+        "2qanRMyA5bNuTvz1dK45OP"
+      ]
+    },
+    {
+      "Pos": "193",
+      "P+": "-17",
+      "Artist and Title": "Ceca - Trepni",
+      "Days": "23",
+      "Pk": "141",
+      "(x?)": "",
+      "Streams": "2,233",
+      "Streams+": "-91",
+      "7Day": "11,700",
+      "7Day+": "-100",
+      "Total": "56,507",
+      "track_id": "1laZMtYH2sfqIzwE8XElVx",
+      "artist_ids": [
+        "3uV7fmwEFZqp3mp2gTDB5s"
+      ]
+    },
+    {
+      "Pos": "194",
+      "P+": "RE",
+      "Artist and Title": "Nirvana - Smells Like Teen Spirit - Remastered",
+      "Days": "343",
+      "Pk": "86",
+      "(x?)": "",
+      "Streams": "2,233",
+      "Streams+": "",
+      "7Day": "2,233",
+      "7Day+": "+2,233",
+      "Total": "485,570",
+      "track_id": "0gucTLf7trAf37Ua1uAyAu",
+      "artist_ids": [
+        "6olE6TJLqED3rqDCT0FyPh"
+      ]
+    },
+    {
+      "Pos": "195",
+      "P+": "RE",
+      "Artist and Title": "The Weeknd - One Of The Girls (w/ JENNIE, Lily-Rose Depp)",
+      "Days": "1094",
+      "Pk": "15",
+      "(x?)": "",
+      "Streams": "2,227",
+      "Streams+": "",
+      "7Day": "4,779",
+      "7Day+": "-184",
+      "Total": "3,405,952",
+      "track_id": "7CyPwkp0oE8Ro9Dd5CUDjW",
+      "artist_ids": [
+        "1Xyo4u8uXC1ZmMpatF05PJ",
+        "250b0Wlc5Vk0CoUsaCY84M",
+        "1pBLC0qVRTB5zVMuteQ9jJ"
+      ]
+    },
+    {
+      "Pos": "196",
+      "P+": "NEW",
+      "Artist and Title": "Erik - Moya Li Si",
+      "Days": "1",
+      "Pk": "196",
+      "(x?)": "",
+      "Streams": "2,227",
+      "Streams+": "",
+      "7Day": "2,227",
+      "7Day+": "+2,227",
+      "Total": "2,227",
+      "track_id": "3X07vFGVODZ6GKPzx0gNf2",
+      "artist_ids": [
+        "1NiWShBRFnfJrWW9H4osxF"
+      ]
+    },
+    {
+      "Pos": "197",
+      "P+": "-25",
+      "Artist and Title": "MALINA - Pri teb mi e sartseto",
+      "Days": "42",
+      "Pk": "77",
+      "(x?)": "",
+      "Streams": "2,225",
+      "Streams+": "-148",
+      "7Day": "4,598",
+      "7Day+": "+2,225",
+      "Total": "108,974",
+      "track_id": "1LRrTCrDkUU0ZY9pPxO2Rp",
+      "artist_ids": [
+        "2WP3SX3VogIeqpZVCh8C1k"
+      ]
+    },
+    {
+      "Pos": "198",
+      "P+": "RE",
+      "Artist and Title": "Emanuela - Mamino sinche (w/ GIA)",
+      "Days": "25",
+      "Pk": "91",
+      "(x?)": "",
+      "Streams": "2,223",
+      "Streams+": "",
+      "7Day": "7,637",
+      "7Day+": "+2,223",
+      "Total": "66,095",
+      "track_id": "6jZ8diWKAfbYurhu15NWo4",
+      "artist_ids": [
+        "1lxHE7dVKOVaIjGOIu8svG",
+        "2tixG3QCAhhk485PSOWM7F"
+      ]
+    },
+    {
+      "Pos": "199",
+      "P+": "-22",
+      "Artist and Title": "Ivayla - Патрулка",
+      "Days": "8",
+      "Pk": "56",
+      "(x?)": "",
+      "Streams": "2,222",
+      "Streams+": "-100",
+      "7Day": "20,881",
+      "7Day+": "-1,622",
+      "Total": "24,725",
+      "track_id": "4wv7pguBgfhutBbwdBvH9a",
+      "artist_ids": [
+        "29Hsg37sCbjeeCdDA0HIgt"
+      ]
+    },
+    {
       "Pos": "200",
       "P+": "RE",
-      "Artist and Title": "50 Cent - Ayo Technology (w/ Justin Timberlake, Timbaland)",
-      "Days": "279",
-      "Pk": "54",
+      "Artist and Title": "Tedi Aleksandrova - Chalga peperudki",
+      "Days": "30",
+      "Pk": "91",
       "(x?)": "",
-      "Streams": "2,209",
+      "Streams": "2,206",
       "Streams+": "",
-      "7Day": "9,831",
-      "7Day+": "-291",
-      "Total": "756,619",
-      "track_id": "36Hwcla06Q5BCr59CL0sBp",
+      "7Day": "12,037",
+      "7Day+": "-350",
+      "Total": "79,268",
+      "track_id": "3nSq2OsyR08QFklRYVWsmE",
       "artist_ids": [
-        "3q7HBObVc0L8jNeTe5Gofh",
-        "31TPClRtHm23RisEBtV3X7",
-        "5Y5TRrQiqgUO4S36tzjIRZ"
+        "3CcA9m1Ivpp5XmLt8SxUpn"
       ]
     }
   ]
